@@ -1,0 +1,246 @@
+so wind States I got a request to talk
+about them or at least to go into more
+detail about what I meant by explicit
+versus implicit win States and since I'm
+going to be insanely busy for personal
+reasons over the next few
+weeks I figured a quick blip would be
+just what we needed as usual unless I
+reference a specific book or article
+most of what I'm going to say is a
+combination of an as pole and Common
+Sense on one hand games really don't
+have a great vocabulary and there's
+plenty of progress to be made and on the
+other hand you're listening to a random
+fat guy on the internet with a YouTube
+channel who hasn't made a video game in
+a very long time so much like the video
+on kinesthetics nothing I say should be
+taken as gospel or any sort of accepted
+terminology or accredited thinking but
+more of a springboard for discussions
+and design considerations like most
+tools at a designer's disposal win
+states have several effects that you may
+want and several you may not the biggest
+impact a win state has is to
+contextualize play now when I say
+contextualized play I mean that the
+events and actions in the system can be
+observed to have a value based on
+whether they help or hinder you get to
+the wind State picture The Sims here's
+this big complicated system full of
+things you can do but each option seems
+as valid as any other you can socialize
+or you can keep your sim happy or you
+can get rich or you can fix up your
+house but you can't really meaningfully
+compare and contrast them and it's
+really up to the player to decide what
+they want to do but what happens if say
+you won the game by getting 20 friends
+think of how that would fundamentally
+shape the way you thought of the
+different mechanics in the game which
+ones were important and which ones
+weren't or how you choose to spend your
+time how does that compare to say a
+version of The Sims where you win by
+getting the highest possible promotion
+and how would either of those play when
+stacked against a version of the game
+where you won by getting your home
+valued at over 100,000 simoleons the
+power of wind States is the power to
+shape player interaction with the system
+and drive them in specific directions
+you want to see the player go but this
+play shaping ability comes at a cost win
+states are so powerful when it comes to
+driving player motivation that any and
+all mechanics tend to be viewed through
+that lens so tertiary and optional stuff
+becomes at best a raction and at worst a
+detrimental activity that has no value
+this means that if you do have a win
+state most of your mechanics need to be
+somehow related I mean if the wind state
+in The Sims was to get a fancy house
+you're not going to spend a lot of time
+falling in love getting married and
+raising a family as those things take
+time and money away from the goal of the
+game win States also tend to reduce a
+player's willingness to experiment or
+Express themselves when there's a clear
+goal players look for optimal strategies
+manage risk and begin min-maxing their
+stats regardless of any other
+consideration this is why a lot of games
+don't want to have win States they want
+players to experiment with the system as
+much as possible Minecraft or at least
+before the Ender Dragon The Sims Dwarf
+Fortress and other games are more about
+letting the player Express themselves
+and Define what the system means to them
+by the way all of this stuff goes for
+lose states too but there are two key
+differences the first obviously is that
+a lose state is a system State the
+player wants to avoid instead of achieve
+the second is that while L States push
+players away from certain play Styles
+They Don't Really decree what the play
+style should be when wi States say push
+the state of the game here and you win
+while L States say push the game
+wherever you want just not here dwar
+Fortress is a good example of this
+without a win state it doesn't really
+care what sort of Fortress you build but
+whatever you do don't let your dwarves
+die or it's game over having a lose
+State without a win state is a great way
+to push players in a direction without
+having overt Min maxing or forsaking
+player expression so generally speaking
+that's the why and how of a win state to
+shape play and drive players towards one
+or more goals and all of this is more or
+less common sense but I also like to
+look at two Key Properties I tend to
+ascribe to win States they seem like an
+arbitrary ontology at first but bear
+with me because I think both properties
+are useful to understand the first is a
+notion of Boolean versus non- bullan win
+States Boolean wi states are wi states
+that are discreet and absolute you
+solved the puzzle you killed all the
+terrorists on the enemy team or you
+reached bandage girl bullan win states
+provide a single concrete goal to chase
+after and that's their strength as a
+mechanic to set a clear Benchmark for
+player achievement you either did it or
+you didn't stuff like finally getting
+venny vivichi is a clear example of
+this on the flip side non buan wi States
+or win states that aren't so much
+discreet win lose but more of a how much
+did you win or lose sort of a thing the
+standard example of this concept is high
+scores the point of games like Pac-Man
+or waves here is to get the highest
+score you can and those high scores
+function as a win state contextualizing
+and shaping play the same way a Boolean
+wind state would non- Boolean wind State
+sacrific the notion of an absolute
+victory in favor of a gradient that can
+be used to judge things like skill or
+speed they don't ask the question did
+you do it but instead ask the player how
+fast can you do it or how skilled can
+you be while you do it as a result the
+feedback is more ambiguous without the
+greater context of a leaderboard but it
+provides a way of measuring Improvement
+and comparable success in a way that
+beating a Boolean win state doesn't
+really provide while these two concepts
+might seem like opposites they actually
+go really well together levels and Super
+Meat Boy have a primary Boolean win
+state of reaching bandage girl or
+getting the A+ score but they also have
+the non- Boolean win state of your
+completion time Spelunky on the other
+hand focuses on the non- booing win
+state of your score but does in fact
+have a proper Boolean win state in the
+form of an end boss the other attribute
+I like to think about is whether a win
+state is explicit or implicit and this
+one's a little more controversial since
+one of them basically is not real or at
+least not formal so explicit win states
+are game states that are officially
+recognized by the game systems as
+winning the game for example being the
+first to complete the spaceship in
+Civilization or completing the mission
+objectives given to you in Osmos or
+getting the other player into a
+Checkmate and check
+these are formal win states that the
+system and the player agree upon and
+recognize as winning the game implicit
+win states are more subtle and you can
+debate whether they really exist or more
+of a trick of the designer they not
+States the game expressly recognizes as
+winning but for one reason or another
+the player views them as good states to
+achieve given the implication of the
+game's design metaphor and story for
+example you don't win Skyrim by
+completing the main quest line and you
+don't beat Grand Theft Auto by capping
+off the last mission but players see a
+narrative Arc presented to them in the
+opening of the game that needs to be
+closed and they feel compelled to push
+their play in that direction it's not as
+intense as an explicit win state and
+that's because arguably it isn't a real
+win state but the game implies you
+should do this and so the inkling is
+there alternately let's go back to the
+Sims in the game money you earn grants
+power you can buy more better stuff that
+often lets you do entirely new things
+with your Sims and you can gain access
+to Fanci your building materials for
+your house while the game isn't
+ostensibly about earning lots of money
+the fact that the system opens up the
+players with higher revenue streams
+implies that earning money is a
+desirable goal this is compounded with a
+metaphor they're using cash is something
+we all want more of and consequently
+it's seen as a good thing in the game
+Space as well the result is that the
+game pushes players to strive for
+promotions or activities that generate
+more cash flow for their Sims even
+though the game never formally
+acknowledges making money as any sort of
+a win state think of implicit win States
+as gentle nudges in a given Direction
+provided by content rewards story
+framing mechanic design or the metaphor
+you choose to wrap the mechanics in they
+still help contextualize and give
+meaning to play but in a less extreme
+way than the explicit win states do so
+that's my take on wi States and loose
+States in a nutshell hopefully thinking
+of win States as a way to give meaning
+context and direction to play helps you
+examine your game's goals and how they
+Impact minute-to-minute gameplay if
+nothing else tried to use them in neat
+ways to subvert player expectations to
+juxtapose two competing win states to
+frame a loose State and a win state so
+close to one another that chasing the
+wind state is actually more dangerous
+than just exploring the core mechanics
+or any other number of neat way ways to
+contextualize play till next
+time L game over

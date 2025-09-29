@@ -1,0 +1,161 @@
+this year at GDC there were a bunch of
+virtual reality demos for Project
+Morpheus and the Oculus Rift and while
+they varied in subject and tone they all
+sort of had a theme going on there were
+multiple demos where the player was
+sitting in a spaceship Sony's Project
+Morpheus featured an underwater
+Adventure where the player was stuck
+inside of a shark cage and the Oculus
+had a demo that featured two players
+sitting on Virtual couches in a virtual
+living room and controlling fighting
+dolls and what stands out to me is that
+all of them focused on more or less
+stationary players people who can't move
+or at least can't move much even in the
+space Sim demos your ship may be flying
+around but you are sitting stationary in
+a cockpit and what this shows I think is
+that we still don't quite know how to
+handle giving you a body in VR and
+whatever inputs you're given tend to
+focus on your environment rather than
+you it's a sort of paradox of
+contemporary virtual reality when you
+put on those goggles you feel like
+you're somewhere else every tilt and Bob
+and turn of your head is reflected in
+your view you sense scale and distance
+you feel like you're in the space you
+see even if you know you're not the
+parlance that virtual reality
+enthusiasts use for this is a sense of
+presence a feeling of being inside of a
+virtual space that you simply can't get
+from a monitor but that sense of
+presence is so powerful and immersive it
+underscores other gameplay abstractions
+like press W to walk or aim with the
+right analog stick it feels like your
+head is there but sort of propped up on
+a p Pike that floats through the game
+Space with mathematical Precision your
+arms and legs don't go with you to these
+places instead you leave them behind to
+remotely control the robot to which your
+head is attached so to minimize that in
+demos we let you experience a shark
+attack or control a doll from afar or
+look around the inside of a spaceship
+while you fly it but we don't really try
+to simulate a real body that moves
+around in the game Space because we're
+not sure how to do that yet for example
+typically in firstperson Shooters three
+directions are tied more or less into
+one vector where you're quote unquote
+looking is also where you're aiming and
+where your physical body is facing when
+I turn to the left and Borderlands my
+body turns to the left my view turns to
+the left and my gun aims to the left in
+VR these things are suddenly decoupled
+or at least they should be because
+playing Borderlands by aiming with your
+head seems like it would give you some
+serious nextrain but once they're
+decoupled you end up with this odd
+situation where where you're aiming is
+no longer what you're looking at but
+where your gun is pointing it's kind of
+like trespasser your head might be doing
+one thing and your gun can be off doing
+something else except now your body
+could be doing something else as well so
+do we tie your B's position to that of
+your heads or your aim Vector to that of
+your bodies should all three be entirely
+decoupled using three separate input
+systems no one really knows what the
+answer is tf2's VR mode for example
+tries to circumvent the problem by
+simply offering a ton of permutations on
+which Vector is tied to which input but
+the question is larger than just how do
+we make a first-person shooter work in
+VR it's a question of in what ways and
+how much do we want to simulate our
+bodies in Virtual spaces there are a lot
+of companies out there right now trying
+to propose those answers we've all seen
+the omnidirectional treadmills and then
+there's the rumored Oculus Rift VR glove
+that's supposedly in the works there are
+accelerometer based controls like the PS
+move and there's just plain old
+controllers and mouse and keyboards but
+I think we may be jumping the gun a bit
+trying to figure this out the Oculus is
+barely even nent when it comes to any
+interactivity we have this one thing we
+know it does incredibly well a sense of
+presence a sense of really being
+somewhere how are we going to use that
+nobody knows yet there isn't an audience
+using these things there haven't been
+experimental failures or experimental
+successes there are a lot of tech demos
+and back porting of old games but that's
+not the same thing as trying to designed
+for that sense of presence to really
+take advantage of that technology in
+ways that benefit the experience virtual
+reality isn't going to be it's like tf2
+but now you're really there I mean it
+might be able to support that but it's
+not going to be what it's known for it's
+going to be known for something
+fundamentally different something new
+I've talked about this before but inputs
+tend to shape the sort of experiences a
+platform can offer
+and the Oculus Rift itself is an input
+that tracks head movement and position
+and that's going to fundamentally shape
+the sort of experiences that will be
+produced for it and we don't know what
+those experiences are even going to be
+yet so trying to track on
+omnidirectional treadmills or connect
+integration or whatever else just seems
+immature I get the intent there's this
+deep-seated and arguably deeply
+misguided attempt to recreate the holc
+in real life but that goes far beyond a
+sense of presence and into fullbody
+alternate worlds only now have we
+finally gotten to a point where this new
+presence thing is possible or at least
+affordable and instead of exploring it
+and expressing ourselves with it and
+pushing the edges of what it can do
+we're ready to rush on to the next thing
+before this thing has even seen a
+consumer audience and it seems a shame
+to dump a powerful new sens likee
+presence in order to chase an impossible
+goal of full body immersion so yeah
+developers working with the Oculus still
+don't know quite how to give you a body
+that doesn't feel weird alien robotic
+and disconnected but in a weird way
+that's kind of liberating it Frees us
+from the mechanics of old and lets us
+focus on what we know the hardware can
+do really well and whether it's a flash
+in the pan technology or an amazing new
+platform I'm eager to see what we can do
+with what we have in front of us the
+rest of the future will come soon enough

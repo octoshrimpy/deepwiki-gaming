@@ -1,0 +1,541 @@
+hi guys welcome to part three So today
+we're going to expand on the simple gun
+system that we started setting up in uh
+in part two so the first thing that we
+want to do is Implement a way to
+determine the gun's rate of
+fire so let's create a public float RPM
+for rounds per minute and that's what
+we'll input in the inspector um but
+that's quite a clumsy value to deal with
+in the code itself so let's set up some
+system variables as I like to call them
+the first being a private float
+seconds between shots so that's what
+we'll convert the rounds per minute to
+and then a private float next
+possible shoot
+time okay now in the start
+method we can set the seconds between
+shots as 60 divided by the rounds per
+minute and now in our shoot method well
+there are a number of reasons why we
+might not be able to shoot for example
+if we're reloading or we don't have any
+ammo so what we're going to do is we're
+going to refer to a method which we're
+going to call can
+shoot so if can
+shoot then uh we'll perform the shooting
+code and now let's set up the can shoot
+private bull can
+shoot and we'll create
+a Bo called can shoot in here which will
+automatically be set to
+true and we'll do a whole bunch of
+checks to see if it should actually be
+set to false before at the end we'll
+return its value so return can
+shoot so the only thing that we go to
+set up for now is if time do time is
+less than the next possible shoot
+time then can shoot equals
+false
+and now what we need to do is I'm going
+to delete this debug. draw Ray that's
+not necessary
+anymore um we can set the next possible
+shoot time to the current time so time.
+time plus the seconds between
+shots now uh let's add in some audio uh
+a a sort of firing
+sound
+so all the guns in the end are going to
+have audio so we might as well just say
+require
+component type
+of
+audio source
+this just means that when we attach the
+script to a object it will automatically
+attach an audio source with it so we
+don't have to worry about that and each
+time we shoot we can just say audio do
+playay so now going into Unity um just
+keep in mind that because we added that
+require component after we' already had
+the script attached it won't add One
+automatically we have to do it um
+manually this time audio audio source
+and play on awake should be
+false we need a new folder to store all
+our audio clips so let's call that audio
+and I'm going to drag in a gunshot sound
+that I have um and if I just play this
+you can hear it's just a single shot and
+um there's a link to the website in the
+description where I got this from it's
+got a great collection of gun sounds
+that you can use for free um and now let
+us attach this to the audio clip part of
+the audio
+listener and uh let's see how this is
+working we need to set up our rounds per
+minute so for example the AK-47 I think
+has got a cyclic rounds per minute of
+600 so let's try
+that and now if we shoot
+that sounds quite good so let's add in
+some effects
+um for example we can add in like a
+tracer so that we can see the the path
+of the
+bullet so let's add an effect line
+renderer to our
+weapon and uh at the moment it's just
+this big unattractive pink Square um
+and we need to assign a material to it
+so let's create a new
+material and we can call this
+Tracer and I'm going to use
+a particle material or Shader rather
+um and now we can attach
+that
+and let's just very roughly get the
+position right uh with actually be
+setting these values by code each time
+that it fires but for now just to just
+so we can look at it and um judge the
+width and whatever let's get it vaguely
+in
+place uh
+so
+maybe something like
+that
+3.3
+okay and let's just move move it up a
+little bit on the Y maybe to
+0.5 and.
+five okay really just very rough values
+just so that we
+can see what sort of width we want I'd
+say about 005 I
+mean realistically it would be a lot
+smaller than that I guess but well
+actually I've got no clue um but that
+looks good to me um going to set my
+start color to
+light yellow and my end color to
+a nice fiery
+orange and
+uh I think that looks good
+so I'm going to disable
+it and in the in the gun script we're
+going to let me call these my
+components
+components we're going to get a
+reference to it so that's private line
+renderer Tracer whatever you want to
+call it and we can say so I'm not sure
+yet if all of my guns are going to have
+tracers attached to them um I might not
+want that so we're going to do a check
+first so that we don't get errors if we
+don't attach a line render we're going
+to say
+if get component line
+renderer and if there is a lineer
+renderer attached then we'll set
+Tracer equal to get component line
+renderer and now over here we can say if
+there's a
+tracer
+then we want to render the Tracer and we
+only want to render it for one frame so
+basically we're going to we're going to
+um enable it for a frame and then
+disable it the next frame so how we're
+going to do that is using a routine so
+we'll say start Co
+routine render
+Tracer so how our co- routine Works um
+you set up you set it up by saying I a
+numerator then you give it a name so
+we've called it render
+Tracer and now what we can do with these
+is we can have some code
+here um so for
+example Trace
+do enabled equals true and now we can
+tell it to wait for some amount of time
+and then do some more stuff so we can
+say yield
+return and if we wanted to wait say 10
+seconds before it disabled we could say
+new wait for seconds
+10 um but in this case we only want to
+wait for a single frame so we can just
+say yield return null and after that
+after frame has gone by Tracer do
+enabled equals
+false so we want
+to set the position now the start and
+end points of the Tracer
+so over
+here we'll say Tracer do set
+position and we give it the index like
+with an array zero the first one and the
+position is just spawn do position
+that's the tip of our Barrel so that's
+that works
+nicely and uh then we want to set the
+point that it actually hits something
+Tracer do set
+position element
+one and we're working in World space so
+we want to start at spawn position and
+we want to
+add um we basically want to add what we
+had with that debug. drawr the the
+direct
+multiplied by the distance so we can
+pass that into this co- routine here um
+by saying start co- routine and just
+notice that um the name is in quotation
+marks now we say comma and we can pass
+in a value which in this case will
+be um ray.
+Direction multiplied
+by short
+distance and and it takes in a vector
+three so we'll say Vector
+3 uh we can call it hit point
+maybe so we'll say spawn oros plus hit
+point and uh the other thing that we
+want to do
+is no there's nothing else we want to do
+at the moment let's save that and try it
+out
+I'm going to disable gizmos because that
+uh audio Source icon
+is um quite big and as we you can
+see we've actually got this proper um
+line renderer that's going and uh unlike
+the debug. ray this will render as is in
+your final game
+okay so that's working quite nicely um I
+maybe want to fiddle a little bit with
+the colors I'm not entirely pleased with
+them
+uh something like that maybe let's give
+that a
+try yeah that was quite
+okay so the last thing that I want to do
+in this episode is uh add in bullet
+shells so let's create a folder for
+models and I'm going to import my bullet
+shell blend file um it's nothing
+terribly impressive I'm sure you can
+create this itself it's a
+cube and
+uh going to drag this in
+here and I am going to create a material
+for it I'm going to create
+a let me call it shell and it's going to
+have a transparent Shader
+because we can't have all the shells
+that we fire just lying around the game
+scene forever and ever and ever it will
+uh slowly start to eat away at our
+game's performance so we want them to
+disappear after a while but we'd also
+rather that they didn't just vanish it
+would be nice if they had some sort of
+Fade Out effect so that's why we're
+using a transparency
+Shader let's make it a nice dark
+gray and we can just attach it
+here uh
+and we're also going
+to attach
+a capsule
+collider let's
+see on the
+xais let's just get this looking about
+right oops I had it there we go that
+looks good um and we're going to add in
+a rigid body so that it bounces on the
+ground
+and we are also going to add
+in a box collider which will be a
+trigger and I'll come to Y in a little
+bit but for now let's create a prefabs
+folder and we can drag the shell into
+there
+and now we can delete
+it and in our weapon along with our
+spawn we can create a
+shell ejection
+point if any of you people are gun Savvy
+and know a proper word for that um
+that'd be
+great
+but that's what I'm going to use for now
+so going to put it more or less where I
+imagine the shell would come out
+from and uh I'm going to make it so that
+the forward axis that is this blue
+arrow is coming up just like that just
+in the sort of direction that I want the
+the shell to
+fly and
+now back in the gun class we're going to
+create
+a public
+transform shell ejection Point
+variable and we're going to create a
+public rigid body and this is going to
+be the actual
+shell and now each time that we
+shoot we can
+say uh what should we say rigid Body New
+Shell is equal to instantiate
+Shell at uh
+shell ejection point.
+position and for the rotation we can
+just
+say Coran do identity that is no
+rotation and we want to EST uh
+instantiate it as a rigid body because
+that's the type
+here
+um now we can say New
+Shell do add Force because it's a rigid
+body add Force
+um
+and we want to send it in the direction
+of the rotation of the shell ejection
+point so shell ejection point do forward
+times and we want to give them you know
+slightly
+varying uh velocity because we don't
+want them all Landing in exactly the
+same place so we'll just say multiplied
+by math F oh sorry random do range is
+what I
+mean from maybe 150 to
+200 and we also maybe want to add just a
+tiny bit of um variability on the Z AIS
+so let's say
+plus um spawn.
+forwards multiplied by random do range
+from maybe -10 to 10
+okay and
+now let's assign
+everything and let's see what's
+happening at the moment when we
+fire Okay so we've got all these things
+shooting out
+and some of them are landing on the
+ground and some of them seem to be
+falling through the ground um
+and also if we look
+closely they're sort of not behaving
+very well they're kind of rolling around
+um
+wobbling it's not really ideal
+um and of course they're not dis not
+disappearing and we're getting clogged
+up with all these shells um with rigid
+bodies attached to them even worse
+that's going to rarely cause some
+performance issues so we're going to
+create a
+script for our
+shells call it
+shell and it's going to be attached to
+each and every shell add component
+shell and
+uh it is going to have a private float
+lifetime which we can set equal to maybe
+5 Seconds it can appear on screen for
+you can play around with that value of
+course and
+we also want to get a reference to the
+material because remember we going to be
+fading it out so private material just
+call it matte and we want to know what
+its initial color is so private
+color uh original
+call and we want a private float fade
+percent and I'd say that's about it um
+now because there are so many shells we
+really want to uh optimize this code as
+much as possible so we're not going to
+use the update method which gets called
+every frame but rather we're going to
+use another co- routine so if you
+remember how that works i
+e i
+num telling me it doesn't exist I'm not
+sure that I believe it um you need to
+give it a name I think it's meant to be
+a capital
+e um and we can call this
+uh fade or
+something and from the start method
+we'll call
+this we'll say start oops start co-
+routine
+fade and we want this to function
+basically like a update method but one
+that only updates you know every couple
+of I don't know how long yet but so
+we'll we'll put it in a while loop we'll
+say while true
+which true is always true so that will
+go on
+forever and now we'll say yield oops
+yield return new wait for
+seconds and we can put in some value
+here I'll say wait for maybe2 of a
+second and
+now what we want to do is we want to say
+is uh time do time greater
+than um
+what should we call
+this
+uh death time
+maybe um we need to create that private
+float death
+time and we need to set that death time
+is equal
+to the current time plus
+lifetime okay and we can also take this
+OPP need to set all the other stuff uh
+the mat is equal
+to uh
+renderer do
+material and the original color is equal
+to the material do
+color
+perfect so now if time to time greater
+than death time
+then we can say fading is equal to
+true that's another variable we got to
+set up private bu
+fading and now we can say if
+fading then we'll do our stuff otherwise
+we can check if we have to
+fade and if we're fading we'll say fade
+percent plus equals time. Delta
+time and uh we can say that material do
+color is equal to color lurp from the
+original color to our Target color which
+is going to be invisible color do
+clear and we'll give it a percent which
+goes from n to one and that will be our
+fade percentage fade
+percent and now if fade
+percent is greater than or equal to one
+that means that our object has now
+completely
+disappeared then we can just destroy it
+destroy game object okay now it no
+longer exists and uh to counteract that
+sort of bouncing effect that we had um
+with the with the shells once they once
+they had collided with the ground we're
+going to have
+a hold
+on we're going to have a void on trigger
+enter this takes in a collider which we
+can call well we shouldn't call it
+collider because then we'll be
+overriding stuff and that's not good
+hiding stuff um and we'll get warnings
+and stuff so let's just call it C and we
+can say if c. tag is equal
+to
+ground so if we've collided with the
+ground then then we can say rigid
+body do
+sleep and now the rigid body not only
+will it stop bouncing but it will also
+stop eating at our performance so that's
+fantastic let's so that's what the
+function of the Box collider was by the
+way it's the trigger that's going to
+collide with the ground which is going
+to have the
+tag ground attached to it otherwise none
+of this will
+work
+um and another thing that we don't want
+is we don't want
+the the shells to um to collide with one
+another I mean it would be nice if they
+did I guess but just for optimization if
+they do then it will wake the shells up
+again
+um so we are going
+to go on to our shell and we're going to
+add a layer I'm going to make a special
+layer just for
+shells we going to add that layer and
+actually we're going to make a special
+layer for characters too let's do that
+now
+character
+um and for example this player is a
+character
+NOP this object only and we can now go
+into the physics so that's edit project
+settings physics and you can see we've
+got this layer Collision Matrix and now
+we don't want shells to collide with
+themselves so you can see we've got
+shell and shell and where they meet
+don't Collide and we've got shell and
+character we don't want them to collide
+either that's good and now let's see how
+this is
+working let me make this
+larger are they
+fading yes they are look at
+that as we Sho they slowly slowly Fade
+Out okay
+my my shells are coming out facing the
+wrong direction though I'm not happy
+about that
+let me open up my shell
+model yeah it's definitely facing the
+wrong
+direction there we go
+fixed I wish my player would turn a
+little bit faster actually
+I make this
+600 yeah now I'm happy all you gun Buffs
+can tell me if
+um if these shells are shooting uh too
+far or too too near I've got no idea um
+still some of them are falling through
+the ground which is distressing so what
+we're going to do
+is um we're going to change
+the in their rigid body we're going to
+change the Collision detection from
+discreete to continuous and this just
+means that um it's going to take
+measures to prevent it from falling
+through stuff if it's if it's going too
+fast so now all of them should be
+landing on the
+ground which is going to make me a lot
+happier um yeah so I think I've covered
+everything wanted to cover for part
+three what's my time looking like yeah
+27 minutes I better end this um you guys
+are going to be terribly bored by now
+sorry um yeah I'll see you in part 4
+cheers

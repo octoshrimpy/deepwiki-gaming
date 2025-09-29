@@ -1,0 +1,103 @@
+so I've played a lot of indie games and
+one thing many of the less successful
+ones have in common is sadly a lack of
+Polish this isn't surprising because
+polishing a game can take a massive
+chunk of time and more than likely
+during that time your game is
+technically playable so it's very
+difficult to stay motivated and the
+question is is it worth it polishing a
+game is more than just adding game feel
+it's about adding all the little things
+that players might not even notice but
+would get frustrated over if it wasn't
+there this includes a bit of everything
+really sounds music controls UI
+animations for example my game had a
+main menu for a very long time and it
+looked like this that's all you really
+need anyway because most people spend
+very little time in the main menu so who
+cares but this feels flat boring in
+overall low quality it feels like a
+little effort was put into this menu
+because little effort was put into this
+menu now here's what it looks like after
+I spent many many hours reworking it
+completely I'm not saying it's the best
+menu in the whole world and probably
+could still be improved quite a bit but
+it's a massive step up from where it was
+a cohesive color scheme and sound
+effects with animations from UI
+interaction makes such a difference now
+when a player opens the game for the
+first time in interacts with this menu
+they're hopefully going to have good
+expectations set for the rest of the
+game instead of thinking this is what I
+spent money on so over the past several
+months I've been adding little things to
+my game that all together can make a big
+difference such as hotkeys customization
+animations more animations
+and thoughtful controls for example on
+some screens I have a prompt that says
+press any key to continue it wasn't hard
+to set up but then I went the extra step
+of including Mouse inputs as well did I
+need this no but now any player who
+clicks their Mouse on this screen will
+get the same quick results as everyone
+else or for another example because
+there is building in my game I added an
+eyedropper tool activated with a middle
+Mouse click many building games have
+this and whenever I play a building game
+that doesn't I always find myself
+wishing it was a feature did I need to
+add this not really there's already a
+way to access the building blocks in the
+game but now anyone who plays Minecraft
+the biggest building game out there will
+feel right at home playing void Titan or
+how about this maybe you didn't even
+notice I used to have a little square
+indicator showing whether something
+would be built but I changed that for a
+preview image of the thing you were
+going to be building again not really
+necessary it's still the exact same
+building system but a vast Improvement
+to the player experience and that's the
+key all these things add quality to the
+game without changing the core mechanics
+or core gameplay polish also includes
+game balance here also you are not
+really changing the core Gameplay at
+least not likely but instead tweaking
+small values based on play testing so
+now to the title of the video is it
+possible to add too much polish to a
+game I'm going to say it's situational
+polish improves perception of the game's
+quality but if you don't have a decent
+quality game to start with it's like
+trying to serve a mud pie by hiding it
+under whipped cream many people will
+figure out it's actually just mud but if
+you have at least a mediocre quality
+game polishing it up we'll just take it
+to that next level so in that case the
+more polish you add the better what do
+you think though is there such a thing
+as too much polish hopefully as I
+continue to make progress on my game my
+devlogs can be inspiring and thought
+provoking void Titan is available to
+wish us on Steam right now and I would
+appreciate it if you could give it a
+look every wishlist helps the algorithm
+get my game noticed thanks for watching
+and have a beautiful day

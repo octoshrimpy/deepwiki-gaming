@@ -1,0 +1,285 @@
+hi there welcome to episode one so
+hopefully you've seen the introductory
+video and you know more or less what the
+series is about but in short we're going
+to be making some sort of top-down
+shooter game in this first episode I
+would like to get the basics of the
+player controller working so essentially
+just moving around and looking at the
+mouse pointer let's start by just
+creating a low folder called scripts and
+to see shop scripts one for our player
+which is essentially where all the
+player input is going to be coming from
+and a player script will send that input
+to the second script will great which is
+the actual player controller all right
+so let's open up the player script and I
+just quickly want to delete these
+default comments so the first thing we
+want to do is to get the movement input
+for our player so let's create a vector3
+called move input set this equal to a
+new vector3 and we want to get the input
+on the horizontal and vertical axes so
+we can say input dot get access and we
+pass an horizontal we can leave the
+y-axis alone and input dot get access
+vertical all right so now we've got a
+move input we now want to turn that
+input into a direction and then multiply
+that by some movement speed so let's
+create a public float variable up here
+called move speed just set a equal to 5
+and we can say vector 3 move velocity is
+equal to move input and we want to
+normalize that so that we just get the
+direction of the input and then we'll
+multiply that by the move speed ok so
+next we want to pass the move velocity
+into the other script the player
+controllers that it can have
+roll of the physics so we need to get a
+reference to our playercontroller so
+over here let's create a player
+controller variable and we can just call
+this our controller and in the start
+method we can say controller is equal to
+and we can get the player controller
+component okay so now in this line we're
+assuming that the player controller is
+attached to the same game object as our
+player script so just to make sure that
+it really is we can add the require
+component attribute up here we can say
+type of player controller so now if we
+add this play script to an object it
+will force it to add the player
+controller script along with it and then
+we know that this won't return an error
+all right so now we can say controller
+dot move which is a method that will
+exist in our controller script in just a
+moment and we can pass in our move
+velocity great let's hop over to the
+player controller script and it's going
+to delete these comments um in fact I'm
+going to delete the whole update method
+and go to create a public void move
+instead this takes in factor 3 velocity
+and now we want to move our player
+object by that velocity we want to use a
+rigidbody to move it so that so that it
+sort of constraints to collisions
+so let us like a little rigidbody
+variable up here can recall that my
+rigidbody and in the start once again we
+can just assign this component my
+rigidbody is equal to get component type
+of rigid body all right I'm going to do
+the same thing where I require this
+class to have a rigidbody attached
+to it so we can say require component
+type of rigid body all right now rigid
+bodies um you only really want to move
+them in the fixed update method so let's
+create public void fixed update and the
+reason you only want to do it in the
+fixed update method is that it needs to
+be executed at sort of small regular
+steps so that it never goes through an
+object so fixed update if you've got a
+sort of slow framerate it's calling
+fixed update multiple times a frame
+doing the movement in low increments so
+what we want to do is create a variable
+out here a vector3 variable called
+velocity and it's going to be a bit
+confusing having two variables in em
+velocity so let's let's maybe call this
+one underscore velocity and in here
+we'll simply say that velocity is equal
+to underscore velocity and then in the
+fixed update method we can say that our
+rigid bodies position so we'll say my
+rigid body dot row we don't want to add
+explosive forces we just want to simply
+move the position of the rigid body so
+we need to give it a new position now
+so we want to go my rigid body dot
+current position and to add the velocity
+that we want to move to that and we want
+to multiply that velocity by time dot
+fixed Delta time which is just the time
+in between the calls to fixed update
+okay so if we come here and create a
+capsule perhaps for our player let's
+rename this capsule player and we assign
+our player script to there first of all
+you can see that the player controller
+and the rigidbody have automatically
+been added because of that little
+require component tag and now let us
+also add into the scene a plane so that
+our player doesn't just
+full endlessly I'll just move the player
+up to one um
+let's this is all looking very white so
+let's create a folder for materials and
+going to create a new material over here
+I can call this ground duplicate that
+with command D and call this player
+quickly assign those player ground maybe
+make the player reddish color return the
+smoothness all the way down um the
+ground will just leave white looks fine
+like that um so let's also let's rotate
+the camera a bit I'm going to put this
+at a 75 degree angle and just move it
+somewhere somewhere over here we'll also
+want to play with that um so now if we
+press play we can move around using WASD
+or arrow keys yeah the the player can
+currently topple over which is just the
+rigidbody doing its thing we don't want
+it to do that so let's go into the
+constraints and just say don't affect my
+rotation please now that should be fine
+I don't really like this sort of
+smoothing that it's giving it we're
+going to implement our own smoothing
+later so let's quickly go into the
+player scripts and instead of using get
+access we're going to use get access raw
+which just means that it doesn't do any
+default smoothing so now the controls
+should be super snappy as in as soon as
+we let go of the key the player should
+stop okay so the next thing on our list
+is to get the player rotating to look at
+the cursor so basically what you're
+going to need to do is to fire array
+from the camera sort of through the
+position of the cursor and see where
+that hits the ground and that will be
+the point that we want our player to
+rotate to
+so there's a pretty nice way of doing
+this and I'll play a script we first
+need to get a reference to the camera so
+let's just say camera we can call this
+our view camera perhaps and we can just
+set our view camera equal to camera dot
+main and now let's go down into the
+update method let's create a new rate
+just called Ray this is equal to view
+camera dot screen point to Ray which is
+a wonderful method which allows us to
+give it a screen position in this case
+the position on the screen of our mouse
+and it will return a ray that goes from
+the camera through that position and
+just on into infinity so now we need to
+intersect that Ray with our ground plane
+to see where we want our player to be
+looking so we don't have to go to all
+the bother of actually sort of fetching
+the ground plane from our game world we
+can just generate a plane
+programmatically plane we can call it
+ground plane and it's equal to a new
+plane we need to pass in arm the normal
+of the plane which is just the sort of
+direction perpendicular to the plane so
+if the plane is lying flat that will be
+a vector that's pointing straight up so
+vector three dot up and we also just
+need to give it a an end point which we
+can just make that vector 3.0 doesn't
+matter terribly so what we want to do
+now is simply create a float called
+maybe Ray distance and we leave that
+unassigned you'll see why in a moment
+we can just say if ground plane and we
+can use the planes ray cast method which
+takes in a ray which will be just our
+Ray that we've created and it takes out
+float enter so in case you've never come
+across the out keyword before all that
+it means is that we're
+- I give out a variable in this case our
+a distance and it is going to assign
+that variable a value so let's pass an
+array and ouch ray distance so this if
+statement will return true if the Ray
+intersects with the ground plane and if
+it does then we'll know the length from
+the camera to that intersection so we
+can say that our actual point of
+intersection we can just um the airway
+cuticle that point is equal to and we
+can use ray and dot get point and this
+just needs to know the distance so we
+pass in the Ray distance and it will
+return the point um so just to sort of
+demonstrate this visually so that we
+know exactly what we're dealing with
+here let us do a debug dot draw line
+which wants a start in the end position
+so for the start position we can just
+use radar origin and for the end
+position we'll use our point and let's
+just use colored red to draw the line so
+if we go here into unity and press play
+consider as we look around this line is
+being drawn from the camera onto the
+ground so that is our point of
+intersection that we want to look at
+okay so let's go back in I'm just going
+to comment out this line we maybe want
+to look at that again I don't know so
+just leave it in there now we're going
+to say controller dot look at which once
+again we haven't created yet we will in
+a moment we want to look at point okay
+let's go into our player controller and
+create this look at method public void
+look at takes in a vector3 look point
+okay and basically we're going to use
+the transform look at my
+hood just like that of course if we run
+this now our place sort of go to stoop
+down to to try look at that point so we
+need to raise that point up on the
+y-axis to be level with the player so
+let's call this vector three I can't
+think of a elegant name so let's call it
+height corrected point is equal to a new
+vector3 so for the X that I just uses
+look point dot X for the Y however we
+want to use our own transforms height so
+transform position Y and then for Z of
+course we use look point dot Z and then
+instead of looking at look point we look
+at our height correction point ok let's
+save and run that and ok well we can't
+really see that we're turning now
+because it's such a featureless capsule
+so let's maybe select the player let's
+go into above mode maybe I'll turn on
+gizmos here so we can also see just a
+wire frame of the capsule Collider and
+you can see that it is indeed looking
+towards the cursor and we can move
+around go crazy um it's it's it's moving
+around nicely so all that's left for
+this episode is to save our scene can
+call this maybe game and let's create a
+new folder to store our scenes in scenes
+but game in there and yep that brings
+episode 1 to a conclusion I hope you've
+enjoyed and I also hope that you'll join
+me next episode where we look at
+creating a nice little weapon system so
+until then thanks for watching

@@ -1,0 +1,525 @@
+so this episode is gonna be a little
+weird because not only is doom one of
+the most documented video games of all
+time but I ostensibly already covered
+doom way back in the day along with doom
+2 and ultimate doom as kind of an
+amorphous blob of doom eNOS and then
+sort of covered my coverage of it in the
+beginner's guide episode and then
+revisited doom yet again when talking
+about doom 2016 and I kind of want to
+avoid just repeating myself at least as
+much as I can so to define the scope of
+this conversation I want to lay down
+some ground rules first we're talking
+about the original 1993 release of its
+software's doom not doom 2 not final
+doom and not ultimate doom that has died
+flesh consumed as a fourth episode in
+previous videos I spent a lot of time
+trying to contextualize the creation of
+doom and I think now would be a good
+time to contextualize doom as it was
+played and what it means to play it now
+so we're also not going to be talking
+about its development so much as the
+game as it was experienced both in 1993
+and in 2020 because Doom is oh like old
+in a way most video games don't get to
+be most video games will be playable for
+a hardware generation or maybe two
+before not only going out of print and
+becoming difficult to find but being
+incredibly difficult to get running old
+hardware breaks servers disappear that
+sort of thing the fate of most video
+games that are almost 30 years old as a
+pleasant but faded childhood memory of
+middle aged folks
+but doom is still huge and not just as a
+franchise although certainly that's
+still booming to the original game and
+its engines still have an active mod
+community it still has an active player
+base complete with youtubers who offer
+up commentary on new levels and wads
+that have been released recently and
+these maps are all by pinchy who is a do
+moderate has been around for a while
+very prolific I'm gonna play a few
+levels from it this first one is called
+is from episode 5 old money and it's
+called cross country it's still getting
+imported to smartphones and ATMs and
+thermostats and with a plugin to let
+gzdoom run arcade emulators it's even
+been ported to doom itself
+in short Doom is very much still alive
+in a way that a lot of the games in the
+series will simply not be and to that
+end I think it's important to look at
+what the game meant when it was released
+but also what it's like to play it today
+so first let's go full subjective games
+writing go back to 1993 and talk about
+what Doom was like to play back then I'm
+only 35 so I was only eight when Doom
+was released consequently my experience
+with doom in 1993 is gonna differ pretty
+drastically from someone who was fully
+grown and while being so young plays
+into that and we'll get to that in a
+little bit there's one big reason why
+shareware so I know I said I wouldn't
+talk about the development of doom all
+that much but this part is something
+I've glossed over previously and is
+really relevant to how a lot of people
+played Doom in 1993 and that is that
+doom much like Wolfenstein 3d before it
+was released as a shareware title I'm
+not gonna sit here and explain what
+shareware is both because I feel like
+most of you know that already and also
+because the distribution models of the
+90s leading to the consolidation of the
+2000s and the resurgence of independent
+developers in the 2010s could be a whole
+episode or even series onto itself
+the games industry has gone through some
+changes suffice to say that the
+shareware angle was an important part of
+doom as it was experienced by people my
+age like to buy the full version of doom
+you needed to call their hotline and
+place an order with a credit card or
+money order a feat not a lot of kids
+could do especially for a hyper violent
+title but copying some floppy disks for
+a free game the developers encouraged
+you to spread around that was absolutely
+a thing kids could do and often without
+the knowledge of their elders who in the
+early 90s we're still often pretty
+computer illiterate I can't tell you how
+many copies of the shareware version of
+doom ended up on school computers I've
+been to four years by elementary and
+middle school kids while much less
+tech-savvy adults could never quite stop
+them too a lot of kids in the mid 90s
+doom was just knee-deep in the dead and
+you would think that a game of ten
+levels and five weapons that could be
+beaten casually in an hour would burn
+kids out quickly but they ate it up for
+years over and over again in part
+because it was free and available but
+also because it was utterly unlike
+anything anyone
+had ever seen up until that point no one
+was doing things that looked or played
+quite like doom at the time of its
+release
+sure Ultima Underworld had come out the
+year before with a fully realized 3d
+environment but it was a clunky
+slow-paced RPG not a white-knuckle
+horror action title as a shooter doom
+had a speed and immediacy about it that
+Ultima Underworld lacked and other
+shooters of the era were still stodgy
+boxy flat games built out of mostly
+90-degree angles heck in 1993 soft disc
+was still putting out sequels to
+catacomb 3d that looked like this now
+I'm kind of giving an unfair comparison
+here because its software GPL the doom
+engine years ago and we have modern
+ports capable of running the game silky
+smooth on contemporary hardware whereas
+footage from the other games is mostly
+emulated and doom released at the end of
+1993 whereas the other games were
+earlier in the year but even if we
+imagined doom running a little slower
+and a little chunkier it's not hard to
+see the difference dynamic lighting
+allowed bulbs to flicker on and off and
+bloody industrial corridors and strobe
+is a warning and toxic reactors on the
+verge of meltdown monsters growled from
+the shadows that were so pitch dark that
+they had to add a powerup just to give
+you night vision
+and it wasn't just the lighting but the
+geometry - the ability to render
+arbitrarily angled walls and multiple
+ceiling and floor Heights gave the maps
+a complexity that stood out among the
+flat hallways and 90-degree walls of its
+competitors while doom was technically
+still just a 2d map rendered in pseudo
+3d the illusion was way more powerful
+when you could walk up some stairs and
+peek through a window into the next room
+meanwhile skybox textures met the entire
+game wasn't enclosed in an interior or
+cloaked in fog and shadow you could see
+out the window to the horizon beyond but
+it wasn't just that the technology was a
+leap forward it was that it enabled
+dooms dark abstract moody tone I've gone
+over this before and I don't want to
+revisit it too much but doom really
+tapped into an action sci-fi horror
+heavy metal aesthetic that was like
+being inside of an Iron Maiden album
+cover James Cameron's aliens and a
+George Romero zombie film all at once
+much like Star Wars it had this singular
+and immediate independent identity that
+was forged from the still clearly
+visible interests of the kids who made
+it a collage of influences that was more
+than the sum of its borrowed parts doom
+had an undeniably youthful energy about
+it it was angry and angsty and
+completely obsessed with image and
+instant gratification in the moment
+gameplay mechanics that showered you in
+gore and explosions with a single button
+click it was all surface and no depth
+but what a surface it was also playfully
+transgressive for a pop-culture smash in
+the early 90s and that transgressive 'no
+student ways i think i imagine two
+adults at the time that the full version
+of doom either felt a little sophomoric
+or unremarkable edgy cartoon gore and
+pixelated pentagrams weren't exactly
+scandalous if you were a
+twenty-something who had grown up on a
+tee slashers or regularly listen to
+heavy metal bands but to a nine-year-old
+in the early 90s midwest playing doom
+felt like playing with fire it was
+tempting but dangerous a vision not
+meant for your eyes but that made it all
+the more seductive these days it's hard
+to picture doom a big-budget mega game
+full of ridiculously cartoony gore as an
+edgy almost dangerous game to play but
+you have to remember that in the 90s
+he'll and damn were still considered
+serious swear words on network TV and
+Bart Simpson was seen as such a
+controversial character for telling
+adults to eat his shorts that a lot of
+schools including
+band shirts featuring the character we
+were heading into pique won't somebody
+think of the children era where
+videogames were kids entertainment that
+had anti-drug messages in front of them
+not a cult imagery and impaled bodies it
+wasn't hard even for a kid to pick up on
+the tension between what adults were
+saying and this ominous bloody
+sacrilegious game being kicked around on
+some floppies all over school fun fact
+do actually release the day after the
+original congressional hearing on video
+game violence which had mostly centered
+around night trap and Mortal Kombat we
+were just getting to a point where video
+game violence was of a high enough level
+of fidelity to be disturbing and gaining
+national attention and doom released its
+shareware version that worked its way
+through all manner of schools right as
+the wave began to swell that said I
+don't think many of the kids playing it
+knew just how transgressive it could be
+again I find myself questioning the
+importance of the shareware version for
+the impressions at left John Romero was
+responsible for pretty much all of
+knee-deep in the deads levels saved the
+fourth level which was started by Tom
+Hall but finished by Romero and the big
+boss fight finale and Phobos anomaly
+which was done by Hall and Sandi
+Peterson and I don't know if it's a
+result of his personal level design
+style although sigil indicates that it
+isn't or part of a plan to have the
+first episode be mostly human military
+facilities but it leans hard on the
+Starbase set of textures and traditional
+boxy rooms and corridors doom saves most
+of its upside-down crosses and fleshy
+walls and jagged brimstone and mutilated
+corpses for its later two episodes so
+while the version traded my kids was
+still full of guns and blood the
+outright gory nightmare scenes and
+images of altars was still beating
+hearts and pentagrams mostly didn't make
+it into our elementary schools Doom in
+1993 was a smash hit it wasn't the first
+FPS title or even its first FPS title
+but it kind of became the archetype of
+the forum simply by being so popular
+heck until we settled on the term
+first-person shooter they were called
+doom clones which makes me the billionth
+person to complain about the fact that
+we still called roguelikes roguelikes
+but whatever doom cast its shadow over
+the rest of the 90s and beyond and the
+game's fascination with the irreverent
+the impulsive the angry the youthful the
+shallow and the archetypical email would
+dominate the aesthetics of the genre for
+more than
+decade after its release if Wolfenstein
+3d was it software's rejection of Ultima
+Underworld slower more thoughtful
+mechanics then doom was the public
+resoundingly agreeing for better or for
+worse
+for a game that left such a tremendous
+impact on videogames in 2020 the
+original doom feels weirdly small the
+games three episodes can be beaten in a
+casual four to five hours it's not that
+hard compared to its sequels and
+expansions and it's also not that deep
+I'm one of the heathens that prefers
+Doom two to doom and I think one of the
+reasons why having played them again
+side by side is the scope of damage and
+power both from the player side and from
+the enemy side Doom has the rocket
+launcher plasma gun and VFG but outside
+of the big boss fights at the end of
+each episode they aren't really all that
+necessary there aren't the big bruisers
+of doom 2 to really absorb that damage
+no hell nights or revenants or arche
+files or mank you buy or Arak neutrons
+heck buy doom to cyber demons while rare
+are just a regular enemy type and not a
+boss but here in Doom 1 aside from the
+occasional Baron of Hell in episodes 2 &amp;
+3 the toughest non boss enemies are
+Cacodemons which are medium to low
+threats in Doom 2 consequently most of
+the game is played with the shotgun and
+minigun with occasional guest
+appearances by the rocket launcher or
+plasma cannon when other ammo is scarce
+or you see a big group of enemies
+together doom 2 has the ability to scale
+from small arms fire against zombies up
+to BFG fire against the cities worth of
+the undead to go from juggling chain gun
+fire against Cacodemons to pain them and
+prevent them from firing - opening
+plasma cannon fire on a cyberdemon
+you're trapped in a tight hallway with
+doom the original lacks that ability to
+scale its combat and the result kind of
+feels like you're playing a demo of what
+the game would eventually become one
+thing that's a lot easier to take note
+of when playing through the game today
+is how it tries to tell a story in its
+own kind of half-assed way as stated
+knee-deep in the dead mostly sticks to a
+starbase texture said only really
+tipping its hand into the demonic
+influence towards the end when the final
+fight reveals itself to be inside of a
+giant pentagram players then visit the
+Deimos basin shores of Hell this chapter
+has a lot of teleporters and
+experimental serum vats and overgrown
+nature areas that imply some sort of
+biological research is being done
+culminating in a fight with a cyberdemon
+between the our labs have their own
+built-in upside-down crosses and the big
+boss of this episode is a mix of the
+monsters and our technology we finally
+get the sense that maybe something isn't
+on the up-and-up with the UAC
+but it's all left utterly implicit
+unlike doom 2016 the bad guys here
+really are just the demons finally an
+inferno you descend into Hell itself
+brimstone and jagged rocks and thorny
+brambles levels tend to mix wider open
+spaces with tight hallways the levels in
+episode 2 and 3 also have a tricky
+sensibility to them we're knee-deep in
+the Dead is much more
+what-you-see-is-what-you-get like the
+very first level of Inferno has a false
+wall that isn't used pretty much
+anywhere else in the game and e2 M 6 the
+halls of the Damned actually has a big
+fake exit button that plunges you into a
+pit of monsters if you press it anyways
+yeah upon finishing Inferno and killing
+the spider mastermind what plan to the
+invasion we see the gag with the rabbit
+and the burning city that sets up doom -
+and the rabbit actually isn't all that
+important it's weird that dayz has kind
+of been retconned into being very very
+very critical to the doom identity here
+in the original doom it's just a sting
+at the end of the game you think you got
+away and teleported back to earth safely
+but oh no you didn't
+it was a gory gag the sort of thing that
+Adrian Carmack got a kick out of
+it's also why Keene blows up a bunch she
+hated cute stuff
+it wasn't until ultimate doom was
+released later in 1995 with the
+additional thy flesh consumed episode
+that Daisy was retconned into being doom
+guy's personal rabbit anyways the game's
+levels don't really make sense as spaces
+but their design does tell a rough
+sketch of a narrative through
+environmental storytelling and a few
+light text blurbs but the game doesn't
+really benefit once you pick up on this
+dooms at its best when it's this surreal
+tone thing half rooted in some vague
+fiction about a Mars base and a gateway
+to hell and half just this waking
+nightmare about an ultra violent
+gunfight in techno gothic dread castles
+set to midis of metal music noticing
+that there is a bit of story structure
+to the level progression a smidge of
+method to the madness kind of detracts
+from the sense that the emphasis on tone
+over everything else was intentional
+it's clear now the game kind of fell
+ass-backwards into it it's youthful
+obsession with image and aesthetics and
+music over being meaningful
+inadvertently gave the game its own kind
+of emotional meaning it didn't reject
+narrative in order to explore the
+abstract it explored the abstract
+because they were too busy putting in
+cool stuff to make the narrative
+coherent but that's not the worst thing
+because as we've learned in 2020 doom
+with lore can be really awkward you'll
+make a fine addition to the frontline
+streak the demons are everywhere
+must come all doom in 2020 is also a lot
+more nebulous as a concept as
+exemplified by my previous video we kind
+of glum ultimate doom and final doom and
+doom too and doom altogether a bit as if
+they're a single entity this wasn't the
+case they were released from 1993
+through 1996 but also doom in 2020 is a
+game engine that people are still
+actively developing with that started to
+some extent shortly after its release as
+its level design tools were made
+available in hundreds if not thousands
+of custom wads have been made since 1993
+but by GP Elling the engine the game was
+given even further life not just with
+modern ports of doom although I'm
+certainly thankful for those but also
+extensive mods that change how the game
+plays in fields and even entire original
+games from platformers to horror titles
+to epic RPGs it's low fidelity and
+ability to mock stuff up super quick
+makes it great for prototyping or
+sketching out simple ideas in some ways
+doom in 2020 is less a singular game
+than an ecosystem where the original
+wads by its software are mostly a
+starter pack or demo reel for all the
+doom can be going back and revisiting it
+today it's still eminently playable in
+ways that catacomb 3d and to some extent
+Wolfenstein 3d just aren't it's part
+nostalgia and part comfort food but more
+than that it's like a base reference
+text I called the show children of doom
+not just because of the funding pun but
+because Doom was the lodestar that
+directed so much game development that
+followed it a flashpoint that sparked so
+much of the first person's onra both the
+good and the bad doom started our pop
+culture reference infused ultraviolent
+anti-intellectual dudebro shooters but
+doom also inspired FPS games to use
+spaces to tell stories with minimal
+words to engage in abstract emotions
+rather than literal plot and to open
+themselves up to modification it is
+without a doubt one of the most over
+covered over discussed games in
+existence but it is for a reason
+as far as contenders go there really
+weren't all that many to choose from and
+not just because doom overshadowed
+everything else but because there really
+wasn't much of note in 1993 there was
+terminator rampage which mostly helps
+underscore why do
+succeeded most of the enemy weapons are
+hitscan removing any defensive play and
+movement and shooting are slow and
+unresponsive next to doom snappy running
+and hair trigger I do however find this
+footage hilarious
+bram stoker's dracula had a wonderful
+sense of mood but awkwardly tries to
+blend an Ultima Underworld style
+interface with real-time shooting
+mechanics and it never quite clicks like
+terminator it's also pretty slow
+elsewhere softest continued releasing
+catacomb games through 1993 before
+slowly transitioning to an isp instead
+of a disc magazine if you like catacomb
+3ds hidden walls and spammy combat then
+catacomb apocalypse is more that the
+only other release that was really of
+note in 1993 was a small project by Ken
+Silverman called Ken's labyrinth it's
+mostly a goofy shooter that has an
+almost Commander Keen Saturday morning
+cartoon absurd comedy sensibility and
+the game itself has largely been
+forgotten but it's an important game
+because it laid the foundations for
+Silverman to be able to write the build
+engine which will undoubtedly power at
+least a few of the games we cover as we
+go forward
+nice job next time we finally break from
+Eid software to talk about another
+long-standing first-person shooter
+developer it's 1994 and Bungie is about
+to introduce the first-person shooter to
+the Mac with marathon

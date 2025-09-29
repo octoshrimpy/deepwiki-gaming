@@ -1,0 +1,50 @@
+Hello everyone. Just wanted to let you
+know that I will be live streaming in
+just a moment over on Twitch. It's going
+to be really fun today. I'm really
+looking forward to it. Basically, what
+we're going to be making is kind of a um
+bubble struggle replica. And if you're
+not familiar with bubble struggle, I'm
+just going to show you what it is we aim
+to create. So, this is something that I
+just prepared for uh this video. And you
+can see there's this ball jumping
+around. And if we hit it with our arrow
+here that we can decide when we want to
+shoot, it will split in two. And it will
+keep doing that until we reach kind of
+the final one that is small enough that
+we can just pump it. And if we get hit
+by one of these balls, it's just going
+to uh start over and we lost the game.
+And this is something that's really
+really fun because it's it's really
+really simple to set up initially, but
+you can do a lot of things with it and
+there's a lot of stuff that you can
+customize without writing any code. You
+can see here are my four ball prefabs
+and they basically just link to each
+other and we can have several others in
+there. You can customize different
+properties such as mass and speed and
+start force and colors, all that to make
+the game varied and fun and create a lot
+of levels really quickly. And of course,
+we're going to be creating some the
+basic player controls, setting
+everything up from scratch scratch. So,
+I really hope to see you over there. At
+the end, we're also going to do a live
+Q&amp;A uh as we've done the other times.
+It's always a blast. So, if you're in in
+any way interested, that's awesome, and
+I look forward to seeing you there. In
+case you missed it, it will also be live
+on the YouTube channel as soon as I kind
+of package it up and maybe cut out a few
+embarrassing parts. Um, so yeah, it will
+be on the channel as well. So yeah, I
+look forward to seeing you there and
+I'll see you in a

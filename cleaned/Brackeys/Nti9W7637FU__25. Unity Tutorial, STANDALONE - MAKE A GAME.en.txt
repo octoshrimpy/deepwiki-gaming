@@ -1,0 +1,542 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 25 in make a game a cool
+series on making a video game in unity
+so in today's video we're going to take
+a look at exporting our game to a
+standalone application that means that
+we will build our game for both Windows
+and Mac and uh in this video we'll take
+the windows files and turn them into an
+installer an actual setup file and we'll
+have an unin Sol file and all of that
+cool stuff and also we are are able to
+build the app uh the Mac application on
+a Windows computer here so I'll show you
+how to do that also and the process is
+the same on a Mac and I'll talk a bit
+about what you'll uh typically do with
+the application on the Mac once you've
+build
+it and uh yeah that's basically all for
+the intro I will mention however that uh
+I will also be doing a tutorial on
+exporting for the web so if you want to
+uh have a web based game uh I'll show
+you how to do that too but that's for a
+future video and as always if you have
+any questions go to forum. bra.com uh
+you can find many answers there cool so
+as always let's open up unity and you
+can see I've updated to Unity
+5.2 and uh lots of cool stuff in this
+update most uh notably uh we now have
+the unity
+Services uh integrated into the unity
+editor as you can see by the cloud
+symbol up here but that's not something
+we're going to be using today uh since
+it's also uh Pro only for a lot of the
+stuff uh but first thing we want to do
+here is simply select the icon that we
+created in the last tutorial and we want
+to change the settings around here a bit
+because if you remember in the last
+tutorial when we build our game just to
+T test it out the icon look really
+blurry and uh sometimes you can force
+Windows uh to uh update the icon and uh
+make it look sharp Again by simply
+moving it into another folder or
+restarting and something like that uh
+but I found that the settings that work
+best for uh creating a sharp icon on
+Windows and and will work most of the
+time is we if we actually change this
+back to editor and Legacy
+guy and change the filter mode to try
+linear you will also make want to make
+sure that the format is set to true
+color let's apply on that that this is
+something that's constantly changing and
+uh it's kind of annoying that you can't
+always be sure that your icon will look
+great uh but I find that these settings
+actually work the
+best cool so now we want to go to uh
+file and then build settings or control
+shift B and the first thing we want to
+make sure is that all of the scenes we
+want to have have in our game are added
+to the scenes in build list and if
+you're using uh if you're loading scenes
+depending on an index you will also make
+uh want to make sure that these scenes
+are in correct order so here you can see
+we go from the main menu to level one to
+level two and then to an end level
+um uh
+scene cool
+so down here you can see a list of all
+of the different platform forms that
+Unity supports uh today we of course
+going to be looking at the PC Mac and
+Linux Standalone and you will want to
+check if there's a Unity icon to the
+right of the name here and you can see
+on mine there is yours might be on one
+of the other platforms and if that is
+the case you want to select the PC mag
+and then extend alone and hit switch
+platform this will force the unity
+Editor to uh uh use uh settings that uh
+works with the platform
+selected and it might take a little
+while to
+do uh then also you can see the target
+platform here we have three choices
+today we're going to be ignoring Linux
+and uh I'm sorry Linux uses I like Linux
+2o but not today and uh let's start out
+by exporting for the Mac here so simply
+select the Mac OSX under the
+architecture you can select uh the
+32bit which is X um uh 86 or you can
+choose 64 bit uh which is this one or
+the universal one uh most of the time
+you are going to be just fine using the
+32bit version you can of course have
+multiple uh uh architecture versions for
+your program this is completely up to
+you uh if you don't have a clue about uh
+of what I'm saying simply used the
+32-bit one most modern machines today
+support the
+64bit uh but if you want to make sure
+that all of your friends can play this
+on all of their computers simply select
+86 or 32
+bit and we want to uncheck development
+build here because this is going to be
+our final build and then we want to go
+under the player settings and just make
+sure that all of this is correct so the
+company name should be brais in my
+instance the product name is just going
+to be Mega game name and uh then we have
+the default icon you of course want to
+drag this in there if it isn't already
+and down here you can see we have a
+bunch of different tabs for the
+different platforms and this is the
+standard own tab so we want to uh check
+uh or change these settings depending on
+what we want to do well first off
+default this full screen is fine for me
+I think this uh game is is fine in full
+screen uh theault is native resolution
+that's definitely something you want to
+check most of the time and uh I'll allow
+this to run in
+background other than that uh capture
+single screen can be be ignored I want
+to display the resolution dialogue
+because we haven't actually made a
+resolution setting uh option inside of
+the game so s uh the resolution dialogue
+is is the um small window that pops up
+before you start your game that allows
+you to change resolution uh quality
+settings and uh controls so I'll just
+enable that uh use player log uh is um
+if that's checked uh Unity will actually
+store debug.log statement in a log file
+so you can view them afterwards this is
+not something uh most of you are going
+to be using but you can leave it there
+uh resizable window I'm not going to
+check that and um Mac App Store
+validation now let's talk about how you
+distribute software on Mac
+well uh if you want to release your game
+on Mac uh you're going to of course
+build this and you'll get get an app
+file and an app file is basically um
+just it it looks like a single file but
+if you right click it you can actually
+view all of it its
+contents and uh and it actually consists
+of a bunch bunch of sub folders and sub
+files but uh the app file in itself is
+not something that you want to be
+Distributing instead you can either
+upload this to a website of yours a
+Dropbox or some kind of file sharing
+site uh and uh in order to do that you
+will need to uh wrap it in a disk image
+file and uh the standard here is what I
+call what is called a DMG file and uh if
+you that's something you want to do and
+that's something most programs uses uh
+on Mac uh then I'll have a link in the
+description uh that you can follow that
+will show you how to package it in a DMG
+file and that simply means that you
+download a file from wherever you've
+stored it you open it and it will prompt
+you to either run the application
+directly from the disk image or uh
+simply drag it into the applications
+folder it's something you've probably
+done a bunch of time without uh thinking
+about it uh but that's an
+option or you can of course publish it
+on the Mac App Store and uh if that's
+something you want to do and that's
+something a lot of people will want to
+do because uh then you can uh easily um
+give a price for your game and you also
+don't need need a a website or any
+dedicated place for for people to
+download it you can simply use uh the
+premade App Store um um well then you
+want to check this option right here and
+and basically what this does is it will
+make sure that if your game is not
+downloaded from the App Store uh well
+then it's not going to be able to be run
+so that's something you'll want to check
+if you have plans about publishing to
+the app
+store then you have the full screen mode
+uh this should be pretty
+self-explanatory a full screen window
+with menu bind dark will be fine uh I
+think and uh
+these two can be ignored visible in
+background don't want that and I think
+it's fine that you can run multiple
+instances of this and uh I think our
+game currently supports uh should
+support all aspect ratios so these are
+resolution screen uh ratios and uh I
+think that uh all of them should be fine
+here you can of course limit that if you
+want to then we dig into the icon and
+you can overwrite uh some of these if
+you want to but they they should be fine
+uh just using a single one uh the splash
+image uh here you can use a uh uh custom
+dialogue banner and that means that when
+we run the game uh the uh resolution
+dialogue will pop up and that has the uh
+possibility for you to put in a custom
+image there uh that has something to do
+with your game and this is where you
+would want to drag that in I don't we're
+not going to be doing that that in this
+tutorial and I will just
+continue then under other settings this
+is a bit more advanced and can just be
+completely ignored so basically that was
+everything we need to set up and uh
+think about before building so now we
+can go and do build and you can see that
+under our Mega game uh project I've made
+a folder called builds and inside of
+this I think we should make a subfolder
+called
+Mac and then here here we can uh simply
+actually we'll make another subfolder
+called uh x86 so
+32bit and we can simply call this
+make a
+game and then
+x86 cool and you can see it saves it as
+a do app and what this means is that if
+you're viewing this on a Mac you will
+see this as a file as an application
+that you can run but when we are viewing
+this on Windows we simply see it as a
+folder with a bunch of subfolders and
+this was what I was talking about so
+there are a bunch of stuff inside of all
+of
+these cool so now that we have that done
+uh the process is exactly the same for
+uh 6 uh2 bit or 64bit and uh you should
+be able to Simply export uh for other
+Mac versions there again either upload
+it to the app store or check out the
+guide guide in the description uh on
+making uh wrapping this in a a dis image
+so you can easily uh upload it to any
+file sharing side of your
+choice next up is Windows cool so let's
+go ahead and change the target platform
+here to Windows and again you can uh
+either select 32bit which is 86 or 64bit
+uh which is this one down here and for
+now I'm simply going to export to 32bit
+because uh then our program is going to
+be supported by uh all
+computers uh you can of course have two
+download links on your site one for 32
+and one for
+64 then we want to go and hit uh and
+again we can go under the player
+settings here and uh just check that
+everything is as we want it to be and uh
+this is just something you should double
+check here and then we can go ahead and
+hit
+build and we can go under
+builds create a new folder called
+Windows create a new
+subfolder called
+86 and then name this make a game
+x86 and it's going to go ahead and build
+this and once it's buil build uh it's
+going to open up here and you can see
+that our icon is now looking much
+sharper than it did before even though
+we are uh making this huge you can see
+it's very very
+sharp cool so what we can do now is we
+can go ahead and make this into an
+installer you can of course create a
+64-bit version uh but we'll just go
+ahead and make an installer out of this
+so now we can actually close down Unity
+I'll simply minimize Unity
+here and uh what we can do is we can use
+a program called Ino setup so in O setup
+and uh if you don't have this already we
+can go on the web here and search for
+Ino
+setup here and this is a very uh good
+program actually and it's also free uh
+for creating installers of a bunch of
+files and uh it's fairly simple to use
+and it offers a lot of customization you
+can actually uh make your own scripts
+and edit these uh in order to uh
+configure exactly how you want your
+installer to look and what text you want
+and how you want it to compress your
+files you can do so much stuff with this
+but uh we are we're going to take the
+Fairly simply fairly simple R uh route
+and simply uh download the in know setup
+here
+uh and then go and do stable release and
+uh download the x file XE file here uh
+so simply hit random site then you'll
+get the executable and simply run that
+and install it once uh it's
+downloaded then we can go down here and
+run inos setup
+compiler and it's going to prompt you to
+either open in an existing script file
+or we can create an empty script file or
+create a new script file using the
+script wizard so basically Ino setup
+uses uh these scripts that will compile
+your program into a setup file and
+they've made this useful wizard if we
+don't want to make everything uh by hand
+so now we can simply hit next and we can
+give our application a name and this is
+going to be make a game and this is
+version 1.0 from brys and uh you can
+also input a website here and I'm simply
+going to do
+www.ra.com then hit next and I simply
+want these to be installed in the
+program files folder uh under the
+application folder name we are going to
+select make a game and we're going to
+allow user uh other users to change the
+application folder if they want to then
+let's hit next and now we want to
+basically find the uh files on our
+system that we want the installer to
+install so let's hit browse here and
+let's find on our system the uh
+executable that we just built so mine is
+under
+um is under Dropbox and then make a game
+builds Windows
+86 and there it is so simply select that
+and uh now this is maybe a bit funky but
+you you are going to have to uh create
+another folder to store this data folder
+in because what we are going to uh right
+now we've only Associated the XE file we
+also want to associate the data folder
+but when we add that in here it uh
+actually
+um uh doesn't include the folder itself
+it just extracts all of these files uh
+at the same level as to make a game uh
+file and therefore we need to create a
+folder to wrap this in so we'll simply
+uh copy the name here and then create a
+folder and we'll simply call this data
+and then we'll drag the mega game uh 86
+data into this data folder and rename
+this to exactly the same so now when we
+open this we see another folder with the
+same name and inside of that is all of
+that data so you can see what the
+hierarchy looks up like up
+here so what we then do is in here uh we
+say that we want the uh user to start
+the application after setup has finished
+if you want to and uh then we hit add
+folder down here we navigate to the
+place where we've sted this so again
+this is for me on the Dropbox then make
+a game and builds Windows
+86 and then we want to select the parent
+folder here it's very important that you
+don't select the subfolder but the
+parent folder because then when this is
+extracted this folder is what is going
+to be lying alongside our
+executable so simply select that and hit
+uh yes to this because we want to
+include all sub folders and now we hit
+next and uh yeah fine we'll make a start
+menu folder called U make a game and uh
+we'll allow the user to change this
+folder name uh to disable the the
+creation of that create an uninstall
+icon uh in that folder and uh we also uh
+want to allow the user to create a
+desktop icon you can change these uh
+settings like you want to then we have
+the uh possibility to uh attach a
+license file or some information files
+shown before an after installation so if
+you want to make some custom text saying
+uh thank you for download loading and
+you can check out uh our GitHub page
+here and this was made using breakast
+tutorials and then a link feel free to
+do
+that but uh just know that the license
+files or the files that you attach here
+need to be either text or RTF format and
+they are of course uh completely
+optional so I'm just going to hit next
+then you can select what languages you
+want this installer to uh uh include
+and I'm simply going to use English here
+but you can use select all and just uh
+allow that to automatically uh translate
+itself then hit next here and now we
+want to uh choose the folder where we
+want our setup file uh to be compiled to
+so let's go under browse here and uh I'm
+going to go under uh find our Dropbox
+folder here then make game folder should
+be here there and uh go on do builds
+windows and uh actually instead of uh
+yeah builds windows and let's make a new
+folder here and call this
+installer okay and let's uh rename this
+to uh make a game setup and then we'll
+do
+806 and we can maybe wrap that in Pro
+parenthesis cool and uh then you can
+change uh choose a custom setup icon
+file I think we're just going to use the
+default one and set a password if that's
+something you want to do I'm just going
+to hit next and finish and you can see
+that Ino setup compiler now creates this
+cool looking scripts with all of our
+settings you can see that are whoops
+sorry about that you can see that our
+app name is Mega game our app version is
+1.0 it has references to all of the
+files that we're going to be needing and
+uh and that's super cool it's basically
+done all of this for us and the cool
+thing about uh the way that it sets it
+up here is if we've made a a single a
+small mistake along the way we can
+simply go into the script and edit it by
+hand we don't need to go through the
+entire process again so now we would
+like to compile the script so simply hit
+yes to this and uh I don't think we want
+to save the script anywhere you can do
+that actually let's just save this so in
+under windows and then installer we can
+uh simply uh save this as make a game
+installer
+compilation or uh compiler installer
+compile installer script
+we could do something like that so then
+you have it and you can always open it
+and make a small change and then compile
+uh or create the setup file again so
+let's hit save on that and it's going to
+start compiling and if we go under
+builds Windows installer you can see
+that we now have the script here which
+you can uh open up and change that's
+this script here and we also have the
+exe we have the executable setup file
+and this is what you would then upload
+to a web server or uh to media fire and
+share with your friends uh because if we
+run this now simply double click that
+and give it permission uh you can see we
+get this cool looking installer welcome
+to the make a game setup wizard then uh
+this will install maker game version 1.0
+on your computer you can see that it
+creates all of this text for us we have
+the uh Title Here we can go uh next you
+can choose a custom place to install
+your game go next again here and that's
+the start menu folder and we can not
+create that or create that and uh then
+hit next and we want to also create a
+desktop icon next again and
+install and it's going to quickly
+install all the stuff and now we can
+launch the mega game immediately here
+I'm just going to uncheck that to show
+you that it's now on the desktop here as
+a shortcut it's also in the start menu
+here on the Recently Added and if we go
+and open the file
+location you can see that our Mega game
+XE uh executable is here our data is
+here there's also an uninstalled XE so
+if you want to uninstall this program
+you can simply run this and uh now we
+can simply double click make a game to
+open it up and uh you can see we have
+our uh uh display dialogue here our
+resolution dialogue with the banner that
+you've input uh that you've um uh set if
+you have said any banner I don't think
+it's necessary this is just a formality
+kind of uh but you can of course put
+something cool looking there and uh now
+we can hit play and enjoy our game as
+installed by uh uh in our system so we
+can now hit play game here and play
+through so it's actually that easy so
+that's basically all I wanted to cover
+in this video I hope you enjoyed it
+and I'm definitely looking forward to
+showing uh how you can export your game
+to uh a web-based platform as well so
+again thanks for watching and I'll see
+you in the next video

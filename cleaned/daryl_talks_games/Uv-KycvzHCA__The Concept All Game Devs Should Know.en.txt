@@ -1,0 +1,353 @@
+here's a challenge for you imagine
+you've just been given a book of matches
+a candle and a box of tacks that's it
+your job is to find some way to mount
+the candle onto the wall in such a way
+that if the candle burns it won't drip
+wax onto the floor I'll give you a
+moment to come up with a solution but
+feel free to pause the video if you'd
+like more time have your answer
+perfect hang on to it functional
+fixedness is a cognitive constraint that
+we all suffer from that stifles our
+creativity over time the more we
+interact with tools objects and
+miscellaneous items the more we become
+fixed on their intended purpose what
+this means is that you may have had a
+difficult time realizing that the
+solution was to empty the box of tacks
+and use the box itself as a base for the
+candle because it's a tack box it's
+meant for containing tacks not mounting
+candles you couldn't see past the
+original function but why do we do this
+and how does it make a video game more
+interesting well that's exactly what
+we're here to discuss my name is Darrell
+and this is psych of play a series on
+how psychological constructs like
+functional fixedness relate to video
+games and their design when you found
+out the solution to the candle problem
+you probably felt either supremely
+creative for having overcome your
+cognitive roadblock or amazed that you
+didn't think of using the box in that
+manner and even if you didn't get it
+right away you would have likely thought
+of the answer later and felt like a
+champ all that to say incorporating
+problem-solving into a level design that
+prompts the player to experience
+functional fixedness is a surefire way
+to make the player feel clever for
+overcoming an obstacle if a game gives
+you a mechanic explains how to use it
+and then you stumble across a different
+way to use it you feel like you just
+made a huge discovery take for example
+The Legend of Zelda and breath of the
+wild the stasis that you pick up in the
+great plateau is originally presented as
+a way to move big boulders and hold
+obstacles still while you pass but as
+the game progresses you discover new
+things that it can do beyond its
+original purpose like using it to make a
+rocket ship so that you can blast
+yourself into the sunset innovation at
+its finest
+the Malaya shrine showcases this nicely
+it has a ton of different solutions but
+the beauty is that you the player
+discover them based on your own
+creativity with the runes more on that
+in this video
+brother the wild is very open with this
+tools and thrives due to the endless
+ways the environment interacts with them
+but you're not required to use a bag
+Nice's powered flying car to get to gain
+in using the mechanics for their
+original purpose is just fine
+although games can force you to overcome
+functional fixedness in order to
+progress take for example this bit and
+Paper Mario the thousand-year door when
+you receive the ultra boots toadette is
+very specific in her instructions that
+the purpose of them is to leap up high
+and grab onto pipes so you go into the
+next room and immediately see a key that
+you need to move on you make your way
+over to the pipe jump up to it swing
+over to the key and then well you can't
+reach it it's only after spending some
+time ruminating over your new toy that
+you realize you can simply jump up and
+bash yourself into the platform which
+knocks the key down to the floor not
+exactly the most common use of the ultra
+boot jump but it solves the problem
+nonetheless and it gives you that aha
+moments because you discover the
+solution instead of just following the
+mechanics intended use a lot of games do
+this and a good developer will be wise
+to at least make a handful of puzzles
+that use functional fixedness but be
+careful not to go overboard less the
+game be criticized for not fully
+explaining its mechanics speaking of
+developers we've established that
+players or subject to functional
+fixedness and hit those walls within
+certain levels but what walls to
+developers hit when actually crafting
+those levels if you're given the
+challenge of building a game one of your
+first things to consider is the tools
+you're presented with one of which is
+the controller how are you going to use
+it to make your game work mark brown
+from game makers toolkit has a fantastic
+video on controllers and how developers
+tend to stick to one common control
+scheme for their games because that's
+what players are expecting this makes
+their games more accessible and easier
+to learn in other words Call of Duty
+doom and halo all have strikingly
+similar control schemes because more
+than likely the consumer has played a
+shooter before and can
+pick up the games slight variations
+pretty easily this is as true of
+shooters as it is of platformers you
+don't need an extensive tutorial to pick
+up shovel knight' because you know from
+growing up playing Megaman Mario Ninja
+Gaiden Castlevania Sonic Kirby and
+Metroid and from recently playing Super
+Meat Boy Limbo cuphead Donkey Kong Cave
+Story and Celeste that you use the d-pad
+to move left and right and you jump with
+a of course there is variation in the
+mechanics because that's what makes each
+platformer unique sometimes you shoot
+sometimes you swipe and sometimes you
+inhale but as far as movement is
+concerned there is very little variation
+in how you use the controller to make
+Samus explore alien worlds both her and
+Simon are moved through space with the
+left half of the pad and other actions
+are performed with the right however
+there is a recent addition to the
+metroidvania genre that does not follow
+the established platforming formula when
+it comes to movement Don Dora developed
+by lucas and joe of long hat house takes
+the road less traveled by however it
+doesn't take that road by foot in fact
+you won't take a single step in this
+platformer you'll only be jumping and
+not in the way you're used to
+Don Dora's world has no gravity so your
+leaps don't have the arc on them that
+you'll find the super meatboy and since
+the non Dora can't step back and forth
+like Mario your only way to dodge
+enemies or projectiles is to leap from
+one platform to the other attacking
+essentially borrows from other games
+like Metroid Samus returns where you're
+locked in a position and can shoot at
+any angle by rotating the joystick and
+then firing but this game's change in
+movement is where it breaks the mold the
+joystick is now for aiming instead of
+moving and the a button propels her
+straight in that direction instead of
+prompting a basic jump but how does this
+relate to functional fixedness well by
+using the controller inputs in a unique
+way that's different from its typical or
+quote-unquote intended purpose long hat
+house has come up with a new solution
+for the problem of how do you move a
+character in a platformer and that's
+pretty cool but what's even more
+exciting is how such a small change has
+such far-reaching implications on the
+level design any great Metroidvania
+style game gives you this feeling that
+you're
+flooring and getting hopelessly lost
+along the way however platforming games
+have trained us that typically we need
+to go from left to right so we always
+have at least some sense of direction
+but without gravity left and right and
+even up and down have little meaning no
+gravity means no floor no ceiling no sky
+so any mental compass we have is thrown
+off gandara does a lot to ensure that it
+stays thrown off as well although you
+have a map most times when you enter a
+new corridor the stage rotates for a
+better view so when you want to try and
+pin down your location you'll have to do
+a mental rotation of the map in your
+mind to figure out where you need to go
+but the effects of the movement change
+don't stop there
+it also affects enemy design in cuphead
+some enemies move horizontally towards
+you and so you gun them down this is
+true of some enemies in Don Daraa as
+well but not all enemies are
+destructible just like the rubber clown
+balls and funfair fever
+cuphead can take out the clown's but not
+the balls so you must jump over them
+just like you would jump over the
+munchers in Mario 3 but if you jump you
+have to come back down to earth and be
+careful not to land on something else
+just as dangerous
+since thundera doesn't jump on an ark
+coming back down isn't a problem she'll
+stick to the overhead platform and stay
+far out of danger but that's not very
+challenging to remedy this there are
+enemies on both the bottom and overhead
+platforms take for example this little
+guy he can't be blasted when he's under
+the surface so you're forced to dodge
+him and typically he travels with a
+friend who digs around on the platform
+parallel to this when you come across
+them you'll need your leech to be
+carefully thought out so that you don't
+land on the second one after dodging the
+first it's also important to note that
+unlike other platformers you can't move
+mid jump your leap is lightning fast and
+we'll drilled thundera and one direction
+other jumps are Flutie and give you some
+hang time so that when a fast enemy
+missile goes by it feels natural to jump
+over it
+conversely a lot of projectiles and
+andar are slow-moving and predictable
+this challenges players to make tight
+jumps in between enemies and energy
+blasts but allows time for to make those
+calculations
+since sidestepping isn't an option and
+this makes for some pretty tense moments
+where you go between blasting enemies to
+free up landing
+and jumping to avoid incoming fireballs
+to finally find an opening or you can
+take a few shots at the boss
+claustrophobic scenarios like this make
+up for the fact that you'll never have
+to worry about falling down a pit to
+your demise
+turns out it's hard to fall without
+gravity these are only a few of the
+design choices in Gandara but it goes to
+show that making one small change to the
+control scheme can have a butterfly
+effect into the game's layout and feel
+by simply changing how the character
+moves long hat house has made a
+Metroidvania unlike anything we've ever
+played before now let me be clear there
+is nothing wrong with sticking to the
+conventional control scheme of a typical
+platforming game or any genre after all
+its reused because it works as
+innovative as dandera is it's not
+without its unique issues sometimes it's
+most safe to stick to what's established
+and be creative in other ways although
+it can be used as a candle holder the
+tech box after all and does make a great
+tack box but ultimately it's fascinating
+to see a developer overcome the
+functional fixedness wall of the
+modern-day console controller and to see
+how that blossoms into a new gameplay
+experience alright it's time to come
+clean
+I've been lying to you or at least
+withholding some of the truth long hat
+house did create a Metroidvania that
+uses the console controller in an
+unconventional way but that didn't begin
+with a controller they started with a
+smartphone I reached out to Lucas one of
+the two developers at long hat house and
+he confirmed that Joe and himself did in
+fact begin crafting gand arse movement
+with a touchscreen in mind it was only
+after they were approached by publisher
+raaah theory and Nintendo that they
+began to adapt to Don Dara two joysticks
+and buttons what this means is that they
+didn't solve the problem of how do we
+make Don da remove with a controller but
+instead how do we make the controller
+mimic the touchscreen interface the
+context from which they viewed the
+problem was completely different than
+most developers and this dear friend is
+how we overcome functional fixedness as
+the same phenomenon that psychologist
+Karl Duncker found in 1945 in his study
+the subjects that were given
+test I gave you at the beginning of this
+video were typically stumped but when he
+presented the tax in a separate pile
+sitting outside of the empty box almost
+all of his subjects could find the
+solution now it was no longer a
+container for tax it was just an empty
+crate which can have tons of uses and
+when long had house viewed the
+controller as a means to mimic a
+touchscreen they realized how many other
+uses it has as well the context from
+which you view a problem is both what
+creates and can break down the barrier
+of functional fixedness and it's that
+change in perspective viewing the
+problem from a different angle
+that allowed the team behind Gandara to
+genuinely think outside of the box hey
+thanks for watching
+psycho play is technically a new series
+on this channel although I did a video
+in February that I called thought burst
+in it I talked about the generation
+effect how it makes meeting gangs feel
+natural and how it can help students
+become better at taking exams that video
+is written just like psych of play so
+it's sort of the true first of the
+series feel free to check it out if
+you're interested I like to start my
+writing process off by asking a question
+about gaming and the human mind and then
+try to answer it in an interesting way
+so if you have a question along those
+lines feel free to drop it in the
+comments and if you haven't already feel
+free to share this video and subscribe
+and as always thank you for watching
+you

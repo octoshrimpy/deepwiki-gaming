@@ -1,0 +1,194 @@
+I say Graphics aren't
+important but every game I've ever
+played has had
+them game visuals are the most obvious
+indicator of their
+technology from naive Origins to an
+explosion of arcades and home consoles
+and the emergence and refinement of
+three-dimensional games Graphics have
+come a long way over the course of video
+game
+history so what are the most important
+graphical
+Milestones how has available technology
+shaped the type of games we
+play and shouldn't it be about the gaml
+instead in their earliest days video
+games amounted to little more than
+electronic
+Novelties these pixel Pioneers broke new
+ground with every step in an era when
+simply moving a flicker of light across
+a television screen was was
+incredible games like pong were a space
+age Wonder tapping into a surge in
+sci-fi interest and becoming the
+earliest major success of the video game
+industry for the first time ever video
+games were
+cool it wouldn't last forever of course
+and once the novelty wore off the need
+for more advanced hardware and more
+impressive visuals became
+clear full color Graphics were an early
+threshold for arcade games and while
+color television had existed since
+before the second world war most early
+video games were limited to a monochrome
+display some games used colored overlays
+to spruce up their play Fields a
+translucent plastic sheet applied on top
+of a black and white
+display obviously quite a limited
+solution but it was at least a cheap one
+and while monochrome games continue to
+rake in coins technology would have a
+chance to catch up
+up the very first arcade game to use a
+color display is difficult to pin down
+some existed only as prototypes such as
+a color variant of
+gotcha some early multiplayer racing
+games used color to differentiate each
+player's car Indie 4 in 1976 is one
+early example and car Polo in 1977 was
+the very first color arcade game to use
+a
+microprocessor however these early
+examples are normally glossed over in
+favor of the first truly successful RGB
+color game
+galaxian essentially a fancier version
+of Space Invaders each of the brightly
+colored alien ships could flip freely
+across the screen and perhaps more
+impressive were the multiple colors used
+in each Sprite for its time the game was
+an audiovisual
+treat by 1980 color Graphics were the
+norm Pac-Man just wouldn't be the same
+without its colorful ghosts and the
+familiar yellow
+protagonist pixels haven't always been
+the only way in the early days of the
+arcade there were two principal
+paradigms for rendering an image on the
+screen rter and
+Vector rer comes from the Latin word
+rrum meaning rake and today is the more
+familiar method of drawing on
+screen the Electron Beam rapidly sweeps
+every line of the display in sequence
+forming a grid and line by line a
+picture is
+assembled vector graphics directly
+manipulate the Electron Beam to form
+their images in a similar manner to an
+oscilloscope indeed very early games
+like tennis for 2 used in osilloscope
+display the most famous Vector arcade
+title is
+asteroids and while its Graphics might
+be sparse the perfectly smooth smooth
+polygons do boast a certain
+charm compare the appearance of two
+similar games using each of these
+methods the smooth Vector lines of space
+War versus the blockier pixels of star
+Cruiser vector graphics are cleaner but
+less
+versatile while raster images can't
+reproduce smooth lines their ability to
+render more complex scenes and filled
+shapes help to secure the pixel's
+dominance
+early arcade games normally had fixed
+play Fields A Game's Arena was sized to
+fit the screen scrolling the display to
+slowly reveal a level required more
+grunt it demands the ability to shift
+around large chunks of
+memory early driving titles like speed
+race were the first to introduce
+scrolling although the hardware
+limitations did Force some concessions
+mirrored track sides and a rather
+Spartan
+roadway defender in 1980 was an
+evolution of the space shooter and set
+the scene for future sides scolling
+shooter maps and despite its simple
+Graphics it offered freedom of movement
+across a planet's surface along with a
+host of aliens to
+shoot similarly the top down view seen
+in zevious is often cited as the origin
+of the vertically scrolling shooter map
+with the player ship at the bottom of
+the screen shooting upwards as the
+scenery slowly unravels
+below sega's zon was the first isometric
+game complete with isometric scrolling
+simulating three dimensions with a 2:1
+diametric
+projection this technique was employed
+by many later games particularly
+strategy games of the early '90s with a
+shudo 3D appearance that still fits the
+pixel
+grid similarly the use of sprite scaling
+resizing images on the Fly is sometimes
+seen in games attempting to lend their
+otherwise flat Graphics a sense of
+depth early Nintendo shooter radar scope
+shrank Sprites in the distance to give
+the impression that you gazing across a
+plane of space the goal to repel any
+Invaders more impressive was the scenery
+in 1981's Turbo although painted in
+garish colors and with quite some
+Distortion the effect is nonetheless
+outstanding when compared to other games
+from a similar
+time the Advent of 16bit arcade Hardware
+brought about more colors and the
+ability to shift more pixels than ever
+before truly a new era was beginning and
+sega's super scaler Tech in the mid
+1980s blew everything else out of the
+water hangon combined smooth Sprite
+scaling with blistering frame rates and
+alongside its impressive lean to steer
+motorbike cabinet it certainly made an
+impact to the
+arcades running on the same Hardware was
+space Harrier an into the screen rail
+shooter that would set a benchmark in
+sounding Graphics as well as
+establishing the basis for the Top Gun
+inspired
+afterburner perhaps the most incredible
+Graphics of the early 1980s were those
+seen in Dragon's Lair leveraging the
+huge storage potential of laser disc
+technology it was a bona fighter
+interactive
+movie too bad it wasn't much fun to
+play
+the middle of the 1980s saw the end of
+the arcade's Golden Era and the rise of
+the home consoles
+instead arcades would still rule the
+roost as far as graphical power was
+concerned but the ground they broke
+earlier meant that cost roduced home
+consoles could deliver both colorful
+graphics and smooth
+scrolling join me in part two for the
+next stage of video game graphic
+development a time when two dimensional
+games reigned Supreme and Sprites were
+in their
+Prime until then
+farewell

@@ -1,0 +1,289 @@
+hi everyone welcome to the fifth episode
+of this platformer Series so our Focus
+today is going to be on getting the
+player descending
+slopes but first I noticed a little
+problem with our um implementation of
+the climbing slopes that we did in the
+previous episode and that is that if you
+have a sort of curved slope like this um
+the player sometimes gets stuck for a
+frame at this intersection of the two uh
+as you can see here if I just run this
+quickly um yeah that one was more
+noticeable and uh the reason for this is
+that as we're moving up the slope um in
+one frame we might move too far and go
+into the other slope and then it will
+take us a frame or two to actually move
+back out of the slope before we can
+continue on continue um
+climbing so in order to counter this
+let's go into our controller 2D script
+and find the vertical collisions method
+and at the end we want to say if
+collisions do climbing
+slope and if we're climbing a slope we
+want to fire out a horizontal Ray from
+the point on the y axis where we will be
+once we move to check if there is a new
+slope at that height so we first get our
+Direction
+X and this as always is equal to math F
+do sin of velocity
+dox then we want to set our Ray length
+variable we we won't say float Ray
+length because we have declared float
+Ray length already over here so we just
+say Ray length that should be a capital
+L Ray length is equal to the absolute
+value of velocity
+dox plus skin
+width then we want to create a vector 2
+for our Ray
+origin and this is equal
+to if we are moving uh if we're moving
+left so if Direction X is equal to
+-1 then it will be equal to raycast
+origins. bottom
+left otherwise it will be equal to
+raycast origins. bottom
+right okay and make sure this is all
+enclosed in Brackets and then we will
+add Vector 2 do up multiplied by
+velocity doy
+um so that we're casting from our new
+height then we can say Ray cast hit 2D
+can call it hit and this is equal to
+physics 2D do
+raycast and uh we'll pass in our Ray
+origin our direction will be Vector 2.
+right multiplied by Direction
+X and for our distance that's of course
+our Ray
+length and for our layer Mass we'll use
+our Collision
+mask okay so if we hit
+something then we first want to get the
+angle so we'll say float slope angle is
+equal to and as I showed last episode we
+can use Vector 2. angle from hit. normal
+to Vector 2.
+up and now if the new SL angle is not
+equal to collisions do
+angle that means that we have collided
+with a new slope and in that case we
+want to set our velocity
+x equal
+to hit. distance minus skin
+width multiplied by Direction X which of
+course is nothing new that's uh the same
+thing that we have in our horizontal
+collisions
+um and finally we'll just set collisions
+dot slope angle equal to slope angle all
+right so now we should no longer be
+having this
+problem and happily it now seems to be
+moving smoothly past that little change
+in slope angle
+there okay so moving forward with the
+descending slopes Let's uh create a
+float up here underneath our Max climb
+angle for the max descend angle and I'm
+going to set this equal to something
+like let's say
+and now below our climb slope method
+let's create a void descend slope which
+also takes in a reference to a vector 3
+velocity and let's call this method from
+our move
+method over here we can say if velocity
+doy is less than zero obviously we don't
+need to check for descending a slope if
+we're actually moving up so if velocity
+at Y is less than zero then we can call
+a descend slope and we'll pass in a
+reference to our
+velocity all right in mon develop you
+can select the name of a method and
+press command y by the way to jump to
+that method and here here we're going to
+say float Direction whoops Direction X
+is equal to mathf do s of velocity
+dox and we want to cast array
+downwards um and if we're moving left we
+want that Ray to start at the bottom
+right corner and if we're moving right
+we wanted to start at the bottom left
+corner since obviously if we're
+descending a slope that will be the
+corner that is actually touching the the
+slope so Vector 2 ray origin is equal
+to and uh Open brackets and say if
+Direction X is equal to -1 then we want
+raycast Origins do bottom uh wait that
+means we're moving left so we want
+bottom right otherwise we want rast
+Origins do bottom
+left okay now let's create a rast hit to
+D hit this is equal
+to well what did I press it's equal to
+physics 2D it should be capital D
+physics 2D do
+raycast ray origin we want Vector 2.
+down which doesn't exist so we'll have
+to use negative Vector 2.
+up now for our distance um we don't know
+how far down the slope is or what the
+angle is so we are just going to use
+math f
+do Infinity so it will just cast array
+down as far as it can and see if it
+intersects with anything and for the
+layer mask we'll just use good old
+Collision
+mask okay so if we hit
+something then we first want to get the
+slope
+angle and uh we just did this a moment
+ago it's of course Vector 2. angle from
+Hit do normal to Vector 2. up
+and then if the slope angle is not equal
+to zero obviously if we've got a flat uh
+flat surface then we don't need to worry
+about descending slopes all right if
+it's not equal to zero and if it is less
+than or equal to our Max descend
+angle then we want to check if we are
+actually moving down the slope so as I
+said in the last episode hit normal is a
+direction that is perpendicular to the
+slope so if we look at the x-axis of
+that direction we can see which way the
+slope is
+facing and then we can compare that to
+our Direction X to see if they're both
+moving in the same direction and if they
+are then that means we're moving down
+the slope so we'll say if math F do sin
+of hit. normal
+dox is is equal to Direction X that
+means we're moving down the slope the
+last thing that we want to check is uh
+since we cast this Ray sort of
+infinitely far down we want to check
+that we're actually close enough to the
+slope for it to take any effect
+obviously if we're just falling down um
+we don't want to already start moving
+down the slope so we can
+say if hit do distance minus skin width
+so that's how far away we are from the
+the slope if that is less than or equal
+to and now that we know the slope angle
+we'll see um how far down we'd have to
+move based on our velocity X so we can
+use math f. tan of the slope angle
+multiplied by a conversion from degrees
+to radians and multiply that by the
+absolute value of
+velocity dox
+all right so if our distance to the
+slope is less than um how far we have to
+move on the Y AIS based on the slope
+angle and our velocity on the
+x-axis then we're close enough to the
+slope for the slope to actually come
+into effect so we'll now say float move
+distance is equal to the absolute value
+of velocity
+dox and this is pretty much the same
+stuff that we did in in the climb slope
+method so uh I won't explain it again
+can just uh rarely copy this here the
+um we can call this
+the descend velocity Y is equal to math
+f. sin of slope angle multiplied by move
+distance and velocity X is equal to
+this and finally we want to
+subtract the descend velocity y from
+velocity
+doy all right so um if you're not sure
+about what all of this stuff means just
+go back to the previous episode it's all
+explained nicely there and uh now that
+we've done that we want to update our
+collisions so we'll say collisions do
+slope angle is equal to slope angle
+collisions do
+descending slope equals true of course
+we still need to make that
+variable and we can assume that we are
+grounded since we're going down the
+slope so Collision doop below is also
+equal to true all right let's just
+quickly copy descending slope and over
+here we'll make a new public bu
+descending
+slope and in the reset method we'll set
+it equal to
+false all right let us see if that's
+working press play
+all right the first test seems to be
+going well let's uh create a slope on
+the other
+side we fell off it but I think that's
+because my rotation is at
+75 and uh what did I set my Max descend
+angle to yeah I set it to 75 so the
+angle's too steep for us to descend so
+if I make it a little little
+shallower um now we're descending it
+properly and of course I could also make
+this higher say
+80 in which case could have greater
+angles if we
+wanted so it all seems to be working
+pretty
+well except in some cases where we have
+a downward slope meeting an upward slope
+um as we get to the bottom the character
+sort of slows down quite quite
+dramatically and the reason for this is
+because um as we're descending we get
+over here and it's still casting the ray
+out and it thinks it's descending the
+slope
+so
+it
+reduces the velocity on the x- AIS which
+means that once we start climbing the
+slope
+um our velocity X is reduced which means
+that our move distance is reduced so
+what we want to do is in our Collision
+info we want to create a public Vector 3
+called velocity old I'm not sure if this
+variable entirely fits in the Collision
+info struct but I don't know where else
+to put it so this should be fine um now
+at the top of the move
+method um actually I prefer to put it
+over here I'll say collisions. velocity
+old is equal to
+Velocity and now in the horizontal
+collisions if we suddenly realize that
+we are climbing a slope which is over
+here um before we modify the x velocity
+we want to say if collisions do
+descending slope
+then we want to say okay actually we are
+not descending a slope and moreover we
+want our velocity returned to what it
+was before collisions. velocity old and
+now that problem should be successfully
+exterminated which it has
+been all right so that's everything for
+episode 5 I hope you'll join me again in
+part six and until then cheers

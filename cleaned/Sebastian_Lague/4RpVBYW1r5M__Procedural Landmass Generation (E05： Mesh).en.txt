@@ -1,0 +1,334 @@
+hi everyone welcome to episode 5 So
+today we're going to be creating ourter
+Rin mesh and we'll do this by generating
+a flat plane and then just setting the
+heights of the individual
+vertices let's talk a bit about how this
+is going to work so say we have a map
+that is 3x3 so we'll have nine vertices
+and we need to store these in a
+one-dimensional array so we'll label
+them 0 1 2 3 4 4 5 6 7 8 now as you're
+no doubt aware meshes are made up of
+triangles so we need to supply an array
+of integers where each sort of set of
+three integers points to the vertices
+that make up that triangle so say we
+start at vertex 0 we could make the
+triangle 04 43 3 0 so to our triangles
+array we'd add the integers 0 4 3 so
+that moves in clockwise order and
+defines our first
+triangle then we'd want to complete the
+other half of the square so we could go
+4 to0 0 to 1 and one back to four so
+then to our triangles array we'd add the
+integers 4 0
+1 and you can imagine how this would
+continue for the rest of them 1 to 5 5
+to 4 4 to 1 and then 5 to 1 1 to 2 2: 5
+and so
+on now we need to be able to calculate
+beforehand how many elements our arrays
+are going to contain
+so the number of vertices is easy enough
+to calculate vertices is equal of course
+to the width time the height working out
+the length of our triangles array is
+only a tiny bit harder so we first need
+to know how many squares these vertices
+form so that would simply be width - 1
+multiplied height minus one and then
+each square is made up of two triangles
+of three vertices each so we just need
+to then multiply this by six
+okay so in our Unity project let's
+create a new cop
+script call this the mesh
+generator let's open that up so this is
+going to be a public static class which
+once again means that we won't extend
+from mono behavior and I'm just going to
+make a public
+static void method called
+generate terrain mesh and as an argument
+will'll take in the 2D float array of
+our height
+map so we can easily figure out the
+width and height of the height map just
+by going int width is equal to height
+map. getlength zero and int height is
+equal to height map. get length
+1 all right so now we're going to want
+to Loop through our height map so let's
+say four in in y = 0 y less than the
+height Y ++ and for in xal 0 x less than
+the width x++ so now we're going to want
+to start creating our vertices so for
+convenience sake let's just quickly
+create a public class down here outside
+of the mesh
+generator can call this something like
+mesh
+data and this for now will just contain
+a public Vector 3 array our vertices as
+well as a public
+interray for our triangles and then this
+will have a constructure public mesh
+data which will just take an INT for the
+mesh width and the mesh
+height and we can then initialize our
+variables so vertices is equal to a new
+array of vector 3s with a size of mesh
+width by mesh height and then as we
+discussed the triangles array we'll have
+a size
+of mesh width minus one multiplied by
+mesh height minus
+one all multiplied by
+six then let's also just make a little
+convenience method for adding triangles
+so you can say public void add triangle
+which will take take in the three
+integers for the three vertices so can
+just call that int a int B and int
+C and then we'll need to keep track of
+the current index of our triangles array
+so we can just say int triangle
+index so here we can say
+triangles triangle index is equal to
+a and let's just copy that
+line so then triangles with an index of
+triangle index + 1 will be equal to B
+and triangle index +
+2 equal to C and then we can just
+increment our triangle index by
+three okay so having done that let's go
+back to our generate rain mesh method
+and let's create a mesh data
+variable set that equal to a new mesh
+data and pass in the width and the
+height all right so now we'll we also
+want an integer we can call this our
+vertex index set to zero and at the end
+of each Loop we'll just increment that
+by one so that we can keep track of
+where we are in our 1D
+array so now for example we could say
+mesh data. vertices with an index of our
+vertex index is equal to a new Vector 3
+and for the x- axis we'll pass in the x
+value
+and then for the Y AIS we'll pass in the
+value of our height map at the current
+point so we'll go height
+map with coordinates X by Y and then for
+the Zed axis we'll pass in the Y
+variable now I'd quite like for the mesh
+to be perfectly centered on the screen
+so if we just think about this quickly
+say we have three points in order for
+these to be centered the one in the
+middle has to have an x value of zero
+the one on the left has to have an x
+value of netive 1 and the one on the
+right a value of one so we can work out
+the x value of our leftmost Point by
+going x equal width or the number of
+points minus one divided by -2 so in
+this case that's 3 - 1 = 2 ID -2
+is1 so that might seem terribly obvious
+but it is just important that we don't
+forget to sub sub ract one uh from the
+width before dividing so we can create a
+variable float top left X is equal to
+the width minus one /
+--2f the F being very important since it
+makes it a float so that this uh isn't
+rounded to an integer once it divides
+and then we can create float top left
+Zed is equal to height minus one same
+principle divided by 2f so not negative
+this time since uh The Zed value is
+positive when we go up so now when we're
+creating this Vector 3 we can say the x
+is equal to top left X plus the x value
+and then the Zed will be equal to top
+left Zed and then we want to move down
+from top left so we'll subtract the Y
+value next we'll want to set our
+triangles so we will be looping through
+the map and uh for example when we're at
+vertex Z we'll set both triangles for
+this Square over here when we're at
+vertex one we'll set the two triangles
+in this Square vertex 2 however there
+are no longer any triangles for us to
+set so we skip over it to vertex 3 where
+we once again set both triangles for
+this square and same story for Vertex 4
+so as you can see we don't need to worry
+about creating triangles when we're at
+any of the vertices along the right or
+bottom edge of the map let's consider
+one more thing say we write the indices
+of our vertices as I then I + 1 and that
+carries on for the width of the map then
+on the next line we'll have I + width
+then I + width + 1 and so
+on this means that our first triangle
+would go from I to I + width + 1 to I +
+width and our second triangle would go
+from i+ width + 1 2 I 2 I + 1 we should
+now be suitably armed to take on these
+triangles so let's say if x is less than
+the width minus
+one and Y is less than the height minus
+one in other words we're ignoring the
+right and bottom Edge vertices of the
+map as we spoke about then we can add
+our first triangle by going mesh data
+add triangle so this one goes from I to
+i+ map width plus 1 to i+ map width and
+I of course is standing for our vertex
+index so we go vertex
+index vertex index plus width +
+one and finally vertex index plus width
+and then for our second triangle we go
+from vertex index plus width + one to
+vertex index to vertex index +
+one all right so that is the sort of
+fundamental part of our mesh generation
+done let's quickly worry about uh
+creating a UV map so that we can add
+textures to the mesh so in our mesh data
+let's just create a public Vector 2
+array
+UVS and we need one of these for each
+vertex so UVS equals a new Vector 2
+array with the size of mesh width by
+mesh
+height so we basically just need to tell
+each vertex where it is in relation to
+the rest of the map as a percentage for
+both the X and Y AIS so this is a
+percentage between 0er and 1 so we can
+just say mesh data do UVS with an index
+of vertex index
+is equal to a new Vector 2 so for the X
+that will be x
+divided by the total map width and we
+want that to be cast to a
+float and then for the y That's Just y /
+by the
+height all right then let's uh go back
+to our mesh data class and let's create
+a handy little method for getting the
+mesh from the mesh data so you can say
+public
+mesh create
+mesh so we'll just say mesh mesh equals
+new mesh and then we can say mesh do
+vertices is equal to our vertices array
+mesh. triangles equals our triangles
+array mesh. UV equals our uv's array and
+uh then we can finally just say mesh.
+recalculate normals so that the lighting
+all works out nicely and finally we can
+return the mesh so now instead of this
+generate terrain mesh method being a
+void it's actually going to return mesh
+data so at the end we'll just add the
+line return mesh data uh you might
+wonder why we return the mesh data as
+opposed to the actual mesh itself and
+the reason for that is later on we're
+going to implement threading so that uh
+the sort of game doesn't freeze up as
+we're generating different chunks of our
+mesh and one of the limitations of
+threading in unity is that we can't do
+things like create new meshes from
+inside of the thread we'll have to uh
+return the mesh data and then outside of
+the thread get the new
+mesh all right so let's work on getting
+this drawn to the scene now so let's
+just save and go into Unity going to
+head over to my scripts folder and open
+up the map generator class so in the
+draw mode enom let's add in a third
+option to draw the mesh so down here we
+can say else if draw mode is equal to
+draw mode.
+mesh and then we'll say display do draw
+mesh which uh of course is a method we
+haven't created yet and we'll pass in
+our mesh data by saying mesh generator
+do generate terrain mesh pass in the
+noise
+map and and uh we'll also want to pass
+in the texture so let's just uh copy
+this line here for generating the
+texture okay let's head over to the map
+display so we can
+say public void draw mesh this takes in
+the mesh
+data as well as the texture
+2D and we're going to want to get a
+little public reference to a mesh f
+filter as well as a uh a mesh
+renderer okay so then we can simply say
+mesh filter. shared mesh uh it must be
+shared since we may be generating the
+mesh from outside of game mode so we set
+that equal to mesh data do create mesh
+and then mesh renderer do shared
+material for the same reason do main
+texture is equal to the
+texture okay let us go into unity and
+let's create a new empty object call
+this mesh I'm going to add a uh mesh
+filter as well as a mesh renderer
+component to that let's quickly go into
+the materials folder add a new material
+called this mesh material and I'm just
+going to change the smooth this down to
+zero and then on the mesh we can just
+open up this material slot here drag
+that
+in all right and then on the map display
+class we can drag the mesh object into
+both of these
+fields and we should now be ready to
+change our draw mode to mesh so here we
+have our little mesh being
+created and uh it's very nice it's very
+flat at the moment
+uh we'll want to multiply those values
+by some Factor so that they're more
+pronounced um let's also just change the
+scale up to 10 by 10x 10 so that it's in
+scale with the uh with the plane and
+then we can also maybe just add a light
+into our scene so that it's not so
+dark um just give that a yellowy color
+that's nice
+and maybe just turn the intensity down a
+tiny
+bit at the moment of course as I said
+it's very flat we'll uh worry about that
+in the next episode and also it should
+be noted that we can't make very big
+maps for example if I change this to a
+th000 oops I missed a zero a th000 by a
+th000 we will get this error mesh
+vertices is too large and it will tell
+us that a mesh may not have more than
+65,000 vertices so we'll overcome that
+later on by splitting the mesh up into
+chunks for now we'll just have to keep
+our meshes reasonably
+sized so I hope you've enjoyed and until
+next time
+cheers

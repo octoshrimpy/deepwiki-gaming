@@ -1,0 +1,532 @@
+welcome to the fourth part of this pathf
+finding series so uh we've already got a
+pretty nice little um pathf finding
+script working so what we're going to
+look at today is optimizing
+it all right so I mentioned in the
+previous part as we were programming
+that the uh slowest part of the
+algorithm is this little bit over here
+where we're uh each iteration we're
+having to search through the entire open
+set to try and find the node with the
+lowest F cost so uh what going to look
+at now is a much smarter way of uh
+organizing our nodes uh and that is in
+what is called a heap now the best way
+to think of a heap is as a sort of
+binary tree where each node has got at
+most two child nodes and each of those
+nodes then have their own two child
+nodes and uh so on and so forth so um
+it's worth noting that in the actual
+code this is simply an array with the uh
+elements sort of ordered in the indices
+from left to right as shown here but now
+I'm going to swap out these indices for
+some sample F costs and you can see that
+the tree is structured by one very
+simple rule each parent node must be
+less than both of its child nodes so we
+can see that this is true uh four is
+less than both six and seven 6 is less
+than both 9 and 15 7 is less than both
+12 and 10 and the same follows for the
+rest of them now the great thing about
+the structure is that if we want to add
+in a new node to the to the Heap uh
+let's just add one in and this has got
+an F cost of five so it's clearly not in
+the correct position in the Heap since
+it is uh lower than its parent so all we
+have to do is we have to check if it's
+lower than its parent and if it is we
+swap it with its parent then we compare
+it to its new parent and if it's still
+lower than its parent we swap it again
+we check it against its new parent and
+here we can see that it's no longer less
+than its parent so we stop swapping it
+and uh you can see that in this case
+we've only had to compare it against uh
+three nodes out of the other 14 nodes to
+find its correct position in the Heap
+now let's look at what happens when we
+want to remove the node from the Heap
+with the lowest F cost so given the way
+that we're structuring things that will
+always be the node at the uh top of the
+Heap and so we simply remove that
+node and to fill up that position we
+take the node at the end of the Heap and
+uh we slot that in there and now all we
+have to do is compare it with each of
+its two child nodes and if it is greater
+than either of them then we swap it with
+its lowest one so in this case the five
+then we compare it again with each of
+its two children now and if it's greater
+than either of its two children we swap
+it with the lowest one and here we can
+see it's only got one child and it's
+less than its child so we can stop
+swapping so you can now see why this is
+such a fast way of sorting our nodes
+since uh as soon as we swap it with one
+of its child nodes we're essentially
+cutting out the need to compare it with
+any of the nodes in the other half half
+of the
+tree so using this sort of tree
+visualization it's pretty trivial to see
+uh given any node say 11 uh which node
+is its parent node it's clearly five or
+given the node four it's two child nodes
+or 9 and 10 but uh how do we actually
+tell the computer this so it turns out
+there's a very simple mathematical way
+to do it so given any noes say let's
+take node 11 again we can find its
+parent node by subtracting one to give
+us 10 and dividing it by two to give us
+five and uh this will work with 12 as
+well so subtract 1 from 12 to give us 11
+/ 2 that's 5.5 and the way integer
+division works that will round down to
+five so the formula for finding the
+parent of any node in this Heap is
+simply n minus one all divided by two
+now let's see how we find the children
+of uh node four so uh it turns out we
+can just multiply it by two to give us
+eight and add one to give us the child
+on the left and add two to give us the
+child on the right so the formula for
+getting the two children of Any Given
+node in the Heap is n * 2 + 1 or n * 2 +
+2 so now that we have this insight into
+how a heap works let us program one all
+right so let's create a new C script and
+we can call this Heap and uh we're going
+to make this class generic so that it's
+not only specifically for working with
+the node class but it'll work with uh
+other classes as well if we wanted it to
+so um we're going to say that it takes a
+type T and uh so now instead of
+specifying for example an array of nodes
+we'll specify an array of type T um
+which we can call
+items then we want to keep track of our
+current item
+count and uh we'll make a little
+Constructor public
+Heap and uh this is going to take in
+integer for the max Heap size so we need
+to know at the outset uh what the
+maximum size of of the Heap is since an
+array is sort of quite difficult to uh
+resize um so in the case of the pathf
+finding that's absolutely fine since we
+can just multiply grid size X by grid
+size y to get the maximum amount of
+nodes that could be in the Heap at any
+given moment in time so um we'll say
+items is equal to a new array of items
+um with a size of Max Heap
+size next let's create a little public
+method for adding new items to the
+Heap and uh so the first problem that
+we're running into is that we we would
+really like each item to be able to keep
+track of its own index in the Heap and
+it's also essential that we can uh
+compare two items and say which one has
+the higher priority so that we can sort
+it in the Heap but since we're just
+using this generic type T we don't
+actually know that it's capable of doing
+all of this so uh this is where
+interfaces come in we create a public
+interface I Heap
+item and uh this is of type
+T and first of all we'll create a little
+int um Heap
+index um which can both get and set and
+an integer and uh we'll also say using
+system up at the top here so that uh
+this interface can Implement an
+interface called I
+comparable um also of type T now if we
+can guarantee over here that t
+implements this interface by saying
+where
+T
+implements I Heap
+item uh of type
+T then um we'll be able to say things
+like item do Heap index is equal to the
+current item count all right so that's
+very nice um now let's add it to the end
+of the items array by saying items
+current item count is equal to the new
+item so now the new item is at the end
+of the array but uh that's not
+necessarily where it belongs so as I
+showed earlier we need to keep comparing
+it with its parent and uh swapping it if
+it's got a higher priority than its
+parent so let's create a little void
+method um sort up which takes in an item
+t
+uh and this will handle all of that
+sorting for us so now after we've added
+added it to the array we can just say
+sort
+up and pass in the new
+item finally we just need to increment
+the current item count by
+one all right so inside of the sort up
+method um first of all let's create an
+integer for the parent index so if you
+remember the little uh formula for
+getting the the parent index it's equal
+to the
+uh item's own Heap index minus one all
+divided by
+two so now we can enter a loop we can
+just say while
+true and we can create a little variable
+t for the uh parent item and this will
+be equal to the item in the items array
+with an index of uh parent
+index and now we want to compare the uh
+current item to the parent item so uh
+we're going to be using the fact that it
+implements I comparable to say if uh
+item do compare to parent
+item is greater than zero then so uh how
+the uh compare two method should be
+implemented is uh if it's got a higher
+priority then it returns one if it's got
+the same priority it returns zero and if
+it's got a lower priority it returns NE
+-1 so if item has got a higher priority
+than the parent item which in our
+particular case means that it has a
+lower F cost then we want to swap it
+with its parent item so let's create a
+little method to do the swapping for us
+we can say void Swap and we'll take
+in uh T you can just call it maybe item
+a and t not time T Item
+B and uh so now we want to swap these
+two so uh we can first swap them in the
+array by saying
+items uh item a do Heap
+index uh is equal to Item
+B and items Item B Heap index is equal
+to item a now we also want to swap the
+Heap index values so um we're going to
+have to create a little temporary
+integer here we can say call this item a
+index and this will be equal to item a.
+Heap index and then we'll set item A's
+Heap
+index equal to item B's Heap
+index and then item B's uh Heap index is
+then equal to that temporary integer we
+created item a
+index all right so that's our little
+swap method so now we just call
+swap
+item with pair parent item great so now
+as soon as it is no longer of a higher
+priority than its a parent item then we
+can break out of the
+loop otherwise we will just keep uh
+recalculating the parent index and
+comparing the item to its new
+parent Okay so we've now got a working
+method to uh add items to the Heap let's
+create a method which returns a type t
+um for removing the first item from the
+Heap and uh so first of all let's just
+save the first item we can call it first
+item so that's equal to items
+Z and uh then we want to say that we've
+got one less item in our Heap and as I
+was showing at the beginning with the
+diagrams we now want to take the item at
+the end of the Heap and put it into the
+first place so we'll say uh item zero is
+now equal to items current item
+count and uh we also want to
+set uh the Heap index of that item to
+zero now and uh then we need to sort it
+so let's create a void um sort down
+which also takes in a t
+item and uh so here in this remove first
+method we'll just say sort down we'll
+pass
+in item
+zero and finally we'll return the first
+item all right so in sort down let's
+first of all enter a loop we'll just say
+while true and uh we want to get the
+indices of the uh items to children so
+let's create an INT uh child index left
+and this is equal to item do Heap index
+multiply by 2 +
+1 and uh for the child on the
+right this is simply the same thing only
+plus two um let's also create an integer
+swap index which we'll be using in a
+moment and uh now what we want to do is
+we want to check if this item does at
+least have uh one child the child on the
+left so we'll say if child index left is
+less than the uh current item
+count then we'll say swap
+index is equal to child index
+left all right then we also want to
+check if the item um also has a child on
+the right a second child so we'll say if
+child Index right is also less than uh
+current item
+count then we need to check which of the
+two children is uh has got a higher
+priority and we'll set the swap index to
+that child so um we'll say if items
+child index
+left do compare to items child Index
+right now let's see um we're currently
+we we've first set it to the child index
+left by default so now if the child
+index left actually has a lower priority
+in other words this is less than zero
+then we want to set the swap
+index equal to child Index
+right all right so now swap index is
+equal to the child with the highest
+priority so all we need to do now is
+check if the parent has actually got a
+lower priority than its highest priority
+child in which case we'll swap them will
+say if um item do compare to
+items child index oh no I mean swap
+index um if that is less than zero then
+we want to swap them so we say
+swap
+item with uh items swap
+index and uh if the uh parent has
+actually got a higher priority than both
+of its children then it's in its correct
+position and we can just return to exit
+out of the loop and also if we discover
+that the parent uh doesn't have any
+children then it's also in its correct
+position and we can exit out of the
+loop all right so there are just a few
+little things remaining that we need to
+do um one is we need a method to check
+if the Heap contains a specific item so
+let's create a public bu
+contains um which takes
+in t
+item and uh here we just want to return
+a b so we're going to say return and
+we'll use the equals method to uh check
+if two items are equal and uh the first
+item is the uh item in our array with
+the same index as the item that's being
+passed in
+and we want to see if that is equal
+to um the actual item that's being
+passed in and if it is will return true
+and if it's not it will return false
+okay so that's done let's also create a
+little um accessor to get the number of
+items currently in the Heap so we can
+say public int we can just call this
+count and uh we won't be able to set
+this only get it and we can just return
+the current item count and uh the very
+last thing that we need to do is just to
+um create a little public void called
+update item which takes in item T and uh
+this is in case we ever want to change
+the priority of an item as we do in our
+pathf finding where we might find a node
+in the open Set uh which we want to
+update with a lower f- cost because we
+found a new path to it we need to be
+able to update its position in the Heap
+so now if the priority has been
+increased we simply need to call sort up
+and pass an item um of course in pathf
+finding you'll only ever increase the
+priority you're never going to decrease
+it so um we don't need to call sort down
+as well but uh if you if you want to do
+that for a um different scenario then
+you can add that in as well so um our
+Heap class is done for now and uh in
+theory everything should be working we
+haven't actually tested this yet
+um so the one thing we do need to do of
+course is to make node implement this uh
+interface which was called I Heap
+item and uh that takes in a type node
+and now we have to implement all the
+things specified in the uh IH Heap item
+interface so that's the Heap index and
+by extension also the compare two method
+from I comparable so um let's create a
+public um a public int Heap
+index with a get and a set section and
+we'll create a little uh int over here
+for our Heap index and in the get we'll
+just
+return uh return Heap
+index and in the set we say Heap index
+is equal to
+Value all right
+now we also need a compare to Method so
+let's create a public int compare to
+which is going to take in a node we can
+call this um maybe node to
+compare and let's create an INT for our
+comparison so we can just call this
+compare and uh so we want to compare the
+F costs of the two nodes so we can say f
+F cost do compare
+to you can see the uh integer also uses
+this interface fost do compare to node
+to compare do
+fost and uh if the um if compare is
+equal to zero in other words the two F
+costs are equal then remember we use the
+H cost as a tiebreaker so then we'll say
+compare is equal to H cost do compare to
+no to compare. H cost now remember we
+want to return one if um if the current
+item has got a higher priority than the
+item we're comparing it to and uh in
+terms of integers when we're saying
+integer or compare to that's returning
+one if the integer is higher so uh with
+with our nodes that's actually reversed
+we want to return one if it's lower so
+um we'll return negative compare all
+right now let's go into our pathf
+finding class and before we update this
+to use our new Heap um let's quickly say
+using system. Diagnostics what I'd like
+to do is just uh create a little timer
+to see um how much of a performance gain
+we've uh managed to get um so let's
+create a new stopwatch stopwatch we can
+call it s SW equals new
+stopwatch
+and uh we can just say sw.
+start and uh once we find the PATH which
+is over here we can say sw. stop and we
+can print um path
+found plus the uh stopwatch is elapse
+milliseconds and then we can just add Ms
+to show we're measuring in
+milliseconds and uh let's go into unity
+and um also actually uh this is
+currently finding a path every frame
+let's just change it to uh only find it
+when we ask it to so if input. get
+button down uh let's use the jump button
+which is assigned by default to um
+spacebar so at the
+moment um this should be finding a path
+very quickly yeah sort of it's finding
+it in in basically not milliseconds so
+um let's increase the size of the
+map I'll change this to say uh 10x
+10 and uh let's just scale out our
+obstacles as
+well and um we also need to adjust our
+grid World size to 100 by
+100 and let's place the Seeker in the
+Target far apart
+and okay let's press play um all these
+gizmos that are being drawn are sort of
+slowing down the editor so oops I don't
+want to open blunder um in the in the
+grid class I just want to create a um a
+little public bull
+perhaps to say um maybe only display
+path
+gizmos and if this is
+true um if only display path gizmos then
+if the path is not equal to
+null then for each node n in
+path um we can just take this little uh
+draw draw Gizmo code from there and uh
+otherwise we can draw
+everything all right and
+um while we're in this class we're also
+going to need to be able to get the um
+for the Heap when we when we initialize
+it we're going to need to know the max
+Heap size so let's create a little
+um public
+int Max
+size just a little get and here we can
+return the grid size X multiplied by the
+grid size
+y all right um
+now I'm just going to go into my AAR
+object and I'm going to turn on only
+display path
+gizmos and let's see how long it's
+currently taking to find a path okay so
+it's finding a path in roughly 24
+milliseconds all right so uh let's go
+and um Implement our Heap so let's go to
+the pathfinding class and we'll change
+the open set from a list to a
+heap it's equal to a new
+Heap
+um and we need to pass in the grids Max
+size and now all of this here where
+we're getting the node with the lowest F
+cost and removing it from the open set
+that can all be done elegantly in one on
+one line now by saying open set do
+remove
+first and and uh we can save and go back
+to Unity so was finding it in 24
+milliseconds and now it's finding it
+in roughly 45
+milliseconds can see if we just do this
+a bunch of times um the first time I
+found it in 11 milliseconds it seems to
+be a little bit slow on its very first
+run but now you can see 20 21 times out
+of uh out of 30 tries it's founded in 5
+milliseconds so that seems to be about
+our average so that's very nice um we've
+cut it down from 24 milliseconds to 5
+milliseconds in this particular instance
+and um because of the way the uh the
+Heap works the sort of bigger our map
+the more of a performance gain we're
+going to see over the old system so um
+yeah that's a very nice little
+optimization we've done and um I'm not
+quite sure what I'm going to do in the
+next part probably we'll look at how um
+to start implementing units that can
+sort of ask for a path from the system
+and find their own way around the map
+but um yeah feel free to leave any
+suggestions about uh what else you'd
+like to see covered in this series all
+right cheers

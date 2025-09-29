@@ -1,0 +1,670 @@
+tank healer
+damage dealer these are the three
+all-encompassing archetypes that can be
+found in an ever increasing number of
+games
+from mmos to shooters to strategy games
+and
+even sports games if you've ever played
+a game that has more than one character
+running around at once
+chances are you've become familiar with
+this dynamic because
+it's basically everywhere designers have
+taken to calling this set of three roles
+the holy trinity because it doesn't just
+underpin the design of some of the
+biggest the most successful games ever
+but many wouldn't work at all without a
+tank a support and a damage dealer to
+build everything from combat to crafting
+around
+in fact the holy trinity design is so
+useful and so ubiquitous that a lot of
+people
+really hate it but i'm getting ahead of
+myself there for those who don't know
+here's how the holy trinity works in the
+broadest possible terms
+in a game that was designed with the
+holy trinity in mind as well as some
+that weren't
+all possible classes characters and
+roles fall into one of three distinct
+archetypes
+each with their own jobs and function
+they are the damage dealer
+the tank and the support i only said
+healer earlier because it rhymed
+the damage dealer is responsible for you
+guessed it
+dealing damage and are tasked with
+actually defeating the enemy as well as
+controlling the momentum of any given
+encounter
+supports are kind of the opposite rather
+than attacking the enemy a support
+exists to insure the rest of their team
+can do their job unhindered
+finally we have the somewhat confusingly
+named tank
+contrary to his name a tank isn't a
+force of destruction but a force of
+defense
+and control protecting their team while
+also stopping the enemy from achieving
+their goals
+yes the name's confusing but what are
+you gonna do
+you may not have heard about the holy
+trinity before but you've definitely
+seen it in action
+the classic rpg party lineup of a thief
+damage dealer a warrior tank and a
+supporting cleric has been around in
+rpgs since the first edition of dungeons
+and dragons but the trinity goes back
+even further than that in football or my
+preferred alternative
+rocket league the striker is a damage
+dealer and scores the goals needed to
+win
+the midfield supports their allies by
+setting up plays and the keeper
+acts like a tank preventing the enemy
+from winning by letting people
+specialize into these three distinct
+roles
+each of which work together not only can
+teams or groups act much more
+effectively than a disorganized bunch of
+jacks of all trades but newer players
+can ease themselves into a game by only
+having to focus on particular elements
+at once
+the inherent power of the holy trinity
+allows designers to use it as a
+framework to build systems around as
+well as encourage teamwork
+without the help of tanks and supports
+damage dealers are just gonna get
+creamed but equally without their damage
+dealer friends the other two will be too
+slow and defensive to actually get
+anything done
+each part of the holy trinity only works
+in tandem with the other two
+quickly establishing a group dynamic and
+allowing teams of players to be
+effective
+even with no prior communication this
+all makes sense
+right so how is it that this obviously
+useful trick for designing group centric
+games is despised by so many people
+you can't go five minutes on the
+subreddit for an mmo or a hero shooter
+without seeing a bunch of people
+complaining about how healers suck and
+are boring or their tanks are
+overpowered or that their particular
+playstyle isn't viable anymore and it's
+all the holy trinity's fault
+while a certain amount of this can be
+attributed to internet complaining
+the trinity does have one major weakness
+and it's a doozy
+if anything the holy trinity is a bit
+too effective
+and this can have all kinds of negative
+consequences
+but we'll get to overwatch later in the
+meantime
+let's take a look at world of warcraft
+as an example because it's one of the
+games that really popularized this
+school of design
+with talent trees that allow players to
+dedicate themselves to a single role
+and stuff like the at the time
+incredibly innovative aggro system that
+made it much easier to get an enemy to
+focus on a single player
+the holy trinity is deeply baked into
+wow's core design
+and that's something that's still
+visible today despite the fact that
+there are 12 classes with an average of
+three specializations apiece
+they all slot neatly into a part of the
+holy trinity with most classes having
+access to two of the three holy trinity
+archetypes
+because every specialization has
+precisely one job to do
+it leads to a lot of homogenization of
+class and encounter design
+tanks never need to actually do much
+damage because they have 10 times the
+threat generation of other specs
+simply by virtue of being a tank they
+only need to keep enemies occupied and
+survive
+so their entire toolset is dedicated to
+damage reduction
+stuns and taunts which are important but
+not all that fun to use if it's all
+you're doing
+supports only need to buff and heal so
+they spend most battles playing health
+bar whack-a-mole because they can't
+meaningfully contribute in any other way
+and damage dealer's only job is to do as
+much damage as possible as fast as they
+can
+leading to them spamming the same
+completely optimized rotations through
+every battle
+often without worrying about positioning
+or survivability because that's the
+other guy's job
+because the holy trinity is so strictly
+enforced in world of warcraft
+and every encounter is designed around
+these very narrow roles
+it leads to a gradual erasure of
+individual play styles
+class toolsets are either very sparse
+and utilitarian or stuffed with a bunch
+of irrelevant junk that doesn't help
+them do their job and thus feels useless
+even if it is fun to use if some of the
+damage dealer's kit takes the form of
+some weird utility skills that don't
+directly increase their damage then
+they're instantly less valuable than one
+that only does the single job they're
+required to do
+over time this leads to all classes of a
+given archetype
+feeling more or less the same because
+they're only ever judged by a single
+metric
+in effect if the holy trinity is allowed
+to become too powerful it begins to
+suffocate everything that doesn't
+directly support it
+the gravitational pull of the holy
+trinity can also extend to single player
+content
+in outriders a looty shooty game with a
+tank class
+a support class and two flavors of
+damage dealer i made the mistake of
+picking the technomancer
+the support the game is built around
+combat that rewards aggression and
+quick close quarter skirmishes
+unfortunately by virtue of being a
+support class
+all i had were heals fire support
+abilities and buffs to sniper damage
+this led to some fairly boring gameplay
+where i just sort of hid behind my
+summonable turrets waiting for my one
+damage dealing ability to come off
+cooldown because my health and damage
+were too low to play the game as
+intended and half my skills weren't very
+useful against packs of melee boys who
+were clearly intended to be handled by a
+tank
+now you might be saying at this point
+well if the holy trinity style design
+doesn't work for a game then the
+developers
+don't have to use it right and if the
+players don't want to be pigeonholed
+into a particular strategy
+then they can come up with their own one
+with blackjack and hookers the thing is
+escaping the influence of the holy
+trinity can be harder than you'd expect
+guild wars 2 for example was designed to
+explicitly defy the usual class
+archetypes giving everyone the ability
+to heal and requiring that all players
+dodge enemy attacks
+as far as solo content was concerned
+this was a huge success
+allowing all players to
+self-sufficiently progress to the story
+regardless of their build
+however when dungeons and the later raid
+content was introduced it was a
+different story
+in spite of the devs best efforts
+players naturally gravitated into the
+archetypal roles because having
+dedicated healers and dedicated tanks
+was still more efficient as it allowed
+everyone else to focus on damage
+allowing for quicker and more reliable
+clears
+even if the game lacked an aggro system
+and in many ways outright resisted this
+kind of playstyle the holy trinity still
+made itself known
+and probably not for the better this of
+course begs the question
+of what can actually be done about this
+if the holy trinity is going to be a
+factor in any game that involves
+multiple roles and will assert itself
+whether we want to or not
+how can designers stop virtually every
+game from feeling the same
+and how does this create different
+gameplay experiences well the easiest
+way to change the ways that the holy
+trinity can manifest is to alter the
+relative power of its components
+drastically shifting how various
+strategies and team dynamics form
+for example in fire emblem as well as
+many other tactics games
+enemies have two defensive stats in this
+case
+defense which resists physical damage
+and resistance which defends against
+magical damage
+hang on this is a fairly substantial
+nerf to damage dealers
+as units usually only deal one type of
+damage meaning they'll only be effective
+against roughly half of units
+not only does this help to mitigate
+players relying on a single
+unkillable mega unit but it also creates
+some interesting tactical play where
+assigning units against appropriate
+enemies can drastically increase their
+effectiveness and countering enemy
+forces correctly requires you to be
+constantly cycling your tanks so your
+big armored boys
+don't get obliterated by a few spells
+altering the power of various parts of
+the trinity can also work asymmetrically
+in the total war warhammer games certain
+factions
+like the dwarves have incredibly well
+defended but slow armies that prioritize
+tanking over dealing damage
+meaning that you've got to find a way to
+break their formation or draw them out
+if you want to win similarly the vampire
+accounts and tomb kings
+sport powerful support units in the form
+of their heroes and magic ghost cars
+giving their units insane
+buffs this means that playing as an
+undead faction is often less about
+directly crushing the enemy and more
+about protecting your leader
+because if they die your army will
+crumble
+literally of course that's not to say
+that one character can only ever embody
+a single role
+many games have hybrid classes that can
+perform more than one job in the trinity
+not only does this give players more to
+do
+but it can also encourage more dynamic
+team interactions as players cooperate
+and compete organically
+rather than just working off a script in
+deep block galactic
+for example no individual class is the
+tank support or the damage dealer
+instead all of them are capable of
+outputting decent damage
+they all have some sort of defensive
+crowd control in the form of terrain
+manipulation
+slowing grenades or deployable shields
+and they all possess some form of
+support
+like powerful flares platforms or
+ziplines
+this creates some fantastic team play as
+players shift organically between
+different roles depending on the
+situation
+ensuring that encounters always feel
+fresh and the group dynamic never
+stagnates because clever use of
+everyone's entire toolset is needed to
+win of course
+this is just stretching and manipulating
+the holy trinity to get more interesting
+results
+how can games actually try to move
+beyond it well
+the key to conquering the holy trinity
+lies in understanding what it really
+represents namely the three different
+kinds of interaction that any one player
+needs to worry about
+ally to enemy enemy to ally and ally to
+ally
+if you're a super cool professional
+gamer like i am you'll have figured out
+that these three correspond
+to damage dealer tank and support damage
+dealers are all about interacting with
+the enemy
+tanks are all about controlling the ways
+the enemy can interact with your team
+and supports interact almost exclusively
+with other members of their team
+therefore if a game can create a
+distinct layer of gameplay for
+characters to interact with that's
+neither good guy
+nor bad guy the effect of the trinity
+becomes less pronounced or shifts into a
+sort of
+holy square for example games with
+systemic mechanics
+or in fact any game that lets players
+interact with the environment creates an
+entirely new axis of interaction
+distinct from the ally enemy dichotomy
+in divinity original sin
+not only can players do all the classic
+rpg stuff like dealing damage
+controlling enemies and supporting your
+allies but they can also interact with
+the environment
+this could mean cleansing harmful
+effects from the ground around your team
+or creating beneficial ones allowing you
+to gain a positional advantage as well
+as set off combos with oil that can be
+set on fire or
+water which conducts lightning a
+character focused around terrain
+manipulation
+teleporting objects around and creating
+elemental surfaces plays the game in a
+fundamentally different way to the
+classical archetypes because their
+primary vector of interaction is with
+the environment
+rather than enemies or players as they
+struggle for map control and longer term
+tactical advantages
+the best example of this is the rain
+spell which
+basically just creates a bunch of water
+in a huge area this
+doesn't do much of anything on its own
+but instead alters and interacts with
+the game's other systems
+cleansing oil and poison reducing
+everyone's lightning resistance and even
+changing the properties of some attacks
+it could be argued that this spell
+serves a damage support
+and a tanking purpose but in reality it
+and other moves like it are kind of
+their own thing
+dealing with the more logistical the
+strategic side of the game that slowly
+bleeds into the turn-by-turn tactical
+stuff over time
+adding a fourth axis of interaction is
+also the reason why games with an
+economic element can remain
+interesting even when most of their
+combat leans heavily on the holy trinity
+in real-time strategy games like
+starcraft sure you spend most of your
+time fighting it out with a mix of
+damage
+tanky and support units but they are
+inescapably reliant on the foundation of
+economic elements like workers
+and buildings mastering starcraft isn't
+just about mastering individual battles
+but how to create an economy capable of
+producing your armies in the first place
+units like zerg queens might be slow
+expensive and fairly unthreatening but
+the fact that they can allow you to
+spawn units more quickly makes them one
+of the most powerful units in the game
+even if they rarely actually fight aeon
+of strife rip-off games like dota do
+this as well
+many characters like spectre faceless
+void and the hero who shall forever be
+known as skeleton king don't offer much
+at level 1 but scale exponentially into
+the late game through items
+allowing the game to be won on economic
+terms rather than tactical ones
+similarly heroes that excel at killing
+ai controlled creeps and destroying
+towers like tinker
+alchemists and broodmother often don't
+engage in team fights at all
+instead generating economic value for
+their team and threatening a win through
+the axis of ally versus environment
+rather than ally versus enemy
+the thing to remember though is that no
+matter how hard developers and players
+fight it
+games will always be influenced by
+overarching meta-level tactics and
+universal strategic principles
+even if it were possible to have a team
+game completely escape from the holy
+trinity
+it probably wouldn't be for the better
+compare fortnite which has almost no
+formal trinity
+to apex legends which has a
+medium-strength one with each character
+and their abilities falling loosely into
+one of the three roles
+as a result team fights in fortnite are
+mostly uncoordinated free-for-alls where
+everyone just sort of does their own
+thing
+and hopes for the best but in apex
+characters have clearly defined roles
+and it leads to much more interesting
+team play support characters like
+cryptok can scout
+ahead and help the team plan out an
+ambush tanky characters like gibraltar
+can lay down covering fire while the
+team advances and aggressive damage
+dealers like fuse can lay their
+smackdown
+simply by suggesting roles to players
+and giving them abilities that require
+teamwork to make the most of
+sophisticated tactics can evolve
+naturally and it wouldn't be possible
+without considering the holy trinity
+similarly finding ways to make the
+restrictions imposed by high-level
+strategies interesting can lead to some
+incredibly unique and compelling design
+in turn based games for example going
+first is almost always better as it
+gives you control over the pace of the
+game
+so rather than give one player an
+advantage many tabletop games
+like five tribes allow you to bid
+against other players for priority on
+the turn order turning a balance problem
+into an interesting strategic part of
+play that forces you to weigh up control
+over the game
+with economic benefit high level
+strategies like the holy trinity
+exist for a very good reason there are
+fantastic scaffolding for both
+developers and
+players to build from allowing them to
+create something unique rooted in a
+formula that always works
+these sorts of strategies only become a
+problem when they stop acting as a guide
+and a foundation
+and instead begin to restrict how games
+can be designed and played
+nintendo might have a rock-solid 4-step
+formula for designing levels
+but ones that follow the steps without
+adding any extra texture
+are some of the most forgettable and
+telltale might have stumbled onto a
+great narrative structure in the form of
+branching and reconverging paths but
+once we figured out that our choices
+don't really matter and all the games
+were structured in the same way
+the illusion was forever broken
+similarly in the case of overwatch
+yet another blizzard game with a trinity
+addiction the characters were originally
+sorted into
+four categories with damage dealers
+split into offense and defense
+this encouraged players to focus more on
+taking and holding objectives
+through a combination of the two rather
+than on just murdering each other
+however the pull of the holy trinity was
+too strong
+and players insisted on playing both
+offense and defense characters like
+straight up aggressive damage dealers
+outright ignoring characters who could
+play more defensively provide map
+awareness or use their mobility to their
+advantage
+instead of continuing to push their
+intended playstyle blizzard gradually
+backed down
+until they merged both roles into a
+single massive group
+while this is what players wanted i
+think overwatch is less unique for it
+with so many interesting characters like
+the stealthy disabler sombra the
+teleporting symmetra and my beautiful
+child bastion
+permanently relegated to the realms of
+total uselessness because they were
+designed for a game that
+in effect doesn't really exist anymore
+the games that use the holy trinity best
+are the ones that add to it or mess
+around with it in order to give us
+familiar gameplay
+in a brand new context and the ones that
+use it badly
+sacrifice their interest in gameplay in
+order to strengthen the boring
+tank support damage dealer dynamic that
+we've seen a million times before
+i guess what i'm saying kids is that the
+bible is
+kind of like the original world of
+warcraft
+jesus is my tank the holy spirit is my
+healer and you can bet
+my boy yahweh is gonna smite your
+heretic asses for worshiping at the full
+side of video games yeah that's right i
+made the obvious joke and it only took
+me 17 and a half minutes
+how'd you like that well well well if it
+isn't my old friend
+the after the video bit yeah hi how are
+you doing
+this is a little ending segment i do
+where i promote a cool internet person
+shamelessly beg you to support my
+livelihood and also say thanks to the
+people who've done that already
+let's start with that first bit and with
+laura kate dale
+a fantastic video game journalist and
+accessibility advocate who produces some
+of the most well-researched and
+insightful videos and articles on the
+subject i've ever seen
+were that not enough she also released a
+book called
+things i learned about mario's butt that
+is hilarious and
+absolutely worth a read but before you
+go and have a look at laura's channel
+we're not done yet if you would like to
+support me and my endeavors then please
+do share the channel slash this video on
+social media give me a like
+a comment to subscribe and all that jazz
+alternatively you could also support me
+on patreon where a bunch of fantastic
+people help me make more content each
+and every month and in return they get
+bonus content
+my permanent permission to use adblock
+on my videos as well as some special
+shout outs
+my top tier supporters in particular
+earn the dubious honor me saying their
+name at the end of the video as well as
+me telling you how cool they are
+seriously they are super cool if i
+weren't already married to video games
+the things i do to them they are alex
+the launch
+alex vieira andrew lebrano assaran
+ashley
+shade alsakav brennan spalding brian
+natariani
+constantinopanct cosmic 360 daniel
+mences david senser dirk jan
+karenbelt eggton edward franklin woods
+eugene bulkin
+evie gaskill greta hamerson
+jacob dylan riddle joey bruno jordan
+gear
+george aria navarro joshua binswanger
+kai gillespie
+lee berman lucas slack mace window 54
+max philippov nwddd nate graff
+patrick bromberg pavel yaros philby the
+bilby
+prospero peta sasbo daniel reddex
+regal regex rey's dad sheldon hearn
+simon jacobson steve reilly strategy and
+ultima
+the forbidden shrimp tyler duncan zach
+grendel
+and chao thank you for watching thanks
+for bearing with me and i will see you
+around
+bye

@@ -1,0 +1,253 @@
+hey we haven't done one of these in a
+while so let's talk about a game design
+term all the usual caveats apply game
+design terminology is really fluid so
+these definitions may change depending
+on who you're talking to I'm not the
+arbiter of anything but just a random
+guy on the internet and any ideas
+discussed here aren't meant to be
+absolute or binding but more like
+guidelines and jumping-off points for
+discussion okay okay so let's talk about
+perceivable consequence this one's
+actually pretty straightforward coined
+by Doug Church all the way back in 1999
+perceivable consequence was originally
+formulated as simply a clear reaction
+from the game world to the action of the
+player that is it's what you get when
+the game recognizes players input and
+conveys the results of that input back
+to the player such that they know the
+scope and impact of what they did you
+press the a button in sonic so sonic
+jumps and you can see how high and how
+fast and at what angle from there the
+player can achieve what church called
+intention the players ability to
+formulate a plan based on their
+understanding of the mechanics the two
+are intertwined to formulate a plan you
+need to be able to predict the outcome
+of your options and to predict those
+outcomes you need an understanding of
+how the game will respond to any given
+stimulus perceivable consequence might
+be better thought of less as a tool as
+Church suggested but as an aesthetic
+goal a goal that's desirable in some
+scenarios and less desirable in others
+generally speaking it's going to be more
+favorable in games with wind states that
+are to be arrived at through skill or
+strategy both of which are undermined if
+perceivable consequences lacking it's
+easiest to see this in spatial games
+your inputs manipulate the position and
+rotation of objects that can easily be
+rendered on screen in real time the
+perceivable consequence in a game like
+super hexagon borders on the
+self-evident right turns me clockwise
+left turns me counterclockwise hitting a
+wall means game over from there I can
+formulate plans about how to tackle each
+pattern the game throws at me based on
+where I am on the screen but it's not
+just videogames I mean you could say the
+same thing about chess the entire game
+is about understanding the consequence
+of your actions and how that will change
+the movement of your opponent and in
+turn how that will limit you in the
+future and playing chess five steps
+ahead of the other player can only
+happen when you know the likely outcomes
+of each turn and even in games with
+random elements perceivable consequence
+can still exist you still may know the
+respective
+odds of any given event and you know
+what happens given the outcome of those
+events all of this sounds really
+self-aware until that uncommon for games
+that might benefit from perceivable
+consequence to ignore it
+ever play a game where you walk into a
+room and suddenly you've triggered a
+boss fight without any warning or time
+to prepare I mean that doesn't really
+happen here but you know what I mean
+ever kill an NPC and Morrowind only to
+find out after the fact they were tied
+to the main questline
+these are the primary sorts of
+situations Church was interested in
+looking at as keeping the player
+informed allows them to plan better and
+also prevents the player from feeling
+like they were tricked by the game so in
+general for system mastery win state
+oriented games it's good to know how
+your inputs impact the game state but
+are there any games that benefit from a
+lack of perceivable consequence well
+pretty much any game where you don't
+want the player to know what will happen
+when they act take Dragon's Lair where
+players are asked to respond to sort of
+proto QuickTime events with no
+information about what the right choices
+really are play the game for the first
+time without any indicators on and you
+will fail a lot but Dragon's Lair was
+after all an arcade game designed to get
+the proprietor their money's worth
+making a game that relied on more than
+just skill and intention but memorizing
+the game's various consequences was
+largely the point a lot of absurdist
+games like please don't touch anything
+are built on that premise figuring out
+what each interaction does in any given
+context is the whole point or consider
+say the Stanley parable the game relies
+on a feedback loop where options are
+suggested but can be ignored and it's
+the unknown consequences for
+subordinates that make it so amusing
+what happens when you take the right
+door what happens when you stop
+listening
+other times hiding consequences is done
+for narrative reasons spec ops the line
+relies on denying players a complete
+view of the consequences of their
+actions not just for its big gut punch
+twist but also throughout the game scary
+games also tend to rely on a degree of
+unpredictability and player interaction
+eternal darkness for example was quick
+to fake players out with its sanity
+system
+and games like PT and Spooky's House of
+jump-scares vary the mechanics by which
+monsters go after you without any
+explanation in order to keep players on
+their toes there are lots of reasons to
+keep players in the dark about how their
+inputs will change the game you just
+have to be aware that you're serving
+goals that aren't skilful system mastery
+another thing that fascinates me about
+the idea of perceivable consequence is
+that it gets weird when people enter the
+picture super deterministic predictable
+systems are great for say spatial
+traversal they're almost mandatory
+actually unless you're doing something
+particularly experimental but they kind
+of suck when it comes to dealing with
+characters and games at least characters
+we want to see expressed as people
+rather than prompts the denizens of
+SimCity and the fact that they're
+predictable algorithms is fine but think
+of the spin wheel interactions with non
+player characters in Oblivion or the
+animal the friending systems in Spore
+where you're supposed to just pair it
+whatever the other species does we don't
+like those sorts of systems because it
+boils down the messy complex but rich
+act of reaching out to another person
+and getting to know them to a game of
+Simon we yearn for systems more
+complicated than that because people are
+more complicated than that getting
+people to do what we want isn't a
+problem with formal rules where we need
+but ask the right way so social
+mechanics with easily predictable
+outcomes feel boring and shallow but
+when we're playing a game that's skill
+and strategy based we also want the game
+to acquiesce to our needs we don't want
+all of the baggage and complexities of a
+real human interaction
+we don't want an NPC to scour at us
+because she and her husband had a fight
+last night we just want to sweet-talk
+them into 10% off of their goods it's a
+difficult balancing act to get right and
+I don't think I've ever seen it done
+well procedurally it takes a writer's
+deft hand and limited interaction to
+make characters that are believable but
+still operate in a space where you can
+interact with them and achieve your
+goals finally it's worth noting that not
+all games can easily update you on the
+state of the system and that's a big
+part of having players understand the
+ramifications of their actions it's
+actually pretty easy to end up creating
+a game that is irreconcilably complex
+for example some game developer friends
+of mine we're trying to make a game
+about high-school students
+the core gameplay mechanic was spreading
+rumors by passing notes in class so you
+could write down that Adam likes Josh
+for example and then passed that note to
+Kelly and when Kelly reads the note her
+opinions of those in the rumour would be
+adjusted based on her existing opinions
+the idea was to simulate a social
+network where cliques would form
+dynamically because students would value
+existing friendships and rivalries over
+things that challenged their existing
+worldview but the game was more or less
+untenable even as a prototype not for
+any technical reason but because the end
+result of the game may as well have been
+driven by a random number generator from
+the player's perspective even at
+smallish classroom sizes of 12 or so
+students it's one thing to have a matrix
+of each student's relationship with each
+other even though at 12 students that's
+66 relationships you'd need to know but
+this game wasn't modeling the
+relationships themselves it was modeling
+each student's opinion of all the other
+students so instead of 12 students
+resulting in 66 relationships you had 11
+opinions per student times 12 students
+or 132 opinions to play the game and
+influence students properly you needed
+to know a huge 12 by 11 matrix which no
+one can really keep inside their head so
+keep in mind that perceivable
+consequences in just a matter of
+informing the player it's not purely a
+user interface consideration it's also
+about keeping systems and their
+interactions at human comprehendible
+levels of complexity ultimately as big
+game design ideas go perceivable
+consequences super simple it's letting
+the player reliably know what's going to
+happen when they do something in the
+game before it actually happens it's
+something designer should very much
+strive for in games that are about
+traditional system mastery but it can be
+subverted intentionally in lots of
+interesting ways and sometimes blocking
+the player from knowing what they're
+doing can be used to really great effect
+just don't expect those games to end up
+on the tournament circuit

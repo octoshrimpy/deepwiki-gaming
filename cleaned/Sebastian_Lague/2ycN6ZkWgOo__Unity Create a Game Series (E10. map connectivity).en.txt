@@ -1,0 +1,342 @@
+hey everyone welcome to episode 10 so uh
+what we're trying to do today is simply
+ensure that these obstacles that we're
+generating will never arrange themselves
+in such a way that they actually sort of
+block off access to any part of the map
+like there that's we don't want that um
+so a rough outline of how this is going
+to work um over here where we're going
+through a loop and instantiating our new
+obstacle um we before we actually
+instantiate the obstacle we'll have up
+here something like a a 2d array of bus
+um which we can call Simply our obstacle
+map set that equal to a new buol array
+with the same size as our map so um Map
+size
+dox Map size whoops Map size doy and
+we'll probably need to cast those to
+integers since they're floats at the
+moment
+so before we instantiate a new obstacle
+we will update this
+map with uh the position of where we
+want that obstacle to be then we'll pass
+the obstacle map into a method called
+something like uh map is fully
+accessible and it will basically perform
+a floodfill algorithm to check if with
+the introduction of this new obstacle
+the map is still fully accessible and if
+it is then it will go ahead and actually
+instantiate the obstacle into the game
+world and if it isn't of course we'll
+just go ahead and try find a new
+position so before we do all of this um
+I'd like to instead of just setting my
+obstacle count to 10 here like to give
+us a way of assigning that in the in the
+inspector by means of a percentage
+variable so we can call this our uh our
+obstacle percent and like the outline %
+we can clamp that for a range of 0 and
+one um and now down here we can say
+obstacle count is equal to and we want
+to get the percentage of the total tiles
+which will be obstacles so we need to
+first get the total number of tiles so
+that would be um Map size dox multiplied
+by Map size doy and we multiply that by
+our obstacle percent since that's
+between 0o and one so now we just need
+to pass this all to an
+integer like so and then if we save and
+go into
+Unity we should get a little obstacle
+percentage uh slider over here and we
+can turn that all the way up to 100 uh
+or rather one at which point it's all
+entirely filled in with obstacles okay
+so now let's go back into mono develop
+and uh now I'm going to say that the
+Central Square of my map must always be
+open because that's going to be the
+spawn position of the player so um I'm
+going to create a little coord up here
+just to represent the center of the map
+I'll call this map Center and uh when we
+generate the map um one of the first
+things we'll do is to say map Center is
+equal to a new
+coordinate and we'll pass in uh Maps
+size dox over
+two and map size. y over two to get the
+center all right
+so
+now let's go down here and uh let's
+create a new method we'll call this we
+can return a type buol and we can call
+this map is fully
+accessible all right and that's going to
+take in that 2D array of bulls that we
+created which is our obstacle map and
+it's also going to want to know how many
+obstacles have been created so far so we
+can call it our int current obstacle
+count
+okay and over here once we've uh once
+we've got our random coordinate we can
+say if first of all if the random
+coordinate is not equal to the the map
+Center since we don't want to spawn
+anything uh there
+ever and if the map is fully accessible
+and we pass in our obstacle map as well
+as our um our current obstacle count
+which is a variable we'll have to create
+current obstacle
+count all right if those two conditions
+are
+true only then will we do all of this
+actual
+instantiation so uh over here we can set
+our obstacle map so we say obstacle map
+at uh random coord dox and random code
+doy is equal to true all right and let's
+create that current obstacle count just
+over here in current obstacle count oops
+there should be a space there that
+starts off at zero of course and each
+time we want to instantiate a new
+obstacle we say that increments by one
+now if if we're rejected and it says you
+can't you can't uh create a new obstacle
+here then we will have to say Okay this
+didn't happen so we'll want to set it
+back to false and we'll want to uh
+reduce current obstacle count by one so
+that it's back to where it was okay so
+now for the map is fully accessible
+method okay so as I mentioned briefly at
+the beginning of the video this is
+essentially going to be a flood full
+algorithm so how it's going to work is
+we'll start at the center of our
+obstacle map since we know that there
+won't be an obstacle there and we'll
+search all the tiles in a sort of
+expanding outwards radius uh and count
+how many of them are non- obstacle tiles
+then uh knowing how many total tiles
+there are in our map and using this
+current obstacle count variable we'll be
+able to figure out how many non-
+obstacle tiles there should be then if
+the number of tiles that we know there
+should be is not not equal to the number
+that we got from our flood algorithm
+we'll know that the flood algorithm was
+not able to reach all of the tiles in
+the map because it got cut off by
+obstacles so um in that case we'll know
+that the map is no longer fully
+accessible and will return
+false now one thing that's important
+when we're doing a flood algorithm is to
+uh to keep track of which of which tiles
+we've already looked at so that we don't
+end up looking at the same ones over and
+over again so uh we want to create a bu
+of the same size as our obstacle map um
+so that's a 2d Bool array which we can
+call uh we can just call this maybe map
+Flags Okay is equal to a new buol and uh
+for the first size we can say this is
+equal to
+obstacle map. get length zero and for
+the Y that will
+be uh obstacle map. getlength one
+okay then now we're also going to want a
+q of coordinates can just call this Q
+equals New Q of coordinates and uh we'll
+see how that works in a moment so we
+want to start off by adding the center
+tile to that Q so q. NQ can add in map
+Center and uh
+then since since we know that that Cent
+tile is uh is empty we can uh set map
+flags at map Center
+dox map Center
+doy equal to True we've already checked
+that okay now for our actual flood we'll
+say while q. count is greater than zero
+so while there are coordinates in our
+que and at the moment there is just one
+the map Center
+we'll say cward we can just call this
+our tile is equal to Q do DQ so we just
+get the first item out of the Q and it
+also uh it also removes it from the Q
+now we want to Loop through uh each of
+the four adjacent neighboring tiles uh
+of this of this coordinate so let's do a
+little for Loop for INT x equals uh can
+say it equals -1 while X is less than or
+equal to one X increments by one and uh
+can do the same thing for the Y
+AIS okay then we can say int we can call
+this
+our um neighbor X is equal to tile. X+ X
+and int neighbor y will be equal to tile
+do y + y okay so this will Loop through
+all of the eight uh neighboring tiles we
+only want to look at the four that are
+sort of vertically or horizontally
+adjacent however so what we can do is we
+can say we only look if x is equal to
+not or if Y is equal to not so in that
+way we don't check the
+diagonals um then we want to make sure
+that uh the neighboring tile is on the
+map uh because of course if if say our
+current tile is right on the edge and
+then we go minus one then it will be
+outside of this Boolean array so let us
+say
+if neighbor
+X is greater than or equal to
+zero and neighbor X is less than the uh
+the width which uh we'll have to get
+that again uh obstacle map. getlength
+z
+and neighor y is also greater than or
+equal to zero and neighbor Y is less
+than obstacle map. get length
+one okay so we're essentially just
+guaranteeing that it is inside of the
+obstacle map then if that's the case we
+first of all want to see have we already
+checked this tile so we'll say if uh if
+not map
+Flags um neighbor X neighbor
+y if we haven't checked this tile and if
+it is not an obstacle so we can say and
+not obstacle map neighbor X neighbor
+y all right so we've found an adjacent
+tile that we haven't checked yet and
+that is not an obstacle tile then what
+we want to do is uh we want to say okay
+uh math
+Flags neighbor
+X and Ne Y is equal to true because now
+we have checked that tile and uh we will
+then say Q do
+NQ new new coordinate with neighbor X
+and neighbor
+y so uh as you can see oh I'm I'm
+missing a bracket as you can see what
+will happen here is that uh we we find a
+new neighboring tile that we haven't yet
+checked we add that to the que so then
+when this Loop comes around again it
+will then look at each of the
+neighboring tiles of that tile and so on
+um until it's looked at all of the tiles
+and since we're excluding tiles that are
+obstacle tiles uh it will sort of be
+blocked by obstacles and it won't be
+able to get past them okay so we want to
+keep track of how many tiles we've
+looked at that aren't obstacle tiles so
+up here say int we can call this our
+accessible tile
+count and at the beginning that is equal
+to one because we just know that the
+center tile is
+accessible so in here we say we found a
+new accessible tile so that increments
+by
+one now once we've done all of
+that we want to know how many how many
+tiles should there be so int can call
+this the target
+accessible
+tile tile count is equal to so there
+should be a total number of mapsize dox
+multiplied by mapsize
+doyus minus the current obstacle count
+and uh we'll want
+to cast that to an
+integer then we can simply return the
+statement Target accessible tile count
+is
+equal to the accessible tile
+count Okay so we've now completed our
+map is fully accessible method so let's
+go back into Unity
+and we're getting a couple of errors
+here the first one reads the best
+overloaded method match for uh co-ord
+which takes in two integers has some
+invalid arguments so let's double click
+on that so it says this line is giving
+us the error um the map size is a vector
+2 which means that this will be a float
+which means we want to cast it to an
+integer like
+so all right and the other thing um it's
+saying that the operator not equals
+cannot be applied to oper of type coord
+and coord so that makes uh that makes
+sense over here we're saying random
+coordinate is not equal to the map
+Center
+coordinate um now coordinate is this
+little structure that we've defined over
+here and it's obvious enough to us that
+for two coordinates to be equal to one
+another their X values need to match and
+their y values need to match but we're
+going to have to tell it that explicitly
+so uh we'll want to define the equals
+and not equals operators uh for this
+coordinate so I can say public static
+pool and we can use the operator keyword
+and then we want to say which operator
+first of all the equals operator so
+double equal sign and we'll take in a
+coordinate we can call this maybe C1 and
+another coordinate which we can call
+C2 so we simply
+return C1 dox is equal to C uh
+2.x and C1 doy is equal to
+c2y all right
+then we also want to implement the not
+equals operator so over here we can
+say not equals
+and very simply we can return
+not C1 equal to C2 since we've now
+defined the equals operator all right so
+if we save
+that we seem to have got rid of the
+error so let's just take this obstacle
+percent slider all the way up to 100 and
+we can just look at this and see that
+everything is nicely connected up no
+isolated regions uh change our seed and
+still if we just sort of do an optical
+check everything seems to be functioning
+as it's supposed
+to so so uh one thing I should mention
+is that uh at the moment having having
+map sizes that are not integers say for
+example um's see
+10.5 um it's going to give us an array
+index out of range exception um but
+basically for the moment keep these as
+integer values and everything will be
+fine and uh we'll we'll concern
+ourselves with that little problem next
+episode so until then uh thanks for
+watching cheers

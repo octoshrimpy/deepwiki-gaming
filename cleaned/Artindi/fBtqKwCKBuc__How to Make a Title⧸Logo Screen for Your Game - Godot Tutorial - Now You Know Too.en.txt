@@ -1,0 +1,138 @@
+hey everyone my name is artindi and this
+tutorial is going to show you how to
+make a super easy title or logo screen
+for your indie game
+it's super easy you only need a couple
+nodes start a 2d
+scene name it what you want i'm going to
+name a title add a camera 2d node a
+sprite node a color rectangle node
+and an animation player node first in
+the camera 2d node be sure to turn on
+current that way this camera will be the
+camera that the player
+sees this scene through keep in mind
+this camera is going to have the same
+size to whatever you set it to in your
+project settings under window it depends
+a lot on what your game is hopefully
+you've seen this and kind of know what
+it is but this will decide how big the
+camera is
+and i've set mine to full screen just so
+that it fills up your standard
+hd monitor then you're going to want to
+make a sprite that's the exact same size
+as whatever that camera size is that you
+saw in your project settings
+i made one and i'm just going to plop it
+in the texture of the sprite
+and as you can see it fits perfectly in
+the outline of the camera then the color
+rectangle you're going to want to make
+the size
+the same as the camera again but just a
+little bit bigger
+then you want to position this so that
+covers up the entire image of both the
+camera and the sprite
+if for whatever reason your color
+rectangle is showing up behind your
+sprite that means it's higher up in the
+tree
+so just be sure that it's lower than the
+sprite in your in your
+node tree thing here then go to your
+animation player and we're going to
+create a new animation
+i'm going to call this one fade like
+it's bell fade and i like to make mine
+two seconds long
+and just bring this slider bar to the
+beginning of the animation
+then click on the color rectangle and
+click on the
+color i have mine already set to black
+you can set yours to whatever you want
+the default is white we're going to go
+ahead and just set that to black
+and then click the key the key will add
+a keyframe to your animation so at the
+start of the animation
+the color rectangle will be black so
+then now at the end of the animation
+we want the color to just not even be
+there we want it to be invisible
+so we'll just take the opacity move it
+over all the way hit the key again
+so you can see at the beginning of our
+animation it's black and at the end it's
+clear
+then on your title go ahead and add some
+script
+your script is going to look something
+like this and the ready function
+this is the way i set it up so first i'm
+going to wait one second before i start
+the animation
+that fades in the animation will take
+two seconds so
+this line of code will determine how
+long after the fade
+is over we get to look at the title
+screen or logo screen and then after
+that we're going to fade it back
+to black and we can do that just by
+saying play backwards
+fade we don't have to make a whole new
+animation you have to include the two
+seconds here though so if i want it to
+be a three second time to look at the
+title screen
+then i have to make it five seconds
+because this
+animation it will take two seconds then
+this line of code is going to determine
+how long
+after we fade back to black before we
+move on to the next scene
+i have two seconds because that's how
+long the animation takes and then plus
+one second before i actually move on
+this line of code changes scenes and
+we're going to not put that in but
+instead let's say
+we wanted to go to the main menu we can
+just copy
+and paste this right in there
+so at the end of this title screen or
+logo screen
+one second after we fade back to black
+we'll move on to the main menu
+you can make this whatever you want the
+next screen the next start of the game
+i don't know then it will look something
+like this where it will just fade in
+nice and
+nice and smooth you'll see your screen
+for a little while then it'll fade back
+i've used this twice it's really great
+for just a really quick
+easy title screen for if you're doing a
+game jam or just your small
+little games that you just need
+something quick and easy and this
+is quick and easy but it is a base you
+can do a whole lot more
+customize it up as you will for whatever
+the needs are of your game
+but at least
+thank you so much for watching hopefully
+this was helpful to you if you have any
+cool ideas on how to do title screens or
+if you've done your own title screens in
+the past and you love the way you did it
+please share in the comments down below
+i'm sure everyone would love to hear
+thank you so much for watching and have
+a beautiful day

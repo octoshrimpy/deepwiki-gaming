@@ -1,0 +1,297 @@
+hi everyone welcome to episode 19 so I'd
+like to start off today by uh
+implementing some sort of a uh aim UI
+element so sort of crosshairs I guess so
+I'm just going to jump into Photoshop
+and uh you can of course download the
+finished file from the description but
+if you're following along uh got to make
+something say 4 100 by 400 should be
+okay and I'm just going to drag out some
+some guidelines so I can find the exact
+center of my canvas and I'll go over
+here to the ellipse tool and just drag
+out from the center alt and shift to get
+a nice circle like
+so and I'm just going to set the The
+Fill color to clear and the stroke color
+to white and just play with the um size
+of the stroke just to uh get something
+nice and nice and
+fat yeah something like that maybe and
+uh now I just want to sort of mask out a
+little section of this uh so I'm just
+going to go into the um into the
+preferences into the guides grids and
+slices and just make a grid line every
+10% and then just enable the grid with
+uh command apostrophe I think is the
+command press L to uh get my little uh
+lassu tool here and I'll just say cut
+out a
+segment um just something like that
+maybe and press the mask tool so now I'm
+just going to rotate this around uh uh
+90° so command J to duplicate rotate
+like so duplicate
+again and once
+more so I think that's that's
+essentially what the crossair is going
+to look like uh just with a dot in the
+middle um but I want that dot maybe to
+to change color when you say hover over
+an enemy so I'm going to create that
+actually as a separate UI element we can
+actually just use the default Unity knob
+element that's just a plain Circle um so
+I'm going to uh remove the background so
+that's clear and just save this I'll
+save i' say to the desktop just call
+this
+crosshairs and we
+can now import
+that into our say our prefabs folder
+and going to change that from a texture
+type to a Sprite that's a single Sprite
+don't need to generate M maps and uh
+yeah let's
+apply so let's drag that into our
+scene and uh going to rotate at
+90° like so and the White's a bit
+difficult to see I'm just going to make
+it black for now we can experiment with
+some color schemes later on it's also
+probably a little bit big so maybe
+something more like that is
+better um we're going to want this to be
+sort of at the height of the player's
+weapon and we also want to create that
+little dot inside of it so I'm just
+going to command D duplicate these
+crosshairs and just parent that under
+there and I'll call this Dot and change
+the the Sprite to that um that knob that
+I was talking about like so
+um we can't see it at the moment cuz
+it's hidden behind the player so let me
+just move that um why is it still
+invisible it's just really tiny okay um
+maybe scale that
+up something like that looks
+nice okay
+so it's no good this sort of getting um
+hidden behind things like the obstacles
+we want it to be rendered on top of
+everything else so I'm actually going to
+create another camera I let me just
+duplicate maybe the the main camera and
+just remove the main camera tag from
+this and I'll call this say I mean this
+is probably only going to be rendering
+the crosshairs so I'll just call it
+crosshairs camera or maybe UI camera
+something like that just parent that uh
+to the main camera and we're going to
+want this only to render the UI layer so
+we can go into the coling mask to set
+that to nothing and now choose only UI
+and we don't want it to render a Sky Box
+we want to go depth
+only and set the depth uh where's that
+the depth over here to one so that it
+renders on top of the main camera okay
+so the main camera we want to render
+everything except the UI so that it
+doesn't get rendered twice and of course
+we want to add the UI layer to our
+crosshairs okay so now as you can see uh
+over here it's being rendered on top of
+everything else which is great
+um so we want to now get this actually
+moving around in our script so that will
+probably be in the player script let's
+open that
+up um so we're going want to get a
+reference to our crossair object so
+let's just say public transform uh
+crosshairs and over here where we're
+calculating the mouse position by
+casting the ray against that ground
+plane we
+created uh we can say
+that our crosshairs do position is equal
+to the mouse Point okay so now if we
+just assign uh assign the crossair to
+the
+player this should be working more or
+less we can move the crossair around um
+they are being rendered uh at the ground
+position which is not really ideal for
+sort of most accurate aiming we'd want
+them to be rendered at the height of the
+gun so let's go into the gun
+controller and let's create a little
+accessor here so public float um to get
+the height of the weapon so we can just
+call that get or rather just uh maybe
+gun height all right so that can get and
+return the maybe just the height of the
+weapon holder so weapon hold. position
+on the Y AIS
+and then our player uh when we're
+creating this ground plane instead of
+creating it at Vector 3.0 we can create
+it at the weapon height so that would be
+Vector 3. up multiplied by guncontrol do
+gun
+height okay so that should resolve that
+issue and it has so okay we're going to
+want to create a
+uh a new C script for the crossair
+themselves
+um let's add the Crosshair script to the
+crosshairs and what I'd like the script
+to do is to first of all maybe just
+rotate slowly around the y- axis um just
+for effect and also to light up the uh
+little aim dot whenever it uh is moved
+over an enemy so let's open up the
+script and in the update method to make
+it rotate we can quite simply say trans
+transform.
+rotate around the up Axis um say pick
+some speed maybe 40 multiplied time.
+Delta time okay and then we'll also want
+to do a raycast against all of the
+enemies in the map so let's make a layer
+mask for that uh we can call this the
+target mask okay um the ray that we want
+to use is basically the same Ray that's
+being cre ated in the uh in the player
+script over here so we can just use that
+Ray again let's say we uh we create a
+public
+void uh how
+about um
+detect targets I don't know if that's
+such a great name but it can take in a
+RayRay and it can just say
+if physics. raycast with that Ray and we
+also want to give it um a length so just
+say 100 that should cover everything and
+the target
+mask okay so if it hits something in the
+Target mask then we can set our little
+dots color to some color say public
+color um dot highlight color okay and we
+also want to keep track of the original
+dot color so color
+original do
+color and we need a reference to the dot
+itself of course
+so that's a public Sprite
+renderer dot okay so in the start method
+we can set the original dot
+color um equal to the dot the dots color
+okay and then if we detect a Target then
+we can say dot dot color is equal to the
+highlight color otherwise we just set it
+back to its plain old original color
+with DOT do color equals original dot
+color okay so we want to call this uh
+this uh detect targets method from the
+player script with that array that we
+create uh so instead of having a
+reference to the crossair transform we
+actually want a reference to the
+crossair script itself so let's say
+crossair and of course crossair doesn't
+have a position variable we have to say
+crossair do transform.
+position okay and we can then
+say crosses do detect targets and pass
+an array
+okay let us set up all of these things
+on the crossair so Target mask will be
+the enemy The Dot is this guy over here
+and for the highlight color um I don't
+know maybe some sort of Cy color
+something like that perhaps
+or maybe it can turn
+red and then by default it can be that
+sort
+of uh that light
+blue okay something like that um let's
+test that
+out getting an error
+already uh probably need to reassign the
+crossair since I changed the uh the the
+variable type there
+so let's try this out um oops I'm I'm
+I'm rotating along the wrong axis sorry
+let's open that up uh where is it
+crosses this should be what instead of
+up it should be Vector 3. forward since
+it's rotated 90° I think um let's see if
+I got that right yeah that's better and
+it is uh the little Center thing is
+going red whenever we over of an enemy
+I'd like to hide the mouse now that
+we've got this uh this crossair
+um let's go into crossair and just in
+start we can maybe say uh screen dot oh
+wait they they changed it didn't they
+it's it's not in screen anymore where is
+it um is there actually a cursor a
+cursor class now uh cursor dot set
+visible oops cursor Dot
+visible is equal to false okay that
+should do it so
+save and
+uh I
+think for some reason I'd prefer if it
+was rotating in the other direction so
+clockwise yeah that's
+nice
+okay so I'm not entirely sure about the
+Aesthetics of the Crosshair uh maybe it
+needs to be a little bit
+smaller this maybe not the best design
+in the world um you guys can maybe come
+up with something
+better uh maybe can I make this white I
+don't know i' I'd really like it to be
+white but it's it's impossible to see
+isn't it can it be some other color I
+don't know when when we start putting
+image effects on um get a better sense
+of which colors work and which don't for
+now I'm just going to keep it black
+since it's nice and easy to see um yeah
+so all right that's the the crosses
+implemented very nice
+um might as well just go ahead and fix
+this bug that's
+uh that's occurring here where the the
+tiles that spawn enemies sometimes
+aren't uh resetting back to their
+original colors
+uh so let's go into the spawner wherever
+that is
+um right here at the
+end so the issue uh if we go down here
+to the spawn enemy co- routine is that
+uh if if we're spawning a enemy at a
+tile that is already flashing uh then
+we'll set its initial color equal to
+that flashing color and then when it
+sort of resets back to the initial color
+then well it will it think the initial
+color is The Flash color so since all of
+our tiles are white I'm just going to
+set the initial color equal to color.
+White seems fair enough and yeah that
+should fix that bug um so yeah that is
+everything for this episode um hope you
+enjoyed and I'll see you in the next one
+cheers

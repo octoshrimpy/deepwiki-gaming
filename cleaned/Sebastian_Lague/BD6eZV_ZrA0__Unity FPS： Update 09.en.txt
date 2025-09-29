@@ -1,0 +1,78 @@
+what's up guys welcome to update 9 of my
+still Untitled uh zombie firstperson
+shooter Survival game um so what's new
+uh updated the zombies animations and
+their models um still obviously a
+placeholder model and animation for that
+matter but
+um uh slightly improved over the of the
+last ones I
+think um you can now now as you might
+have seen the shot off his head so each
+part of the
+zombie um has its own sort of local
+damage and it can register whether
+you're shooting at its head or its feet
+or its arms or whatever and uh the
+amount of damage you do to it is uh is
+affected by where you hit
+them so um you can see there the rag
+dolls also have a force Supply to them
+when you shoot them uh makes it a little
+bit more
+realistic and
+uh yeah this is the new weapon box
+system so uh you just break the glass
+and pull out your new
+weapon uh this is still the old lkg
+model I the only new gun that I've added
+in is that
+cz75 that you saw at the beginning there
+um I do want to in this game to have
+quite a variety of weapons you know I'm
+hoping to create maybe 50 or
+so but um yeah I haven't started really
+focusing on that and these guns at the
+moment just by the way are like the
+zombies are placeholders um the the
+models for the end game should uh be a
+lot better than
+these so um other than that I've been
+spending a bit of time detailing the map
+you can see uh a lot of new things in
+this room all this things on the table
+there so this here is going to be the
+the
+upgrade um thing called the bigger bang
+so basically you'll put it on that your
+weapon on that conveyor belt and then it
+will shoot out of that top sort of spout
+thing you saw there so um at the moment
+it just gives you uh a random random
+attachment either a Red Dot site minus
+the Red Dot site as you can
+see uh or a a sniper scope
+um uh when it's finished it's going to
+um give you you know a random attachment
+like that and also a random under Barrel
+attachments so like a flamethrower
+grenade launcher knife torch you know
+that sort of thing and uh also uh a
+random camouflage
+and maybe a random sort of effect like
+explosive bullets or acid bullets I
+don't know
+haven't haven't um thought too much
+about the upgrade system yet but uh
+that's that should be finished or
+partially finished by uh by the next
+update update
+10 yeah you can see I've also added in
+uh heads up display you've got a health
+bar there next to next to that you've
+got your uh your points and on the right
+hand side you've sort of got the icon of
+the gun you're currently using and uh
+its ammo next to that that's everything
+uh thanks for watching and see you in
+the next update

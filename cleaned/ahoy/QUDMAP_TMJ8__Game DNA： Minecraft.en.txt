@@ -1,0 +1,308 @@
+sometimes the simplest ideas are the
+most
+powerful with 14 million copies sold
+Minecraft is now the third bestselling
+PC game of all time not too shabby
+considering it was originally the work
+of just one
+person love it or hate it Minecraft is a
+phenomenon its accessible mechanics mean
+that in the beginning all you need to
+know is punch trees get
+wood so where did Minecraft's concept
+spring from and why has it proven so
+popular one of the most immediately
+striking features of Minecraft are its
+Graphics starkly pixelated textures and
+a simplistic palette providing a strong
+contrast to AAA titles with their focus
+on realism desaturated tones and
+cinematic cutcenes
+it's a throwback to games of yester year
+when hard technical limits meant that
+each bit plane and every single Pixel
+were carefully
+considered it's a deliberate style that
+harks back to a nostalgic age and it's
+no coincidence that most developers who
+pay homage to this style grew up during
+the 1980s and early '90s
+one of the vanguards of this retro style
+and of Indy games in general was 2004's
+Cave
+Story it was Japanese developer dauki
+pixel and Maya's tribute to the games he
+grew up with a bit titles for the NES
+like Castlevania and
+Metroid games like these were able to
+evoke powerful emotion with incredibly
+limited resources pixelated Graphics
+born from Mere kilobytes of
+information Cave Story paved the way for
+later Indie titles which embraced this
+pixelated style to the point where it
+has now become a
+Hallmark not only are visible pixels
+invocative of a bygone are
+lower resolution Graphics are both less
+resource intensive and easier for an
+artist to
+produce with smaller Sprites the
+player's mind fills in some detail a
+single Pixel can be an eye a mouth or a
+nose avoiding the need for painstaking
+refinement Minecraft's own Notch was one
+developer under the sway of such pixel
+minimalism and in 2008 he produced left
+4k dead for a Java programming
+competition inspired by valves left for
+dead it was a simple Affair of 2D
+survival in a zombie field map and while
+only a minor Diversion the technical
+feet behind it gared some press
+attention capping a game size to 4 Koby
+forces lean programming it's an exercise
+in efficiency that has roots in the demo
+scene compressing code into impossible
+spaces was a badge of honor for hobbyist
+coders with 4K intros and crackos
+exhibiting the skill needed to cram
+graphics and sound routines into tiny
+spaces in today's era of gigabyte excess
+exercises such as far br's creger are
+astounding a full first-person shooter
+realized in a mere 96
+Koby technical Feats as side the
+deconstruction of both graphics and
+gameplay into such a small space favors
+a simple design and it was this paired
+back approach to a survival game that
+laid the foundations for
+Minecraft in left 4k dead some of
+Minecraft Origins are visible the
+zombies the danger of darkness and of
+course the simplistic art
+style pixel art retains a popular
+presence even in a post Minecraft world
+but even without its influence such a
+retro Revival was
+inevitable games like 3D Dot Game Heroes
+were a bigger budget exploration of
+nostalgia with NES era blocky Sprites
+fleshed out within a 3D
+environment it was released just after
+Minecraft's first public Alpha and so
+Minecraft likely had no influence over
+the game's development but even so the
+similarities in aesthetic are
+striking also of the same error is
+Spelunky a 2d platformer with randomized
+levels low fire graphics and Cave
+exploration mining is far from a new
+mechanic in games indeed it's been
+present ever since the Golden Era of
+arcade gaming
+1982's digdug sees the play Ed
+Subterranean pests from their Garden
+carving tunnels in aluvia as they
+progress it was possible to lure a
+hapless puker down a tunnel you created
+and then dig underneath one of these
+strategically placed boulders to crush
+them later that year Mr do offered
+similar gameplay but a focus instead on
+collecting fruit dotted around the
+level boulder dash in 1984 was
+particularly influential kicking off the
+once very popular rocks and diamonds
+genre similar to earlier puzzle games
+Circo ban your moves must be carefully
+considered with Boulders responding to
+gravity it's possible to dig yourself
+into a
+corner your goal in this game is simple
+dig tunnels avoid enemies and
+environmental hazards or while
+collecting diamonds sounds
+familiar more recently boulder dash
+clones have fallen out of favor but
+every once in a while digging drilling
+or mining makes an appearance as a
+mechanic digdug successor Mr driller in
+1999 offered more in-depth excavator
+exploits with cutesy graphics and bright
+colored blocks through which to
+burrow mining for resources was the
+focus of Flash game motherload
+originally released in 2004 and the
+slightly prettier super motherload
+released for the PS4 last
+year you start on the surface of Mars
+with an agile mining craft raft yours to
+control and your goal is to extract
+minerals from beneath the Earth the
+deeper you venture the more valuable
+ores you'll uncover but you'll find
+yourself depending on the upgrades
+available to
+progress it was the combination of
+digging and exploration and motherload
+that inspired the development of a game
+that would prove particularly important
+to Minecraft's
+conception in infin minor mining is the
+name of the game a team- based
+multiplayer digim up in which red and
+blue race collect minerals from the cube
+based
+terrain the game's popularity was cut
+short by a source code leak and the
+resultant wave of hacked clients killed
+off the game's
+development nevertheless it had
+significant impact as infin minor is
+perhaps the closest living relative to
+Minecraft it directly inspired Notch to
+create his cube-based game and also one
+of its key traits a randomly generated
+world
+randomized worlds are a very appealing
+thing to games programmers not only do
+they lighten the load of level design
+but they also present the Creator with
+surprises and unexpected
+challenge for a single developer this
+can help spur on progress it's no fun
+playing the same level that you created
+hundreds of times so an element of
+randomization can help preserve
+interest the granddaddy of randomized
+level design is seminal RPG Rogue a game
+originally developed for Unix back in
+1980 while it's not much to look at the
+levels were procedurally generated with
+the computer taking the role of dungeon
+master during your quest and potentially
+throwing a few curve balls along the
+way the fusion of fantasy and surprise
+was compelling and Rogue went on to
+inspire many games that came afterwards
+spawning the roguelike
+genre these days terms like Rog like Rog
+light and Rog like like have become
+buzzwords to sell games on their design
+approach normally featuring traits like
+random level generation and character
+perade
+death in 1984 games like Elite and its
+sequel Frontier Elite 2 were far larger
+in scope than Rogue instead of
+generating dungeons the algorithms
+behind the star Maps were capable of
+generating entire
+galaxies although the lowlevel details
+were scant the breadth of interstellar
+travel possible was staggering giving
+the game near unending exploration
+potential despite the earlier machines
+limited storage
+capacity the generation of realistic
+terrain has long been the goal of
+programmers although often it's more of
+an exercise in mathematics and fractals
+than of game
+Design This is particularly true in
+software like Vista or Vista Pro capable
+of taking a random seed and creating a
+Fantastical landscape from the resultant
+height map it's essentially nothing more
+than a specialized 3D graph plotter but
+it reflects the state-ofthe-art in the
+early '90s and the seeds of Minecraft's
+terrain generation lie in efforts such
+as
+these populace in 1989 made more
+practical application of terrain
+generation granting the player Divine
+powers to shape the world as you see fit
+through an isometric
+view in fact bullfrog's games have
+proven particularly influential helping
+establish the God game genre during the
+16-bit era and the presence of dungeons
+in Minecraft can perhaps be attributed
+to 1997's Dungeon Keeper as your imps
+expand your lair into the surrounding
+Earth you extend the evil besty at your
+disposal and thus your ability to quash
+any potential
+incursion such Base building mechanics
+can be very rewarding and few games have
+as satisfying construction as Dwarf
+Fortress in public development since
+2006 the game takes a Spartan approach
+to Graphics as with the earlier Rogue
+with a rich World detailed with obscure
+asy
+characters while the game might suffer
+on the accessibility front it certainly
+doesn't lack depth and it combines the
+exploration of generated worlds with an
+added layer of permanence in its Base
+building and dwarf
+management while Minecraft certainly
+can't compare on depth Dwarf Fortress Is
+nonetheless cited as is an
+inspiration and indeed you can cleave
+Rock to carve a Mountain Base in both
+titles while your band of dwarves can
+build collectively Dwarf Fortress is
+strictly single player whereas Minecraft
+has a trump card of a social
+ilk the social aspect of its survival
+multiplayer is perhaps what made
+Minecraft so incredibly popular while
+the game's world is engaging enough when
+played solo the addition of other
+players friends foes or otherwise can
+make it even
+richer in this aspect Minecraft borrows
+from MMO RPGs not only in the online
+sense but with some of the other
+trappings of earlier RPGs as
+well early MMO games like EverQuest and
+RuneScape set the standard for role
+playing in shared spaces in a time
+before World of Warcraft had taken hold
+the crafting mechanics in Minecraft can
+trace their lineage back to such games
+as they introduce these mechanics into
+the multiplayer
+space Minecraft's social building in
+which you create worlds with an avatar
+and a virtual world have roots in games
+like Lynden lab's Second Life which
+paved the way for social Creation in
+2003 players are able to create 3D
+objects and skins for their Avatar to
+wear and interact with and with a fully
+realized economy some have even made a
+living from their
+Creations however Minecraft has far
+greater appeal to the younger generation
+it's Simplicity and accessibility a key
+asset it's often compared to a digital
+version of Lego bricks with simple
+elements combining to make Grand
+structures whether building Solo or more
+collectively it's Little Wonder the game
+has found success while many of its
+elements can be traced to other titles
+and some like Infinity minor have huge
+resemblance Minecraft has a certain
+charm that few games can match
+from a simple idea Minecraft has
+blossomed from a retro style Indie Cube
+Miner into a multi-million copy
+blogbuster thank you very much for
+watching and until next time farewell

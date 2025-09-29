@@ -1,0 +1,325 @@
+In this video, we'll have a look at how
+you can create weapon switching in
+Unity. This system will allow you to
+switch between any number of weapons
+that you want using both the scroll
+wheel and the number keys, and it can
+easily be combined with the weapon
+script that we created in my previous
+video in order to make a really nice
+weapon system. So, check that out if you
+haven't already. All right, so let's
+jump into it. By the way, the weapons
+I'm using here are from this sci-fi
+weapons pack. If you want to get it for
+yourself, you can go to devassets.com,
+click on the sci-fi weapons. As with
+everything else on the site, it's pay
+what you want. This pack actually
+features a total of 32 different
+weapons, so I hope you will enjoy them.
+And if you're making a more realistic
+shooter, we actually also have the
+modern weapons pack, which features some
+pretty popular realistic weapons. So, as
+you can see, I have this example scene
+set up. Under the player, we have the
+main camera, and under the main camera,
+we have our three different weapons. You
+can see in the scene view here that I'm
+just using the standard rigid body
+first-person controller. You can always
+get this by right-clicking, going import
+package, then choosing characters, then
+going under standard assets, characters,
+first-person character, and choosing the
+rigid body FPS controller prefab. Now,
+under our main camera, we currently have
+the heavy weapon active, but as you can
+see, we also have a rifle and a pistol.
+Each one of these guns have a gun script
+on them, which is responsible for
+shooting. This is the one that we
+created in the previous video. Note how
+the different weapons have different gun
+settings. Now, in order to switch
+between these when in game, we need a
+script. And we could just go ahead and
+put this on our main camera itself.
+However, I think it makes sense to have
+an object dedicated for this purpose.
+Let's go ahead and right click on the
+main camera, hit create empty, and let's
+rename this one to weapon holder. And
+I'll just have it sit in the center of
+our camera. Then let's take our three
+weapons and drag them under the weapon
+holder. We then select the weapon
+holder, hit add component, and we want
+to create a new script called something
+like weapon switching. Let's hit new
+script, select C#, and hit create an ad.
+Let's double click it to open it up in
+Visual Studio. Now, of course, there's a
+bunch of way you can go about creating
+weapon switching. You could create an
+array of all your weapons and then spawn
+them in and out as you need them. Or you
+can even create some kind of scriptable
+object that is going to store all the
+information about your weapons. But I
+think a much easier and still very
+customizable way is by simply enabling
+and disabling all of the child objects
+of our weapon holder. This way, we don't
+have to update any kind of list. We
+don't have to go and create custom data
+objects and figure all that stuff out,
+and we can still swap weapons in and out
+as we want. So, let's begin by delete
+the two using tags up here. and we'll
+actually keep both the start and the
+update method for the script. We only
+need one variable and let's go ahead and
+create that. Now, this variable is going
+to determine what weapon we currently
+have selected. You could use the name of
+the weapon, but I think a lot easier is
+using some kind of index. So, we'll
+create a public integer and we'll call
+it something like selected weapon and we
+can just default this to zero. Now, in
+Unity, whenever we talk about indexes of
+child objects, we start from the top.
+So, our rifle here would have an index
+of zero and so this will be selected by
+default. The heavy weapon will have one
+and the pistol will have two. Luckily,
+we can very easily rearrange all the
+objects here. So, if we want our pistol
+to be selected first, we simply drag
+that to the top, but I'm just going to
+keep the rifle there. So, right when we
+start the game, we want our rifle to be
+selected. Let's go ahead and call some
+kind of method that will do this for us.
+Let's call it select weapon. So, now
+we're calling the method. We also need
+to create it. Let's do that right
+underneath our update method. Let's
+write void select weapon. And basically,
+what we want to do here is loop through
+all of the weapons. If the weapons index
+does not match the selected weapon, we
+want to disable it. And if it does
+match, we want to enable it. So in order
+to loop through our weapons, we use a
+for each statement and we say that for
+each transform and we'll go ahead and
+call this transform the weapon under
+transform. This basically means that we
+will take all of the transforms that are
+childs to our current transform, which
+is the weapon holder, and we'll loop
+through each one referring to the
+current one we're inspecting as weapon.
+Let's open and close some curly
+brackets. And of course now we need to
+reference by index. And a for each
+statement doesn't have one. So let's
+just go ahead and create one ourself. Up
+here we'll write int i equals z. Then
+each time we go through a weapon we
+write i ++. So the first time we loop
+through i is going to be zero. We then
+add one onto it. The second time it's
+going to be equal to one. Then add one
+onto it. And so 2 3 4 and you get the
+point. What this allows us to do is now
+go in here and check if i is equal to
+the selected weapon. Well then we want
+to enable the weapon. And so we go
+weapon.gameobject
+set active and we want to set it to
+true. If not, meaning that the indexes
+do not match, we say weapon.gameobject
+set active false. So what we're doing
+here is at the start of the game, we
+want to select the currently selected
+weapon, which defaults to zero. So
+that's the first one. And we do this by
+first creating a variable called I and
+setting it equal to zero. We then loop
+over all of the weapons. And in the
+beginning here, I is going to be zero.
+So, if our selected weapon is zero, and
+it is, we're going to go ahead and make
+that active, and we're then going to
+increase I. And then for our second
+weapon, we're going to check if one is
+equal to zero, which it is not. And so,
+we'll go ahead and disable that weapon.
+And then we add one again. And this
+time, I is going to be equal to two. And
+selected weapon is still going to be
+zero. So, it's again false. And that is
+two going to be disabled. This way, only
+one of our weapons will be enabled at a
+time. So, if we save this, we should
+actually already see that when we run
+the game, it's going to select our
+rifle. Cool. But we still can switch
+weapons during the game. To do that, we
+need to get some input from our player,
+and we do that in the update method. We
+can both change weapons using the scroll
+wheel or the number keys. Let's begin
+with the scroll wheel. So, let's check
+if our player scrolls up. To do that, we
+write if input get access. And the axis
+that we want to check for here is the
+one called mouse scroll wheel. And you
+need to write this the exact same way
+that I did. Capital M, capital S, and
+capital W. If not, it's not going to
+work. This here is a float that
+represents the current movement of a
+scroll wheel. If it's greater than zero,
+we've scrolled up. And if it's less than
+zero, we've scrolled down. So here we
+can check if this value is greater than
+zero. And if it is, we can go ahead and
+select the next weapon in the chain. So
+we want to increase selected weapon by
+one. To do that, we go plus+. However,
+right now we can do this infinitely. And
+since we only have three weapons, we are
+quickly going to get to a point where we
+simply disable all of the weapons. So
+instead, let's have this number wrap
+around so that when we get to index two,
+meaning that we've selected our third
+weapon, and then scroll up, it's going
+to go back to the first weapon, meaning
+index zero. To do that, we want to check
+if selected weapon is greater than or
+equal to the current amount of weapons
+we have, which we get by using
+transform.child count minus one. So if
+we have three children, we're going to
+check if selected weapon is greater than
+or equal to two. And if it is, we don't
+want to increase our selected weapon.
+Instead, we want to set our selected
+weapon equal to zero. And if not, well,
+then we can go ahead and increment it.
+And we want this to happen in the
+opposite direction as well. So we'll say
+here that if it is less than zero, we
+want to see if selected weapon is less
+than or equal to zero. And if it is, we
+want to set selected weapon equal to
+transform.child
+count minus one. And if it is not, we
+want to go ahead and subtract from it.
+This way we can go in both directions.
+This can be a bit confusing to wrap your
+head around, but try and go through it
+line by line to understand it. And don't
+worry, these things become much easier
+to understand over time. So now if we
+save this and go into Unity, our weapons
+won't change, but we should be able to
+see our selected weapon variable change.
+Let's hit play. And now when I scroll
+up, you can see the selected weapon
+increase until it gets to two, in which
+case it's going to go back to zero. The
+same way if I scroll down, you can see
+the decreasing, and when I get to zero,
+it's going to jump back to two. Awesome.
+Now, all we need to do is also call our
+select weapon function. But we only want
+to do this if we've actually selected a
+new weapon. We could go in here and call
+select weapon here and here. But since
+we're going to be lots of different
+stuff that requires us to select a new
+weapon, let's not do that. Instead,
+let's go up here and create a temporary
+variable. It's going to be of type int,
+and it's going to be called previous
+selected weapon. And let's set it equal
+to our selected weapon. Then at the very
+bottom after we've done all of our
+calculations, we can check if the
+previous selected weapon is not equal to
+the selected weapon. In which case, we
+want to go ahead and call our select
+weapon method so that we will enable and
+disable the corresponding objects. This
+way when we hit play and again scroll
+using our mouse wheel, we can see that
+we can now switch between the weapons in
+both directions. So now we actually
+already have a nice weapon switching
+script up and running. And you can
+easily add on to this by creating weapon
+switching animation and maybe some UI to
+display what weapon we're currently on
+and which one is next in the chain. I
+think most importantly, we can go ahead
+and map the different weapons onto the
+number keys. To do that, we just use a
+bunch of if statements. We go in here
+and we write if input get key down. And
+the key that we want to check for is
+keycode.alpha
+1, meaning that we've pressed the one
+key on the keyboard. And if we have, we
+can go ahead and set selected weapon
+equal to zero. Let's go ahead and copy
+this if statement and we'll just go
+ahead and change the one to a two and
+the zero to a one. However, we of course
+also need to check if we have two
+weapons. If not, we don't want to set
+selected weapon to one. So in here, we
+need to add another requirement. And we
+use the double and signs here. And what
+we want to ensure is that transform
+childc count is greater than or equal to
+two. And now we can copy this entire if
+statement once more. And let's just do
+it once more. This way we can use the
+first four numbers. We'll change this
+one to a three. this one to a three and
+this one to a two. This one to a four.
+This one to a four and this one to a
+three. If we now save this and head into
+Unity and I begin by pressing two, you
+can see it switches to the second
+weapon, three to the third, one to the
+rifle, and four. Nothing happens. So now
+we can use a combination of the scroll
+wheel and the number keys in order to
+change weapons. You can very easily go
+ahead and add new weapons to the
+hierarchy here and everything should
+automatically update. You can also go
+ahead and reorganize elements on the fly
+and our script should just update to
+take care of it. So that's pretty much
+it for this video. I hope you enjoyed
+it. If you liked it, make sure to
+subscribe so you don't miss a future
+video. Thanks for watching and I will
+see you in the next video. Thanks to all
+the awesome Patreon supporters who
+donated in March. And a special thanks
+to Derek Hemskirk, Facel Marifi, James
+Kellhound, and Jason the Tito. If you
+want to support the channel and become a
+patron yourself, you can do so at
+patreon.com/brais.
+Thanks a lot, guys.

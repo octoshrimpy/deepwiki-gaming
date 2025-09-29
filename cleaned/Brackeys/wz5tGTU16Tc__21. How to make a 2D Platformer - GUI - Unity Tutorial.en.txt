@@ -1,0 +1,538 @@
+Thanks for tuning in at Brachies.
+Hello everyone and welcome to video
+number 21 in the how to make a 2D
+platformer course. In this video, we're
+going to take a look at doing a lot of
+UI work and also implementing the wave
+spawner uh that I'm going to talk about
+in a sec. So, kind of a wave countdown
+timer and a waving coming text and stuff
+like that. So, basically, it's been a
+while since I've updated this 2D
+platformer course, and there are two
+good reasons for that. Uh, the first one
+is that I've started this uh how to make
+a multiplayer FPS course um also in
+Unity using Unad, which I definitely
+suggest you check out. I'm very proud of
+this series, and you guys have given me
+great feedback so far. So, that's on the
+screen right now, and uh it's also of
+course in C. And then I've also made
+this uh making a wave spawner tutorial
+uh which is also on the screen and it
+was kind of meant as a continuation of
+the 2D platformer course but since
+making a wave spawner is something you
+have to do for a lot of games I kind of
+created it uh created this own separate
+tutorial so other people would find it
+interesting too. Um, but that's
+definitely something that you will want
+to check out before uh doing this
+tutorial or you will have a very hard
+time uh following along because we're
+going to be using the script uh created
+in that video and then adding UI on top
+of that. So uh if we uh start up Unity
+now uh you can see here that on the GM
+object there is now a wave spawner
+script and uh we have these different
+properties where we can add waves give
+the names and uh add uh the enemy prefab
+count and a spawn rate and all that. We
+have some spawn points and we have this
+time between waves that we can tweak.
+So, um, basically, if I just put the
+to-do list on the screen here, you can
+see that there are quite a few things
+that we have to do. So, let's just get
+started. First of all, I want to fix a
+UI bug that's been happening on my
+system at least, where if we press play
+and wait for some enemies to spawn here,
+um, the HP bar isn't showing, and if it
+is, it's showing very weirdly. And uh if
+we uh drag one of these prefabs um into
+this scene here while not playing, you
+can see that there's no issue when
+looking close, but when we then scroll
+out, it uh simply just disappears. And
+uh I found that this bug is kind of
+weird. But I found an easy fix, which is
+simply going under the health bar here
+and then uh inputting a white source
+image. So just like a 2x two white um
+texture and uh that will act as
+basically not having a sprite uh and
+that will kind of get rid of the error.
+So if we just open Photoshop or any
+photo editing um application of your
+choice, you can also just search search
+Google for wide image. Um and then we'll
+just quickly create one here. So,
+Photoshop is is loading up and uh
+I'll simply go ahead and create a new
+workspace here as simply 2x two and uh
+we'll just call this
+white text
+and uh we're simply going to be using
+the default white background here. So,
+we can go ahead and save that. And I
+don't think there's any reason to save
+this as a Photoshop file. So just save
+it as a JPEG and uh simply navigate to
+your project folder. Uh mine is here
+under assets and uh the sprites there.
+So simply whit text jpeg and uh the
+quality is not going to matter here. And
+we can now close down Photoshop. Wait
+for Unity to import it here. Looks like
+it's already done that. And now simply
+here select the white text. And now you
+can see that when we scroll out, the
+problem has disappeared. And this is a
+good idea to uh do for all of your
+aliens and future empty textures if you
+just want this box. And uh we can go
+ahead and do the same for the player. So
+if we just find the player status
+indicator, we can uh search for white
+text
+and hit apply on that too. Good. So that
+was fixing a bug. So uh we can now cross
+that off the list. Uh then we have uh to
+place some spawn points because the uh
+new uh wave spawner system here uh has
+this has this uh spawn point system
+where we add points to an array. And you
+can see that I've added three points so
+far. So what we'll do here is we'll uh
+we'll need to make sure that enemies
+spawn with um outside our field of view.
+And it would be interesting if they
+would just um always spo spawn at some
+point uh that we can see and then come
+and chase us. So what we can do in order
+to achieve this effect very easily is
+simply uh find our camera and uh take
+the spawn points which are currently
+under uh the uh GM object and simply
+drag them under our uh camera
+and uh the main camera. Let's just drag
+them on the camera, which should be
+fine. And hit apply on the GM object
+there so we don't lose the prefab
+connection. And then we can just u place
+them somewhere outside of the camera
+here. So I'm going to place them kind of
+like this. So they'll pretty much always
+appear uh to come from above. Uh but
+that's fine for me for now at least. So
+that will just uh make sure that they
+don't spawn uh on the screen here. So
+that's fine. And and of course when they
+are parented to the camera when uh the
+player moves so the camera moves uh the
+spawn points are going to move with it.
+So if we just want to uh check that out
+uh in effect here so uh we'll wait 3
+seconds and they'll spawn and they will
+come into uh the camera view here. So
+you can see just what that looks like.
+Cool.
+So that was already two points. Uh next
+up, we're going to be kind of first
+creating the wave UI. Then we are going
+to do some animations, and then we're
+going to create a script uh that will
+play these animations depending on the
+wave uh state. So, uh let's start by
+creating the UI here. So, let's right
+click, go under UI, and let's uh create
+an empty canvas, and let's name this UI
+overlay. I want some kind of game UI
+overlay that will store all of the stuff
+that uh don't move with any particular
+uh object but is just kind of um
+uh put onto the screen. So that's what
+uh this is going to be for. And
+therefore I want this to be set to
+screen space overlay. I want it to be
+pixel perfect and the sord order uh to
+be fairly high but because not many
+objects are going to uh overlay this UI.
+So, let's just set the sort order order
+to one or two, uh, depending on what you
+want to do. So, um, and the rest of the
+settings here are going to be just fine.
+Now, we can right click on this, go
+under, uh, UI, and then create a text
+object.
+And, uh, you can see that I've imported
+this computer pack, and this contains
+different fonts that I often use. And
+I've uh shown this in other tutorials,
+but if we go to window uh and then asset
+store, if I can find it here, asset
+store there and uh load this up. Then
+you can search for computer
+computer font.
+And you can see that there's this free
+computer font pack. And this has uh a
+bunch of uh different uh fonts uh that
+you can see are very pixelated or uh
+fairly cool. So we going to be using a
+font from there. You can of course go to
+any uh place and get your own fonts. Uh
+a good place is for example defont.com.
+And uh once you've loaded that in, we
+can simply select it here. And I'm going
+to be using uh the Lilyut steps here. I
+think that has a very cool uh look to
+it, especially if you use only capital
+letters. So let's go ahead and make this
+white. And let's uh change the text here
+to um
+wave.
+So we're going to have wave and then a
+big red number and then incoming. Uh so
+I'm going to change the controls here
+and uh scale this up. Center the text
+and bump up the font size quite a bit.
+So I want this to be uh very big and
+scary like. So, uh, something like 40 is
+going to be fairly great, I think. And,
+uh, let's just change this to wave text
+so we know what it is. And, uh, then we
+can add a component. Uh, because we're
+now in the game, you can see that this
+white text, um, is not too clear,
+especially if we, uh, um, view it, uh,
+when there's something passing by. And,
+uh, therefore, we can add a, a small
+shadow here, um, just to give it a bit
+of contrast. Uh that might not make the
+biggest difference uh but I think it
+looks a lot better when you you have
+that contrast uh to the text. And uh
+then we can duplicate this and we can
+drag the duplicate down and we can uh
+make this a scary big number. So let's
+uh just input five here. Change the font
+size to something like uh 90. And of
+course we're going to have to expand
+this and uh make this red.
+Yeah, that looks that looks very great.
+And uh then we can take the take the
+wave text here and just move it closer
+to the actual font. Something uh like
+that. And uh we can rename this to uh
+wave count
+uh text or wave number text. And uh we
+can duplicate the uh wave text here.
+Rename this to wave incoming text.
+Drag this down.
+and input wave or um incoming here.
+Cool. So, you can see what that looks
+like. And I think that gives a pretty
+great effect. Uh what we want to do is
+of course move this up so it doesn't
+overlay our player.
+Something like this. Uh I think we could
+move it up even further. Yeah, that
+looks pretty fun. Uh might want to
+change the wave and uh incoming text
+here um to have a a bit smaller font. Um
+something like that is better I think.
+And uh we can also move it closer.
+Yeah, I think that looks very great.
+That makes the uh the wave number the
+actual wave number really pop. Um so
+that's pretty cool. And let's just
+create an empty object uh to kind of
+host these objects to um to be act as a
+parent for these objects. And uh in
+order to do this, let's just drag it up
+here and scale it to fit the elements.
+And then let's drag these under that
+object. You can see that they are all
+automatically centered. Uh their anchor
+points are centered on that object. And
+um now we can simply go ahead and anchor
+this to the top. So uh when our canvas
+scales, you can see that that will
+follow. And uh apparently
+these aren't well they are. They just
+aren't updating. So you can see here
+that if um we were to take our game view
+and uh scale it down, you can see the
+elements will follow.
+Cool. I think that's uh kind of the best
+that we uh are going to get uh this
+easily at least. Maybe move it up a bit
+to account for smaller uh screen sizes.
+So that's going to be fine for now. And
+we can h go ahead and call this
+something like wave incoming. And uh
+then we're going to create a another
+text element. And we can simply
+duplicate one of these,
+move it outside the wave incoming. And
+uh let's uh just censor that. And this
+is going to actually let's not duplicate
+this. Let's duplicate the actual number.
+Move it out. And uh let's disable waving
+coming. And let's rename this to wave
+countdown text. And uh let's make this
+white. And I think that's pretty much
+all we have to do here. So let's just
+change the number there to three so we
+can see what we're doing. And uh you can
+see now that we have this countdown that
+goes 3 2 1 zero. That fades out and the
+wave incoming text uh fades in. So I
+think that's going to look super cool.
+For now, let's just disable both objects
+and we'll enable them through the
+animator.
+Awesome. So now that we have that done,
+uh we can focus back onto our actual
+game here and uh let's see what we have
+to do. So now we need to create some
+animations.
+So actually we're going to focus back
+here and uh let's go ahead and create a
+new animation. So if you haven't uh duck
+this yet, you can go to window and then
+animation and make sure you go under
+animation and not animator. We've talked
+about that before. And this looks a bit
+different now uh than it did before.
+Definitely better. Uh and let's just hit
+create.
+And let's name this animation the uh
+wave countdown animation.
+And uh let's just uh save that. And uh
+I think that looks fairly great.
+Actually, what I want to do Yeah. Okay.
+I changed my mind. So let's remove that.
+Let's remove the uh two animations here.
+We're just going to make a small change.
+Instead of having this UI overlay and
+then the animator sit on that, I think
+we're going to handle all of our wave UI
+separately from other UI overlay
+elements that we might want to have. So,
+let's create another empty object here.
+And let's just uh scale that to fit the
+entire screen. So, I've anchored it to
+fit the screen, but I also scaled it at
+the same time by holding down alt and
+then clicking here. And uh then we can
+drag under uh this object. We can drag
+the wave countdown text and the wave
+incoming object. And let's just rename
+this to wave UI.
+Cool. So we have this parent object. And
+now we can create the animator.
+Make this the wave countdown animation.
+And uh we're just going to start with
+that. And then you can see we have this
+wave UI controller uh or animator. So um
+animation control it is cool. So
+now we simply need to edit some
+properties here. So if we just uh
+disable the animation here uh basically
+what we want to doing want to be doing
+is we want to be editing the wave
+countdown text. And uh we want to be
+scaling this and changing the opacity.
+So we can go ahead and add a um canvas
+group. And this will allow us to easily
+change the alpha on this object. So the
+wave countdown text is going to if we
+hit record first of all enable
+and uh then we're going to change the uh
+scale first off uh we're going to start
+with a scale of 1.5 1.5
+Z actually doesn't matter but I like
+scaling uniformly. and uh an alpha of
+zero
+and uh you can see that it's
+automatically created because I went
+over to this point on the timeline it's
+automatically created key frames for the
+other values so 111 and alpha 1 and now
+we can simply swap these key frames so
+the canvas and the scale
+the game object we want to enable
+immediately we can simply swap these so
+put that down there and put this over
+here And now with almost no work,
+actually let's just right click and uh
+select flat. With almost no work, we've
+created this cool uh fade in animation.
+So that's all we needed to do there.
+Then we can create a separate animation
+that will fade in uh the uh wave
+incoming text and uh fave fade out this
+wave countdown text. So, let's create a
+new clip and let's uh call this
+wave incoming.
+Uh, yep,
+that's good.
+And, uh, that sits there. Everything is
+fine. And what this will do is it will
+go ahead and fade out the wave countdown
+text. So, it will, uh, start out by
+being enabled and having an alpha of
+one. So, um we can just change this to
+create a key frame there and then change
+it back to one. And then after, uh half
+a minute or half a second, uh we're
+going to change the alpha down to zero.
+And then we're going to disable this
+object. So now we've created the fade
+out for that object. And then we can
+focus on the wave incoming coming
+object. And I want to exit um the uh
+record mode here. Add a canvas
+group to this also.
+and uh enter recording again. And uh we
+want to enable this object at this
+point. And we also want to change the
+alpha to zero and the scale to 1.5.
+Actually, let's not do anything uh for
+the scale on this object. So, let's just
+disable the uh entire scale
+component there. And uh whoops, it
+didn't for some reason.
+There we go. And uh let's select the
+canvas group for waving coming and we
+can just drag this over to make it fade
+in instead. So you can see the effect
+that that has.
+And uh we need to zoom out here. Let's
+make it have quite a fade in. Then uh we
+can
+make a copy of those key frames. Simply
+Ctrl + Ctrl +V. Drag this over.
+Make a copy of
+the alpha zero key frame
+and drag that over again. And then we
+can right click on all of this and hit
+flat. So now we have when we hit play
+the text
+fades out the uh wave countdown text
+fades out and the wave incoming text
+fades in instead. And I want to give a
+bit more time to the wave incoming tag
+here. So let's just drag that out and
+drag that out. Oops.
+and maybe make it stay
+with a full opacity for a bit longer
+here. So you can see what that looks
+like. And I think that's much better. So
+that was all we needed to do for the
+animation because the actual text um of
+the object is something that we're going
+to be uh changing through a script. So
+now that we have that in place, we can
+go ahead and add a relationship between
+these in the animators. That makes
+sense. Uh so let's uh just uh find the
+wave UI animation controller here. Go
+under the animator and we can have a
+look at this. So basically the default
+animation is going to be the wave
+countdown because right when we start
+out the game we're going to have some
+kind of countdown.
+And uh so that's fine. This is going to
+be the uh default state. uh and if it
+isn't if it isn't orange you can simply
+right click and hit the set as layer
+default state and that means that we are
+going to have an automatic transition
+from the entry point to the wave
+countdown state. So that's fine and uh
+now we want to create a transition from
+this to wave incoming and we want to add
+a criteria to this. So therefore we can
+add a parameter. So, let's uh add one
+here. And ideally, we would be using
+triggers for this, but I experienced
+quite a few problems when using
+triggers. So, instead, we're going to be
+using bulls. And that's going to work
+just fine. Uh triggers is a newer in
+invention uh in the uh Unity animation
+system. And I've been using bulls for a
+long time and creating fully working
+games with this. So, don't worry, it's
+not a bad solution. It's it's just a
+different one. And uh in here we simply
+going to call this uh the wave incoming.
+And we're going to make another one for
+uh wave countdown.
+And uh all we need to do here is simply
+select the uh transition add as a
+condition that wave incoming is true.
+You can see that it did that
+automatically. So that's perfect. And uh
+then we want to disable exit time and we
+want to set the uh we want it to have a
+fixed duration but a duration of zero.
+So that should make it uh transition
+correctly and we can maybe just set that
+to zero and then disable has exit time
+just so that this makes sense to look
+at. And uh then we make a transition
+that goes the other way where the
+condition is that uh wave countdown
+equals true. And we do the same here. So
+we want to set that to zero. Disable has
+exit time and set a duration of zero. So
+that was will just make these
+transitions atomic. uh meaning that we
+don't have any fade in or fade out time
+because we've created the actual um fade
+in and fade outs and uh all that or the
+the transitions in the animations
+themselves. So we don't want Unity to
+have any control over that. So that's
+all we need to do. And now we can
+actually go into the game and this won't
+be paired with anything. Whoops. We have
+to turn on looping on both wave
+countdown and the wave incoming
+animations. So now we can hit play and
+uh you can see that fades in and imagine
+that this is changing. Then we can hit
+uh waving coming and you can see it
+transitions over there and uh we disable
+that and we go back to Whoops. For some
+reason that went back automatically
+which is definitely not something that
+we want. So wave countdown to true. I
+don't remember setting that.
+So, this is weird. Let's just try and
+hit play on that again. So, oops. We
+want to disable these from the start.
+So, hit play there.
+And then wave incoming.
+And that works fine. Good. And then wave
+countdown. And that's going to be
+disabled. Good. So, things are working,
+but these are going to be shifting. And
+we're going to be doing that through a
+script. So these uh weird things won't
+happen uh won't happen. But you you get
+the idea hopefully. So let's uh save
+that. And uh I'm just going to clear the
+console here. And we can go ahead and
+create a script that will manage this.
+So uh you can see that now we've reach
+the final point uh which is doing the
+actual programming.

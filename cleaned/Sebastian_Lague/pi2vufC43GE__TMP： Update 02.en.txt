@@ -1,0 +1,128 @@
+Hey guys, welcome to TMP update number
+two. Uh, if you have no idea what this
+game is about, it may be beneficial to
+check out update number one. Uh, link to
+that will be in the description. But
+anyway, moving on with the new update.
+Um, first thing you'll notice is that
+you now have arms. They are swinging
+along merrily at your sides as you run.
+Um, and then also I took the old fern
+model from my previous game and just
+redid their textures and placed them in
+here just to liven up the scene a
+little. Um, then
+the
+ballista. So, um, this is a completely
+new model. Uh, and you can now take
+control of it. And um so first you can
+wind it
+up and then when that's done you can
+load it with a arrow or spear or
+whatever whatever it's called and then
+you can just aim and
+Fire. Okay. Moving on to weapons. There
+is now a new bench called the weapons
+bench.
+So from
+here you can
+uh purchase your weapons
+obviously. Um so at the moment there are
+just three weapons. The bow, the hatchet
+and the
+M1911. So obviously each of these are
+from different stages. So the barbarian
+bow will be one of the starting weapons
+with hatchet probably once you unlock
+metal working and M1911, you know, once
+you get gunpowder unlocked. So, I've
+just thrown these all together um just
+at the moment just because there's only
+three of them.
+So, don't want everything to look all
+lonely. Um so, this is the M1911 here,
+the
+hatchet, and finally the barbarian
+bow. So, just starting with this
+uh let me fire off a shot.
+Then here is the hatchet.
+and last but not least the
+M1911. So,
+um I just want to mention that these
+hands are not the uh the final model. As
+you can see, they look pretty awful, but
+uh yeah, they'll be replaced at some
+point. So, um this M1911 doesn't have
+any recoil at the moment. Um but, you
+know, it's it's mainly functioning. It's
+got reloading and shooting and all that
+all that important stuff. Um so, still
+got to get weapon sway and all that
+coded, but um for now, yeah, those are
+the three weapons. the M1911, the
+hatchet and the bow. So,
+um then there is the crafting bench.
+Now, uh these two other benches, the
+research bench and the crafting bench
+were in the last update. The research
+bench hasn't changed at all.
+Uh, haven't actually made these things
+function
+yet, but um I've added a little bit more
+to the to the crafting bench. So, now
+you have um three categories. You've got
+your fortification units, your attack
+units, and your productivity units. So,
+um, starting off with the
+fortifications, there's still the two
+old ones, the, uh, barricades and the
+fence. Um, but then the new one is the
+watchtowwer. So, you can see that over
+here. Now,
+um you can see the arrow rendering
+through it over there. Uh just haven't
+changed its uh render priorities. Um so
+you will be able to upgrade this
+watchtowwer to allow scouts and archers
+up there. Um but at the moment you can
+you can just climb up the ladder and
+just sort of survey the land from up
+here. Not really any functionality to
+it.
+Um then in the attack units there's just
+the ballista which already seen and
+productivity. This will have all your
+sort of resource collection things like
+um uh farms, banks,
+etc. I'm not entirely sure how this is
+going to be implemented yet, but at the
+moment there's just uh tracks.
+So
+um one of the first forms of transport
+will be uh a little cart um once you
+unlock uh the steam steam power. So,
+um then you'll you'll be able to set
+stations and then you'll be able to get
+into this little cart and you'll build
+tracks around the place so you can um
+just hop in a cart and take it off take
+yourself off to like um your siege
+weapons or your um towers or whatever,
+however you decide to organize
+everything.
+Um yeah, I believe that is everything
+that's new in this update. Well, I am
+missing one minor thing which is just uh
+the selection. So, you can click on
+these and then it will have a menu here
+of all the things that you can do with
+it, upgrades and selling it etc. So, you
+can click on
+the on the different units and it will
+just it just pops up with its uh with
+its name. Um yeah, that oh doesn't go
+away. Let's fix that.
+Um yeah, so that is everything. I hope
+you have enjoyed. Hope you'll leave a
+comment with some feedback. I do love
+feedback. Uh yeah, cheers.

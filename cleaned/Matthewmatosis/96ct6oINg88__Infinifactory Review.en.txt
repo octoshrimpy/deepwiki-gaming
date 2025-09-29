@@ -1,0 +1,677 @@
+infinite factory is immediately
+understandable in a way that sucks
+previous games simply weren't under the
+guise of an intelligence test training
+starts with the most simple example
+imaginable using conveyor belts to move
+an item from one area to another there's
+no complex manipulation involved just a
+line of conveyors moving it along like
+something you'd see in a genuine Factory
+and it helps that placing a row of
+blocks is also highly intuitive from
+here a variety of other tools are
+gradually introduced which can be used
+to set up more complicated construction
+lines after conveyors welders which
+are a basic building block of nearly
+every Factory but even with just these
+two mechanics a problem arises since
+blocks need to be welded together they
+end up stretching over several conveyor
+belts as a single object these objects
+can only move orthogonal II which means
+when an item is touching two
+perpendicular conveyors it has to decide
+which direction to move it can't do both
+unfortunately the way this is resolved
+is by assigning north and south a higher
+priority than East and West here's an
+example notice how the object moves all
+the way across the final belt before
+being thrown over the side now the same
+thing from another direction even though
+it's the exact same setup from our
+perspective the object goes overboard
+two places earlier in isolation this
+doesn't seem too bad but during actual
+play there's so many different ways that
+objects and conveyors can overlap it
+becomes too hard to predict when the
+change in direction will occur once you
+become conscious of this quirk it's hard
+not to be annoyed by it
+especially during later stages when the
+products get larger or space is more
+constrained in all likelihood you'll end
+up running your factory a lot just to
+see where blocks are ending up which may
+or may not qualify as trial and error
+but it certainly feels like it is for a
+game as complicated as Infini Factory
+it's hard to tell what kind of
+ramifications even a simple change could
+have but as far as I can see there is a
+more consistent way this problem could
+have been handled objects could have
+favored the direction they were already
+moving until the number of conveyors
+going the other way out numbered them
+that would make behavior consistent for
+all directions regardless of whether
+there's a better way of doing it or not
+the point is it feels sloppy compared to
+the crystal clear precision of the
+Waldos and space cam before delving
+further into the differences between
+infinifactory and space cam it's worth
+stressing the ways and
+they're similar once again new mechanics
+are introduced at an incredibly even
+pace and extend well past the point
+where they could have reasonably ended
+introductory stages once again harnessed
+the power of restrictions to push
+players in the right direction before
+opening back up into full-on
+problem-solving in the following levels
+where those new mechanics are thoroughly
+explored as before time and space are
+clearly segmented with depth again
+arising from logical interactions
+between established mechanics in this
+case factory blocks being combined in
+creative ways all of these aspects are
+every bit as important and well
+implemented as they were before so keep
+those in mind as we delve into the flaws
+and triumphs of infinifactory
+specifically the 3d nature of
+infinifactory is its defining feature
+compared to Zack tronics earlier games
+of this style it literally adds an extra
+dimension which is often put to good use
+by requesting outputs that are multiple
+blocks tall it's not uncommon to have
+several criss-crossing conveyors in a
+manner that wouldn't be possible in 2d
+space the way moving objects will slide
+out from under a stack is a little
+counterintuitive but this seems like a
+necessary contrivance since welding is
+one of the primary mechanics carefully
+positioning welders so that they
+function efficiently while not clogging
+up the rest of the production line is
+one of the most commonly recurring
+challenges if stacks could be moved
+before welding this would be trivially
+easy to accomplish the verticality on
+maps themselves is quite restrained in
+fact there's often just enough height
+between the inputs and the output to
+assemble the product without having to
+move anything upwards as a result it's
+generally best to avoid using lifts or
+blocks since they don't move items
+closer to the goal perhaps it would have
+been good to have a few more stages
+where the output is higher than the
+input to encourage more lift or use but
+Zack tronic severe it on the side of
+caution and it's hard to blame them this
+ensures that a few instances where the
+challenge comes from the terrain are
+novel instead of tedious there's
+probably no better way of presenting
+these complex 3d mash nations than the
+first-person perspective but even so
+what an extra dimension comes extra
+set-up time while the earlier stages
+play out pretty smoothly later ones can
+be finicky and time-consuming not only
+do you have to physically make your way
+around the play area but you also need
+to make sure your structures are
+supported so they don't fall down and
+run too
+just planting the blocks that make up
+one operation can take upwards of a
+minute or two this kind of work can be
+tedious but the bigger problem is the
+time gap it represents between
+conceptualizing an idea and actually
+seeing it come to life
+sometimes your hard work will be
+rewarded with a contraption that fails
+immediately because you overlooked a
+small detail the more time sunk into the
+setup the more discouraging this feels
+it can also be difficult to make
+adjustments in this example I realized
+that I wanted to move the lasers from
+the left side of the input to the right
+the area move tool is a lifesaver in
+some cases but since it can't rotate it
+wasn't helpful in this particular
+instance knowing that a mistake can be
+costly means it's prudent to think as
+far ahead as possible which is a good
+skill to reward but also stifling you
+might find you spend a lot of time just
+staring at the screen instead of
+actually doing anything fortunately the
+visuals bring their own benefits too
+while it was certainly very satisfying
+to craft a tricky molecule and space cam
+they were still ultimately more of an
+abstract concept than an actual product
+although the objects you're making or
+just crude blocky representations of
+actual things it's more exciting being
+tasked with building a spaceship than
+some arbitrary chemical for the most
+part you're making items for your alien
+overlords though something the game
+doesn't forget to exploit narrative Lee
+on the one hand solving a problem and
+seeing the solution come to life is an
+inherently enjoyable task on the other
+hand you sometimes have to question
+whether you really should be trying to
+solve that problem at all it's strangely
+easy to rationalize the early military
+focused puzzles by imagining that the
+toads are actually the good guys on some
+galactic scale but it's harder to remain
+impartial when things get personal
+tasked with creating studio apartments
+that happen to look exactly the same as
+yourself it's impossible to remain
+deluded world 6 even introduces some
+commercial products exploring another
+angle of this situation it's easy to see
+the parallels to real-life moral
+quandary that scientists and engineers
+face on a regular basis thankfully none
+of this is heavy-handed or preachy
+you're never told how to feel about it
+and the majority of the story is handled
+with absurd humor that takes the edge
+off in a strange reversal of what you
+might expect the plot for the first half
+is relatively sparse with the player
+mostly just acting as a slave whereas
+the second half actually introduces a
+cast of characters along with more
+narrow
+context this addresses a concern with
+space cam where the later stages were so
+difficult only a very small percentage
+of players would ever see how the story
+ended in infinitary the true ending
+still happens at the very end but by the
+halfway point you can be pretty sure how
+the rest of it will turn out and if
+nothing else you've drastically improved
+the situation for your character
+basically it gives players a relatively
+satisfying conclusion which lessens any
+potential frustration for those who tap
+out during the second half on the other
+hand knowing that the rest of the story
+is more or less a formality could dampen
+the interest of players who press on but
+the interesting shift in presentation
+creating products for yourself and
+getting an even better idea of how
+they'll be utilized more than makes up
+the difference
+overall this caters to both hardcore and
+casual players without throwing either
+out the airlock a commendable balancing
+act just like Space Kim the events take
+the protagonists to several different
+locales but this time around they have
+the benefit of being visible at all
+times much of space cam was spent inside
+reactors which all look identical
+whereas the open air or open space
+approach of infinifactory leads to a
+refreshing change of visuals at regular
+intervals rather than try to convince
+you than any of these locations could
+really exist in some larger universe the
+arc just strives to present a nicely
+stylized workspace most of the visual
+spark comes from the Impressionists sky
+boxes and weather effects environmental
+textures themselves are relatively
+simplistic and muted which allows the
+bright orange factory components to
+stand out even more interestingly the
+soundtrack now follows along on the
+journey where a space cam had a playlist
+disconnected from everything else Infini
+factories music plays on a world by
+world basis taken on its own the
+soundtrack clearly accomplishes its
+goals it simultaneously establishes
+ambience for each area while also
+providing some soothing since designed
+not to break concentration liberal use
+of reverb evokes the ideas bouncing
+around in your brain while heavily
+accented on beats combined with
+understated offbeat's
+essentially cut the tempo in half it's
+enthusiastic but without pressure while
+it may not accentuate the theme to the
+same degree as space chem it does more
+to enhance your experience of actually
+solving problems tracks generally last 6
+plus minutes which shows some
+consideration for the fact that players
+will be listening to them repaired
+but even so an individual world can take
+well over an hour to complete meaning
+even the longest ones will loop ten
+times or more as additional areas open
+up this becomes less of an issue since
+players are likely to take breaks from
+the current challenges in order to
+optimize some easier ones but it remains
+a problem even though the music normally
+does a great job of fostering a
+productive mentality the sheer
+repetition can occasionally cause it to
+circle back becoming a distraction again
+overall the presentation is highly
+commendable but perhaps because of that
+there are a few missions which coast on
+the novelty of their premise rather than
+the actual quality of the problem at
+hand unfortunately this means the
+majority of the heist chapter suffers
+from redundancy with teleporters limited
+to one block at a time the most obvious
+way to solve all of these stages is to
+stack up an entire products worth of
+materials then push them off onto an
+assembly line all at once unfortunately
+this means the majority of the heist
+chapter suffers from redundancy another
+offender is meat product 101 since it
+requires a good chunk of trial and error
+the whale itself is made of red and
+white meat which is an important factor
+to consider but there's no way of
+telling which part is which short of
+chopping the whole thing up and taking
+note this is tedious enough but thinking
+about optimization makes this problem
+even less appealing each whale contains
+so much potential meat that there's two
+ways to approach it either you try to
+get the most out of a single one which
+almost certainly means delaying the next
+one or you just carve off large swaths
+of it using Eviscerator so you can
+process the next one immediately neither
+of these solutions is particularly
+satisfying and while this mission is the
+most extreme example the problem extends
+to the rest of the game as well
+wastefulness runs rampant in infinite
+factory or at least it isn't punished
+harshly like you might expect if you
+played space camp the first time I
+accidentally lost a block I was
+surprised that didn't result in an
+instant failure but in retrospect I can
+see why if its Raiders and lasers are
+key gameplay elements at later stages so
+a certain amount of waste is necessary
+in a sense this isn't a problem anyway
+because wasting blocks will almost
+certainly lead to an inefficient factory
+resulting in a lackluster score for that
+metric that's true but this is where
+infinifactory biggest problems come into
+focus a lot of little quirks that
+combine to make optimisation far less
+rewarding than it could be firstly the
+rate that new
+males appear is defined by a menu option
+which can be sped up or slowed down
+building a simple solution at the
+default rate often collapses at higher
+rates which means you end up having to
+do major reworks are built entirely new
+designs with the increased speed in mind
+because of this you might feel as though
+it's better to either work at the
+default option just to finish the
+objective or crank it all the way up to
+max for efficiency if you're going to
+solve a problem twice it might as well
+be for the best score possible following
+that mentality you can easily end up
+pushing yourself too hard I know I did
+and I suspect some other players fell
+into the same trap the input trigger and
+space cam was a lot more elegant
+allowing the rate of materials to
+gradually improve as a solution got
+better and better
+infinifactory ostensibly provides a new
+challenge compared to space cam because
+the fixed input rate can clog up your
+factory but the reality is there's a lot
+of ways to circumvent this problem you
+can place a blocker on inputs to stop it
+from spawning new ones
+eviscerate unwanted materials or use the
+menu to slow the rate to a crawl with so
+many ways of getting around downsides
+the only real benefit that inputs
+provide compared to space cam is that
+they're easier to understand useful for
+the early stages when players are being
+introduced to the basics but detrimental
+for the bulk of the experience secondly
+each level only asks for ten outputs
+making it possible to craft solutions
+that spit out ten items as quickly as
+possible even if it would break down
+afterwards you could say that this is
+the difference between an infinite
+actory and a finna factory even though
+space cam defaulted to 40 outputs on
+many challenges it's understandable why
+Zac Tronics would want to lower the
+number this time around the max
+emulation speed is relatively slow since
+rendering a fully 3d factory with dozens
+of moving parts is an order of magnitude
+more computationally expensive in later
+levels the objects become so large that
+even a relatively efficient fast
+forwarded factory takes a long time to
+complete a single product still watching
+your factory do its job as a reward not
+a punishment and the number didn't have
+to be the same for our levels earlier
+stages could have easily required 20 or
+even 30 outputs while the later stages
+remained at 10 so as not to waste too
+much time it's hard to imagine many
+complaints from players that they have
+to watch their factories a few seconds
+longer when it's one of the most
+enjoyable aspect
+the game thirdly there's an unfortunate
+quirk where falling blocks delay the
+ones behind them again a consequence of
+items only being able to move orthogonal
+e1 tile at a time this means at the max
+input rate it's often better to deal
+with inputs in bulk rather than neatly
+one-by-one on more simplistic stages
+well optimized solutions can be built
+just by slapping down ten pushers and
+triggering them all at once there's
+nothing particularly clever or
+interesting about this in fact creating
+the more obvious slower solution is
+sometimes more difficult and engaging on
+more complicated stages with multiple
+inputs this quirk causes a different
+problem inputs end up drifting away from
+each other since some are getting
+blocked as they leave the starting point
+while others aren't maybe there's an
+elegant way to resolve this but if there
+is I haven't found it fourthly a certain
+configuration of blocks can be used to
+create so-called giant rotating arms an
+emergent mechanic which has big
+consequences for movement since
+rotations happen in a single cycle an
+enormous rotating arm can move an object
+far more quickly than normal this
+massively overcomplicates what should be
+the simple logistical aspect of moving
+something from point A to point B the
+fact that the community categorized
+their solutions is either giant rotating
+arms or non giant rotating arms says it
+all to be fair to Zack tronic stay
+engaged in a dialogue about this while
+the game was still in early access
+asking whether it should be removed or
+preserved the conclusion was that like
+any unintended mechanic players could
+choose to ignore it on a case-by-case
+basis which is true but the problem is
+that you'll always be compared against
+those results on the histogram
+lastly histograms themselves are too
+polluted to be useful this time around
+players are allowed to revisit earlier
+puzzles with blocks unlocked later in
+the campaign it's interesting to tackle
+those levels again with an expanded
+toolset
+but it also means you aren't necessarily
+competing on a level playing field to
+first time true even disregarding the
+use of giant rotating arms pushers and
+rotators can be incredibly useful for
+crafting efficient solutions to early
+puzzles but they're only unlocked on
+worlds two and three were still it's
+clear from some of the early graphs that
+a large portion of the player base never
+tried running their solutions at a
+higher input rate notice how on the
+first tutorial the vast majority of
+scores fall into the 50-plus cycle range
+even though the score can easily
+be brought into the forties just by
+increasing the input rate this is the
+first thing you should try after
+finishing any puzzle in some cases it
+dramatically improves your score without
+any additional effort the game itself
+never encourages you to try this though
+in fact very little attention is called
+to the speed setting at all in other
+words it's certain that a large amount
+of entries on the histograms show cycle
+scores which could be greatly improved
+just by running the factory again at a
+higher input rate the impact of this
+issue probably lessons on later levels
+which only the more dedicated players
+will reach but it's still impossible to
+tell where the true average lies with
+different input rates different tools
+unlocked finite infinite and rotating
+arm solutions all combined onto one
+sheet you have no way of knowing how
+well you did compared to other players
+who used similar settings giving each
+and every different combination its own
+graph isn't a viable solution it would
+clutter the UI and the player base most
+likely isn't large enough to support so
+much fracturing that said it seems as
+though Zack Tronics perhaps undervalued
+how important histograms are two-player
+motivation and could have taken more
+steps to mitigate these issues an
+ambitious solution would have been to
+secretly run an unrendered simulation in
+the background which tests whether the
+factory can also survive at a higher
+rate but a more realistic compromise
+would have been to just add a button to
+the completion menu which bumps up to
+speed and reruns the factory at the very
+least some kind of prompt to highlight
+this feature would have gone a long way
+while we're hovering near the topic
+infinifactory also highlights a side
+effect of relying on histograms to
+provide goals for the player to be clear
+what I'm about to say doesn't only apply
+to this game but it is best represented
+here there are two major tricks you can
+use to drastically reduce the number of
+blocks for any given Factory first of
+all if an object is n blocks long then
+you only need to place a new conveyor
+belt every N spaces to keep it moving
+since platforms don't count towards the
+block score this can even be
+accomplished if the conveyors are off
+the ground keep in mind using this
+technique has no negative effect on
+cycles it essentially reduces the block
+count for free secondly if you are
+willing to take a hit on cycles almost
+every single conveyor from the finished
+product to the output zone can be safely
+deleted newly constructed items will
+push the others to the end automatically
+you only need one or two conveyors to
+position them correct
+neither of these techniques present a
+problem with the game in fact they're
+fun little optimizations to discover the
+problem is judging by the graphs most of
+the player base never did figure these
+out basically you can beat the average
+block count on any stage just by
+employing these two optimizations I
+appreciate that the graph is displaying
+objective information but there's
+something deeply unsatisfying about this
+outcome nonetheless I suppose this shows
+the value of providing players with some
+more specific achievements to work
+towards infinity actually does have some
+but they're tied to the steam overlay
+rather than being visible in game which
+is slightly less than ideal for the sake
+of future proofing it's much wiser to
+assume that any digital platform will
+implode tomorrow anyway while
+optimization is less rewarding compared
+to space came there have been
+improvements in other areas which make
+up some of the deficit the overall
+structure is much more friendly than
+before each zone is unlocked linearly
+but the challenges within those zones
+are often nonlinear at least for the
+most part this means that the first
+mission in each zone can still act as a
+tutorial for later ones the players are
+unlikely to get stuck just because they
+can't complete one specific task in
+space chem the biggest of these hurdles
+were the boss fights which seemed
+unnecessary for the type of game it was
+thankfully infinifactory removes bosses
+almost entirely the one exception being
+especially surprising and entertaining
+since it happens in isolation for the
+most part that simply relies on its
+increasing difficulty and some short
+scripted sequences to keep the player
+invested in making progress it works and
+makes the experience much more smooth
+and less frustrating another great
+refinement is the addition of multiple
+save slots for each challenge
+I promise I'll stop bringing this up now
+technically you could do this in space
+chem by manually managing your save
+directory but of course it's much better
+to have this built into the user
+interface this is one of those small
+tweaks which ends up making a huge
+improvement to the overall experience
+you're free to try a totally different
+approach to each stage without having to
+interfere with your previous design you
+can even easily copy from one slot to
+another for experimentation I found I
+enjoyed leaving my first solution in the
+top safe slot completing the level again
+later and then comparing the two your
+early attempts can look downright
+embarrassing compared to your later ones
+but this just proves how much your
+mastery over the game has grown it adds
+a whole new layer of in
+to the experience lastly there's the
+returning sandbox mode which is a huge
+step up just thanks to infinifactory
+spaced nature while space cam might have
+been touring complete that doesn't mean
+much to us humans without the ability to
+output things we can actually understand
+meanwhile for infinifactory that
+community creations range from digital
+counters calculators and cellular
+automata all the way up to one insanely
+impressive recreation of T is 100 in
+infinifactory if you ask me this one
+amazing user creation is enough to
+justify the entire games existence by
+itself the potential this sandbox offers
+is firmly established but even here a
+couple of additions could have expanded
+it further it's easy to envision an LED
+block which players could set the color
+of before runtime useless for solving
+puzzles but a lot of potential in the
+sandbox it's hard to know where to draw
+a line on these matters though there's
+always one more thing to add or one more
+tweak to make at least as it is now the
+focus is still on building factories
+it's hard to begrudge the developers for
+not turning the sandbox into something
+else entirely infinifactory sits in a
+strange place for a casual audience it's
+undoubtedly one of the best entry points
+into the Zac Tronics Catalog it seems
+that the goal was to create something
+more welcoming and easily understandable
+than Space Camp judging it by those
+criteria it's a massive success the
+sandbox also allows for some utterly
+insane creations by the most dedicated
+players so clearly the mechanics have a
+lot of merit on a deeper level as well
+it's the middle ground that concerns me
+and many other players the quality of
+life improvements are welcome to shift
+to 3d is novel the presentation is
+greatly improved but optimisation isn't
+as enjoyable large puzzles can be
+excessively time-consuming and
+histograms are muddled it's not a clear
+step forward but it's a worthy step
+sideways that opens the genre up to more
+players while exploring the pros and
+cons of an extra dimension in the end I
+for one welcome our amphibian overlords
+in the next video we'll be facing our
+greatest challenge yet getting a printer
+to work so I hope you'll join me then
+thanks for watching

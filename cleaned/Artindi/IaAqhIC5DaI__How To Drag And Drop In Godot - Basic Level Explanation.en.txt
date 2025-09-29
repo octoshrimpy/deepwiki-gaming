@@ -1,0 +1,205 @@
+hey everyone i'm going to show you the
+basic functionality of dragging and
+dropping in godot the built-in way to do
+it it's really kind of counter-intuitive
+because when we imagine dragging and
+dropping we think that we're literally
+picking something up moving it and
+putting it somewhere else and so we kind
+of want to do that in the back end but
+in the back end it's actually very
+different i'm going to show you what i
+mean i'm also going to try to make it as
+generic as possible so that you can
+adapt it to whatever your needs are that
+was the problem i ran into while trying
+to learn this is often people show very
+specific examples of how to do it in a
+very specific way and it just doesn't
+work for my game so here is the most
+basic way to do it with this instruction
+you'll be able to adapt it to your game
+specifically so instead of visualizing
+i'm picking something up moving it and
+dropping it somewhere else instead
+visualize you're creating that illusion
+but behind the scenes you're just
+transferring data between similar nodes
+in this case i'm moving information
+between texture button nodes just moving
+the colors actually so when i pick up a
+blue and move it to the green position
+all i'm doing is actually just saying
+okay this one's green now and this one's
+blue i never actually move the node to
+that position i'm literally just
+changing the information stored in that
+position so that's the way to visualize
+it but let's see how to actually do it
+there are three built-in functions in
+godot and they only work on control
+nodes that's the green ones here if you
+need to have other information being
+moved you can always add children of
+different types of nodes underneath the
+control nodes but these functions will
+only work on a control node each of
+these three functions are going to help
+you with a different stage of the drag
+and drop process so the first one is a
+git drag data then we have can drop data
+and last is drop data you need all three
+to really make it work so the first one
+is going to happen when you pick
+something up so this is saying all right
+i'm picking up an item to drag can drop
+data is going to help you determine if
+you are at a valid place to drop and
+then the last one is going to figure out
+what happens when you actually drop the
+item okay so you're just saying i'm
+dragging an item can i drop it here and
+here's what i want you to do when i drop
+it get drag data is the first function
+and it's going to fire when you click
+and drag on a control node with this
+function in it but you're going to want
+this function to do two things it
+returns i believe a dictionary so create
+a dictionary and then store whatever it
+is that you need to transfer to the new
+slot that you're going to be dropping
+this item okay so this is going to be
+very dependent on your game don't follow
+this example exactly because here all
+i'm doing is literally just transferring
+the sprites for my texture button and
+the slot that my texture button is in i
+have it structured so that they're in
+slots you might need to structure it
+differently again depending on your game
+do some experimenting it's gonna it'll
+take a little bit of figuring out what
+exactly you need to pass but put it all
+here stick it in a dictionary the second
+thing that you're going to want to do in
+this function is create your drag
+preview that is the thing that creates
+the illusion that you're picking
+something up and putting it somewhere
+else it's the image that kind of follows
+your mouse while you drag there's a
+built-in way to do this but i don't
+recommend following the built-in way i
+would make your own in my case i
+literally just made my own i created a
+sprite i tilted it a little and changed
+the opacity and then i gave it some
+functionality to follow the mouse and
+then if i ever let go of the mouse
+button that's dragging and dropping then
+it will delete itself then all you have
+to do is instance your drag preview
+there's plenty of tutorials out there on
+how to instance so in my case again i'm
+just passing in the texture to create
+the illusion that i've picked it up so
+you can do something similar of course
+adjust it to whatever your needs are put
+the functionality of that here and get
+drag data the next function is can drop
+data this function is going to fire
+whenever you're clicking and dragging
+already and then hover over a control
+node that has this function on it the
+purpose of this function is to help you
+determine if the slot that you're
+hovering over is an appropriate slot to
+drop the item that you're carrying in my
+case i'm just returning true because any
+of the buttons that i can move can be
+moved to the position of any of the
+other buttons but this could be extra
+helpful for example in an rpg you can't
+put a sword in the helmet slot of your
+character loadout screen and so you
+might want some logic in here to say hey
+no swords and helmet slots so whatever
+logic you put in here can help you
+determine what can and can't be dropped
+in certain slots i don't have any logic
+in fact i'm being a little cheaty and
+messing with the dictionary that you
+pass in because you can access that
+dictionary that you created in your
+first function this is needed because
+you might want to know if the item
+you're carrying is a sword or if your
+item you're carrying is a helmet for
+example right so you can add to or read
+from the dictionary that you created
+already but it isn't recommended that
+you do what i did here in fact it's
+better if you simply put in the logic to
+determine if the slot that you're
+hovering over is the appropriate slot
+don't do what i did i'm not a good
+example the last function is the easiest
+to understand but the hardest to
+implement depending on your game drop
+data is going to fire if you're hovering
+over a valid slot as determined in the
+last function so you're dropping the
+item into a slot that's when this
+function will fire whatever you want to
+happen at that point is what you put in
+this function it's going to depend again
+on your game in my case i'm literally
+just changing the sprites between the
+two buttons but in your case you might
+need to do something completely
+different so like i said this is the
+easiest to understand but the hardest to
+implement good thing is you have access
+to that dictionary that you made so
+whatever information that you stored in
+the first function can now be accessed
+here and moved around or changed updated
+whether it's locally or behind the
+scenes and some other scripts that's the
+way i would do it that's why i actually
+did it in my game but this is the
+function where something actually
+changes assuming it's all appropriate
+quick recap you have three functions
+that all work together the first one is
+going to store the information that you
+want to transfer and it's also going to
+generate the preview that creates the
+illusion that you're dragging and
+dropping the next function is going to
+determine if the slot you're hovering
+over is an appropriate slot to drop the
+thing you're dragging and drop data is
+going to actually make things happen
+once you actually drop whatever it is
+you're dragging you can put all these
+functions together on the same node and
+just transfer information between them
+or you can do something similar to that
+and then just store all the information
+on the back end kind of like i did in my
+own game but it really is going to
+depend a lot on your game in particular
+so sorry if this tutorial was a little
+more vague is really more of the concept
+of each of these functions and how you
+implement it is going to depend a lot on
+the needs of your game but hopefully now
+you understand it while i was trying to
+learn this i wish i had someone to
+explain how these functions work the way
+i just did to you so again hopefully
+this was helpful to you if not i'm sorry
+i don't know what to say thanks so much
+for watching you have a beautiful day

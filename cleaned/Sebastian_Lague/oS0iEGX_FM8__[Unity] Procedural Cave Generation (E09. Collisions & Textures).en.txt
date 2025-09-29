@@ -1,0 +1,339 @@
+Hi everyone, welcome to episode 9. So
+there just two pretty simple things that
+I want to get done this video. Uh the
+first is to get collisions working for
+both 3D and 2D mode. And uh the second
+is to get a texture mapped across here.
+Now um just considering 2D mode, uh as
+you can see, we'd have to rotate the
+mesh 270° to get it to actually um be
+visible. But now the problem comes in
+where we try to add uh 2D colliders to a
+object that's rotated like this. Um you
+can see it's not very happy. So what
+we're going to do instead is we're going
+to keep the map generator object
+unrotated and we will add the colliders
+to this object. And um then we'll create
+a separate object for the mesh to go on
+which we can rotate if we're uh in 2D
+mode. So, let's create an empty child.
+And I'm going to call this cave
+mesh. And I'm going to add a um mesh
+filter and a mesh renderer to here. And
+also just apply the cave material there.
+And on the map on the map generator, we
+can just delete the uh two mesh
+components from here since we're not
+having a mesh on this object anymore.
+Um, let's go into the mesh generator and
+create a public mesh filter variable for
+our cave. And instead of assigning the
+cave mesh to this object, we'll assign
+it to the cave object. Um, so now if we
+just run this, oops, we need to actually
+apply that first. Of course, if we run
+it,
+um, now we would just need to rotate
+this
+270°. Um, of course, in 2D mode, we
+don't actually want, uh, the walls to be
+generated since you can't see them. So,
+um, let's create a public pool and call
+this is 2D.
+And we'll only call create wall mesh if
+not
+uh if not is
+2D. All right. So just do
+that.
+Um so let
+us start with uh 3D collisions. Um
+essentially what we're going to do is
+we're going to add a mesh collider to
+the walls. Um, just to test it out,
+let's create
+a plane for our ground. I'm going to
+size this
+up. Something like
+that. Call that ground. Um, since I'm in
+play mode, it's going to delete itself
+when I go out of play mode. So, I'll
+just copy it first and uh paste it back
+in. Just put it under there.
+Um, let's also create a C# script. And
+we're going to create a very simple
+player controller. Um, just something
+it's got a rigid body to move it
+around. In the start method, we can just
+assign rigid
+body small R equal to get component of
+type rigid
+body. All right. We also want a vector 3
+variable for our velocity. In the update
+method, we can just say that velocity is
+equal to a new vector 3. And we'll get
+inputs on
+our
+horizontal and our vertical axis. Input
+get access raw vertical. All right.
+And let's normalize this vector 3 and
+multiply it by some speed. And then
+because we're using a rigid body,
+um, we want to do all of our actual
+movement in the fixed update method. So
+we'll say rigid
+body dot move
+position. And we'll give it our starting
+position. rigid body.position position
+plus the velocity multiplied by time
+dotfix delta
+time. Okay, let's create a little 3D
+object to be our
+player. Drag it up there. Let's uh
+create a player
+material. I'll just make this a unlit
+color. Something
+red so it's nicely visible. Just assign
+it. And
+uh let's drag our player script on there
+as well as a rigid body. Okay. So I'm
+going to make my game window
+bigger and turn off gizmos. Okay. So now
+if we play um of course we're not
+colliding with the walls. So we're going
+to go into Mono Develop again into the
+mesh generator script and where we're
+creating the wall
+mesh right at the end we want to add a
+mesh collider to our wall object. So we
+can say mesh collider can call it our
+wall collider
+um is equal
+to
+walls.gameobject do add component. Um,
+we want to add a mesh
+collider. And then we can simply say
+wall collider dot shed mesh is equal to
+the wall mesh that we've just
+created. Okay, that should do the trick.
+So, if we press play, you can see walls
+have now got a mesh collider added to
+them and our player is constraining to
+collisions. So, that's cool. Um, let's
+set it up for 2D. Now, um, I'm going
+to call this scene
+um, scene 3D. I'm going to duplicate it
+and create a 2D version. So, let's go
+into that 2D version. And in here, I'll
+say uh, is
+2D. And I'm going to take my cave mesh.
+I'm going to rotate it
+270°. Going to do the same thing with my
+ground. In fact,
+270. Um, so now if we go into 2D mode,
+press play. Let's see if this is
+working. Um, okay. I think it is
+working.
+But
+Oops. But we want this uh ground plane
+to just move back a
+bit. Okay, that's good.
+Um, for our little player guy here, I'm
+going to create a 2D version of this
+player script. I'll just call that
+player 2D. Open it up. I'll rename it
+over here as well. And instead of a
+rigid body, it will be a rigid body 2D.
+Instead of vector 3, vector, it will be
+a vector 2. Just change all of these
+things. Um, this is a vector 2 as well.
+Just remove that.
+And the rest looks good.
+Save. Okay, no errors. Going to remove
+the rigid body and the player script and
+add instead Oops. I should also remove
+the box collider. Add instead a rigid
+body
+2D, a box collider 2D, and my player 2D
+script. Okay, so now if I press play, we
+should be able to move around here. Um,
+just let's quickly get the camera
+working. Uh, put it there.
+And, uh, we need to move it on the Z
+axis. I'm just going to turn down the
+size a bit and position it somewhere so
+we can see the whole map. Okay, that
+looks nice. Um, let's start generating
+the 2D colliders. So, going into the
+mesh generator script. Uh, let's see. So
+if not 2D, we're creating the wall mesh.
+If it is 2D, then we want to create some
+uh 2D bounds.
+So I'm going to say if is
+2D
+otherwise create the wall mesh. So if it
+is 2D,
+then generate
+uh
+2D colliders. Okay, it's a good name for
+a method. Copy that. And let's create
+the method over here. Void generate 2D
+colliders. And we want to start off by
+calculating the mesh outlines because we
+are going to use that information.
+So just to refresh your memory um
+calculate mesh outlines is going to give
+us a list of outlines and each outline
+is made up of a list of integers and
+those integers refer to the vertices in
+the vector 3 list. So what we want to do
+is we want to go through each of the
+outlines. So for each list of integers
+which we'll call outline in the outlines
+list we want to create a new edge
+collider 2D for each of them. So we'll
+say edge collider 2D call this edge
+collider is equal to and we want to add
+the new component to this game object
+game object.add
+add edge collider 2D just like that. So,
+uh to actually set the edge collider,
+we'll want to use edge
+collider.points, which is just an array
+of vector 2s. So, let's make a new array
+of vector twos, which we'll call our
+edge points.
+And this is equal to a new array of
+vector 2's with a length of the number
+of vertices that make up our outline. So
+outline count. And then we're going to
+have a for loop for int i equals z.
+We're going to go through each of the
+elements in our outline. So I less than
+outline dot count I
+++ and then we'll say edge points I is
+equal to the uh vertex in the vertex
+list. So uh that is
+vertices and that is with an index
+of
+outline
+I. All right. So now having done that we
+can say edge collider.p points is equal
+to edge
+points. Now obviously each time that we
+generate a new map and calculate these
+uh these colliders we want to actually
+start off by removing all of the current
+colliders. So uh we'll
+say edge collider 2D array which we'll
+call
+our current
+colliders is equal to game object do get
+components. So we're getting every edge
+collider 2D that's currently attached to
+this game object. And we want to go
+through them all. For wind I equals
+Z I less than current
+colliders. I ++ want to go through them
+all and destroy each of them. Destroy
+current colliders
+I. All right. So
+now let's see if this is working. Um
+actually it won't be working. I've just
+realized um when we are setting the edge
+points um this is a vector 2 array and
+these are all vector 3es. So we need to
+convert them to vector 2's but we can't
+just cast them like so. Um we need to
+actually take the z axis and put that as
+the yaxis. So we'll create a new vector
+2 and
+use the x value from here for the x and
+the z value for the y. All right, let's
+uh let's run this. And if we just click
+on our map generator, um you can see the
+edge collider 2D that's been added um
+all around. And let me just uh move my
+player around. You can see he's
+constraining nicely to
+collisions. And uh if I click to
+generate a new map, you can see
+uh the collider is uh being destroyed
+and then added again. Cool. So the next
+step is the
+texturing. Okay. So let's go to the mesh
+generator script and I'm going to go up
+to where we created the cave mesh. And
+what we want is a array of vector 2s. Um
+each vector 2 will belong to a single
+vertex. And we'll basically say the
+percentage of that vertex um sort of on
+the x-axis in the map and on the y-axis
+in the map. So let's create a new vector
+to array. Can call this our uvs. It's
+equal to a new vector to array. and uh
+however many vertices we have that's how
+many vectors we want. So um just use
+vertices count as the size and then
+we'll have yet another for loop int i
+equals
+zero going to go through each of the
+vertices. So, I less than count I
+++ and we want to get the percent x
+um first of all for the vertex. So,
+we've got three bits of information. We
+know the position of the vertex on the
+x-axis and we can figure out where our
+map starts on the x-axis and where it
+ends on the x-axis. So, we can use math
+f.inverse to figure out the percentage
+from this. So we want to first give it
+the far left of our map. Um so that will
+be negative map width / 2. So negative
+map do get length zero for the x-axis.
+Um and we need to multiply that by the
+square size that we allowed to be
+specified. Um for two that will just be
+the positive version of this. Oh, I
+didn't I I didn't divide by two. That
+should be in there.
+Um, all right. And then we pass in our
+actual vertex
+um, x value. All right. And we want to
+do the same thing for percent y. Only
+here we want to replace this with
+vertices
+i.z. Okay. Then we can quite simply say
+UV's I is equal to a new vector 2 using
+percent X and percent
+Y. Okay. Um to test this, I'm just going
+to drag in a rock texture I
+found. And uh I'm going to apply this to
+the cave
+material. All right, like that. Let's
+run it.
+Okay, not exactly
+working. Very good reason for that. Um,
+we haven't actually done anything with
+this UVs
+array. Okay, we need to say mesh dot UVs
+rather UV is equal to our UVs. All
+right, hopefully we'll have more success
+this time. Okay, we do. That's
+brilliant. It's being applied. At the
+moment, it is massive. we want to make a
+way to be able to tile it. So, what we
+can do is we can just go in here and
+create an int tile
+uh tile size or tile
+amount. Set this equal to 10 just to try
+that out. And uh we can just multiply
+our percent x by the tile
+amount like so. And that should make it
+repeat however many times uh we set our
+tile amount to. So, let's give that a
+another
+go. And that looks pretty cool. Okay. Um
+yeah, that's everything for this
+episode. I hope you've enjoyed and uh
+see you next episode. Cheers.

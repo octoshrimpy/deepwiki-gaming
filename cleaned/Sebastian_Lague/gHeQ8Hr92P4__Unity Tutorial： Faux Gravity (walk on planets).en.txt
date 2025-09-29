@@ -1,0 +1,300 @@
+hi guys welcome to this tutorial on
+creating a faux gravity system within
+Unity so this basically enables us to
+have characters that can walk around on
+spheres or other such surfaces
+um this is what we'll be creating over
+the course of the tutorial and uh this
+system will work for any sort of game
+whether it's top down first person third
+person or any other kind of view that
+you can
+imagine so let's get right into a new
+Unity file and uh start coding this so
+in blender I've created a very simple
+Planet model if you can even call it
+that it's just a sphere with a bunch of
+Cubes sort of scattered around it just
+to act as points of reference and I'm
+going to drag this into my Unity
+project and um I'm just going to
+organize things a little bit by creating
+a models folder into which I'll put the
+planet and we'll keep this automatically
+generated materials folder and I'll call
+this material here Planet I'll duplicate
+it and call this rocks uh we can just
+pretend that those little cubes on the
+planet or rocks and
+I'll Center the planet in my
+scene and um going into my camera first
+of all I'm just going to change the
+background color to Black and then I'm
+also going to drag this out um just so
+we can see the whole planet in our
+view and we need some lights in our seen
+so I'm going to create a directional
+light and I'm just going to call this
+the
+Sun and since it's the sun I'll give it
+a bit of a yellowy
+tinge something like
+that and
+uh if you got Unity Pro then you can
+turn on some Shadows just for
+fun and let's assign these materials so
+the planet onto the planet and the Rocks
+onto the little
+cubes and we'll
+just set these to some basic colors nice
+Brown and maybe a dark gray for the
+Rocks Yeah just something like
+that and um I'm also going to create
+a capsule and this will be our player
+model for
+now oops I'm going to just put it at 0
+25 and
+zero and uh let's create the scripts
+that we're going to be using
+now so in the asset folder right click
+create new folder and I'll call this
+scripts and it's in here that we'll have
+our three C scripts so the first two
+which are essential for the actual
+gravity setup are the faux
+gravity
+tractor and
+the uh f
+gravity
+body and the last script that we'll have
+is just some sort of oops not a boo
+script a cop
+script this will just be some sort of
+player controller so we can move our
+player around and test it um so the for
+Gravity attract is what's going to be
+applied to the planet itself and it will
+basically attract all the fa gravity
+bodies
+um and the faux gravity bodies basically
+just tell the faux gravity attractor to
+attract them that's all that they do so
+um on the planet let's just add this
+faux gravity attractor script and we
+also want to add a sphere collider and
+uh at the same time I'm going to go on
+my rocks and add a mesh
+collider just so that we can't walk
+through them and um our capsule which we
+can rename player will have a faux
+gravity body and of course the player
+controller
+script and the fa gravity body basically
+just needs
+a reference to the attractor so F
+gravity
+attractor
+attractor and in its update method it's
+basically just going to
+say
+attractor do attract
+my
+transform um so in the start method
+we'll just set up a private
+transform my
+transform which will just set
+to
+transform uh the reason why we do this
+is just it's a tiny bit of optimization
+um it's not very important you could
+just put in transform there but uh
+whenever I'm using transform a lot I
+like to just create a little reference
+to it and in the start method as well we
+just want to say rigid body because
+we'll have a rigid body to detect the
+collisions rigid body do
+constraints is equal to rigid body this
+time with a capital R rigid
+body
+constraints dot freeze
+rotation um and we Al when you say rigid
+body do use gravity equals false because
+all of well these two things the
+rotation and the gravity those are going
+to be controlled by the attract method
+in the
+attractor um so let's go to the
+attractor
+script and this will just have a public
+void attract which as we saw we'll take
+in a
+transform body
+and we'll have all of the attraction
+code in there but we just need a public
+float
+gravity and I'll set this to -10 by
+default
+um so let's go into
+the uh into the player
+quickly and let's see what's going on
+here did I save this no I don't think I
+did that's the
+problem um there's now a slot for our
+tractor so our tractor is the planet and
+I'll just drag that in
+there and um we're basically completely
+finished with this faux gravity um body
+script so everything else is going to be
+happening within this attract
+method so the first thing that we want
+to do is we want to figure out the
+direction of the player from the from
+the center of the of the planet um so we
+can do this by saying Vector three and
+we'll call this gravity up this is the
+up direction of gravity and it's equal
+to the position of the body so that's
+body do position minus the position of
+the planet transformed of position and
+we'll just normalize this value by just
+saying do
+normalized and for later on let's just
+create a vector 3 local
+up or maybe this is better called body
+up um and this is just equal
+to body do up uh so that's the direction
+that the that the body is currently
+facing so we always want
+um we want the body to be facing gravity
+up so we'll be sort of moving from the
+body up to gravity up
+uh
+so let's first of all add a force to the
+body's rigid body making it always head
+towards the towards the planet so we can
+say body do rigid
+body do add
+force and uh the force that we want to
+add is just gravity
+up times gravity
+so that will just be adding a force in
+the direction from the center of the
+planet to the
+player and now we want to deal with the
+rotation so let's create a quan which we
+call Target
+rotation and uh we want to figure out
+the rotation between two directions the
+the gravity up and the body up so we can
+say quter ion do from to rotation and
+you can see this takes in two directions
+the from Direction and the two
+direction and our from direction is the
+body up and the two direction well we
+want to go to gravity
+up and
+um this will basically give us the
+um the difference between these well the
+the sort of rotation
+between these is probably a better way
+to describe it and uh we want to add
+onto that the body's current
+rotation
+and with a cortan we can do this just by
+multiplying the body's Uh current
+rotation so now we want to make the
+body's rotation move towards this target
+rotation
+smoothly so we can say body do
+rotation is equal to
+quanan do slap which is basically lurp
+but spherical
+interpolation
+um and we want to go from the body's
+current rotation to the Target
+rotation and we'll just pass in some
+speed here say 50 multiplied by time.
+Delta
+time and that's RAR all the codee that
+we'll
+need let's just press
+play and we're getting a null reference
+exception let's see what that's
+about oh we need to add our rigid body
+to the player just forgot about that for
+a moment add rigid
+body and that should work so This falls
+down to the ground and you can see if we
+move it over here um
+it continues
+to well to work as you'd expect I guess
+and um Now All That Remains is for us to
+set up a basic player controller so we
+can actually properly test this out so
+um all we really need to do is create
+a public float uh we call this move
+speed and I'll set this to 50 in
+maybe and we need a private Vector 3 for
+our move
+Direction and in the update method I'll
+just set the move
+direction to a new Vector
+3 and for the X I'll just say input. get
+AIS
+row
+horizontal zero on the Y and uh for the
+Zed just input get get exess for
+vertical okay so we're getting some
+basic directional input there and at the
+end of this I'll just add do
+normalized and now since this is a rigid
+body that we're moving we want to do the
+moving code inside of fixed update as
+opposed to just
+update
+um and in here we'll use the rigid body.
+move position
+method and it takes well we need to give
+it the new position that we want to move
+to so first of all we can get our
+current position rigid body rigid body.
+position and we want to add in our
+amount that we want to move so that's
+obviously move
+Direction times move speed and we also
+want to multiply this by time. Delta
+time um but the only problem here is
+that rigid body. move Position will move
+it in World space and we want this to be
+in local space so that it moves with the
+curvature of the planet so the way we
+can uh convert this into local space is
+by saying
+transform with a mul T
+dot transform
+Direction and we can just put move
+Direction into those brackets
+parentheses um and
+now let's
+play and things are working so just to
+get a better view of things I'm just
+going
+to parent my main camera to the
+player
+and I'll just make it look down on the
+player um it would be better to create
+some sort of camera follow script but
+uh not going to bother with that for now
+maybe 20 is a good
+value and here you can see we have the
+same setup that I showed at the
+beginning of the video so that's pretty
+much mission accomplished so if you've
+got any questions just leave a comment
+and uh it's also worth noting that you
+can download the entire project file
+from a link in the video
+description I guess that's everything so
+I hope you you enjoyed the video and
+I'll see you next time cheers

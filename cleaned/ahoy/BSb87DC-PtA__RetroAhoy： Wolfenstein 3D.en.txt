@@ -1,0 +1,634 @@
+PC gaming has not always been so
+glorious there was a time before 3D
+acceleration before affordable
+components when arcades and home
+consoles Ruled The Roost and the IBM
+compatibles really were just expensive
+spreadsheet
+machines slowly but surely the prices
+came down and clock rate
+sword and this newfound processing power
+proved the Genesis for a new read of
+game Wolfenstein 3D is the grandfather
+of all firstperson Shooters and while it
+might appear primitive compared to more
+recent games much is owed to its
+Legacy so how exactly was the FBS y
+reborn what separates Wolfenstein from
+earlier
+attempts and does the franchise still
+hold up
+today war is thrilling dramatic and
+dangerous so it's no surprise that
+popular culture of the late 20th century
+is full of tales of Daring Do during
+World War
+II the most compelling don't focus on
+the main fronts but tell a more personal
+tale cits Where Eagles Dare The Great
+Escape a microcosm of War Tales of
+prisoners with a cunning plan for
+Freedom Castle Wolfenstein is early a
+game that takes heavy influence from
+such films a blend of stealth and action
+amidst a Nazi
+Fortress one of the first ever games to
+be set in World War II it's also where
+the Wolfenstein name
+began the game's Creator Silas Warner
+was inspired by a 1980 arcade game
+called berserk in which you the humanoid
+must Traverse room after room of robot
+threats it's impressive digitized speech
+and random ized room byro gameplay made
+for some tense moments and castle
+wolfenstein's transposition of this
+gameplay into a realistic wartime
+setting made it a must-have title for
+the early AIT
+machines a sequel Beyond Castle
+Wolfenstein added some new gameplay
+elements such as passes and bribes along
+with a new objective the assassination
+of Adolf Hitler in his bunker by
+planting a
+bomb the rapidly changing home computer
+Market meant that developer and
+publisher me software declared
+bankruptcy in 1985 and eventually closed
+its doors in
+1987 the stone walls of the Nazi Castle
+forgotten for
+now ID begins with a tale of two jnes
+John Romero was an accomplished
+allrounder with a passion for games and
+a wide pallet of skills Within game
+design John karmac was a socially
+awkward yet brilliant programmer and as
+it turns out the perfect Catalyst for
+Romero's
+passion both cut their teeth programming
+games for eight8 bit machines but the
+call of more powerful Hardware saw them
+translate their skills to the IBM
+PC together they made quite a team under
+a publisher named soft disk they put out
+a string of classic early PC titles
+month after month but working for
+someone else was starting to dampen
+their
+potential their talent in demand with no
+shortage of ideas from the deep in
+1991 It software was
+founded its defining trait was their
+technical prowess John karmac had The
+Uncanny ability to push boundaries and
+Achieve what was previously thought
+impossible one such threshold was the
+Quest for smooth scrolling on the PC
+while the consoles and arcades manage
+such Feats with a plum such as with
+Super Mario Brothers on the NES PC
+Hardware at the time just wasn't
+equipped to redraw large amounts of
+screen
+data the trick then is massive
+optimization adaptive tile refresh with
+plain color backgrounds so that for any
+given frame only a fraction of the
+screen needs to be
+redrawn the result was an efficient
+engine firing in all cylinders its
+performance turbocharged
+as a proof of concept ID were able to
+recreate the first level of Super Mario
+Brothers 3 as a tech demo and even sent
+it to Nintendo as a prospective PC Port
+of course Nintendo politely refused then
+much like today they were only
+interested in their own
+Hardware not wanting to put a perfectly
+good engine to waste ID decided to make
+their own platformer one that would
+eventually be known as Commander
+Kean released as sh in an episodic
+format with the first release in late
+1990 in the absence of Mario and Sonic
+The Adventures of Billy Blaze as
+Commander Keen are a well-remembered
+favorite of early PC gaming but over the
+next few years smooth scrolling became
+quite
+P the next Frontier lay in the third
+dimension fast-paced 3D action was the
+Holy Grail of early games there was an
+invariable trade-off between graphical
+Fidelity and frame
+rate maze war is possibly the first ever
+firstperson shooter emerging from MIT in
+1974 its level design was simple a
+grid-based map with all walls
+perpendicular this greatly simplified
+drawing the virtual Viewpoint with no
+expensive floating Point maths required
+to calculate
+angles such shortcuts would prove
+essential to early FP gu games
+simplified architecture with no
+verticality flat color surfaces in lie
+of texture mapping and a drawing method
+known as rayc
+casting games like midi maze on the
+Atari St made liberal use of these
+techniques eing out what Mega Power the
+machine had to construct a virtual
+maze essentially Pac-Man with a violent
+twist The Game's name comes from its
+support for up to 16 players over the
+st's buil-in midi interface a very early
+example of multiplayer
+Deathmatch ahead of its time the game
+was even ported to the original game boy
+in 1991 as faceball
+2000 notable for being the only game boy
+game to support 16 simultaneous players
+although this did require the connection
+of seven four-way Link cable
+adapters something was missing from
+these early attempts crude graphics with
+terrible frame rates clunky controls and
+the lack of a compelling single
+player its first attempt at an FPS was
+hover tank 3D a chance to test the
+viability of a ray casting engine on PC
+and A Primitive stroke on an otherwise
+blank gaming
+canvas it weren't the only developers
+thinking about a firstperson perspective
+the Ultima series had long been a
+favorite of PC Gamers and in 1989 a new
+persp perspective on the toptown RPG was
+conceived Ultima Underworld the stigan
+abyss was first demonstrated in 1990
+where it caught the eye of John
+karmac impressed upon seeing its texture
+mapped renderer it resolved to make a
+faster
+one the original catacomb games were
+essentially home computer versions of an
+Atari arcade game named Gauntlet a top-
+down two-dimensional Dungeon Crawler
+with a focus on
+action this core gameplay cycle from
+Gauntlet would persist becoming a part
+of the classic FPS formula clear room
+after room of enemies eat food to regain
+Health hunt for keys and find the
+exit cacom 3D was its first texture map
+game with the flat colors of hover tank
+replaced with more realistic bricks and
+stone the walls and ceilings remained
+plain but given the limited computing
+power and importance of a playable frame
+rate it was an acceptable
+concession also notable was the
+inclusion of an on-screen weapon the
+player's hand visible as you cast magic
+missiles although its EGA Graphics were
+crude nearly all the Essential Elements
+were in place texture mapped walls
+fast-paced arcade action and hordes of
+monsters to
+shoot with every year that passed PCS
+became more powerful the first 486 hit
+the market in 1989 and when paired with
+256 color VGA graphics and a 16-bit
+sound card nothing else could compare to
+such multimedia
+might of course this power didn't come
+cheap but the inexorable March of mors
+law men such machines will become
+increasingly affordable and increasingly
+common we were on the cusp of something
+great
+originally intended as a reimagining of
+the 8bit games M software's bankruptcy
+and Laps trademark meant that its next
+game could adopt the name of its
+inspiration get psyched in May
+1992 the world was ready for Wolfenstein
+3D the first episode was released as
+shareware 10 levels for free with the
+remainder purchasable VI mail order it
+was a solid model for sales in a pre-
+internet world with shareware copies
+freely spread on disk leading to Greater
+exposure and thus more overall
+sales those first 10 levels were enough
+to wet the pallet but not for a greater
+hunger wolfenstein's action was instant
+but its appeal
+enduring you start the game at the
+critical moment of escape the first
+guard slain his weapon yours now there's
+no going back your only hope is to press
+forward to find a way
+out with each door that trundles open
+there's the potential for surprise
+guards ammo treasure maybe an ambush
+perhaps a dead
+end enemies announce their presence with
+a brief shout but their calls are
+quickly followed by gunfire so a rapid
+response is demanded
+restore Health with Med packs hot meals
+or even dog food and replenish dwindling
+ammo supplies from dead guards or hidden
+cash one chamber cleared time for the
+next blooded adrenaline pumping Pockets
+full of treasure and a pile of corpses
+behind you you spy an elevator an
+exit the satisfying clunk of its knife
+switch offers only a brief reprieve
+however a greater threat awaits on on
+the next
+level what a thrill the graphics the
+digitized sound the intuitive action
+it's almost hard to imagine compared to
+today but in a world dominated by
+derivative Platformers the first person
+shooter was novel
+exciting
+spectacular of course old habits die
+hard and while Wolfenstein served up a
+taste of the future there are some
+rather more regressive design
+choices some elements betray the game's
+arcade influences limited lives a points
+tally and high score table today most
+FPS won't bother keeping track of your
+score and regenerating health and
+infinite retries are the
+norm less challenging perhaps but at
+least some of these changes are for the
+better some aspects of early FPS do
+Verge on frustration more often than
+reward
+for instance wolfenstein's level design
+can only be described as
+Labyrinth it's easy to become
+disoriented amidst the countless
+Chambers and winding corridors and some
+of the levels were intentionally
+designed as
+mazike getting lost is no fun nor is
+backtracking through previous parts of a
+level to hunt for a misplaced key
+necessary to
+progress conversely some aspects of the
+game are deliberately obscured and can
+provide Delight when discovered the
+castle is littered with secret push
+walls a gentle press in the right spot
+can reveal a new hidden
+location Beyond can lie vital supplies
+treasure
+shortcuts or even secret
+levels one such hidden floor is a
+tribute to Pac-Man a classic arcade game
+with a similarly mazike layout the
+ghosts are invulnerable can quickly
+drain your health and escaping their
+clutches is made all the more difficult
+by the lack of a topown
+view a first-person perspective does
+wonders for a game's ability to immerse
+the player in its world but for all it
+grants it robs the player of a sense of
+the character they
+inhabit an animated portrait in the HUD
+attempts to restore this link in
+Wolfenstein furtive glances left and
+right as you Traverse the castle a
+maniacal grin when you find a chain gun
+a bloody nose as you start to take
+damage deteriorating into a mangled mess
+as you approach
+death the portrait is dual roll then not
+only does it indicate your health much
+as it did in cacom 3D but it also helps
+to reinforce a connection to the
+character you
+play It's a small touch but a relatively
+effective one a human face for the hero
+of the story
+William Joseph BJ blaskovits a mountain
+of a man blue-eyed fair skinned a shock
+of light brown hair and a jawline to die
+for he represents everything the Nazis
+idolized a perfect Orion specimen but
+for the fact that he's the American son
+of a polish
+jew the irony makes the action a little
+more delicious that the naz's very own
+aspiration would ultimately destroy
+destroy
+them the Third Reich make for some
+pretty good bad guys and they have been
+a very popular choice for some reason
+since World War II human targets without
+too much moral opposition perhaps the
+product of Allied propaganda but who
+dare Express Sympathy for the greatest
+enemy of the 20th century who could
+condone their monstrous acts from the
+lowly guards to the better armed shoot
+Stuffle and highly mobile officers the
+digitized screams his enemies collapse
+are delightful in a grotesque sort of
+way what sound more satisfying than the
+Cry of dying
+Nazis the shooting aspect of orenstein
+draws from the gung-ho coinops that
+emerged in the late 8s light gun games
+like operation Wolf Run on Rails but
+offer a similar first-person Viewpoint
+down the barrel of an automatic weapon
+arcades were a big deal in the 1980s the
+best graphics and sound without
+compromising on gameplay it's hardly
+surprising that games for home systems
+attempted to emulate
+them they were also notoriously
+difficult after all their aim was to
+suck as many coins out of your pockets
+as
+possible computer and console games
+could afford to be more flexible
+offering a choice of difficulty
+levels and wolfenstein's options are
+quite
+memorable from the mildly insulting can
+I play Daddy to the meek plea of don't
+hurt me the more confident bring them on
+to the ultimate challenge of I am death
+incarnate these idiosyncratic labels are
+a cute affectation popular in early PC
+gaming along with variations on the are
+you sure you want to quit exit
+dialogue one of the most important
+things to get right in a first person
+shooter is the weapon
+selection and while Wolfenstein only has
+a handful there is a distinct hierarchy
+that influen later FPS
+games the knife is your fallback weapon
+no ammo required but only effective in
+very close
+quarters against single enemies it can
+suffice but attempting to assault a room
+full of ss Troopers will not end so well
+my you start with the pistol by default
+a slow firing option but one capable of
+dispatching most distant guards with
+just a few shots
+the machine gun is the first upgrade you
+find carried by the blue uniformed SS an
+automatic weapon that can more
+effectively tackle multiple enemies at
+once the chain gun is the most powerful
+offering rapidly spearing lead towards
+all and Sury tearing through crowds in
+short
+order all the bullet firing weapons draw
+from the same ammo pool and the optimum
+weapon Choice revolves around the
+ammunition economy the more powerful
+weapon kill quickly but are less
+efficient so the chain gun is best saved
+for the largest groups of enemies and
+the
+bosses each episode culminates in a
+final
+showdown an adversary much tougher than
+usual and packing more Firepower
+normally in the form of multiple chain
+guns you'll need to stock up on ammo and
+health before you proceed and a more
+cautious tack is essential especially on
+the less forgiving difficulties
+your reward for slaying the best
+opponents the Nazis can muster a slow
+motion instant replay and an invitation
+to tackle the next
+episode The Original Trilogy culminates
+in a Faceoff against the ultimate Evil
+Adolf Hitler complete with Mecha
+suit he's deceptively Nimble and packs
+four chain guns worth of
+Firepower still enough bullets and even
+the toughest foe will succumb
+first the destruction of his armored
+carapus and then a fight on fairer
+terms slay him and the game is over at
+last freedom
+awaits an escape from Castle Wolfenstein
+leaving behind only Hitler's bloody
+corpse and his final
+lament AA Al V ever
+Wolfenstein 3D would outsell all of its
+previous games with the share model
+proving effective in both marketing the
+game bya Word of Mouth and reducing
+distribution
+overheads critically the game reviewed
+well and Seed the seed for its future
+success Wolfenstein was ported to a wide
+number of platforms with the earliest
+being the Super Nintendo in
+1993 however with Nintendo's focus on
+familyfriendly titles they did insist on
+some
+changes for instance the guards speak
+English instead of German all Nazi
+symbols have been removed including
+Hitler mustache and the guard dogs are
+replaced with giant
+rats the graphics are also lower
+resolution as these 16-bit consoles
+couldn't quite handle texture mapping
+without sacrificing frame
+rate by the time later consoles came out
+such as the Atari jaguar and 3dio
+Wolfenstein had already been replaced by
+newer more exciting
+FPS the source code for the game was
+released in
+1995 which means that the game has since
+been ported to a wide variety of
+platforms with wolfenstein's easy tood
+design levels and episodic structure an
+expansion was inevitable and the prequel
+mission pack Spear of Destiny followed
+just 5 months after the original release
+with new levels new bosses and a new
+story line in which BJ has to recover
+the holy Lance lest the naris use it for
+some occult
+purpose these levels were later boled
+with two additional Mission packs
+collectively known as The Lost
+episodes these featured new art textures
+reskinned weapons and enemies and new
+sound
+effects otherwise it was essentially
+more of the
+same the Wolfenstein 3D engine saw
+limited use in other titles as it was
+quickly replaced by more advanced Tech
+Blake Stone aliens of gold was published
+in a similar shareware fashion by apogee
+it took a distinctly science fiction
+turn with ray guns and Aliens but
+otherwise the gameplay is quite
+familiar Capstone software released two
+titles with the engine Corridor 7 Alien
+Invasion and operation body count
+neither particularly
+successful bizarrely the Super Nintendo
+version saw a new lease of life in the
+unlicensed Super 3D Noah's Arc a
+nonviolent Christian game where the
+objective is to feed animals on the Ark
+in order to pacify
+them an official sequel was planned but
+ultimately rejected by ID they had
+bigger and better
+plans what might have been Wolfenstein
+3d2 was instead released as rise of the
+Triad by a in
+1994 based on the Wolfenstein engine it
+did feature quite a few enhancements
+over its intended prequel Dynamic
+lighting more reactive levels jump pads
+and pistols a
+Kimbo its later game stole the Limelight
+and Wolfenstein entered a state of dorcy
+the franchise given a quiet death in the
+shadow of
+Doom nearly a decade after Wolfenstein
+3D's or release it was time for a sequel
+a reboot a return to Castle
+Wolfenstein a studio named gry matter
+interactive were behind the game single
+player known previously for FPS titles
+such as Redneck Rampage and kingpen life
+of crime and ultimately merged into
+Treyarch best known for their
+contributions to the Call of Duty
+franchise it is an accomplished FPS of
+its era a modernization of some of the
+ideas in wolen 3D with technology
+permitting more lavish architecture
+atmosphere and
+character a smoothing over of The
+Originals primitive form and an
+effective marriage between the realistic
+tones of the Nazi Fortress and the more
+fantastic themes of occultism and
+Supernatural
+power the game was ported to both the
+PlayStation 2 and Xbox in the years that
+had passed console Hardware had become
+more capable of handling 3D scenes and
+the success of the PlayStation brand
+made for a broader console
+market now games like Halo Combat
+Evolved were driving the sales of
+console hardware and the FBS genre no
+longer belonged to the home
+computer originally planned as an
+expansion pack Wolfenstein enemy
+territory was instead released as a
+freeware multiplayer only game in 2003 a
+far better fate than outright
+cancellation dite it built on returned
+to Castle wolfenstein's multiplayer
+using the same engine and with similar
+objective Le team focused
+gameplay the emergence of mobile gaming
+and smartphones prompted the release of
+Wolfenstein RPG in 2008 a phone game in
+the vein of the earlier Doom
+RPG more amuse B than main course it
+served as a means to raise awareness for
+the series in anticipation of Blas
+ofit's next adventure in 2009
+developed by Raven software a studio
+long involved with FPS development with
+titles like heretic hexen and Soldier of
+Fortune under their
+belt wary of looking like another World
+War II shooter the occult aspect of
+Nazism with a major Focus mystical
+artifacts a tick it to another dimension
+with Limitless green glowing power
+lurking behind the
+veil unfortunately the game was given a
+relatively lukewarm reception written
+off as a generic FPS in a market to wash
+with
+them the franchise might have
+kickstarted the genre but its name alone
+grants no immunity from
+mediocrity there is a knife edge To
+Tread when trading on an Old Glory a
+fine balance between evoking the memory
+and feel of the establishing titles and
+still remaining modern
+Innovative and
+enjoyable with the tired state of modern
+FPS rekindling The Thrill of the
+franchise that started it all is more
+difficult than
+ever but Wolfenstein the New Order did a
+pretty good
+job developed by a newly formed Studio
+headed by former members of Star Breeze
+best known for The Chronicles of Ric
+games and the Darkness the New Order
+manages to evoke The Originals action
+and yet still feels novel and
+exciting defly constructed and
+remarkably well paced as well as
+riveting action and stealth tension the
+game does not spare you the more
+poignant
+moments a Qui a chance to reflect on
+events and to anticipate the path
+ahead a deconstruction of masculinity
+and the strong silent
+stereotype an explanation of what makes
+blasich
+strong and what makes him
+silent wol Stein is a franchise that
+straddles the majority of Gaming's
+history from The Originals in 1981 it's
+3D interpretation in 1992 and the most
+recent entries today it has been and
+will remain a definitive
+title It software showed the world what
+the IBM compatibles could do boring
+spreadsheet machines no more the home PC
+was a new center for arcade action and
+boasted a game the consoles envied
+today the franchise abides and PC gaming
+is in Rudder Health than
+ever Wolfenstein 3D exists at the
+perfect intersection technology passion
+and sheer
+accomplishment but the most remarkable
+thing what it did
+next was
+better thank you for watching and until
+next time fwell

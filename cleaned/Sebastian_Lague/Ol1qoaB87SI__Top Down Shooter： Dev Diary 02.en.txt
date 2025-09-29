@@ -1,0 +1,65 @@
+hi guys welcome to update 2 so as you
+can see I've been doing a bit of level
+designing um this is sort of factory
+level and the reason I've ditched the
+idea of randomly generated levels is
+just because I've discovered they can be
+really tricky to get the sort of
+difficulty progression right you know
+amongst other challenges of course um
+so over here on Unity you can see I've
+begun work on this um I'm just going to
+turn the enemy spawns off quickly so
+that I can show you around without being
+harassed um so first thing I want to
+show you is just the the work I've done
+on the weapons so um now you can see
+there are bullet shells and uh even
+reload animations
+actually and uh show you this for the
+shotgun as
+well
+and for the um the assault
+rifle and finally the submachine
+gun okay and now I have implemented a
+basic
+forklift um it's barely implemented you
+can see it's got no collisions um but of
+course that will be added and uh you can
+drive around and you'll be able to um
+smash into enemies and that sort of that
+sort of thing and uh there'll be some
+sort of fuel limit um so you can't just
+use this forever and we cost some
+certain amount points um anyway let me H
+out of here
+um I think
+that I should turn the enemies on so
+let's go here
+um and turn these guys
+on okay so they're little sort of weird
+spidery type guys they're going to have
+to have their Graphics improved a bit
+well I mean this whole area everything's
+going to have to have their Graphics
+improved but uh especially the the um
+the blood effect um but yeah this is uh
+just got some sort of antagonist in the
+game now you can uh can get some
+gameplay going actually and you can see
+your points are building up there and
+you can uh you can open doors now um I
+haven't actually worked on anything this
+way um there's not even floor in that
+part of the building
+um
+so let me just see if I can escape
+through
+here um and then the alleyway is just
+over through here and there'll be some
+sort of Storehouse here as you'll know
+if you were looking at the map in the
+beginning um so yeah that's everything I
+have to record and uh hopefully I'll be
+back soon with update number three and
+uh yeah I'll see you guys then cheers

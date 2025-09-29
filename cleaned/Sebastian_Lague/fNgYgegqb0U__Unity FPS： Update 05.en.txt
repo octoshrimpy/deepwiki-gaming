@@ -1,0 +1,32 @@
+hello and welcome to update 5 of my
+first person shooter project in unity as
+you can see I've added in the arms and
+also just a simple simple sort of user
+interface they're showing what you're
+buying and the price so you can see now
+muzzle flashes affect the lighting of
+surrounding objects and audio just got a
+little weapon switch animation also
+objects no longer clip into other
+objects so here you can see the gun
+doesn't go through the target and
+there's a new weapon the El KAG just
+demonstrating at it demonstrating a
+chair
+at the top left you can see there's a
+very simple HUD that shows your current
+weapon and then it's ammo and your
+health just below that if you're
+standing or let me just go to just
+mention as you saw there you can now
+sprint it doesn't actually affect the
+animations of the weapon yet but
+obviously it affects your speed see as I
+was saying if you're standing next to an
+exploding barrel now when it blows up
+are you health will decrease and
+currently nothing happens when it
+reaches zero but hoping possibly for the
+next update to add in low ragdoll death
+effect okay that's that's all for this
+update see an update 6 cheers

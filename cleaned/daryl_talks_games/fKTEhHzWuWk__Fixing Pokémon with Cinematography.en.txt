@@ -1,0 +1,788 @@
+this video is sponsored by the ridge
+wallet there are a handful of things
+that you will touch practically every
+day your phone your mouse your pet's
+little face your keys those succulent
+powdered boys and of course your wallet
+and having used the ridge wallet for
+half a year now I can tell you that it
+does not taste as silky smooth as a
+powdered donut
+but it is Silky Smooth to the touch the
+ridge wallet is an absolute thing of
+beauty especially if you're tired of
+carrying around a big bulky leather
+wallet that breaks down your posture
+with over 30 colors and styles over 50
+000 5 Star reviews and a lifetime
+warranty it's not hard to see why this
+wallet has been one of the best changes
+I have made in 2022 the ridge key Case
+by the way has been equally as
+delightful no more of Dean's art from
+The Iron Giant getting shoved into my
+pocket the key case is a complete Game
+Changer if you want to declutter your
+keys in fact the ridge has tons of
+products that you might adore although
+I'm still waiting on the ridge powder
+donut dispenser if you'd like to save up
+to 40 off on Ridge products through
+December 22nd just in time for the
+holidays visit ridge.com Daryl or follow
+the link in the description one more
+time that's ridge.com
+Daryl massive thank you to the ridge for
+sponsoring and with that said let's talk
+let's talk Pokemon
+I watch a lot of sports real and fake I
+like big crowds big competition big
+moments and to hear this sound as often
+as I possibly can
+but Daryl what does this have to do with
+Pokemon all right then let's talk
+Pokemon did you know that in Pokemon
+scarlet and violet when you use an
+attack like bullet sea that will land
+anywhere from two to five times it goes
+like this the attack animation plays we
+wait to see if it'll go again attack
+wait
+attack wait
+attack in Pokemon Stadium if you use an
+attack like this it goes
+yeah it's a hit but Daryl what does this
+have to do with sports
+well you see sports on TV are fun as
+hell much like Pokemon battles as a
+child growing up Sports as a grown-up
+are fast hard-hitting brutal elegant
+passes in football screaming through the
+air until they snap into place in the
+receiver's hands as they bring it down
+for a completion thundershocks and
+Coliseum pelted the target basketball
+players seem to take gravity as simply a
+suggestion when they find it opening for
+a slam dunk Hyper Beam on the Silver
+Screen looked genuinely dangerous
+baseball well baseball baseball is it's
+boring for like 95 of the game but when
+it goes It goes and what I've noticed
+over the years having seen almost every
+sport I love on TV as well as live in
+person is that it feels sluggish in
+person don't get me wrong it's exciting
+to be there the atmosphere of a big ball
+game surrounded by raving fans is a
+blast but somehow most of that intensity
+dissipates it it slows down it seems
+like the players are moving through
+water visually it's undercooked and
+that's not just a product of having bad
+seats by the way I've set close to the
+field I've set nosebleeds I've set
+ringside and I've set in the parking lot
+and watched on my phone and somehow the
+action felt faster and stronger from the
+parking lot
+and oddly this drunkenly sluggish
+perception is the exact sensation I have
+gotten from pretty much all of the
+recent 3D Pokemon installments Arceus
+and Scarlet Violet especially I'll give
+you an example that I think really sums
+it up nicely watch this bite attack from
+Pokemon Coliseum
+cool now watch this bite from Scarlet
+now before you immediately point the
+finger at the difference in character
+animations I'm gonna do something else
+let me add this box so that you can't
+see the Pokemon and I'll replay each
+here is Scarlet
+and here is Coliseum
+if I do the same for this spot from an
+aew show last year you might notice
+something similar even if you completely
+miss the action One Clip still seems to
+draw the eye a bit more because you see
+yes the Pokemon animations have not
+evolved well with the years
+unfortunately long gone are the days
+where Hunker would tip his hat to you
+for defeating him we are desperately far
+removed from Alakazam getting hit then
+psychically walking himself back forward
+with his fingers while he lounged in
+midair the internet has thoroughly
+lamented game freaks fumbling of Pokemon
+animations but I am not here to add to
+that pool of Tears instead what I'd like
+to do today is take you on a long walk
+on the beach maybe pick up some
+seashells watch the sun rise and talk
+your ear off about camera work I want to
+talk about why this feels slow but this
+feels intense why this hits hard and why
+this doesn't without talking about
+Pokemon animation
+we'll look at other turn-based battle
+systems Sports Cinema cinematic sport
+sweaty men and hopefully by the time
+it's all said and done we will have some
+practical advice for game freak and
+other developers that want to make a
+turn-based battle system that plays more
+fluid and hard-hitting then maybe it
+actually is after all the exact same
+thing is happening on this field and
+this field it's no accident that one is
+much more alluring to the eye
+let's talk about it
+there's this scene in The Raid too these
+two gentlemen are having a bit of a
+disagreement in the kitchen as you do so
+they are working through it and what I
+love about this scene is that like most
+great fights in cinema every impact is
+palpable the camera follows the
+Assassin's leg as Rama catches it on the
+left stays with it as it makes its way
+to the right pins up as the Assassin
+grabs Rama by the throat cuts to a new
+angle and follows Rama getting choke
+slammed onto the table you see it and go
+God damn this counter was countered and
+our eyes were directed to exactly what
+was important and the camera does a lot
+of this throughout this scene it follows
+as the assassinists swung around whip
+pans to sell the impact of the knee
+tilts to a Dutch angle to match his
+skull getting slammed onto the surface
+and pulls back at the same speed his
+face is pushed along the counter the
+camera follows the bottle smashing into
+his Dome and then We're Off to the Races
+what you notice in all of these shots
+and in fact a lot of shots and fight
+scenes is that the camera is locked on
+to exactly what's moving in order to
+doubled down on the cessation of motion
+whether that motion is jarring
+smooth
+or disorienting
+instead of the fight taking place in one
+still perspective by following the
+movement the camera can add impact to
+whatever action is being filmed not all
+action needs that help but it does help
+this is something that Hollywood action
+designer Young Lee who has worked on
+these films is a big fan of I did this
+seminar with Garrett Brown the creator
+of the study cam his big thing was
+always follow the action if if the
+subject is moving you're moving if the
+subject stops you stop I take that
+principle a lot in in the camera
+movement so if I see if I see you know a
+hook hook is coming this way so the move
+the camera is going to Dutch a little
+that way and when it stops when you do
+the blockch camera stops in this
+principle of following the action is
+what takes a football flying through the
+air from feeling like this to feeling
+like this it's a subtle thing that
+communicates a true sense of speed and
+fluidity to actions and it's why there
+are so many moments where battles and
+Pokemon nowadays just look
+foreign
+if we go back to the byte example in
+Scarlet we have a single static shot
+Gabite moves animated teeth appear in
+front of watchful watchful reacts to the
+blue attack done the camera sits still
+in this over-the-shoulder perspective
+reminiscent of the old Game Boy bouts
+the reason the Coliseum attack feels
+much more alive is because the camera
+follows the action like my dogs follow
+the ball you get a shot of Umbreon that
+dollies out as we read that it uses bite
+the camera attracts as Umbreon runs up
+cuts to Zigzagoon just as the attack is
+about to land shakes upon impact and
+whip pins as the Target Falls back so
+much more happens here before you even
+get to the animations and the same was
+the case in stadium we go from the
+attack animation shots then cut to the
+Pokemon being hit with a healthy dose of
+screen shake or the camera whipping back
+in response to the attack's velocity if
+you've ever watched an action flick or a
+pro wrestling match you've almost
+certainly seen the camera cut right as
+someone is getting punched or kicked or
+power bombed to make the blow feel more
+jarring than it actually is and this is
+exactly what genius sonority and
+Nintendo EAD liked to do with these old
+console Stadium style games now it's
+worth noting that Scarlett and violet as
+well as a lot of the 3D game free
+Pokemon games do in fact do this for
+some attacks and even take it a step
+further and use zooms and whip pans to
+add to the impact like here's a sequence
+from my Scarlet playthrough with the
+camera Zooms in for this Aqua tail backs
+out and then pans around to follow the
+play rough Landing it watches like an
+actual exchange in a fight but for some
+reason we only get that for some attacks
+while several others are left to just
+play out on that original static
+over-the-shoulder shot they kind of
+cleverly got around this in Arceus
+because you control the camera which
+means you watch the battle from whatever
+angle you want they really said fine you
+film it then [&nbsp;__&nbsp;] but it worked here
+and in Scarlet Violet for the open world
+aspects of both games during battle you
+can maybe peep over and see what other
+Pokemon are around check if you have any
+livestock buying tickets to watch the
+show maybe you catch a glimpse of a
+shiny just across the way maybe you
+panic and forget to save before you
+start the battle and it just [&nbsp;__&nbsp;]
+explodes yes you can look around and
+play Pokemon in first person if you
+really want to but with this Freedom you
+don't get the kind of intentional camera
+work that really sells the action the
+way it's meant to be felt game freak's
+philosophy seems to be to only pull out
+the fancy cinematography on big attacks
+whereas in stadium and XD even the
+debuffs and poison damage deserve their
+own shot
+Pokemon Colosseum has been my favorite
+battle system in the franchise for years
+but until I started researching for this
+video I didn't fully understand why one
+of those reasons is because the camera
+work in coliseum's battles is
+ridiculously active when Pokemon entered
+the arena attack get hit by an attack or
+are knocked out the camera is locked
+onto their most mobile point which means
+in instead of a static shot or simply
+screen shake when they get hit any
+amount they are knocked back is
+communicated not only in their actual
+movement but how the camera follows that
+movement when Larvitar gets slammed here
+the camera whips back with it when Golem
+comes out the camera is so sensitive
+that during his idle animation as he
+sort of stands at the ready you could
+almost feel him inhaling and snorting
+like an actual wild animal would you see
+the camera move with the animations and
+you're like
+I think I smell that Pokemon right now
+it takes what would ordinarily just be a
+character model and adds a bit of life
+to it and as an aside screen Shake is
+something we've all seen right black and
+white used it to communicate the weight
+of a Pokemon Landing lots of turn-based
+battle systems use it on impact but what
+I find even more impressive is how the
+tracking camera in Coliseum is a little
+bit more Dynamic than that it tells you
+not only how powerful the attacks it
+landed was but also a lot about the
+Pokemon that is being hit Metang is
+Airborne untethered when it's hit it
+tries to resist but then goes flying and
+recoil and so do we when camera Ops
+takes a blow he's sturdy the camera just
+buckles as he does and although I don't
+think it did it as well Stadium did this
+too watch how the camera sways to follow
+this goofy Jigglypuff knockout animation
+it out
+and I realize it's tough for Pokemon
+nowadays to really take advantage of
+this lock on camera philosophy because
+the character model animations aren't as
+well animated as they once were but
+there's still a lot that they can do for
+example the game freak camera shot since
+the beginning of the 3D era for a
+knockout has been to give a simple pan
+around upon knockout
+oh
+yeah
+they could always take a page out of the
+Final Fantasy 7 Playbook and simply have
+a different camera pan depending on the
+Pokemon depending on what enemy you run
+into in seven the camera will swing in
+and settle wherever best complements the
+situation if you're surrounded if it's a
+preemptive strike if the enemy is big if
+the enemy is small if the enemy is
+enemies adding some variety to The
+Knockout composition and going with
+something other than this exact pan
+every time would really go a long way in
+masking the monotony of the battle in
+Disguise some of the flat animations the
+same could be said for when Pokemon
+enter the field you could tell that in X
+and Y they were really trying with the
+start of battle we get a pan around the
+trainer to reveal the battlefield as
+they're throwing the ball for a really
+nice shot the screen shakes as the
+Pokemon pops in and then we get an old
+western need to snap Zoom to the
+Pokemon's face I likes that in Omega
+Ruby we get a call back to black and
+white where the screen shakes from the
+Pokemon hits the ground to sell their
+weight the camera does the same thing
+when I step on the scale in the morning
+then they kind of got away from that in
+Sun and Moon they drop the screen shake
+and sword and shield there is no fun
+zoom and Arceus you get neither Scarlet
+Violet doesn't do much there either when
+it comes to entering the field I would
+love to see gamefreak take the extra
+step and bring the screen shake and
+zooms back at least in some capacity and
+if they give all of the attacks the same
+treatment they give the big attacks then
+we would be cooking with fire go ahead
+and give poison damage and recoil and
+Buffs and debuffs their own shots as
+well a counter argument might be that if
+you do that then the big attacks don't
+feel as big by comparison I don't fully
+agree but I see your point another piece
+that I think we've been ignoring a bit
+is that not just Pokemon but most
+turn-based RPG battle systems are split
+into two phases the point where the
+attack animations are played and the
+point where you are navigating a menu
+deciding what to do next some time-based
+battle systems overlap these two phases
+but to keep in line with Pokemon's
+design let's stick with true turn-based
+camera work game freak's biggest flaw in
+battles lies here in my opinion the
+Reliance on this static
+over-the-shoulder shot like we said it's
+a callback and that warms our hearts but
+it has a few issues for starters if you
+watch a ton of battles and I actually
+mean proper Gym Battles of scarlet
+Violet where you don't control the
+camera like an Arceus you'll find that
+this is the shot game freak likes to
+default to the most anytime anything is
+about to happen select a move return
+here attacks finish return here gym
+leader talks return here real quick go
+to b-roll Ayano is about to send out a
+new Pokemon let's read it from here the
+same goes for pretty much every 3D game
+freak Pokemon it's sort of their loading
+screen disguise for battles their crawl
+between the cracks and big Triple Eight
+titles a lot of time is spent here in
+this static shot if they must keep this
+one subtle thing that they could do is
+take a page out of octopath traveler's
+book
+you see in octopath most of your time in
+battles take place here as you select
+what to do next but somehow it feels
+much more natural by comparison and I
+think that's because it's not truly a
+static shot if you hit it with the black
+box from earlier and compare you'll
+notice that the camera is sort of
+handheld it's flowing it's moving it's
+vibing it's breathing with the pace of
+the battle yes there are dollies in and
+slow down to accentuate the animations
+but a great majority of your time is
+spent here as you decide how to use your
+turns and because it's not completely
+still it's a lot less like characters
+are just standing around waiting to
+attack in an RPG another way to prevent
+the whole standing around thing is to
+have your characters dance between terms
+like in Mario and Luigi's Superstar Saga
+this has nothing to do with cameras it
+just makes me smile I believe library of
+ruina and shin Megami 10 side do the
+handheld active camera as well and it
+adds a level of urgency that you miss
+out on when you're just sitting in one
+spot don't get me wrong static shots and
+film have their place in action as well
+like there's this one in John Wick where
+you don't actually see all of the fight
+because it's filmed in the hallway of
+this Library when you watch you kind of
+become a bystander and it's almost
+comedic but in the very same scene we
+get another mostly still shot from the
+floor that does have just enough
+handheld movement to complement the
+brutality of this fight
+in a nutshell the camera's sitting still
+for a long period of time is the enemy
+when you're trying to portray
+heartthrobbing action which is why a
+static shot like this if it must be
+there for Game Freak to load between
+attacks could be greatly dressed up with
+a little bit of an active camera that
+dances with the ferocity of the battle
+as opposed to being sat on a tripod in
+the corner and again game freak haven't
+completely [&nbsp;__&nbsp;] the bed while you are
+selecting your attack there is a b-roll
+that plagues to vary up what you're
+looking at and add a bit of flavor to
+the scene you get close-ups of the
+trainers the Pokemon pans over the
+battlefield wide shots to add some scale
+like you sometimes get in sports I
+really enjoyed these wives and sword and
+shield and made the battles feel Grand
+in scale before you even dynamaxed which
+I still contend should be called Kaiju
+morphing the reason sword and shield had
+these giant wides by the way was to
+establish space for the giant mons
+before they came out or at least that's
+why I think they were there establishing
+Space is really important in
+cinematography this cut we talked about
+earlier wouldn't make sense without this
+overhead pan in between every turn it
+shows you the space the Pokemon are
+traveling through having seen this our
+minds can fill in the blinks of what
+happened between here and here it's why
+stadiums one and two started each turn
+like this and why some attacks in this
+over-the-shoulder perspective are kind
+of awkward without a cut the space in
+between is unused there's just a sudden
+bear trap on the other side sure with
+beams or projectiles it's fine but not
+every attack is a long range it's
+equally important that if space is
+established then it's for a purpose
+remember that big Force push moment and
+Revenge of the Sith well before we get
+to that and this sequence comes to an
+end we cut wide to show how big the room
+is first then cut really close to sell
+this dire struggle between two former
+friends so that when they go flying it's
+not too jarring or confusing we know
+where they are we know why we were just
+shown this wide shot of the room and we
+understand the consequence of them being
+blown back this is what the menu b-roll
+does for Pokemon and specifically what
+the super wide shot does for Dinah and
+giganta maxing as a viewer if you show
+me the space it tells me that it will
+have a purpose which is why I think this
+really wide perspective is only in sword
+and shield fans flying space Wizards
+giant Pokemon everything on camera
+should be intentional
+speaking of intention one thing I love
+that Atlas games do is shift the camera
+depending on what you are selecting in
+smt5 when you toggle between enemies to
+decide whom to attack the camera snaps
+to them such that they are centered in
+the shot the same goes for Tokyo Mirage
+sessions which also adjust the camera
+based on where you are in the menu it
+starts up close as you select what
+action you'll take whip pans around once
+you've opened the skills menu and pulls
+back wide and snaps to which Target you
+like to hit once you've decided on an
+attack the menu has made it exciting
+this way it's much more fitting with the
+pace of battle that we imagine these
+fights to be and deciding what to do
+invites you to be an active part of the
+process that's involved with the action
+rather than just an auxiliary necessity
+while your party stands around mid-fight
+of course some of this doesn't work when
+it's a 1v1 Pokemon battle and there's
+only one target but it just goes to show
+that if you want to you can get a little
+more creative than a menu and some
+b-roll but when you take the dynamic
+menus the snap zooms the shot to
+establish space the screen shake the
+tracking cams the whip pan is the active
+shot and put it all together you can see
+how powerful a tool camera work can be
+in any generation it's the reason the
+game like Valkyrie Profile from 1999
+feels somehow way more free-flowing than
+this feels like a low blow okay allow me
+to reel this fish back in a bit we need
+some balance I saw a post on Reddit back
+in 2020 that I think best illustrates
+that um throwing everything at the wall
+to see what sticks just makes a mess
+what this gentleman does is find a
+random week of pro wrestling find a
+random match from each show that week
+and on a random minute in each match
+count up how many times the director
+cuts to a new angle like we said earlier
+cuts are good for selling impact and
+since pro wrestling is more of a violent
+storytelling dance than a real fight
+cuts are used to sell the moves
+he makes the point that WWE's stuff
+especially Monday Night Raw gives him
+headaches because there are just far too
+many Cuts it's jarring and he would love
+some still shots so that his mind can
+actually digest the action it's the same
+feeling I got watching this scene from
+Snake Eyes it's a fun fight but there is
+so much uninterrupted camera shake that
+even editing this I have to look away
+and I think we've all seen scenes in
+movies like this that just felt
+overcooked he references a Jackie Chan
+interview from a video by every frame of
+painting which makes this like a
+reference within a reference reference
+section
+and in that video Tony makes the point
+that a lot of Jackie's fights work
+because there aren't too many cuts by
+staying with one static shot it allows
+the rhythm of the fight to unfold in the
+choreography itself to Stand Out by
+chopping and slamming fights up like
+this you tarnish would might otherwise
+be impressive to the naked eye Cuts
+definitely have their place as do zooms
+and whip pans but sometimes the action
+itself is enough probably the best
+example of this is the old boy hallway
+fight if you haven't seen it it's
+tremendous and it all takes place in one
+continuous shot no cuts no zooms no
+screen Shake just a dolly to track the
+action and it allows the viewer a chance
+to soak up everything on screen as it
+happens every detail every swing every
+kick every stab every tear every grasp
+it's a buffet for the pupils a moving
+museum piece it's plenty for you to take
+in all at once without the need to trick
+the eye with overwhelming camera work
+simply a genuinely raw and gritty
+experience
+Pokemon however does not have this level
+of choreography so we have to dress
+things up a little bit I think the
+lesson here if you're wanting to make a
+captivating turn-based battle system or
+our game freak is to strike a balance
+between throwing out so much fancy
+camera work that is jarring to the eye
+and barely using it at all what you want
+is to use everything we've talked about
+today intentionally to dress up where
+animations fail you want to stitch the
+battle and the players decisions during
+that battle together such that every
+turn and every action flows and crashes
+just like an actual Showdown would and
+when you do it right when you bring all
+these ingredients together harmoniously
+you get Persona 5. boom pull off the
+mask cut wide to establish space enemies
+pop out we see them all tiny screen
+Shake as they each materialize camera
+pulls back more at the squad circuso
+lays onto the battlefield Persona what
+we do on camera pans back as you crack
+open the menu wait a minute order let's
+think of about it camera pans back nah
+I'm good I'm good camera Emoji's back in
+what if I pull out the blicky camera
+goes all Western over the shoulder
+perspective enemy down the barrel which
+one's catching the slug wait a minute
+let's get them all in one go Persona
+select them all camera pans up here it
+comes baby hit him with that screen
+shake this is what I really sound like
+when I play this game by the way up
+until now one continuous shot no static
+cam no Cuts Persona 5's battle system is
+oozing with style but everyone always
+points to the menus the animations and
+the music not realizing the camera is
+the unsung hero the offensive line
+shooting little fireworks through your
+visual cortex page turns between turns
+screen Shake zooms tracking cams nothing
+is without intent everything only serves
+the purpose of flowing to the next bit
+of action there is a rhythm to each and
+every encounter which is exactly what
+you want in a turn-based battle system
+and this whole video has been about
+Pokemon but one of my favorite titles on
+Final Fantasy 10 is just as guilty as
+sitting around on a tripod as well for
+good stretches of that game not every
+game can or should go full Hollywood but
+we need more personas we need more games
+like grandia 3 where the camera follows
+the focal point of the battle and Bobs
+and weaves between encounters to
+wherever the action happens to be it has
+cuts when they're needed but it holds on
+to these continuous shots as long as it
+can you watch a battle for too long and
+Michael Keaton walks in this isn't
+grandia 3 it's Birdman
+the same can be said of Valkyrie Profile
+like we mentioned earlier wide to
+establish space zooms to direct your
+attention to the action tracking cams to
+sell the intensity of attacks I still
+haven't touched the Yakuza franchise but
+I'll be damned if it doesn't do this
+exact same thing and once again these
+games all get the opportunity to do a
+lot more with their camera than Pokemon
+does because we're talking several
+characters and enemies on screen at once
+instead of just a tennis match so maybe
+the real solution is to give us more
+double battles or even bring back those
+funky rotation battle from black and
+white and I get that exploration is this
+generation's wet dream for pretty much
+every AAA game franchise but along the
+way game freak let's not neglect one of
+the most integral parts of the
+experience Pokemon battles can be Leaps
+and Bounds more visually stunning than
+they are now before you even touch the
+animations or the other issues
+anyways I hope that this video was of
+value to you and I suppose in closing
+the love for this franchise is
+unparalleled it's evidenced in the fact
+that Pokemon is the highest grossing
+media franchise of all time the internet
+collectively wept when Ash finally won
+the championship for the first time this
+year I haven't seen a stocked show of
+Pokemon cards and a Target in over three
+years and the sales for scarlet and
+violet in one week were unprecedented as
+much as I would love for the Pokemon
+company to go hire monolith soft or
+Atlas or intelligent systems or Jesus
+they could probably hire Jesus with that
+kind of money to develop their next
+Pokemon game
+there is a charm to game freaks work a a
+heart behind their version of Pokemon
+that I don't know if I'll ever be able
+to not miss if they don't make these so
+if you're listening game freak go watch
+an action movie go watch some sports go
+watch some wrestling go play Persona go
+play grandia go play with a camera and
+follow the action
+foreign
+hello thank you for watching thank you
+for
+a great year this isn't descriptive can
+you tell my dear friends it has been a
+lovely 2022 and I am tired what is going
+to happen next is I'm going to rest for
+a couple of weeks this is the last
+upload of the Year I'll be back probably
+mid to late January roughly it's been
+it's been a very fun year and I've
+learned a lot about myself this may not
+have been the most the best performing
+year for the channel but it was the best
+for my personal growth I learned a lot
+about myself as a writer as a Creator as
+an editor and I feel like I'm starting
+to understand
+how to make videos that I don't
+necessarily feel obligated to make more
+so videos that I'm actually proud of and
+that is a wonderful feeling before I go
+I want to say thank you so much to all
+the patreon supporters who make this
+show possible especially this month's
+featured patrons
+Ulrich oh my my
+Jake Adams
+calamite golden Pat Austin van heitzma
+silveron and Coco Marie
+I did all those in one take that was
+nice if you want to join the patreon and
+help support the show for one dollar a
+month you can get all kinds of bonus
+content live streams early access
+thumbnail preference voting all that
+nonsense it's over here there's gonna be
+a button I'll put on screen make sure to
+go hit that up donate to the show if you
+want and have a lovely holiday season
+for my family to yours happy holidays
+Merry Christmas Happy Kwanzaa happy
+Hanukkah anything that you celebrate
+this time of year just please enjoy some
+time with your family enjoy some time
+with your loved ones enjoy some time off
+rest relax get ready for the new year
+and as always my friends please
+have yourself a damn good one

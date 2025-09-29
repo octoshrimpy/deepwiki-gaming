@@ -1,0 +1,289 @@
+welcome to this Unity series on creating
+a nice reliable little platformer
+controller which can handle slopes
+moving platforms and uh it's just
+generally quite trustworthy so uh just
+to give a very rough overview of how
+this whole system is going to work uh
+there's basically two scripts the player
+script which is responsible for
+receiving input so say you're moving uh
+five units to the right and due to
+gravity you're falling seven units down
+it then takes that velocity vector and
+sends it to the other script which is
+the controller script and then the
+controller script's task is to move the
+player but obviously constraining to
+collisions which it does by firing out
+Rays first horizontally and uh then
+vertically in the direction that the
+player is moving so obviously it gets a
+bit more complicated than that once we
+start dealing with slopes and all of
+those sorts of things but that's really
+the simple idea at the heart of the
+controller now another detail I'd like
+to quickly mention
+is that as you can see the Rays aren't
+actually being fired from the exact edge
+of the players's uh bounds but rather
+from a small width inside of them uh
+which we refer to as the skin width and
+the reason for this is so that when the
+player is say resting flush on the
+ground we still have a small amount of
+space within which we can effectively
+fire the Rays a final point I'd like to
+bring up just for anyone who's wondering
+why we bother with all of this very cast
+stuff when we could just use a a uh
+rigid body to handle all the Collision
+detection for us um it's been my
+experience in the past that the raycast
+controller handles slopes and moving
+platforms far more consistently than the
+rigid body and also that it gives one
+sort of far greater fine-tune control
+over the player movement so with all of
+that said let us begin programming all
+right so in unity I'm going to create a
+new project and I'm going to set it to
+2D uh which just changes some of the
+default set settings and I'm just going
+to find a good place to store it and
+call it
+platformer episode
+one all right so now uh first thing I
+want to do is just change this camera
+color I've never liked the shade of blue
+for whatever
+reason and let's create a folder called
+scripts and inside of here we're going
+to create our two cop scripts as I said
+we've got our player for the input and
+the other one is the 2D controller so
+I'll call it controller 2D since we uh
+can't start a script name with a
+number all right with that done let's
+create a new game object um we'll be
+importing a nice Sprite later on but uh
+for now let's just work with a simple
+quad so I'm going to remove that uh mesh
+collider and let's also create another
+folder in which which we can store some
+materials so I'll create a new material
+call this our player and just assign it
+quickly and I'm going to make this an
+unlit color just pure white for the
+moment and now in our scripts let's go
+into the player
+script and I'm just going to zoom in so
+that you can see the text nice and big
+and uh in our start method we're going
+to want to get a reference to our
+controller so let's create controller 2D
+and we can just call this controller and
+in start we'll say controller is equal
+to get component of the type controller
+2D all right now whenever we just assume
+that our object has a certain component
+it's good practice to actually make that
+a required
+component by just typing require
+component type
+of controller
+2D all right and if we now go into our
+controller 2D script um we can say here
+at the top require
+component type
+of box collider 2D so that we know the
+sort of bounding area of our
+character and we want to create a
+reference to this box collider so we'll
+say box collider 2D you can just call it
+collider and in the start
+method
+oops we can say collider with a small C
+is equal to get
+component of type box collider
+2D and if we save and go back into Unity
+we can just rename our quad to something
+more helpful like player and I'm going
+to drag my player script onto it and you
+can see it automatically adds the
+controller 2D and the Box collider 2D
+since those are required
+components and uh also if we try to say
+for example remove the controller 2D
+script we'll say you can't because the
+player script depends on it um let's
+create a new layer called
+player and
+uh assign that to our player object and
+let's also while we're at it assign the
+default called player tag to this
+object and now let's go back into our
+controller
+2D and um we're going to do some setup
+work
+so the one thing we'd really like when
+we're doing all of our raycasts later on
+is to be able to easily get any of the
+corners of our box collider so um we're
+going to create a little struct to store
+uh these positions
+and we can call this something sensible
+like raycast
+Origins and this is going to store a
+bunch of vector twos so let say public
+Vector to top left and top
+right and also public Vector
+2 bottom left and bottom
+right all right so
+now we want a reference
+to our rast
+Origins and we want a method a void for
+updating the raycast
+origins and in this method we want to
+get the bounds of our collider so we can
+create a new bounds uh we can just call
+it bounds and that's equal to collider
+do
+bounds uh collider with a small C
+collider bounds and now we want to
+shrink those bounds so that on all sides
+it's inset by skin width as I was
+talking about earlier so let's first of
+all create a constant float uh the const
+keyword just meaning that we can't
+change this value once we've set it um
+so we can set that equal to say
+0.15
+um I have to give it a name of course uh
+skin
+width um now we can say bounds.
+expand and we want to expand it by the
+skin width multiplied by -2 so that it's
+actually shrunken in on all sides by
+skin width then we can say raycast
+Origins and we can go through them all
+bottom left will be equal to a new
+Vector
+2 um
+with the x coordinate being
+bounds. Min dox and the y-coordinate
+being bounds. Min
+doy and I'm going to copy this four
+times so the bottom right will be equal
+to bounds.
+Maxx and it remains bounds. Min doy for
+the top left there'll be bounds. Min dox
+and bounds. Max doy and finally for the
+top right that will be Max for both of
+these so the next thing that we'll want
+to do is to create two public inss um to
+Define how many rays are being fired
+horizontally and vertically so the first
+one I'll call horizontal Ray count
+and I'll just set that equal to four by
+default I'll just copy that and the next
+one we can call vertical Ray count and
+uh then we're also going to want to
+calculate the spacing between each
+horizontal and each vertical Ray
+depending on how many we've chosen to
+fire um as well as of course the size of
+the bounds so we'll create two floats uh
+horizontal Ray spacing
+and
+vertical ah I can't type vertical Rays
+spacing all right so now we'll create
+another
+void which we can call calculate Ray
+spacing and in here we're once again
+going to want to get the bounds so I'll
+just copy that line of code rather those
+two lines of code and uh next I want to
+make sure that horizontal Ray count and
+vertical Ray count are both greater than
+or equal to two um since when we're
+firing them there needs to be one in
+each
+Corner uh so we can do this by saying
+horizontal Ray count is equal to math F
+do clamp and we pass in the value we
+want to clamp which is in this case
+horizontal Ray count and then the
+minimum value is going to be two and I'm
+not going to set an upper bound it can
+be as high as uh you want to set it so
+you'll just say int. max value and I'll
+just copy that for the vertical Ray
+count just paste that in there as
+well so now that we are absolutely sure
+that we have at least two being fired in
+the horizontal and vertical directions
+um we now want to calculate the spacing
+between each Ray so in the case of the
+horizontal Ray spacing this is going to
+be equal to the uh the size of the
+bounds on the Y
+AIS divided by the horizontal Ray count
+minus1 and this calculation seems to
+make sense because if say horizontal Ray
+count was equal to two then we'd be
+dividing bounds do size doy by 1 meaning
+that the spacing in between our two rays
+would be the entire length of the uh of
+the bounds doy and that's pretty logical
+so uh let's move on to the vertical Ray
+spacing which is pretty much the same
+story so I'm just going to copy and
+paste that and say vertical Rays spacing
+is equal to bounds. size dox divided by
+the vertical Ray count minus
+one all right now just to test that this
+is all properly working let's create an
+update
+method and each frame we will update our
+array cast
+Origins and we'll recalculate our array
+spacing and then we can have a little
+for Loop for in I equal to0 I less than
+vertical Ray count
+i++ and let's just uh say debug. draw
+Ray so we'll start from our raycast
+Origins do bottom left and uh each
+iteration we will add Vector 2. right
+multiplied by vertical Ray
+spacing multiplied by our current
+iteration and then for the direction we
+can just say Vector 2 do up multiplied
+by say
+-2 and let's make the Rays red
+all right
+so let's go into
+unity and uh press
+play and as you can see
+the Rays seem to be working they are
+fired from a uh small inset of skin
+width inside of the bones and uh we can
+move this around and the Rays move with
+it
+um me just drag this
+out we can even scale this and uh the
+ray spacing is properly
+recalculated and we can also of course
+change on the Fly the amount of vertical
+rays that we have and it's being
+constrained to two as we set up so uh
+that all seems to be working very nicely
+and uh I'm going to end part one there
+now that we've got all of the menial
+work out of the way and uh in episode 2
+we'll start with our Collision detection
+so until then cheers oh wait you can
+download the source code if you want
+from the
+description all right bye

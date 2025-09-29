@@ -1,0 +1,315 @@
+Hi everyone, welcome to episode 9. So
+what we're going to be looking at today
+is how we can spawn in a given number of
+obstacles at sort of random tiles in our
+map. Uh the easiest way to do this, of
+course, would just to be to loop through
+the number of obstacles that we want to
+spawn in. And uh with each iteration in
+the loop, just get a random x and y
+coordinate to spawn the obstacle at.
+Now, one problem with this, of course,
+could be that uh we get two random
+coordinates that by chance are the same
+and then we end up spawning one obstacle
+on top of the other, which isn't really
+ideal. So, uh we can get around this
+problem by instead uh creating an array
+of all of the coordinates in our map and
+then performing a random shuffle on that
+array and then just taking the first
+however many coordinates out of that
+array as our random obstacle points. So
+that's what we're going to be doing. Uh
+the shuffle method that we'll that we'll
+use is called Fisher Yates. And uh going
+to have a quick look at that now. So
+this method of shuffling is nice and
+simple. Uh to demonstrate it quickly,
+I'm just going to draw four cards
+labeled A, B, C, and D. And if these
+were in an array, then they would of
+course be indexed as 0, 1, 2, and 3.
+Now, we want to loop through all the
+cards in our deck. So uh we'll first
+have i= 0. Then i= 1, i= 2, and finally
+i= 3. So now if we call n the number of
+cards in our deck, so in this case four,
+at each step in the loop, we're going to
+get a random number somewhere between i
+inclusive and n exclusive. So for i
+equals 0, it will be a random number
+between 0 and 4. Meaning that the
+possible random numbers we could get
+from that would be 0 1 2 and 3.
+Let's say it gives us the random number
+one. Now we swap element I with our
+random element. So we swap zero with one
+and we get a deck that's now arranged B
+A C D. Then we can do the same thing
+with I equals 1. So we get a random
+number between 1 and four. Let's say it
+gives us three. Then we swap uh the A
+with the D to get BDCA. So, as you can
+probably see, what's happening here is
+that each time we pick a random card to
+shuffle, it gets moved to the left side
+of the array so that it doesn't get
+chosen again. So, just to finish this
+off, uh let's look at the third
+iteration of our loop when I equals 2.
+So, we get a random number between 2 and
+4. Let's say that's equal to three. So,
+now we swap A and C and we get the array
+BD A C. Now in our final iteration when
+i equals 3, you can see that our random
+number will be from three to four. And
+because it's four exclusive, the only
+random number we can get is three, which
+means we'd be swapping element three
+with element three, which doesn't change
+anything. So for this reason, we can
+always ignore the last
+iteration. So a shuffle method like this
+can be useful in a number of cases. Um,
+it's not really limited to our map
+generator class. So, I'm going to create
+a new C# script uh called something like
+utility and uh we can just put all
+methods that are just sort of generally
+helpful across our entire project in
+there. So, this is going to be a public
+static class so that we can easily
+access the methods inside of it and
+doesn't need to extend from MonoBehavior
+and doesn't need to use Unity engine
+either. So we want our shuffle method to
+be public and static and we want it to
+return the shuffled array but we don't
+know what type of array it is. So we can
+just use this uh sort of unspecified
+generic type t. So we want an array of t
+objects and we can give the method a
+name shuffle array and we say that it
+takes in type t and then for the
+parameters we want to give it our
+unshuffled array. So that will be the
+array of type t called array. And we
+might also want to give it a seed so
+that uh we could make it always shuffle
+an array in the same order. So int seed.
+All right, let's create a
+system.random object. We can call this
+our pseudo random number generator. This
+is equal to a new system.random object
+and we can give it an integer seed. So
+that's great. Pass in
+seed. Now we want to do that for loop
+going through all the elements in our
+array. So four int i equals z i less
+than array.length minus one. remember
+minus one because the last uh iteration
+of the loop we can discard as we uh as
+we looked at
+earlier I increments by
+one and we can say integer our random
+index is equal to and we say pseudo
+random number generator next so we can
+give it a minimum and a maximum value so
+following the algorithm that will be I
+and N the length of our array. So
+array.length. And now we want to swap
+element I with our random element. So uh
+we first need to store one of them so it
+doesn't get overwritten. So we can say t
+and we can call this our temporary item
+is equal to and uh from the array we can
+get our random index item. And then we
+can say all right the array at the
+random index is now equal to the array
+at
+i. And finally the array at I is equal
+to the temporary item. All right. So
+finally all we have to do is return our
+now shuffled array. So very very simple
+algorithm. Very nice. Um let's go into
+the map generator class. And I want to
+start off by generating all the
+coordinates for the tiles in the map. So
+uh a coordinate is just representing an
+integer x and an integer y value. So
+down here let's quickly create a public
+strruct uh
+coordinate okay with
+a public int x and a public int y. And
+we can quickly make a constructor for
+this public coordinate. Uh takes in
+underscorex underscorey. And we can
+assign those quickly. x
+equals underscore x. And likewise y
+equals
+underscorey. All right. So now we want
+to store all of the coordinates for the
+tiles in our map in a list. So we're
+going to have to say using
+system.colctions.generic
+generic and we can create over here a
+list of coordinates which we can call
+all tile coords and at the top of our
+generate map method we can say all tile
+coords equals a new list of
+coordinates and we want to uh loop
+through all of the tiles. So let's just
+copy this loop quickly and we can say
+all tile coords add and we can add a new
+coord with a value of x and
+y. All right. So now we want to create a
+new variable to store the shuffled
+coordinates. Um we could use a list for
+this as well, but I'm going to use a Q
+instead. And you'll see why this makes
+some sense in a moment. So Q of
+coordinates we can call this shuffled
+tile
+coords. All right. And at the bottom
+here we can just say shuffle tile coords
+equals new Q of coords. And uh this can
+take in a innumerable collection of
+coordinates. So uh we can just pass in
+utility and dotshuffle array and into
+that we'll pass our uh all tile
+coordinates list which we need to
+convert to an array uh because shuffle
+array takes an array of course. Um okay
+so now we've got a shuffled Q of
+coordinates. We can create a public uh
+coordinate method which we can call get
+random
+coordinate and all we need to do to get
+the random to get a random coordinate
+now is to just return the next item in
+the queue. So we can say coordinate
+uh random coord is equal to the
+uh the shuffled tile coordinate q dot dq
+to get the first item out of it. And
+then uh we want to add that random
+coordinate back onto the end of the que.
+So we can just say shuffle tile
+coordinates.nq
+NQ random coordinate and then we just
+return our random
+coordinate. Okay. So after we've uh
+after we've created all the tiles here,
+let's um let's specify a number of
+obstacles to spawn in. So say int
+obstacle count equals maybe 10. All
+right. So we want to loop through all of
+those four. Int i equals zero. I less
+than obstacle count I incrementing by
+one each time. Um we want to now say
+coord random coord equals get random
+coord. Okay. Now we want to convert this
+coordinate to an actual vector 3 in our
+game world. And of course we want to use
+the same conversion that we have over
+here. Um it would be a bit redundant to
+sort of type that out again over here.
+So rather what I'm going to do is create
+a method a um a vector 3 method called
+something like
+coord can take in an integer x and an
+integer
+y and it just returns this conversion
+over here. So I'll cut that can say
+um
+return that. And now over here we say
+tile position is equal to coordition and
+we pass in the x and the y. All right.
+Can do the same thing over here. We can
+say vector 3 coord uh no
+rather obstacle position is equal to
+coordition and we pass in random coord.x
+and random
+coord.y. And now we want to actually
+instantiate our obstacle. So let's let's
+go up here and make a obstacle prefab.
+Public
+transform obstacle
+prefab. Okay. And we can say transform a
+new
+obstacle is equal to instantiate our
+prefab. For the position we of course
+give it obstacle position doesn't need
+any rotation. So quonium.identity
+identity and we want to cast that as a
+transform. So that should be more or
+less working. Let's save and go into
+Unity. Got some errors. Um the first one
+is that
+our our shuffle array method takes in a
+seed as well as the array. So uh over
+here just make an integer. Let me
+actually make this public. public int
+seed. Maybe give that a default value of
+10 for whatever reason. And we can say
+uh pass in the seed over here. All
+right. Do I have any other errors? Nope.
+That's it. Let's create a cube for our
+obstacle. I'm going to give that
+um the obstacle material. Just remove
+the Well, actually, I won't. I'll leave
+the box collider on there. And I'm going
+to rename this to
+obstacle. Add that as a
+prefab. While I'm here, I think I forgot
+to add the
+um the ground material to my tile. Let
+me do that quickly. I'll go into the
+mesh render renderer. Open up materials.
+Click on here and uh click on my ground
+material. So that now if I change
+this, well, it won't update now, but if
+we go on to our map. There we go. Um,
+okay. So, it's saying the thing you want
+to instantiate is null because we
+haven't um we haven't assigned our
+obstacle yet. Let's do that. I'll delete
+the obstacle prefab from the scene and
+drag that in there. And okay, we're
+getting uh Whoa. Okay. As you can see,
+it's um it's spawning tons of them
+because uh it's not being destroyed as
+it should be um because we haven't uh
+added it as a child to our map holder.
+So, we can say new
+obstacle.
+Mapholder. All right. Um now, we're just
+going to have to manually delete all of
+these because it's not going to do it
+automatically. Okay. And I don't
+actually want my my ground tiles to be
+red. That was just to just to
+demonstrate. So, let me turn that back
+to white. And let's go. And also just
+clear the error there. Okay. So, it is
+swarming in these tiles. Uh I mean these
+obstacles at random positions. That's
+nice. If we change the seed, uh you
+should see that we get different
+positions. So, that's pretty cool.
+Um it is uh it is spawning
+them below uh well it's spawning them
+right in the center uh of the ground
+plane. So let's let's just shift them up
+quickly uh by a half. Um so for the
+obstacle position we can just plus
+vector 3 up multiplied by a half. That
+should solve
+that only. It hasn't for some. Oh, okay.
+There we go. Now it
+has. Cool. Very nice. Um, yeah. So, in
+the next episode, we'll be looking at uh
+at how we can make it so that these
+these obstacles never sort of cut off a
+section of the map to render it
+inaccessible. So, see you then. Cheers.

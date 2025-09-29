@@ -1,0 +1,309 @@
+hello everyone welcome to the second
+episode of this platformer Series so uh
+to start off with let's open up our
+player script and I'm going to create a
+new Vector 3 to store our players
+velocity I'm also going to create a
+float for the gravity and I'll just pick
+a number for now say
+-20 and let's create an update method
+and each frame we're going to apply the
+gravity to our velocity so we'll say
+velocity doy plus equals gravity and
+we'll multiply by time. Delta time and
+then we want our controller to actually
+move the player so we'll call
+controller. move which is a method that
+we haven't actually created yet but we
+will do so in a moment and we'll pass in
+velocity multiplied time. Delta
+time all right let's save that and go
+into our controller and create a public
+void called move which of course takes
+an vector three which we can also call
+velocity and at the end of this method
+we'll be calling
+transform.
+translate
+velocity so the basic idea is that
+before we do that we'll have all our
+code to handle the collisions and that
+will actually modify the velocities that
+we don't go through something and then
+we'll finally move it with the modified
+velocity all right but for now let's go
+back into unity and uh let's create a
+new
+Quad and this is going to be my ground
+I'm just going to call it
+obstacle and let's create a new material
+I'll call that obstacle as well and just
+assign
+it and uh going to scale this
+out and
+let's actually make the player
+red just to liven the scene
+up and um we must make sure that we
+remove the mesh collider from the from
+the obstacle and add instead
+a box collider
+2D all
+right so now let's go well actually
+let's quickly run this just to see how
+it looks so as you can imagine the
+players just falling straight down so
+let's uh do some Collision detection
+let's go into the controller script and
+uh I'm going to move this update raycast
+Origins from the update method to the
+move method um actually want to remove
+the update method entirely so uh let's
+now put the calculate Ray spacing in the
+start method um after we've got the
+collider because we don't need to do
+that every frame we'd only ever need to
+recalculate if we actually change the
+amount of horizontal or vertical Rays so
+uh yeah for now we can just do it once
+and let's create a void vertical
+collisions and I'm going to put this for
+Loop for drawing vertical Rays inside of
+there and we can destroy our update
+method we don't need it
+anymore all right so this vertical
+collisions is going to take in a
+reference to the velocity
+Vector so all that the reference keyword
+means is that uh usually when you pass a
+variable into a method it creates a copy
+of that variable but uh in this instance
+if I say uh vertical
+collisions ref
+velocity um it's now passing a reference
+of this velocity variable so any change
+inside of this method that I make to
+Velocity will actually change this
+variable over here
+so inside of vertical collisions let's
+go ahead and uh get the direction of our
+y velocity so we can call that float
+Direction Y and this will be equal to
+the S with a G of velocity
+doy so basically if we're moving down
+that will be be equal to Nega 1 and if
+we're moving up it will be equal to
+positive 1 now let's also create a float
+for the uh length of our Ray which just
+call Ray length and this will be equal
+to the absolute value of velocity doy so
+that just forces it to be positive and
+to that we want to add our skin width
+since uh of course we're ins set by skin
+width so we need to add it again
+okay so next inside of the for Loop we
+want to create a vector 2 called Ray
+origin well Ray
+origin and uh we want to first of all
+see in which direction we're moving so
+if we're moving down we want our Rays to
+start from the bottom left corner and if
+on the other hand we're moving up then
+we want it to start in the top left
+corner so let's open a br ET and make
+the statement Direction Y is equal to -1
+we're moving down and if that's the
+case so we add a question mark to say if
+that's true then we're setting Ray
+origin equal to Ray cast Origins do
+bottom left otherwise if we're moving up
+so we say colon we'll set it to raycast
+origins. toop left
+now uh let's add to Ray origin so we'll
+say Ray origin plus equals we want to
+add Vector 2. right multiplied by the
+ray
+spacing the vertical Ray spacing
+multiplied by I just like we did down
+here when we were drawing it and uh we
+also want to add the velocity of on the
+x- axis since we want to cast our
+vertical Rays from the point where we
+will be once we've actually moved on the
+x-axis so uh let's enclose this all in
+Brackets here and we'll say plus
+velocity
+dox all right now we can create a new
+raycast hit
+2D we'll call that hit and it's equal to
+physics 2D
+raycast so we'll perform a raycast from
+our Ray
+origin and for the direction we wanted
+to go in Direction y so we'll multiply
+Vector 2. up by our Direction y variable
+for the distance that's array
+length and we do actually want to have a
+layer mask uh to be able to determine
+which objects uh we want to collide with
+so let's create a public layer mask
+called Collision
+mask and we we'll pass that in over
+here all
+right
+so if hit in other words if our raycast
+hit something then the first thing that
+we want to do is to set our y velocity
+equal to the sort of amount that we have
+to move to get from our current position
+to the point at which the ray
+intersected with an obstacle so uh
+essentially the
+the the ray distance so we can do this
+by saying velocity doy is equal to hit.
+distance and we want to maintain our
+Direction so we have to multiply this by
+Direction y since a hit do distance is
+always positive and uh since we added
+skin width to our Ray length uh up here
+we just want to make sure that we
+subtract it from our velocity so uh
+let's just add some brackets around here
+and say minus skin
+width all right now the other thing that
+we need to do is to say that the ray
+length is now equal to hit do distance
+and uh in case it isn't obvious why we
+do this let me just
+uh uh mock up a scenario over here um
+say we're moving downwards and we cast a
+ray from the bottom left and it hits
+this little uh obstacle over here and it
+says okay this is my new move velocity
+and then we cast another ray from the
+other corner and this collides with this
+here then uh it will think that that's
+its new velocity and it will just move
+straight through this object so we
+change the ray length once we hit
+something to that distance so that it
+can't hit something that's actually
+further away all right oops I deleted
+the wrong thing uh go back delete this
+one all right so if I saved my script
+which I think I did I did indeed then uh
+we should actually be ready to test this
+um we must just make sure that we assign
+our Collision mask so we want that to be
+equal to objects that we collide with so
+let's actually create a a new layer for
+obstacles and I'll assign that to my
+obstacle and in this mask I'll choose
+the obstacle layer it's very very
+important that you do not have the same
+layer uh contained in this Collision
+mask as the uh as the player has
+assigned because
+then this sort of thing happens it
+collides with itself and it slowly Rises
+into the air so just going to remove
+that and let's test it now hooray it's
+colliding with the ground
+boom all right brilliant okay so now
+that we've got the vertical collisions
+working uh it shouldn't be too much
+extra work to quickly get the horizontal
+collisions working first of all let's
+open up the player script though and uh
+let's create a new Vector 2 to store the
+input this will be equal to a new Vector
+2 and we need to get our horizontal
+input that's input. get access Raw
+horizontal and for the Y AIS input. get
+axis
+raw
+vertical all right and then each frame
+we can set the x velocity equal to input
+dox multiplied by move
+speed and let's just create a variable
+up here float move speed to set that to
+six for
+now and and save and go into the
+controller class and let's copy this
+entire vertical vertical collisions
+method just paste it above and I'm going
+to rename it to horizontal
+collisions and uh we just want to change
+everything to do with the Y AIS to the
+x-axis so I'll press command R to rename
+this variable rename it Direction X and
+it's equal to the S of velocity dox Ray
+length once again velocity. X instead of
+vertical Ray count we're now wanting the
+horizontal Ray count um when we're
+setting the array origin if Direction X
+is equal to1 that means we're moving
+left so we do want to start our Ray from
+the bottom left but if we're moving
+right then we want to start our Ray from
+the bottom
+right all right and uh when we're
+casting our Rays out horizontally we
+want each Ray to sort of be uh stacked
+above the last one so we'll use Vector 2
+do up multiplied by horizontal Rays
+spacing and uh we'll delete this bit
+about adding velocity dox and here in
+the array cast hit um we want to change
+the direction to Vector 2. right
+multiplied by Direction
+X and uh can just ignore I just delete
+this draw aray for the moment um if hit
+then velocity dox is equal to that and
+uh that should be successfully converted
+to horizontal collisions um I just want
+to update this draw race that we
+actually use the information we
+calculate above instead of sort of
+redoing it all um so let's just change
+the position to Ray origin and the
+direction to to Vector 3. up multiplied
+by Direction Y and let's also multiply
+by Ray length so we can actually see how
+long the rays
+are and uh let's copy this and put it
+back into our horizontal
+collisions and Direction y obviously
+becomes Direction X and Vector 2. up
+becomes Vector 2.
+right all right so now above vertical
+collisions we first want to call
+horizontal collisions
+and we pass in a reference to
+Velocity and we only need to check for
+collisions of course uh on the
+horizontal axis if velocity dox is not
+equal to
+zero and uh likewise with vertical
+collisions if velocity doy is not equal
+to
+zero then we will look for
+collisions all right let us save
+and see if this is working um I'm going
+to create a
+little obstacle over here to collide
+with and let's
+see all right so the collisions are
+working from that side and from this
+side they are working as well brilliant
+um one thing you might notice well
+you'll almost certainly notice this Ray
+is getting longer and longer and if we
+were now to uh step off this ledge you
+can see the the gravity has been sort of
+accumulating and so of course we need to
+stop it doing that but that is a problem
+for next episode I'm going to wrap up
+this episode now so uh if you have any
+questions leave a comment and I hope
+you've enjoyed and I hope I'll see you
+next episode cheers

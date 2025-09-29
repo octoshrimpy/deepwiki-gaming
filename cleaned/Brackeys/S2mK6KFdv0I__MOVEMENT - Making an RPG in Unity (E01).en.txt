@@ -1,0 +1,476 @@
+welcome to the first video in the RPG
+Series in this video we'll create our
+project set up our environment set up a
+navigation mesh add controls for a
+character and finally make our camera
+follow him around also thanks to H hun
+for his support on patreon if you want
+to support these videos you can do so at
+patron.com Brees lots of stuff to do so
+let's get started let's begin by opening
+up Unity let's create a new project I'm
+going to call it RPG project I'm going
+to select 3D and hit create project now
+you can download the environment that
+I'm going to be using of of Dev assets
+but feel totally free to use your own
+models instead if you download these you
+will get a zip file simply unzip that
+and inside the folder you will see a
+Unity package we can then drag this
+Unity package into our project hit
+import and once it's done importing you
+should see a folder called environment
+in here we have an example scene and if
+we open that it should set up pretty
+much everything for us the only problem
+here is that the scene is currently very
+bright in the game view to change that
+let's go to edit project settings
+player and let's change the color space
+from gamma to linear now you can see we
+get much more detail in the lighting and
+it's no longer Overexposed by the way in
+order to get it looking good in the
+scene view as well make sure to enable
+lighting and also go ahead and enable
+image effects let's also take our scene
+and drag it out from the folder let's
+rename this to Main and we can collapse
+this folder once more so now we have our
+environment in the scene let's go ahead
+and create a player character let's
+right click in the Hier key go through
+the object and then Cube let's then snap
+to the top view here so we can see it
+from above and move it over to somewhere
+near our spawn location and then going
+to hit F to focus on it and let's bring
+it down a little bit to the ground I'm
+also going to make an empty object under
+this Cube and this is actually going to
+be our parent object so we'll call this
+object our player and we'll then take
+our Cube and move that under the player
+now our cube is just going to be our
+temporary Graphics so let's go ahead and
+rename that to Graphics remember
+Sebastian will be substituting this with
+a real character later now let's remove
+the Box collided from our graphics and
+let's maybe also scale it up on the Y
+here now that we've scaled it up we also
+need to move it up so let's give it a
+one on the Y position this should give
+us a situation where the origin of our
+player is at the very bottom if you
+don't see this make sure that you've
+enabled pivot up here so let's again
+drag our player down and now we need to
+go ahead and add a few components to our
+player the first thing that we'll be
+needing and the most essential thing for
+handling movement is going to be a nav
+mesh agent this is a Unity component
+that will allow us to move our player
+around the scene and it will
+automatically handle pathfinding for us
+now the navigation Tools in unity are
+currently changing and some new awesome
+highle components are being introduced
+I'm working on a video focused on
+navigation but getting started is
+actually really easy first we have to
+set our speed let's just put that to
+three and our angle of speed means how
+quickly we turn let's just bump that up
+quite a bit I'm also going to bump up
+our acceleration to 20 because I want
+our player to be fairly Snappy in his
+movement everything else I'm going to
+leave as is I am however going to add a
+few more components let's add a capsule
+collider and we can't really see this
+because of our Graphics so let's just go
+ahead and disable those now on our
+player we can see both our agent and our
+capsule collider we need to change the
+height of this to two and move it up one
+on the Y and now it fits nicely inside
+other than that we can also add a rigid
+body and we don't want this to be acting
+on its own we want this to only follow
+around the nav Miss agent and so we want
+to check is kinematic these two are
+totally optional but they're really nice
+if you want your player to be able to
+push around objects and I think that's
+just nice functionality to have let's
+collapse those let's turn back on our
+graphics and in order to get our player
+Movement we need to bake a navigation
+mesh this is a way to define which areas
+of our map is walkable and which are not
+to do that we go window navigation I
+like to dock it over here by the right
+and if we go to the bake tab right now
+and simply hit bake you'll see that
+we've already set up all the appropriate
+settings for this environment and so we
+have a nicely baked nav mesh where we
+can walk on the ground we can walk over
+the bridge and we cannot get too close
+to trees or other obstacles the way that
+we've done this is simply make sure to
+select all of the models inside of our
+environment and mark them in the
+inspector as static whenever you mark an
+object as static you tell the navigation
+system that you want this to be included
+in the navigation mesh however the
+ground here is marked as static and the
+same thing for some of the trees but the
+ground is walkable and the trees are not
+so the way to define that is by going to
+navigate ation and then selecting object
+and you can see right now I have the
+ground selected and the navigation area
+for that is set to walkable but for our
+trees it's set to not walkable so that's
+how you can differentiate between the
+two you can also see that we have a
+slight glitch here with our campfire I
+think that's because this is set to
+walkable so let's select our campfire
+let's go under and select all these sub
+objects and you can see all these are
+indeed set to walkable let's change that
+to not walkable let's also change the
+children for our Fire And now when we
+rebake we can no longer walk on top of
+the fire if you want to add other
+objects to your navigation mesh it's
+super simple let's just try and add a
+cube let's try scaling it up and moving
+it over to the end of our bridge now
+this is clearly something that we don't
+want to be able to walk inside so we go
+to object and make sure that it's set to
+navigation static you can also just go
+to the inspector and enable static here
+then inside navigation will set the area
+to not walkable and now when we bake we
+can see that the navigation mesh bakes
+around that object however if the object
+were to move well now we get a slight
+issue to fix that we'll make it
+non-static and instead We'll add a nav
+mesh obstacle component we'll enable
+carve and you will now see that inside
+of our navigation whenever we move the
+cube it will carve out a piece of the
+mesh at runtime and to get rid of this
+we just need to hit bake so you can use
+that for anything that needs to move
+also note that you don't need to have
+colliders in order for the navigation
+mesh to be built so let's delete our
+Cube let's go to the navigation tab Tab
+and undo bake we have a few settings for
+our agents I'm going to bump up the
+agent radius to say4 and the step height
+to say5 let's now bake and you can see
+our settings being updated now all
+there's left to do is go to our player
+and here we want to add a few components
+to control him let's hit add component
+and add a player controller let's hit
+create an ad and open it up in visual
+studio now we're going to be expanding
+on this script as we go but let's start
+with the basics first of all we need a
+reference to our camera let's St the
+that in a camera variable called Cam and
+in the start method we'll set cam equal
+to camera. main then inside of update we
+want to check for some input we want to
+check if we've pressed the left Mouse
+button so if input. get mouse button
+down and the left Mouse button here is
+zero so if we press the left Mouse
+button we want to cast out a away from
+our camera towards whatever we clicked
+on to do that we'll create a new Ray
+let's just call a ray and set it equal
+to cam do screenpoint to Ray this a hand
+function that will shoot out array from
+a point on the screen and the point that
+we want to shoot from is our Mouse
+position so input. Mouse position we
+also want to store some information
+about what we hit and we'll store that
+in a ray cast hit variable called Hit
+then we can cast out the aray itself we
+do that by writing if physics. raycast
+and the ray we want to shoot out is Ray
+we want to store information in our hit
+variable and we can add some more
+parameters but for now let's just leave
+the two so we're shooting out a ray
+towards what what we clicked on and if
+it hits something everything inside of
+these two braces will be executed we
+just want to go ahead and move our
+player to what we hit and we actually
+want one more thing to happen here and
+that is stop focusing any objects I want
+our player to be able to focus an object
+this could be any kind of interactable
+say if he right clicks an item we want
+him to focus that item walk to it and
+collected or if he focuses an enemy we
+want him to walk towards the enemy and
+attack him but if we use left click we
+just want him to move around and so we
+want him to stop focusing on whatever
+he's doing so here we want to also stop
+focusing any objects so let's begin with
+the first one let's move our player to
+what we hid but before we start moving
+let's just see if our raycast is working
+let's write out a debug.log saying we
+hit and then the hit. collider do name
+so the name of the object that we hit
+and the point that we hit so Hit do
+point now instead of unity if we hit
+play and click on the ground we can see
+that we hit the ground at this point but
+we can also click on non walkable
+objects such as the wooden stool here or
+the campfire we don't want to do that
+our movement should really only be
+focused on the ground luckily we can
+filter out objects when shooting our Ray
+by using a layer mask let's create a
+public layer mask let's call this our
+movement mask down here when shooting
+the ray we can then first of all add a
+range I'm just going to add a range of a
+100 here and then our mask so we'll put
+in our move movement mask let's now save
+this go into unity and now we can Define
+what layers we want to be able to
+register movement on let's go ahead and
+add a new layer let's make this layer
+the ground layer let's then go under our
+environment let's find our ground object
+and set the layer to ground and let's do
+the same thing for our bridge and maybe
+also our Mage Circle all other objects
+we can simply leave at default then
+under our player under the movement mask
+let's go ahead and select only ground
+now when we hit play you should see that
+we can click on the ground still but it
+will click right through the wooden
+stool and the campfire to the place on
+the ground underneath awesome so now we
+know where to move let's actually move
+the player to do that let's go ahead and
+create a component called player motor
+in here we want to control our nav mesh
+agent to do that we need to use Unity
+engine. a we also want a reference to a
+Naf mesh agent so let's go ahead and
+create a nav mes agent component called
+agent and we'll go ahead and get our
+agent by going get component nav mesh
+agent in our start method just to make
+sure that we'll always have a nav mesh
+agent to get let's add a required
+component attribute of type nav Mish
+agent so now Unity will automatically
+add a nav Mish agent whenever you use
+this component then we can go and create
+a public void called move to point and
+we'll give it a vector 3 that specifies
+the point that we want to move to then
+in order to actually move there we
+simply go agent do set destination and
+our destination will be the point now
+currently this script is super simple
+but we will be expanding upon it over
+time for now let's just save this go
+into our player controller in here we
+want a reference to our player motor
+we'll do that the exact same way we
+added a reference to the nav mesh agent
+so let's create a player motor variable
+call it say motor and in the start
+method we'll set motor equal to get
+component of type player motor and again
+we'll add a require component attribute
+of type player motor then when we decide
+to move to a certain location instead of
+writing out a debug.log statement we'll
+go motor. move to point and the point
+that we want to move to is hit. point
+now let's save this go into Unity hit
+play and we should now be able to click
+anywhere in the environment and our
+player will automatically find the
+quickest path to that place it's really
+fun to play around with and we can of
+course update our path dynamically when
+building our player controller we don't
+only want to be able to move we also
+want to be able to focus on objects to
+do that we'll go into our player
+controller and in the update method
+we'll look for a right click instead of
+a left click so we'll use left click for
+movement and right click for interaction
+to do this easily let's just copy our if
+statement the mouse button that we want
+to look for is one for right Mouse we
+still want to shoot out a rate from our
+Mouse position but we don't want to use
+the movement mask instead what we want
+to do is see if the object we hit is
+something that we can interact with to
+do that we'll look for a component on
+the object now we haven't created this
+interactable component yet but we can
+just write for now that we want to check
+if we hit an
+interactable if we did set it as our
+Focus cool so we have our player moving
+around the scene and we're registering
+input for focusing on objects but our
+camera is still stationary to change
+this let's select our camera add a new
+component we'll call it the camera
+controller let's say create an app and
+in here we want to create a fairly
+traditional camera controller we want
+first of all a transform which is going
+to be the target to follow we'll also
+have a public Vector 3 this is going to
+be the camera's offset from the Target
+and finally we will have a private float
+which is going to be our current Zoom
+let's just default that to 10 we'll then
+make a late update method remember late
+update is the same thing as update
+except it's called right after and in
+here we'll set transform. position equal
+to our Target position minus our offset
+multipli with our current Zoom we also
+want to look at our Target so that's
+called transform. look at and feed it
+our Target's position remember though
+that our targets position is at the feed
+of our character let's go ahead and add
+an up vector vector 3. up and multiply
+it with some value in our case our
+character is 2 units tall let's go ahead
+and wrap this in a variable called pitch
+and up here we'll simply make a public
+FL called pitch and default that to two
+now if we save this head into Unity drag
+our player into the target slot and hit
+play we can see that our camera snaps
+inside of our player let's then try and
+configure the
+offset and I think I'm fairly happy with
+this so I'm just going to copy our
+component stop playing right click and
+hit paste component values now we also
+want a way to be able to control our
+zooming in and out to do that we'll go
+in here and create a public float Zoom
+speed and set that equal to say four by
+default and we'll also create a minimum
+and maximum Zoom our Min Zoom is going
+to be five and our Max Zoom is going to
+be say 15 then inside of the update
+method we'll use input. getet access to
+get any changes in our scroll wheel so
+the access that we want to get here is
+mouse scroll wheel and we want to
+multiply those changes with our assum
+speed we then want this to conf figure
+our current Zoom so we'll say current
+zoom and I know by experience that this
+should be inverted so we'll say minus
+equals input. getet axis if you want to
+invert yours you can simply add a plus
+sign here instead then we'll clamp our
+suum so we'll set current Zoom equal to
+math. clamp we want to clamp our current
+Zoom between our minsum and Max Zoom
+variables now if we save that and hit
+play we should be able to zoom in and
+out but only to an extent I also think
+the fog is is getting a bit in the way
+here so I'm just going to go to Lighting
+on the other settings set the start of
+the fog to 30 and the end to 40 I think
+that looks a bit better so now we can
+follow the player around the level but
+the rotation of our camera is still
+fixed let's create another variable
+called ya speed and set it equal to say
+100 by default we'll also create a
+private variable called your input and
+set that equal to zero by default then
+inside of our update we'll go and use
+input.getaxis in order to check if we've
+used our horizontal axis keys so if we
+write horizontal here that means that
+we're checking for a andd or left and
+right arrow keys or the joystick if
+you're using a controller we then
+multiply that with our y speed and we
+also want to multiply this one with
+time. Delta time then we can store this
+in our y input variable and down here we
+can use transform. rotate around in
+order to rotate our camera around our
+Target so we'll give it target. position
+and the axis that we want to rotate
+around is Vector 3. up and the angle is
+going to be our yaw input I think a
+better name for y input would be current
+YW and right now we've set this directly
+that's not what we want to do instead we
+want to subtract from our current jaw
+based on the input axis in the exact
+same way that we do it with our current
+Zoom so now when we save this go into
+Unity hit play we should be able to use
+a and d to move around our camera
+awesome finally the let's go to our
+project and right click hit create
+folder let's make a folder called
+scripts let's place our camera
+controller player controller and player
+motor in there it's good to stay
+organized that's pretty much it for this
+video If you enjoyed it make sure to
+subscribe so you don't miss a future one
+also make sure to subscribe to
+Sebastian's Channel as well he'll be
+uploading videos on how to do the
+graphic side of the game soon and he
+just has a lot of awesome game
+development videos in General on that
+thanks for watching and I will see you
+in the next video thanks to all the
+awesome Patron supporters who donated in
+June and a special thanks to H
+yesper melson will goat Thomas Wy Stone
+gamer cybor mummy Jason the Tito Derek
+hkir and face of marifi if you want to
+become a patron yourself you can do so
+at patreon.com pries

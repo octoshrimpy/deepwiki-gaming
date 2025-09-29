@@ -1,0 +1,356 @@
+the general consensus when looking back
+at the history of graphical Fidelity in
+video games is we've come a long way
+every generation of Hardware has opened
+up entirely new aesthetic possibilities
+in 11 years we went from the crudity of
+adventure to the colorful cartoon
+Universe of Super Mario World and in
+another 11 years we went from Doom to
+halflife 2 now most developers and a
+sizable subset of play see this progress
+as a broadening of our potential as a
+visual medium Adventure looked like this
+because it had to look like this but
+these days we have a huge and largely
+untapped palet of potential visual
+Aesthetics and in that regard improved
+Hardware power and advanced rendering
+engines have really opened up what we
+can do with video games at least as far
+as the video Parts concerned but as each
+step has opened up new possibilities
+it's also enabled us to move towards a
+higher level of fidelity with the real
+world and as a result some people have
+developed a mistaken idea that
+photorealistic Graphics are the end goal
+of game engines and even games
+themselves it's an idea so ingrained in
+the history of the industry that quote
+unquote realistic Graphics is an
+unequivocal statement of Praise by just
+about anyone who UTS it it's an idea
+that has Executives at Major Publishers
+declaring that we won't have emotion in
+games until we achieve photorealism and
+it's an idea that has major game
+developers laughably declaring that
+they've conquered The Uncanny Valley
+because of a single animation Trip
+they've pinned their entire game on but
+there's a lot of problems with this
+fixation on realistic imagery in games
+not the least of which is that
+photorealism is kind of a pipe dream
+first of all the tech just isn't there
+in terms of raw image quality yet we
+don't have engines that can do ray
+tracing at a consistent 60 frames per
+second at HD resolutions against
+complicated geometry on commercial grade
+game Hardware I mean yeah I'm aware of
+experiments like quak Wars Ray traced
+but Quake Wars was a game early this
+generation that was far less vram and
+post-processing intensive than current
+games and even then the highest frame
+rates were in the mid-30s on gaming rigs
+designed specifically for that engine
+proving that a raid tracing engine is
+possible is not the same thing as
+proving that it's viable or even
+desirable Plus I question the world's
+demand for perfectly reflective spheres
+but never mind the rendering technology
+debates the costs of asset creation
+alone would be enough to syn photo
+realism as graphical Fidelity has
+increased budgets have exploded just to
+go from this Halo to this Halo we've
+needed to balloon game budgets upwards
+of $60 million or more games today
+require armies of artists to render the
+scenes we see and they're already so
+expensive that mass consolidation has
+only gotten more and more common we're
+at a point where a lot of developers are
+really really concerned about what the
+next generation of games is going to
+cost to make remember how EA said Dead
+Space 3 had to sell 5 million copies or
+more to justify the franchise continuing
+this is why and that's on this console
+generation imagine the sales figures
+once we've moved Beyond this the point
+is that making photo realistic Graphics
+is simply not financially viable
+improved tools and procedural content
+generation may help alleviate the cost
+but they've yet to really find a market
+in an industry that's more comfortable
+hiring 20 more Art School grads than
+changing its entire art asset pipeline
+around so even even if you had the
+technology you couldn't afford to make a
+game's worth of content with it at
+photorealistic levels of fidelity but
+even that doesn't matter once you fix
+the technology and cost concerns and
+have overcome the uncanny valley with
+true photorealistic imagry you've only
+really just started next you have to
+tackle all of the problems with
+animating a photorealistic scene things
+can look absolutely photoreal in Stills
+but if you're using canned animations
+that repeat with mechanical timing
+you're still going to be tipping your
+hand that something is really off and
+robotic imagine if something looked
+photoreal but then use the animation
+system of Call of Duty it straddle
+aligns somewhere between immersion
+breaking and creepy as hell things like
+Euphoria or procedurally animated meshes
+are taking steps to correct this but
+they're only covering the overall meshes
+if we're going to be pedantic about true
+photorealism you need to have Dynamic
+mesh deformation on individual strands
+of hair based on the stresses they
+receive clothes need to fold and bend
+and flap instead of Simply Having a
+texture squished by moving two vertices
+closer to one another lip syncing needs
+to be in perfect harmony with the words
+that are spoken you're Adam Jensen right
+the security Chief here your men did a
+good job securing this building when the
+ride broke out and speaking of faces
+let's talk about emoting the best
+real-time games have done in a
+photorealistic facial animation space is
+probably LA Noir and while that's a
+really neat technical accomplishment it
+has several weaknesses first you need to
+hire a real actor who can perform his
+lines in a giant facial recording studio
+which is neither cheap nor easy second
+it's not exactly procedural sure you can
+capture a character giving a convincing
+speech but what happens 5 minutes
+minutes later when you're in the middle
+of an actual gameplay segment and you
+start throwing trash at
+him feel free to look
+around does he have the same canned
+annoyance response does he make no
+response how do you handle a
+photorealistic looking character
+responding to player stupidity
+dynamically animating a photo real face
+in real time with all of the subtlety
+delivered by an actual actor is
+absolutely beyond anything we can
+currently do then there's the problem of
+fluid dynamics at our fanciest right now
+liquids are treated as either an
+animation trick like in BioShock where
+we merge light particle effects with a
+bunch of postprocessing and shaders or
+as a glorified physx particle effect
+like in Borderlands 2 that makes the
+water look all Blobby and thick closer
+to warm Gogurt than water look here's
+some CGI footage of water streaming
+around it's not quite photoreal but it's
+pretty impressive do you know how long
+this took to render 220 hours we do not
+have anything close to being able to
+render photoreal believable liquids in
+real time on top of all other graphical
+and gameplay considerations not even
+even
+close but
+hypothetically stick with me let's say
+you've solved even those problems
+real-time fluid dynamics aren't a
+problem cloth Ripples and bends as
+characters move just like it would in
+real life every body part of every
+character is driven by a complex AI that
+results in unique animations including
+lip syncing and the footage of your game
+is functionally indistinguishable from
+HD camera footage this is so far beyond
+the realm of reasonably possible let
+alone affordable that it's laughable but
+just stick with me here what do you
+think that means for gameplay
+specifically what do you think having
+photorealistic Graphics implies about
+the system of a game I mean the video
+part of a video game isn't just to look
+pretty but to convey the state of the
+game system consequently how a game
+looks and forms how we interpret that
+system Minecraft has a simple blocky
+aesthetic but that presentation gives
+you a clear picture of both the depth
+and complexity of its systems as well as
+how the world works that is that it's
+built on blocks its Graphics inform its
+gameplay and the state of its gameplay
+is reflected in its Graphics now picture
+a genuinely photorealistic Minecraft you
+can't do it right the mechanics and
+systems are too abstract to support a
+photorealistic environment either it's a
+world built out of blocks and therefore
+plays like Minecraft or it's a
+photorealistic world and plays nothing
+like Minecraft you you can't really have
+both and really when you think about it
+games that look more or less identical
+to liveaction couldn't support almost
+any of the game mechanics we enjoy today
+at least not without either looking
+completely ridiculous or being
+fundamentally changed to work in a
+realistic way torch lights loot system
+where you can carry a truck's worth of
+Spears and shields in a backpack and
+then have your dogs sell them your pet
+has returned Call of Duty spawn anywhere
+multiplayer where a graze from a knife
+instantly kills you Assassin's Creed's
+generously ignorant Town folk all of
+these would either need to be made
+realistic or would totally break with
+the otherwise realistic presentation in
+ways that would be utterly jarring
+modern games can get away with mechanics
+that might not make a lot of sense
+because both their systemization and
+graphical representation are highly
+metaphorical even games that take a
+realistic is bent to their Graphics
+allow you to do things that would be at
+best really bizarre and it worst
+completely awkward if they looked
+photoreal over
+there abstraction gives us freedom to
+talk about the parts of a system we care
+about and ignore the rest if the
+placement of a camera is how films
+decide what's worth observing And
+discussing then deciding what to
+simulate is how games make the same
+decision realism isn't just unobtainable
+it would be an effort to remove that
+abstraction and demand higher Fidelity
+mechanics to match the higher Fidelity
+visuals and at that point you don't
+really have video games as a form of
+expression through intentional system
+design and Artful visuals instead you've
+achieved world simulations like the
+Matrix and that's cool I mean who
+wouldn't want to have their own Matrix
+but it's hardly a video game as we
+understand it today the reality is that
+as much as some people don't want to
+admit it games aren't just a visual
+medium they're an animated visual medium
+they're not playable movies they're
+playable cartoons or interactive
+paintings we don't really acknowledge
+this a lot games reference live action
+far more than they reference animation
+and game designers who are would be film
+directors want to be the James Cameron
+or Martin Scorsese or Quinton Tarantino
+of video games not the John ler teex ay
+or Miyazaki of games this sort of
+mentality got especially bad in the late
+'90s and early 2000s as 3D rendering
+technology was coming into its own after
+the death of silly wood and with game
+developers still desperate for their
+medium to be taken as seriously as film
+The mainstream American Games industry
+settled into this awkward compromise
+aesthetically speaking they started
+making games that looked realistic
+enough to be taken seriously given the
+technological limits of the time but
+stylized just enough to have some
+artistic cohesion the result was
+basically a poser porn sort of aesthetic
+realistic enough to get the job done but
+still plasticky and fake you could dress
+the characters up like Star Wars figures
+or Space Marines or elves or even just
+normal people but that's mostly just the
+setting more than it is the actual
+visual aesthetic for about a decade
+there we had almost exclusively plastic
+Pasty looking people there were
+exceptions but they were almost
+exclusively from Japan you know your Jet
+Set radios your Vib ribbons your paraa
+the rers your wind wakers your beautiful
+Joe's your Okami your Katamari does your
+reses oh and Raymond even though he's
+from France but as 2012 draws to a close
+we're starting to see Western game
+developers and American developers in
+particular start to toy with rendering
+Styles games like Borderlands 2 The
+Walking Dead Dishonored Torch Light 2
+Darksiders 2 and the upcoming Sim City
+and even older titles like Team Fortress
+2 and that Prince of Persia reboot all
+show Publishers and therefore audiences
+are increasingly comfortable with the
+idea of games being an animated Medium
+as much as an interactive one they're
+not as experimental as the Japanese in
+the early 2000s but this is a region
+where Call of Duty is still the number
+one selling game every year so baby
+steps my point isn't that realistic
+Graphics are bad lots of my favorite
+games have realistic-ish Graphics my
+point is that we have this awesome
+pallet of the modern computer screen to
+work with complete with HD resolutions
+half a gig to 2 gigs of video RAM to to
+play with and full 32-bit color yet this
+obsession with photo realism has led us
+to taking advantage of very little of
+that power in an artistic sense if not
+an engineering sense I mean Indie Games
+have experimented with art styles for
+years if only out of necessity and the
+results I think span a much more
+thorough and enjoyable cross-section of
+what a computer is capable of displaying
+I mean if computers can do this and this
+and this then this why do so many games
+look like this
+so I guess my plea is as follows if you
+haven't yet give up on photo realism
+it's a pipe dream it'll never happen and
+even if it does it won't result in
+anything that looks or plays like a
+video game as you know it instead
+encourage developers to embrace all
+Aesthetics from realistic to completely
+abstract from Salvador do to the fer
+brothers from cohesive and Lush to
+minimalist programmer art the medium
+will be the Richer for it and it's a far
+less tragic thought than an entire
+industry chasing after a sophian task

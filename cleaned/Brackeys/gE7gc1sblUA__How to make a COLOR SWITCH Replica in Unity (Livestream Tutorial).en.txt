@@ -1,0 +1,1807 @@
+hello everyone welcome to this video
+this is a live stream tutorial on
+creating a replica of color switch which
+is a really fun mini game that you can
+see how works here so if I hit play here
+you can see that we have this ball that
+we can uh control by pressing the space
+bar in order to jump it's very much like
+Flappy Bird in this regard and we can uh
+jump up here and we can only pass
+through the color that we currently have
+our ball and you can see a ball can
+change color along the way so I need to
+get up here and kind of time it
+correctly and you can also see that we
+have a little bug here where we can
+actually uh change to the same color
+that we already on but we can have a
+look at changing that and uh it's it's
+really a game that you should expand
+upon in order to make more fun out of
+but I just wanted to show you how you
+can create these basic mechanics in the
+color changing and hit registration and
+you can really easily expand upon it to
+create more levels more shapes maybe
+even more colors and uh definitely some
+power ups some scores um and some cool
+death particle effects that's that's lot
+of stuff to do here um but today we'll
+just sketch out the core game so uh
+let's just go ahead and get started with
+this so let's go file new project and uh
+we want to of course create a 2d project
+and let's call this one um color switch
+replica there we go and unity is just
+going to boot up all of the necessary
+files in the background here and
+meanwhile I'm going to have a look in
+the chat to see how everyone is doing
+is it infinite no it's not infinite I've
+done it um you could very easily go
+ahead and make this procedurally
+generated simply instantiate in circles
+um using some kind of random prefabs
+selected from an array uh or you could
+go the route that I'm doing here which
+is just allowing you to create your own
+levels um but you can do anything like
+that it's it's really easy to add
+procedural generation to this so um and
+hi to everyone who is joining a lot of
+people tuning in that's awesome so uh
+let's begin by kind of changing our
+background here to a darkish gray
+something like that not too inspiring
+but we want all of our colors to be
+overlay on top let's also go ahead and
+save this scene here because I am a
+chronic Savior and I cannot stop myself
+from hitting control s let's go and save
+it as something like main so that I can
+spam that along the
+way and um let me see whoops I have
+something open here that I want to close
+there we go
+so um the first thing that we could go
+ahead and do here is maybe create the
+movement of our player so in order to do
+that let's go and create a new um 2D
+object Sprite and the Sprite that we
+want to select here is the knob we can
+use that you can also create your own
+Circle Sprite and I want to set the
+scale here to something like 2x two
+maybe 3x3 don't want it to be too big
+and uh the color here will just stay
+white for now but you do want the base
+Sprite to be white so that you can tint
+it during the game if the Bas Sprite was
+black we wouldn't be able to change the
+color so you can of course also have
+multiple Sprites that you swap in and
+out but we'll just be ending this one
+Sprite so you can see now here that we
+now can actually control the color uh as
+we want and we can do that at runtime as
+well so let's go ahead and rename this
+guy to player and let's also add a new
+component and the component that we want
+to add is is a custom C script called
+player and let's hit create an ad and
+let's double click this to open it up in
+visual
+studio um I hope you guys didn't miss
+too much all we did was create a player
+script and um in here we deleted the
+start method and the two using system
+tags up here and we of course place the
+script on the player and now we are
+creating a variable called uh jump Force
+it's a public float and I'll just
+default this to 10 and this is of course
+the height that you will jump and um
+then we also need a reference to our
+rigid body we'll be creating a rigid
+body on the object in just a second and
+you could use get component for this but
+I'm just going to go ahead and make a
+public rigid body 2D and call it
+something like RB so we can just drag it
+in in the inspector then in the update
+me method we'll check if input. getet
+button down and the button that we want
+to check for here is Jump we could also
+go ahead and maybe check for a mouse
+click if you want to use that button
+instead so I'm going to go input. get
+mouse button down and the mouse button
+that we want to check for is zero
+meaning the left Mouse button cool so oh
+and we don't want this to be and we want
+this to be or so two vertical pies so
+that either one of these will trigger
+cool then we want to go ahead and jump
+and we do this by saying RB Dot and we
+could go in here and add a force in the
+upwards direction using our jump Force
+but that is actually not give us the
+going to give us the logic that we want
+because if we go ahead and play the
+mobile game or Flappy Bird for that
+matter um these games instead of adding
+a force simply change the velocity of
+the player because if the player Falls a
+certain distance we don't want the force
+to be to U be competing with his
+downwards velocity instead we just want
+to completely ignore that and then give
+him a straight upwards velocity and
+that's going to more much more
+predictable movement so we're going go
+instead going to go in here and say rb.
+velocity and set this directly to a
+vector 2 do up multiplied with our jump
+Force like that cool so now if we just
+go in here and save that we'll also go
+in and add a new component and we're
+going to add the r whoops the rigid body
+2D and also also a circle collider 2D
+and the circle collider we're going to
+Mark as a trigger and we also want to
+adjust this so I'm going to say
+0.908 I like this to be kind of um a bit
+inside of the actual graphic so that
+you're certain that you won't have a
+situation where the player went I made
+that and he really didn't so um you want
+that to be normally a a bit narrower
+than the graphics of the circle and uh
+then the rigid body here I'm going to
+bump up the gravity 2 three just to make
+him fall a bit quicker I find that's
+that just makes the game feel more
+interesting and we can then take our
+rigid body and drag that into the RB
+slot so now when we hit play we should
+see that we are able to yay click our
+mouse or use our jump button in order to
+have this jumping movement and it's
+actually already really fun to do this
+so I could do this for hours anyways so
+um other than that there's not too much
+we need to do you could go into the R
+Body 2D here and add a constraint on the
+x axis and also freeze rotation around
+the Z just to make sure that our player
+will always only move up on the Y no
+matter what happens it's just good
+practice uh then what we want to do is
+of course have some kind of a rotating
+color wheel and you can make this a
+triangle you can make it a square some
+kind of
+polyhedral Po something with polygons
+and uh you could also um make it a
+circle it's totally up to you I simply
+went into Photoshop here and created
+this circle here uh which using the
+rulers which you can get like this I
+split up into four different parts one
+is Canan one is yellow one magenta and
+one pink and I then copied this into
+three different sizes and made sure that
+the thickness of the line was always the
+same and then you can go ahead and
+Export any one of these elements so one
+by one export these into a Sprite or you
+could go and make a Sprite sheet out of
+this um by simply separating all of them
+into kind of a um single image like this
+to make sure that you can splice it up
+any way that you want so I went ahead
+and did this to the small circle and
+that's what I have lying on my my
+desktop here so this is just four parts
+of a circle that I've separated out a
+little bit and call it in four different
+uh colors and again if you want to
+follow along using my version of this um
+I will have it up on GitHub um when the
+video goes Live on YouTube so don't
+worry about that there will be a link in
+the description if you are watching this
+on
+YouTube cool so in here we don't need to
+configure too many
+settings pretty much the only thing that
+we need to do is change the Sprite mode
+from from single to multiple because we
+have four Sprites in here and we need to
+go into the Sprite editor hit apply and
+we then need to go up here and say slice
+and then slice and now you can see that
+we've sliced um it Unity has sliced this
+into four Sprites and if we apply now it
+is going to uh be visible in the project
+panel as well we now have 1 2 3 four
+Circle Parts here so really quick and
+easy to do now we want to take all of
+these Circle parts and drag them into
+the unity Editor to play with into our
+scene view here and we can maybe take
+all of them and um actually we'll move
+these in a second we'll take our player
+for now and drag him down a bit and for
+the circle Parts here we need to um
+let's see we need to set these up so
+that they align so let's take our first
+one or which is the second one here the
+one with index one drag that over until
+they align and I'm just going to do this
+using the measurement of my ey but you
+can of of course go in here and do the
+math um I think that's fine then we're
+going to take the I think it's this one
+nope the magenta one which is this one
+and we need that to have the same x
+value as the yellow one so let's copy
+the X here paste it over here and now we
+can take these last two ones the pink
+and the magenta and we can move those
+down together there awesome and now we
+have a circle split up into four
+different colors and again be precise
+with this but because we on stream I'm
+just doing this really
+quickly uh so now we can go ahead and
+create an empty object and we'll reset
+the transform that and we'll call this
+one something like uh small
+circle in one word I'm going to do that
+cool and we can take all of our parts
+and put that those inside of the small
+circle here and we can also align these
+to the center so I'm just going to use
+the points where the color split here in
+order to align it to the center that
+would be there and there cool so now we
+have all of these different parts inside
+of a parent object called small circle
+that we can place anywhere we would like
+and when we now go ahead and rotate this
+parent object around the Z axis we
+should see that our color wheel is
+rotating along awesome just the way we
+want
+it so um we could go in here and rename
+the different Circle parts now just to
+make everything a bit uh easier so let's
+name this one Canan this one
+yellow this one
+pink and this one magenta and I'm going
+to drag the magenta up here so it's
+right before the pink
+one and uh we need to select all of
+these different parts now and add some
+colliders so let's go in here and add
+some polygon colliders and this is not
+particularly pretty I will give you that
+but I actually found that it's the only
+coll collider that kind of works for
+this instance because the circle
+collider doesn't have a radius or I mean
+uh doesn't have a a width you can see
+that doesn't really work for our case um
+we also have the box colitis but it's
+spending we could we could use
+experiment with some Edge colliders that
+might produce all right all right
+results here but we would have to
+configure these quite a bit so there's
+not really too much yeah that works
+better than the polygon colliders here
+so I think we'll just go with that we
+can take our play here and shrink down
+the radius of uh him even more to adjust
+for any kind of Errors it doesn't have
+to be too precise I don't think for this
+kind of
+game cool so now we need to of course
+rotate our Circle over time so to do
+that we're go in here we add a component
+on a small circle called the Rotator and
+this is also going to be a c script and
+let's double click that to open it up in
+Visual Studio reload all and everything
+is good we can delete the two using
+system tags up there again and we can
+also delete the start method once more
+we do need a public float here and this
+is going to be the rotation speed and
+I'm just going to call this one speed
+and default it to maybe something like a
+100 so that means that we're going to
+move
+100° uh every second so now inside of
+our update we can take the transform of
+our current object that the Rotator
+script is sitting on and we can use the
+rotate method in order to rotate it
+around its Center and we want to rotate
+it zero on the X zero on the Y and we
+want to rotate it our speed on the Z
+multiply it with and this is important
+that you write time. Delta time in order
+to make sure that we even out
+differences in frame rate I've talked
+about time. Delta time a bunch of times
+if you want to get a better
+understanding of it I suggest you check
+out the um Unity tutorial on a bullet
+time effect or slow motion that I have
+on my YouTube channel there we go into
+time. Delta time what it means uh versus
+time. fix Del to time and all these
+different time related stuff so check
+that out if you want um for now just
+make sure to write it here because then
+our speed our rotation speed won't be
+frame rate uh
+dependent cool so now that we saved that
+that should actually be all we need to
+do for our Rotator script it's just
+hitting play and it's rotating and we
+also of course have our player movement
+working so yeah we have something that
+somewhat resembles the game already only
+thing is of course we aren't really able
+to lose or win but uh let's just call it
+a game we can call this one interactive
+art for now so now we need to take our
+player here and make sure that it will
+always be drawn on top of everything
+else that we make in order to do that
+let's create a new sorting layer and
+let's call this one the player layer and
+we'll select our player and apply that
+sorting layer there now we are sure that
+he's always going to draw on
+top um then we can go ahead and make the
+actual hit registration and we do have
+colliders on our different Circle
+elements and we also have a collider on
+our player so all we need to do now is
+go inside of our player script and you
+could definitely put this inside of a
+separate script and uh create a method
+that will register whenever we collide
+with something and we know that method
+it's one of unity buil in callback
+methods it's on trigger enter 2D and you
+use 2D here every time you're dealing
+with 2D colliders if not you simply
+delete that and you have the 3D
+equivalent so ENT Trigg enter 2D is
+going to be called every time we collide
+with something and um what we want to do
+is gather some information about what we
+collided with because whether or not we
+lose or succeed totally depends on what
+color the object we collided with is and
+we're going to define the color of the
+object using a tag so we want to check
+or first of all gather some information
+about what we hit and then check if that
+tag is the same color as ours and if it
+is not well then we messed up so in
+order to gather some information about
+what we hid we uh create a variable here
+called collider to or of type coll 2D
+and we can call it something like Co let
+refer to it as Co meaning the collider
+that we just hit and then we check if
+co. tag is equal to whatever color we
+currently have for now we can just go
+ahead and debug.log
+call. tag and that means that whenever
+we collide with something we're going to
+write its tag in the console so now
+inside of unity uh we can go ahead and
+hit play and we should see that every
+time we collide with one of these things
+it's going to say untag because we
+haven't applied a tag yet then uh for
+each circle element we can go ahead and
+add a new tag and we uh can go ahead and
+add all of the different colors to this
+tags array we have the Canan we have the
+yellow we have the
+magenta and the um pink cool so now for
+the S We'll add the s for the yellow
+we'll add the yellow for the magenta
+we'll add the pink no I'm just kidding
+We'll add the magenta and for the pink
+We'll add the pink cool so now we have
+all these different objects with the
+correct tags applied and yes you could
+go ahead and use the name instead of the
+tag it's a bit maybe a bit too much that
+I have all of them change names as well
+as tags but I think it's better to use
+tags because then you are reducing the
+amount of places that you could um that
+you could um mess up your writing so
+definitely recommend using um using Tex
+for this so inside of Visual Studio we
+can now um check okay let's just see if
+this is working first so we play here
+and we collide with San it says Canan if
+we collide with yellow and magenta it
+says yellow and magenta and the same
+thing with the pink cool so now inside
+of Visual Studio we can check if
+call. tag is equal to and then we can
+check if it's equal to Yellow we can
+check if it's equal to magenta and you
+get the
+idea however we of course need to define
+a color for our player in order to uh to
+do this check so how do we assign a
+color to our player well there's a bunch
+of different ways that you can do this
+and this might not be the prettiest but
+it's really easy to understand and quick
+to set up so this is BR the way that I
+would go about it if I was doing a jam
+and that is simply keeping all of the
+code inside of the player method you
+could go ahead and separate this out
+into a color manager method that has an
+array of colors maybe an an enumerator
+or an an enum instead with the different
+colors with nice um with a Singleton
+pattern and you can go ahead and and
+call functions for setting and getting
+colors and all this fancy stuff but that
+also d development time and because this
+is a live stream we'll do it the quick
+fast and fun way and that means that we
+will go in here and we'll create a
+public string and this is going to be
+our current color and we'll default this
+we actually don't want to default this
+we'll also make a void start and right
+when we start the game we want to get a
+random color and we want to do this
+multiple times during the game so let's
+just make a method for that let's call
+it something like set random
+color and let's go down here in order to
+create it let's do this at the bottom so
+void set random
+color and because we know all of the
+different colors that is going to be in
+the game which is only four and we know
+that we're never going to change this
+and so I right to hardcode this in so
+we'll go
+int index in order to get a random value
+between 0 and three meaning Z 0 1 2 3
+four different numbers um equals random.
+range so this is going to give us that
+random number between Z and three and we
+can then go ahead depending on what
+number we got switch to a certain color
+so um we'll make a switch statement here
+and the value that we want to um have
+different cases for is the index and
+we'll open and close some curly brackets
+and then we can write out our different
+cases now I found out recently that a
+lot of people
+actually aren't familiar with using
+switch statements a lot of beginners are
+only know the basic if statements and
+maybe a four or for each Loop switch
+statements is something that you don't
+use as often but they can just be really
+handy syntax wise they basically allow
+you to more easily create a series of if
+statements we could go in here and say
+if index is equal to Z do one thing
+uh else um do one thing and then else if
+index is equal to one and then do
+something else and then keep on going
+for all of the different uh cases but
+that is pretty syntax heavy and it's
+also um it doesn't allow you to do or it
+doesn't as easily allow you to do stuff
+like default cases um breaking and or
+falling to other cases I'll show you
+guys this in a second so here we
+basically do the same thing we say that
+we want to have a look at our index
+value and depending on what it is we
+want to do different stuff in the case
+that it is zero we want to do this line
+right here and what we want to do here
+is maybe set our current color equal to
+um and we'll just use the first one
+which is s and we then break which means
+that we exit the switch uh statement
+then in case one we want to set current
+color equal to yellow and we then break
+as well in
+case of two we said current color equal
+to and then we go um
+magenta and we break as well and in case
+three We Set current color equal to um
+and we'll go
+pink cool so we very easily go ahead and
+Define different cases and if I'm not
+mistaken this is actually also lighter
+on the compiler so this will actually
+happen quicker but there might be some
+optimization behind the scenes where it
+recognizes these patterns and if
+statements and automatically convert
+them converts them into switch
+statements I don't know exactly how that
+works so I'm not going to um put my word
+on it but um use switch statements
+they're awesome so we have all of these
+different cases and now we should see
+that when we start our game our current
+color gets set to a random color so
+let's hit play here or let's select our
+player and let's hit play and we should
+see the current color here is set to
+magenta if we try and do that again it's
+set to Yellow whoops with a spelling
+eror and yeah you can see yellow again
+there we also have the F awesome so I
+just need to go in here and this is
+really the danger of doing it this way
+is that you are prone to spelling errors
+so make sure to spell things the exact
+correct way and thank you for also
+pointing that out in the chat I might
+not have seen
+it um so yeah so now we set a random
+color however you will see that the
+color of our object doesn't actually
+change so in order to change that we
+need to access the Sprite renderer and
+set the color property so in order to do
+that we need of course a reference to
+our our Sprite
+renderer Sprite renderer and we'll call
+this one
+Sr and we also need four different
+colors we could just go in here and use
+the default ones color Doan and color.
+magenta actually if it has all of them
+it doesn't have pink all right we'll
+have to do it then so we can go in here
+and Define our own ones we're going to
+create a public color and this is going
+to be our color siren we'll create a
+public color color um
+yellow that's a lot of extra typing for
+this one color magenta and public color
+color and then pink cool so down here we
+can then set sr. color equal to color
+s or and down here we can do yellow down
+here we can do magenta and here we can
+do pink so color
+yellow
+color Jesus color magenta and
+color pink ah I think we made it guys I
+I almost passed out at the pink
+one too many colors Jesus imagine if we
+had five or six all right so um why
+don't you use a color array and use the
+in as index you could do that just as
+well and it wouldn't make a difference
+I'm just hard coding things in here
+because I don't want to do extra work
+but you could just as well use an if you
+want so whatever you want to do um so
+that should now work and if we exit out
+of Visual Studio we can see now that we
+have a Sprite renderer slot where we'll
+drag this one in we'll have all of these
+different colors so we can go ahead and
+color pick the can here and make sure
+that you bump up the alpha as well or
+else it's going to be invisible so make
+sure to full max out the alpha on all of
+these as well so we'll set the whoops
+that's not the pink one there we
+go and for the pink here as
+well cool so now when we play yes we
+turn into a random color that's awesome
+a we don't actually have this uh
+comparing of the tags yet but that is
+really really easy to create on top so
+we had yellow twice in a row there and
+now we have sign cool so now all we need
+to do is go into the script here and
+use
+uh and use on trigger in2d here to check
+if collider do tag is equal to our
+current color and if it is we pass
+without anything
+happening however if it is not we messed
+up and bad things will happen so we'll
+go in here and throw a game
+over there we go so now if weit play and
+jump up here so now we are science let's
+see what happens if we make the jump
+everything is good but as you see
+whenever I touch any of the other colors
+it
+complains cool and this is where you
+would go in and put some kind of death
+effect some kind of shattering into a th
+pieces and colors some kind of screen
+Shake on the camera and then a way to
+restart the level we won't be bothering
+too much with that we can maybe go ahead
+and restart the level in just a second
+but first I wanted to show you how you
+can expand upon this so uh the next
+thing that that you probably want to
+make is a way for us to change color so
+let's go in here and create another uh
+2D object Sprite and we'll make this
+into a knob and we can make this 2x two
+as well reset the transform actually and
+then make it 2 by two and we can drag
+this up on the screen here and we can
+make this uh change our color actually
+of course if it's outside our screen we
+need to Al so have our camera follow the
+players so I actually just changed my
+mind let's leave this color changer here
+for just a moment while we make our
+camera follow the player so in the
+original game basically what we have is
+a situation where the player gets to
+jump freely but as soon as the player
+passes the midpoint our camera is going
+to follow him up so we basically have a
+still camera that makes sure to always
+stay at this same if not a greater y
+value than the
+player and so if we add a component here
+called something like follow player or
+follow Target and we double click that
+and in here we again get rid of the
+system uh name spaces we create a public
+transform which is a reference to our
+play we can call it either player or
+Target I'm just going to go with player
+and inside of our update method here we
+simply check if player. position. Y is
+greater than or or it's greater than
+transform.position doy so if our player
+has passed our current position we're
+going to set transform. position equal
+to a new Vector 3 where on the X we have
+zero on the Y we have player. position
+doy and on the Z we have -10 or whatever
+your camera has uh you could also go in
+here and input transform.position
+dox and transform.position
+doz it's not really going to matter too
+much in our case but this is a bit more
+stable it allows you to change things in
+here without stuff breaking so
+um yeah let's see here so people are
+saying random do range between Z and
+four um I do not believe so let's see
+here so people are spamming this quite a
+bit in the chat so I think for integers
+they are both inclusive so let's see
+here random. range zero
+and see here returns a random integer
+between minimum inclusive and maximum
+exclusive all right guys I'm sorry I
+messed it up you're right it should be
+between zero and four good call
+Jesus almost messed that up yeah that
+makes sense because it's it basically
+the inclusive X exclusive stuff it's
+made this way so that you can just use
+it with uh the uh length of an array
+without having to worry about it and the
+length of an array is always one greater
+than the index of the last element so
+that's why it's made this way but uh
+thank you for the save guys this spam
+can can stop you guys
+won uh good job cool so um yeah so now
+we have a reference to our player here
+or we have a slot where we can reference
+our player and we can just drag him in
+and we should now see if we play that in
+the beginning here nothing happens and
+then as we continue upwards our camera
+is going to follow our position and it's
+not going to follow it down because if
+the player starts falling down well then
+he's messed up there's only one way to
+go here and that's up cool so um then
+what we want to do is of course have a
+look at the color changer here so I'm
+just going to go make this um black at
+least
+darker and um I think in the original
+game it was multicolored like on the
+circle here so we can go ahead and make
+a fancy Sprite for that U but for now
+I'm just going to do the dark one here
+and we actually don't need to add a
+custom component to this what we can do
+instead is simply do the triggering here
+again inside of the player I mean that's
+a bit easier at least so instead let's
+go up here and add a new tag to this and
+let's call this one on something like
+color changer and also on the color
+changer object we'll go ahead and add a
+circle collider 2D and we'll snap this
+in by just a tiny bit so
+09 cool so I believe that's pretty much
+all we needed to do for the color
+changer itself let's actually go ahead
+and turn this into a prefab and uh we
+could do the same with the small circle
+but I don't think
+that okay let's do it let's turn that
+into a prefab as well so now our color
+changer here we simply go uh into Visual
+Studio we check
+if cod. tag is equal to color changer
+and if it is we're going to go ahead and
+set a new color so we're going to say
+set random color and then we're going to
+return so that we are not going to get a
+game mod over statement cool so if we
+now hit plays we also need to set the
+tag for the color changer man some of
+these things today it's it's bad so
+let's apply and uh let's hit
+play and let's see if this is working so
+we we make it through here and we make
+it through there and indeed we change
+colors every time look at all the color
+changing it's awesome of course we also
+need to consume this um color changer
+here whenever we do this so let's go
+into Visual Studio let's
+say um let's find the place here and we
+basically just want to
+destroy call. game object there we go
+again if you're going to make this a
+more serious game that you're going to
+work more on separate some of this code
+out from the player script it's not good
+to have all of this in one place uh it's
+just not
+good and maintainable uh code this way
+but it should work so now we can jump in
+here and we can continue up and it
+consumes it and we change color so that
+is
+awesome of course I advise you to go in
+here also under set random color and add
+some kind of a check to see if the color
+you've chosen is the one that you
+already have and if it is pick a new one
+so that's something that you can
+experiment here you don't want to uh
+change to another color that you already
+have this becomes a tiny bit easier
+actually if you're using the method
+where you add an array um because it
+allows you to kind of um simply ex or uh
+remove an element from that array which
+is your current color and then pick a
+random one in the new array and then put
+everything back in but um I think this
+method is simply too easy to to pass up
+cool so that's pretty much all of the
+logic that I wanted to show you guys how
+to do today I mean from here it's just a
+matter of creating some more levels you
+can duplicate the uh color circle and
+and move it up here we can make uh
+another version of the color changer
+here um we can go ahead and make another
+version of the circle and this time
+we'll go ahead and duplicate it and
+instead of just sizing it up here I do
+definitely recommend creating another
+Sprite Which is is larger but has the
+same width because this way you are
+going to get varying width and then um
+for each circle here we can vary up
+their speed so we can do a negative 40
+on this one make it pretty uh slow
+actually let's do the opposite let's
+make it super fast let's do -
+160 and for uh this one we can go 100
+and then for this one we can go 100 and
+150 here so if we now hit play we should
+see um that we can actually play play
+this pretty much the same way uh as the
+online
+game man I suck it's a good thing we
+haven't implemented scen reloading
+yet um so yeah wait for these two to
+sting up and then go through wow I'm bad
+so um yeah so the final thing is just
+reloading the scene and in order to do
+that we simply go in here we
+use whoops using Unity engine. scene
+management and down
+um here we say if collider the tag is
+not equal to current color we uh throw a
+game over statement and we say scene
+manager. load scene and the scene that
+we want to load is the currently loaded
+scene so we get scene manager. getet
+active scene do build index because we
+need to feed it the index of the scene
+and we then save that and boom we should
+have reloading when we mess up so let's
+see yes cool so that's all I wanted to
+show you guys today I I hope you kind of
+liked our little mini game here which I
+really really really need to improve on
+let's see if I can have like one go
+through if I concentrate don't talk too
+much oh Jesus oh this is the hard
+part no I didn't make it I'm sorry oh
+it's so bad you're supposed to be good
+at the games that you make ah cool guys
+so I hope that you uh learned something
+from this example uh and now we'll go
+ahead and transition over to a Q&amp;A style
+theme thing uh where you can ask all the
+uh questions that you want and we're
+also going to have a look at um the
+Lumar games so maybe also play some
+others uh other guys ludum games that
+could be pretty fun um but uh we'll
+definitely switch over to a more relaxed
+format now and yes that is the tutorial
+ends so um
+yeah remember that both this video will
+be up on YouTube and the entire project
+with scripts with uh the Sprites that I
+use here and all the project files will
+be up on GitHub so uh don't worry about
+that and uh also if you don't want to
+wait until this airs on YouTube um you
+can go ahead and watch it immediately
+after on Twitch uh but that times out
+after a couple of view of weeks so let's
+go and switch to q&amp; a here so there we
+go so ask away with your
+questions and uh I'll do my best to to
+answer them as
+usual so let's see here
+um Q&amp;A
+time yes so are you working on some game
+yourself or do you make tutorial videos
+streams uh exclusively I'm not working
+on a larger game project right now um
+it's not something that I feel I have
+the time to do on top of everything else
+that I'm doing as you say with um with
+the videos and the live streams and and
+Dev assets um but I love to do smaller
+hobby projects U participating in ludum
+di is is just so much fun fun to do so
+it's not not because I don't want to
+it's more a time thing uh the video will
+air on YouTube on this uh evening so
+later
+today uh I am how old am I 20 years old
+that is my age um I I I I I seriously
+wasn't out there for a second
+um can you make a video about writing
+basic shaders I think uh cover doing
+something on Shader programming could be
+uh really fun at some point it's not
+something that I am too good at I mean I
+know how to write basic shaders and I
+know how to get some stuff up and
+running but uh for example for these
+first Shader that I used for this LM D I
+actually used another tutorial um to do
+that because it's not something that I
+immediately just knew how to do uh
+really great one by Alan Sone so you can
+check that out uh he he does a lot of
+Graphics programming stuff that you can
+check
+out
+um let's see when are you going to make
+a video about AI oh soon it it is coming
+I'm I've actually been talking to some
+guys over at uh unity and uh we're
+talking about ways that we can kind of
+uh collaborate on on video stuff with
+the unity learn team and um I know both
+for them and for me like Ai and and Naf
+mes and the new Naf mesh system is
+pretty much on the top of the list so
+you can you can definitely count on
+something being made
+there um and someone has birthday
+congratulations that's awesome um let's
+see can you please make a tutorial about
+making a car that that actually works uh
+something with car physics could be
+super fun uh definitely uh I would I
+would love to do that at some
+point
+um will you be doing a new tutorial
+series soon I don't have any plans for a
+particular Series right now i' I've been
+enjoying doing Standalone stuff quite a
+bit I just did three videos on kind of
+shooter related subjects which was all
+kind of for weapon related stuff which
+was weapon switching shooting with
+raycast and an ammo and reload system so
+that was kind of miniseries like uh but
+I don't want to go ahead and and Venture
+on out into any uh any large series you
+know um what got you into YouTube uh
+that's a good question I actually
+started on YouTube with
+making
+um well in the very beginning it was U
+montages of video games I really over
+edited Montage stuff I had a lot of fun
+with that um I started in Sony Vegas
+just mixing things together moved on to
+Premiere moved on to After Effects and
+uh yeah went I went crazy that stuff
+like I did some Counterstrike montages
+some Call of Duty montages um I also did
+tutorials way back in the day on After
+Effects uh before I really knew how to
+uh to do anything
+uh so I hope you guys won't find them
+ever I need to private them I think they
+are really embarrassing but that's kind
+of how I got started with YouTube always
+been interested in the in the nerdy
+tutorial
+stuff uh what's my favorite game it's
+hard question it's been asked before on
+these uh these streams I I actually
+don't know the answer I'm sorry I maybe
+W of
+forcraft um let's see
+um may I ask if Unity was the first game
+program you made as a new user here if
+so where can I hear about
+you uh I'm not sure I understand the
+question sorry
+um let's see have you tried VR um it
+depends on if you mean developing for a
+VR or tried out some VR equipment I've
+definitely tried playing some VR games
+got my hands on the uh Oculus
+development kit when that was uh really
+new I've also tried the HTC Vibe uh some
+of that different stuff i' I've tried a
+bunch of um uh VR Solutions now actually
+and uh it's it's really fun it's never
+really been much of an interest for me
+per se uh I feel like some of some
+people are really really into VR stuff
+um but I don't know it just it's fun for
+me but I I think it's
+it's not something I would personally
+use on a day-to-day basis and it's not
+something that I have a huge interest in
+developing
+for um let's see do you have a lot of
+experience in unreal if yes how do you
+feel when switching from unity and vice
+versa I don't have a lot of experience
+in unreal I know my way around unreal
+sort
+of and I've used it for some things uh
+but I would never ever say that I have a
+lot of experience in unreal unreal is
+something that you have to develop for
+on a day-to-day basis in in order to be
+really good at I feel uh it's a it's a
+huge piz piece of software and it's
+constantly changing and um yeah so I'm
+I'm familiar with unreal that's it what
+age did you start creating games um
+don't know I think I started creating
+games when I was around 10 but when I
+say that you must take it with a grain
+of salt it was the simplest and simplest
+of software um it was an old version of
+game maker not the current game maker
+that we know now but a very very bad old
+piece of software from an another
+company which was oh it was so bad um I
+started making games in that U moved on
+to the blender engine which I where I
+did a bit of the visual node scripting
+and then discovered unity and was just
+amazed about how much you could do and
+just how much cleaner of a tool it was
+than everything I've been using so far
+so I I think around 10 but it didn't
+really catch on until it was 14 or 15 or
+something like
+that um let's
+see will object pooling make a huge
+difference in performance in this case
+well we're not instantiating anything so
+you wouldn't need to apply object
+pooling if if you mean like enabling and
+disabling objects as we it totally
+depends on how long your level is if you
+want to do a procedurally generated um
+world here I would definitely recommend
+it especially because this is a kind of
+meant for mobile or web game so that
+would make a lot of
+sense um what is the first game engine I
+used well that was the game maker if you
+can even call that thing an engine was
+so bad
+guys H if any of you guys have ever used
+the old old game maker and know what I'm
+talking about I don't even know if
+there's don't even remember the name of
+the company anymore uh but yeah let me
+know um how did I learn coding from
+tutorials have like two books and
+practice uh do you think it's worth it
+to learn C at school or learn it
+yourself well it really depends on how
+you like to learn if you are very much a
+social person person and need to be in
+kind of a social environment with others
+in order to learn something when then
+school can be great for you or if you
+feel like you don't have the discipline
+to sit down and learn a skill for
+yourself then school can also be a good
+way to do that you're put into an
+institution and you have deadlines you
+have things that you must do and you
+have a time where you need to to get
+there and so um that can really help
+drive you along personally I don't do
+well on that kind of environment I'm
+much better at just putting task laying
+out tasks for myself and then completing
+them at my own paste and because I want
+to also because when you are selftaught
+you can go ahead and not maybe Focus so
+much on the having to learn all sort of
+stuff and then instead focus on the fun
+projects that you can do and and what
+something inspiring that you want to
+make and that that can really help Drive
+um inspiration and and fun in in
+learning stuff like this that at least
+for me that is the main thing is just
+finding something that you want to make
+and then learning the tools U required
+to make that that's always been the way
+that I've worked if I just sit down and
+say today I'm going to learn C++ I I
+might write some C++ I might get a
+better understanding of C++ but it's
+never the way that I get proficient with
+it uh that only happens if I have a
+project where C++ is
+required um how long did it take you to
+grow your hair well it depends on the
+length I mean this long here it's really
+getting long now um that has taken
+taking a long time like a year or
+something but
+um where almost Haven cut it like
+trimmed it only um
+but I mean it it took me three four
+months to grow long hair I don't know um
+why don't you give objectoriented design
+tutorials
+um well I do a lot of tutorials on
+object oriented programming languages
+but nothing on like object oriented
+design patterns
+so I don't know why
+haven't had that many requests for it
+that's why
+um can you teach us how to make our game
+modable uh modable functionality really
+depends on the game and it's something
+that you write particularly for every
+single game if you mean creating some
+kind of modable script or some kind of
+mod scripting language like Lua um
+there's plenty of tutorials on that
+actually cool 18 is probably the person
+to check out he's done a lot of stuff
+with morning games so you can check out
+his tutorials uh but um I don't have
+anything on the road map right
+now um let's see why don't you
+shave I do shave please be be nice I
+shave regularly Maybe not today but like
+few days
+ago um let's see are you a programmer or
+is it or is it a passion
+both um which programs did you use for
+Lum DIY I think guys I think it's time
+to have a look at Lum di don't you want
+to do that I think I think I want to do
+that let's let's do it let's have a look
+at some Lum di stuff so uh let me
+transition over here to my main scene
+there we go whoops
+look there are hundreds of me dancing
+actually there are as many of me dancing
+as there are pixels on the screen okay
+so let's
+uh find it here I'll just take away
+dancing me
+and let's go to the LG Jam website so
+I'm just going to log in here and I'm
+going to do that on the separate bit
+monitor here and let's have a look at
+first of all of course my submission but
+also some of the other stuff on here so
+um cat first do you guys want to see the
+cat let me see if there's anything
+nearby
+doesn't look like they're here right now
+I'm sorry I will make sure to pick them
+up if they if they
+come
+um so yeah this is uh my submission it's
+called shrinking planet and uh it's
+about a little red car that drives
+around the road he likes driving and uh
+suddenly the um Planet gets
+um rained down upon by meteors and it's
+about surviving as long as you can there
+are links here for web Windows Mac and
+the source I'm just going to link this
+in the chat there you go if you want to
+go ahead and U play it and uh uh here
+are the tools here so I have a bit of
+information here you can check out the
+um the making off video it's right here
+I used Unity 5.6 everything is written
+in C I used Visual Studio as the code
+editor I used Photoshop to do uh all the
+graphics stuff um whoops I've forgotten
+one I also used blender I'm going to put
+that in here right now I
+used blender for all of the model
+modeling I used Adobe Audition for the
+sound and B B something this this
+software here for the audio so lot of
+fun and uh I'm just going to go ahead
+and play this now so um let me bring it
+up I don't even know if I have it
+installed on my own system if I even
+created an installer let's go and find
+it on projects and then Loom DI 38 and
+here we are builds
+windows and here we go so here's the
+game
+boom and we should see that it jumps
+directly in here cool let me just
+actually turn on whoops oh no there we
+go mute
+myself and
+let's see uh everything is going crazy
+at
+once Panic there we go okay and let me
+turn on desktop audio here let me know
+how how loud this stuff is and if I need
+to balance anything out okay so here's
+the music and here's the game and uh I
+actually really like the menu screen
+that I decided to do here I like the
+fact that you can actually control the
+car during the menu screen here so drive
+around you will just be able to drive
+through meteors because I didn't want
+the player to die during the menu uh but
+we have some controls you can quit and
+you can play and am I going through loud
+and clear just to make sure I'm just
+going to bump down the music even more
+here cool then we can hit play and it's
+going to do this cool zoom out and zoom
+in thing and we are in the game and this
+is what it looks like I uh ended up
+doing this um UI that followed kind of
+the shrinking Planet which I really
+liked uh I spent a lot of time on kind
+of the graphics polishing for this game
+and uh wow that was that was bad let's
+try that
+again um I yeah I did a lot of uh work
+on the uh on the graphics polishing if
+you have a look at the smoke particles
+here you can see that I'm using the new
+noise filter for the particles which
+makes them look so much cooler and uh
+the cool thing is that as the planet
+shrinks so does uh the meteor here and
+they will actually disappear after a
+little while so you won't get too
+clotted but it's still fairly high and
+fairly hard and um you have to have good
+reactions in order to do this um so yeah
+that's the game let me see how far I can
+get here and and that will boot up the
+unity
+project sorry I cannot talk while I'm
+focusing on this no oh that's so bad uh
+my personal record is uh 27 m
+I know it doesn't look like that right
+now um I think it's also the record
+actually that's not true my personal
+reord exactly is
+27.5 and Sophia's is
+27.4 so please try and beat that so um
+yeah let's let's uh boot up the unity
+project here and I'm going show you
+around and I can see requests on me
+trying out um Sebastian legs game which
+yeah yeah sure why not um so let me open
+up where is
+it am I just totally missing it
+here oh it's probably because I moved it
+let me just reopen
+it and this is the LOM
+38 shrinking Planet let's select that
+folder and have Unity booted up we can
+have a look at it
+let's see here cool yeah and you guys
+got the link yeah that's
+awesome this might take a little while
+because there are quite a few Assets in
+here let's meanwhile while we're waiting
+we to boot up let's check out Sophia's
+entry which I'm also going to link you
+and um let's find this with a direct
+link it's called Meetup and she did a
+really cute I thought and kind of
+original twist interpretation of the
+theme uh it's about avoiding people you
+know on the uh on the street so you
+don't have to chat with them kind of
+another interpretation of small world
+which I think was really nice uh so I'm
+just going to go ahead and throw you a
+link
+here
+and um check that out I'm just going to
+boot up the uh web version here and show
+you guys what this looks like and see
+how will I can do let's see if
+everything's working
+here made with unity awesome so uh yeah
+she's called Betty our Person of
+Interest and uh these are the people
+that we need to remember so green red
+yellow black and blue all right we can
+do
+that the music is really groovy
+here uh uh
+uh uh I'm doubting myself at every
+single decision I don't is Black is
+Black I think not her he's fine right
+yeah awesome and this one is definitely
+fine I love this sweater here uh
+see not not that one he's fine as well
+that one is dangerous I think yes good
+yellow is dangerous as well right you
+guys can just screenshot it and see how
+bad this
+is yeah so really ah I messed it up so
+really cute game I think stuff that
+could be added to this is a uh kind of a
+score modifier or a score counter that
+shows how many friends or nonf friends
+that you've passed and um maybe also
+something that could kind of expand upon
+the depth of the game play is having an
+array of people that you know and have
+that slowly get larger and larger so
+that the more you um play the more
+people you know and so you both have to
+pay attention to that and remember new
+people as well as who is passing your by
+I think that could be a pretty fun thing
+and also of course when you actually run
+into something have some kind of chat
+Bobble appear um where where you're
+talking and you have to kind of sit
+through that that could also be be
+pretty fun so but really fun little game
+I think um pretty well done for for
+first time of course I am also biased so
+uh here is the um the um project for uh
+shrinking planet and if we go ahead and
+hit play here I can play it uh in the
+editor and uh if I just pause this we
+can have a look around so basically the
+way that I did this was I created a
+planet which starts off at 111 and I've
+the graphic here is just a sphere that I
+made in our blender it then has a fox
+gravity
+attractor and I used a combin of
+different uh tutorials in order to get
+this right because I tried doing it on
+my own and I made it over complicated
+and this one is super simple it's
+something that I've done many times just
+implementing normally normal gravity
+attraction and then what I did was I
+wanted some object to not only be
+attracted towards the center of the
+planet but just snap on top of the
+surface of that planet and there a used
+move position to just place them um
+at the top of the planet by getting a
+vector that points from the center of a
+planet body. position or or transformed
+position uh and then subtracted that
+from uh body do position which is
+whatever we're attracting here in order
+to get an A Vector from the center to
+our body normalize that and then
+multiply it with um the scale of our
+planet times the radius so just the
+radius of our planet so what this allows
+us to do is as our planet shrinks our
+car is always going to be snapped right
+at the top of that planet and uh that
+together with a script that shrinks the
+planet actually does all of the Gravity
+calculations first then all we have to
+do on the play object here is have a
+gravity body that places it on the
+surface uh together with the uh
+attractor and then a player controller
+and this is actually fairly simple we
+simply move forward using rb. move
+position and we don't have to worry
+about the fact that we are going in kind
+of a tangential line to where we want to
+be um because that's going to be handled
+by the gravity attractor and then we
+simply apply some rotation to make sure
+that the bottom of our car always points
+toward the center and we also apply some
+rotation on top of that that is input
+driven and that's what I do here I get
+um let's see here where is this that's
+here I get a Delta Rotation by
+converting a y rotation into UL Ang or
+from UL angles into aeran and I then
+apply that to our current rigid body
+rotation and I then um kind of smooth it
+out a little bit so yep ended up working
+it's maybe not the prettiest thing in
+the world but it ended up being fairly
+simple at least compared to what I I did
+before and uh what I really like about
+this one is probably just the um the
+grass that I ended up making I think it
+it looks awesome and it's really really
+easy to adjust as well if we go ahead
+and and check the planet here and the
+grass
+Shader and I want to switch to the
+default controls here actually let me
+just bring up the materials here instead
+so we don't have this highlight um you
+can see the awesome knobs here and this
+is all thanks to the tutorial I followed
+by Alan tone you can see how we can
+still have smoothness on the planet not
+that this is something that you
+particularly want I actually could use a
+little bit um and a metallic slider but
+much more important we have fur length
+you can go totally nuts with this we
+have the alpha cut off for our texture
+and the texture I used here is just a
+Syle noise that are generated and
+applied a few filters to you cut off at
+the end here we have the fading the
+amount of fade at the tips uh the
+gravity direction if you want to kind of
+shift that in a certain uh Direction
+which is really really cool that you can
+do that as well
+on the gravity strength and we also have
+stuff like the rim col oops this is
+something that I tried editing on top
+where is it um Rim Power where did I
+place this this is not yeah I ended up
+not using this I remember I tried to add
+kind of a rim fill but I didn't think it
+looked cool and so I removed it but for
+some reason I haven't removed the yeah I
+haven't removed the properties but it
+was in there at some point
+and also um the uh the particles for the
+meteors I think worked pretty well here
+you can if I bring up a meteor you can
+have a look at it here we go and you can
+hear the sound here as well as we get
+closer this is just me
+saying but it ended up working just fine
+actually let me play this and and have
+an a meteor that is actually flying
+towards the planet you can see I've
+messed up the Shader here now but it's
+all right um so here it is so I think
+this ended up being pretty cool um I had
+a combination of Trail rendering some
+particles and um yeah just a bunch of
+particles actually on a light um if I I
+go ahead and and play it a bit further
+here we can have a look at it once it
+gets closer to the planet let's take
+this one here you can see the actual uh
+light emitting on the U planet we have
+this uh Trail here if I go ahead and
+disable that you can see the effect of
+this so we have the sparks flying off
+it why is it not simulating oh that's so
+annoying anyways on top of all the
+particle systems I have a trail render
+as well which just helps kind of Define
+it a little bit and at the very tip I
+made sure to have um kind of a
+clear if I S one of the other meteors I
+have kind of a clear um
+emissive texture that um I painted in
+Photoshop so that's this one under the
+particle system here the Rena the flare
+uh this is something I went into
+Photoshop and generated it using just a
+Some Noise filters and a bunch of glow
+and a bit of color and it really help
+tie everything together at in the
+beginning I simply used the uh default
+particle and you can see that really
+doesn't look nearly as powerful but as
+soon as I went in and created this uh it
+really helped bring it to life and then
+of course the awesome part is the uh the
+smoke here has um noise applies applied
+to it which is what gives this random
+cool look also I have some skies in here
+around the planet that are noticeable
+but just kind of a nice detail to help
+um give more of a 3D feel to the game so
+yep pretty satisfied with uh the result
+of it I'm just going to undo a bunch of
+times here and and jump out of it and uh
+finally uh do you guys have a game that
+I you wanted me to play I can check out
+Sebastian legs game for uh sure uh if
+you don't know him he's another uh uh
+awesome Unity tutorial maker uh check
+him out he made a game
+about uh a turtle which he also made a
+making of video on I'm just going to get
+a link to it
+here find that real quick
+let me see the
+chat
+see
+here
+awesome yeah let me just get a show of
+hands how many of you guys participated
+in ludum Dar just write I did in the
+chat if you did uh that would be awesome
+to
+see here we go so I found his video and
+here is a link to the game
+there it is space Turtle right so let's
+play it it's on
+h. and
+hopefully ah no webgl link wonder why
+all right we'll just go ahead and
+download it for Windows here shouldn't
+take too
+long um let's see oh yeah awesome
+multiple people here oh thanks for the
+link to space Turtle uh too I was too
+slow to see that there an LG gam game
+here okay so let's try out space Turtle
+here uh let's space
+Turtle extract all right
+here come
+on Space to there we go let's boot it
+up this is pretty cool I mean um of
+course the levels here are procedurally
+generated and he did a lot of of work on
+kind of smoothing out the planet and the
+ropes um required a bit of math and I
+can understand from his video that he
+had a bunch of trouble getting things to
+work as he wanted them to uh but uh
+let's try it out it's pretty cool that
+he also added um a um networked high
+score um you can check out his video if
+you want to learn more about that I
+actually didn't have time to do any kind
+of high score system I was too focused
+on Graphics so um heads off use
+it's nice it's really good to have in
+these kind of small competitive games
+just some idea of how did I do it's
+really nice I think my game is is very
+much lacking in that
+department but yeah you can see the
+ropes here they are definitely working
+and it kind of adjusts itself to the
+position of of the turtle slowly whoops
+that was
+violent that was way too
+violent uh poort turt
+yeah and the planet explodes just using
+a bunch of R bodies it's it's it's
+definitely nice um he also does a lot of
+other game development tutorial stuff uh
+you can check out some of his um other
+making of videos or I think he calls
+them behind the scenes okay I'm too bad
+at this um he did he did some some jams
+as well which were very
+polished um so let's
+see uh
+uh who participated a lot of you guys
+did that's awesome if you guys have some
+links I can try some of it out here got
+one here this is from uh yush singla 991
+oh this is beautiful oh I really like
+the graphics here that's awesome
+um
+and no web G
+why why are you guys so mad at webgl um
+I mean I can I I should really be
+mistaken if this is not made with
+unity but all right anyways I'm going to
+download it looks
+fun if you want to
+download uh see yes okay so it's
+downloading twice now it's all right we
+only needed to download
+once um room number data and room number
+exe I'm just going to put it out here
+cool
+transfering and I need to bring up the
+chat again here because
+disappeared cool
+run I'm excited now um I'm probably just
+going to play this in uh in window just
+so I can see everything else while it's
+running oh nice
+room number start oh
+also the music loving
+it
+start I have no idea how to play this
+welcome to the room number he has some
+rules to play this game maybe you don't
+like it but I know you all have a great
+mind you can only move in one axis move
+along all the tiles and stand in front
+of the gate to open it you cannot move
+through one tile twice you can see a
+cube in this level maybe it is an
+obstacle or friend I okay I didn't get a
+chance to read that through I have no
+idea what I'm doing I'm just going to
+okay it's a
+cube don't know what I'm doing probably
+just trying to get over here
+right
+yes
+no oh I messed
+up okay
+restart yes yes
+yes I don't get
+this oh everything needs to be read
+right okay yeah I got that but
+how how do I get past this
+guy this is this is too difficult for
+me am I being dumb or do you guys get
+this h I'm sorry the setting is awesome
+here I'm loving the click mechanics and
+I really like the Highlight here click
+on the
+player okay I have to read
+this um ah click the character okay of
+course I'm sorry ah there we go oh this
+is
+awesome loving the
+sounds and and this shifting colors in
+these make it really
+nice oh portals
+yes so this takes me over there I would
+imagine and do I need to click on them
+to use
+them I'm so
+confused
+um I'm just going to move in this
+direction okay and then if I move down
+here and then here and then over here is
+that correct can I do
+that oh but I have to move here is that
+all
+right and then there and over there yes
+no
+no oh I'm so sorry I'm sorry I suck too
+much really well done game I think
+probably because I'm streaming right now
+uh way too difficult for me way too
+quickly I suck but um I I really like
+the the feel of the game the graphics
+are nice and once I get that you could
+click on the character it's also pretty
+self-explanatory what you're able to do
+so awesome love
+it do you have more links for me guys uh
+here's one
+by uh
+nois no no no Noah
+nois I'm going to try it out here we
+go hey this is not ludum Dar where is
+the
+ludum where is the DAR
+uh 14 days this is not Dam stuff um
+let's see try what my team made yes
+bring it
+on okay play the
+game this looks really cool game link
+yes
+please and download for Windows
+yes it's downloading
+awesome let's
+see what other games do we have lined
+up here awesome so let me just drag this
+over here and we can put it up I keep
+shrinking the chat for some
+reason uh there we go just need to make
+sure that I don't miss
+something
+uh and here cool tabletop Arena
+run uh and again probably want to run
+this in
+window what do you think about window
+frame the winner of the 35 so cool hey
+uh what's up I was told to teach you how
+to play this game oh so it's V to move
+yeah left click to stab oh yes there a
+dummy oh this is I'm already having
+having fun with
+this okay you're probably supposed to
+stab it I guess can also Dash by
+pressing shift okay that's really
+rewarding yes
+congrats I love this
+sassiness yep okay can
+I
+bye okay that's it
+awesome let's do this play the game
+okay so it's kind of an arena Survival
+game classic top
+down does dashing actually also damage
+enemies or is it only stabbing
+ouch okay it doesn't look like
+it oh this is
+awesome loving the Techno music as well
+this guy probably
+whoa It's Magic
+ouch this is just me embarrassing myself
+oh my God jeez this oh come
+on
+why I I can't hit the
+guy it's not it's it's not possible to
+be this bad come on Jesus what do I have
+to
+do
+but
+yes I did it right he's
+done whatever oh sh that's a large
+failer ah I'm
+dying I'm out that's
+it Jesus no no more of this no more
+public humiliation I'm done guys that's
+all you're going to get I'm
+sorry it's a it's too Horrible no
+oh I suck so
+much okay we're going to wrap it up here
+guys that I had a lot of fun today
+awesome playing some of you guys games
+we can maybe play some more um next live
+stream I know it's going to be a whoops
+holy I know it's going to be a while
+then since uh lud Dar but I mean then we
+can also talk about kind of how we did
+and and have a little postmortem chat
+that could be really fun so that's it
+for uh this this live stream I'm sorry
+it went totally off track and we did
+crazy stuff but had a lot of fun I hope
+you did as well and uh of course I will
+see you soon um with another video uh
+the video that comes out this Sunday is
+actually super awesome it's going to be
+about uh the full post-processing stack
+all of the different image effects and
+also it's the first sponsored video to
+come out on the break channel so I just
+wanted to let you guys know that that's
+a thing now uh I work together with uh
+skillshare to create a uh sponsored um
+video and that just means that we have
+an adre in there it's not something huge
+uh I totally decided on the content
+myself and everything like that so just
+want to let you guys know that you
+should be prepared for that and
+definitely let me uh let me know when um
+when you see it and if there's anything
+I can do to improve that thing I don't
+normally do sponsored
+content and uh someone wanted me to say
+thanks for tuning in at breis thanks for
+tuning in at
+Brees and uh yeah
+awesome thanks for tuning in guys it was
+so much fun as always it's going to be
+up on the YouTube channel it's going to
+be live here or available here on Twitch
+right after and uh thanks for watching
+if you want to get more of this sort of
+stuff you can go and support me over at
+patreon patreon.com Braes it really
+helps things uh going or keep things
+going and keep the lights on so that's
+awesome and other than that thanks for
+watching and I will see you guys soon
+bye thanks to all the awesome Patron
+supporters who donated in April and a
+special thanks to Derek hkir fac marifi
+James Kell Hound cybar mummy Cole cabal
+and Jason Theo if you want to become a
+patron yourself you can do so at
+patreon.com brais

@@ -1,0 +1,249 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+another video covering the allnew unity
+GUI system introduced with the unity 4.6
+beta it's still in public beta and you
+can download it from Unity 3d.com for
+completely free So today we're going to
+be covering something quite cool which
+is the unity scroll Rec and this
+basically allows us to fit more things
+on the screen so this is what we're
+going to be making today okay you can
+see I have a window with a bunch of text
+and now we can click and drag this to
+reveal more we also have a scroll bar
+that does exactly the same cool so if
+you have any questions throughout this
+video please head over to forum. bra.com
+where I am and among many other
+developers are just waiting to answer
+your questions or to give you feedback
+or whatever you're looking for so again
+head over to forum. bra.com
+for any uh questions uh
+whatsoever awesome so let's just get
+started I'm just going to delete the
+canvas here that I'd made on the event
+system and we're going to start from
+Fresh So to uh to begin with let's right
+click in the hierarchy let's head under
+UI and let's create a panel that is
+going to act as the background of our
+window uh so we can just head over into
+the scene View and focus on this panel
+that soon Zoom a bit in on it and then
+maybe uh let's scale it
+down position it so it doesn't fit the
+entire screen
+here something uh like this looks pretty
+okay let's see how it looks in the game
+view pretty nice we can give it a bit
+more on the left side there and uh yeah
+I'm actually pretty satisfied with that
+so now let's go ahead and just make a a
+quick lay T up here with a title so
+let's right click go on UI and let's
+select image this time and you will
+notice that when I right click on the
+panel and then hit image it is
+automatically parented to that which is
+pretty cool so once we've created this
+image what we could go ahead and do is
+we could move it up
+here Center uh our view on it and then
+just maybe scale it down a
+bit to make it a bit smaller here just
+just enough room for a a title of some
+sort and um the problem with the way
+we've set this up right now is if we go
+ahead and scale let's say the panel
+here you can see that our image doesn't
+correctly follow the border of our panel
+and the reason why is we are currently
+anchored to the center of our panel but
+we actually want to be anchored to the
+top of our panel so in order to do this
+we could go ahead and just take this
+flower here our anchor and move it up or
+we could use some of the presets over
+here so click here on the uh the anchor
+presets and then simply select the top
+one here this one make sure that you
+don't select any stretching or our image
+is going to stretch with our panel which
+is really not what we want we want it to
+be completely centered and only move
+position wise and not
+scale now we can go ahead and right
+click on our image go on the UI and
+select text and let's again go to the
+Anchor presets and this one we want to
+stretch on both the X and the Y so we'll
+just select the one in the right hand
+corner and you can see that our anchor
+has snapped to completely fill out the
+uh its parent which is the image
+and now we can simply just drag this
+over and scale it to be the size of our
+image
+to we could set this uh the numbers up
+here to zero manually uh this is
+basically zero it's just really really
+close to that so let's select zero here
+and that is uh a a small error with the
+current um with the current beta is that
+the these values up here will not always
+display complete zero but something
+extremely close to that I mean this is
+basically as close to zero as it
+gets cool so now let's change the text
+to let's say window uh you can of course
+change it to whatever you like and then
+let's make it uh align with the center
+and align with the middle so here it's
+it's centered and uh that's basically
+all we want to do for the text here you
+will notice in the game view that this
+might look a tiny bit blurred the reason
+why is we have to select our canvas and
+hit Pixel Perfect and now everything
+will look very crisp and
+sharp cool so now we are actually ready
+to create the scroll R itself and in
+order to do this what I want to do is I
+want to create uh basically a parent for
+all of the text that we're going to be
+using so let's right click on the panel
+go under UI and let's just create an
+image here because it's so easy to see
+and uh let's
+maybe make sure that this um scales
+completely with the panel so let's
+select the uh anchor preset in the
+bottom right
+corner like this and now we can just
+scale this up a
+bit something like this looks pretty
+good and then scale it on the
+X2 and this is uh what is going to host
+all of our content for now we can go
+ahead and disable the image here and
+let's just rename this to scroll re then
+we are going to go ahead and hit add a
+component to this called UI and then
+scroll rect and we're going to leave
+everything as is for now this is not
+going to work yet then we're going to
+right click on the scroll R itself hit
+uh hit under the UI and select the
+text and uh let's just make this again
+scale with its parent so select the
+bottom right anchor
+preset now let's make sure that the left
+is zero top is zero position Z of zero
+and a right and bottom of zero uh so
+it's it's completely uh filling out its
+parent now we can go ahead and make some
+text for this and um I've just gone
+ahead ahead and found a a random text
+generator uh so here I'm just going to
+paste this in you can do whatever you
+want here and uh you can see that this
+text easily
+overflows um the the scroll rate here so
+what we can do is we can simply scale
+this down and this paragraph is is
+really long I'm just going to scale it
+to here or something and uh and now what
+we want to do is we want to tell the
+scroll re that this is the content that
+we wanted to well scroll so let's select
+the scroll rect let's drag the text
+under the content and just release and
+that was basically it now when we hit
+play we can see that when we can drag
+this with our Mouse and uh it will
+actually work now there is a problem
+with this and that is that our text is
+currently
+overflowing uh you can see that it's not
+being masked out so it's it's basically
+VIs ible on the entire screen and that's
+really annoying so to make this more
+clear I'm just going to go ahead and
+make this text completely white so it's
+just a bit more apparent and uh then
+what we can do is we can select the
+scroll re and add yet another component
+but in order for this component to work
+we're going to have to enable the image
+because we're going to be adding what is
+called a UI mask and a mask takes in
+some kind of image it takes a a a a
+Sprite that we can then mask with so
+let's hit add component u whoops
+UI and then mask and then we have the
+ability to Simply disable the mask
+graphic so simply hit uh disable the
+show mask graphic and you can see our
+text appears again it's very important
+that you use this to disable the image
+and not this up here or we are not even
+going to see our
+content cool so now when we hit
+play everything works just as expected
+one last final detail that we can add to
+this is a scroll bar and this is
+actually really easy all we have to do
+is right click on the panel hit under UI
+and select scroll bar and now we can go
+ahead and make this a uh bottom to top
+so we don't scroll horizontally
+then we can maybe set the width to
+20 and the height we're going to bump
+that up let's uh also move it over
+here maybe uh we can make this element
+snap to the right hand side so let's
+just uh set the uh anchor preset to the
+right hand side here no
+scaling or actually do we want this to
+scale yeah we can scale with this so
+let's just make it scale on the
+right and uh then we can just scale it
+up here manually to fit and uh this
+actually looks pretty good let's just
+move it in here uh actually I scaled it
+a bit too much it's better I think if It
+just fits the content and uh that's
+basically it so let's try and hit play
+here and um
+indeed uh we have a scroll bar but it is
+actually still not working so what we
+need to do in order to get this to work
+and this is what I noticed that most
+people forget is to go under the scroll
+rect and then drag the scroll bar under
+the vertical scroll bar make sure it's
+the vertical or it's going to behave
+really weirdly so just drag it under
+there and one thing we can also do is
+disable horizontal movement so we make
+sure that this will only move uh
+vertically
+now when we hit play you can see that we
+can use the scroll bar to adjust what
+part of the text we we are viewing uh
+one thing I really like to do with
+scroll bars is I like to uh select it
+and then uh disable the background image
+and only have the handle uh the handle
+can be adjusted under the scroll bar
+sliding area and then handle uh and I
+also normally like to tone that down a
+bit so the um
+uh so that the scroll by doesn't take up
+so much of the
+window cool so that was basically it for
+today's video I hope you enjoyed it and
+uh I'll see you in the next one

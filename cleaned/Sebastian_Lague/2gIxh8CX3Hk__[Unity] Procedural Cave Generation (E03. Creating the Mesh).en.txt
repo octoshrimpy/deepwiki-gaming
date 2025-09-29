@@ -1,0 +1,312 @@
+welcome to episode three so in the
+previous episode we made some good
+headway into our implementation of the
+marching squares algorithm so yeah we're
+going to be finishing that off today all
+right so back in our mesh generator
+script let's go down to the square class
+and I want to create a public int called
+configuration so hopefully remember from
+the previous episode that there are 16
+possible configurations of the square in
+other words 16 ways in which we can turn
+these four control nodes on and off and
+as also mentioned we can think of each
+of these as corresponding to one bit in
+a four bit binary number so to set our
+configuration we'll just look at each of
+the control nodes and see whether
+they're active or not so for example
+take the top left node to start with and
+say if that is active then we know that
+the fourth bit of the binary number is 1
+and the 4th bit obviously corresponds to
+2 to the power 3 which is 8 so we just
+say configuration plus equals 8 next if
+the top of right is active that
+corresponds to the next bit which is 2
+to the power 2 or 4 so we add 4 to the
+configuration and next is the bottom
+right so if that's active that
+corresponds to 2 to the power 1 so we
+add 2 to the configuration and finally
+the bottom left control node if that is
+active then we add 2 to the power 0
+which of course is quite simply 1 so now
+each square knows its configuration and
+has it stored in a simple integer so
+what we're going to do now is create a
+void in our mesh generator class called
+something like triangulate Square and
+this will take in a square which we
+and call square all right then let's
+also create a void
+let's call it mesh from points and this
+will take in a number of points and just
+create a mesh from that now we don't
+know how many how many points it's going
+to take in so we're going to use the
+parens keyword to specify an unknown
+number of points basically so I'll say
+params node array and we can call these
+our points and in the generate mesh
+method we want to go through each of
+these squares in the square grid so I'm
+just gonna steal this for loop from the
+ondraw gizmos class the method I'm in
+and let me just paste that share and so
+now for each square grid we want to say
+triangulate that square square grid dot
+square X comma Y all right so in the
+Triangle 8 square method will now have a
+switch square a dot configuration all
+right so we're now ready to begin the
+incredibly painstaking process of
+individually looking through each of the
+16 cases so if we work efficiently this
+hopefully won't take all day let's get
+started case 0 if no points are selected
+then we don't have a mesh so we can just
+break without doing anything next let's
+look at all of the cases that are
+created from just one point being
+selected so the first one would be case
+1 and here we'd call mesh from points
+square dot we'd start at square dot
+Center bottom to square dot
+bottom left
+two square dot Center left
+all right that's case one of sixteen all
+right
+don't be discouraged let's pace this a
+bunch of times to create four copies so
+the next one is case two and here we
+have square dot a center right to bottom
+right to Center bottom the next would be
+a case for going from square dodge
+Center top to top right to center right
+and finally case eight going from the
+top left to Center top to Center left so
+that's all of the one-point cases let's
+do the two points now so this would be
+starting at case case three let's just
+copy one of these lines here so we'd
+start at center right to bottom right to
+bottom left and we have an additional
+point now since this is made up of two
+triangles and this is going to the
+square dot Center left all right let us
+duplicate this a bunch of times so our
+next one is configuration six where we
+go from square dot Center top to top
+right to bottom right to Center bottom
+then configuration nine which is top
+left to
+Center top to Center bottom to bottom
+left then we have configuration 12 which
+is a square dot top left to top right to
+center left
+no sorry Center right to Center left the
+next case is our diagonal two points so
+this will have an extra two points that
+we have to pass in this will be case
+five and we go from Center top to top
+top right to center right to Center
+bottom and then the two extras r-squared
+dot bottom left and square dot or it
+will be the center left just copy this
+paste it in here so this is case 10 and
+this goes from top left to Center top to
+Center right to bottom right to center
+bottom and lastly Center left I believe
+so that is all about two point cases
+done so we can rejoice and move on to
+the three point cases of which there are
+only four so that's something to be
+happy about
+let's copy this chap over here
+so the first one is case seven and this
+goes from Center top two
+top right to bottom left to bottom right
+and there's one more point square dot
+Center left let's copy this another
+three times so the next case is case 11
+which starts at top left goes to Center
+top to Center right to bottom right to
+bottom left then case 13 is let's it top
+left to I'm just replacing that it's top
+right to center right to Center bottom
+to bottom left
+alright nearly there case 14 is starting
+at top left again and it would go to top
+right to bottom right to Center bottom
+to Center left and that's all of our
+three points done and now we've just got
+the four point case the one and only
+four point case which is of course all
+four selected and that will be case 15
+let's copy this over here so this will
+of course just be from top left to top
+right to bottom right to bottom left
+array we're done well we're done this
+part um we're not entirely done so now
+we're receiving some number of points in
+this mesh from points method so the
+first thing that we want to do with
+those points is we want to make sure
+that they're assigned to
+our list of vertices which we don't
+actually have yet so let's create a list
+of course to have a list we need to say
+using system dot collections dot generic
+so we can now make a list of vector
+threes we've got a list of positions
+which could call our vertices and we
+also want a list of integers which we
+can call our triangles all right so at
+the beginning of our mesh from points
+method we want to call another method
+which we're going to call assign
+vertices and we'll pass in all of our
+points so let's go ahead and make that
+method void assign vertices takes in an
+array of nodes called points and we can
+just enter a little loop to go through
+each of the points so for int I equals
+naught I less than points dot length i
+incrementing by 1 each time we want to
+first of all see if that point has got a
+vertex index and remember by default we
+set vertex index equal to negative 1 so
+if it's equal to negative 1 we know that
+this particular point hasn't already
+been assigned as if it hasn't been
+assigned we can set we can set its
+vertex index equal to how many items we
+currently have in our vertices list so
+we can just set it equal to vertices
+count so for example for the very first
+point that we set our vertices list will
+be empty so if I'll have a vertex index
+of 0 so after we've done that we then
+want to add this new vertex to our
+vertices list so we say vertices dot add
+points I all right so after we've
+assigned to the vertices we're then
+going to want to create a bunch of
+trying
+out of these points remember of course
+that a mesh is always structured out of
+a group of triangles so let's create
+another void we'll call this create
+triangle and this will take in three
+nodes we can call it a node a node B and
+node C so having already added the
+points to the vertex list all we need to
+do now is assign the triangles list so a
+triangle of course is made out of three
+vertices and we just need to specify the
+the sort of index of those vertices in
+the vertex list so that's of course very
+straightforward we just say triangles
+add no a dot vertex index and then after
+that we add B dot vertex index and then
+we add C dot vertex index I'm getting
+carried away we say triangles don't add
+C dot vertex index and the methods done
+so now in our mesh from points we now
+need to say if what we call them points
+dot length is greater than or equal to
+three so if we have three or more points
+then we want to create a triangle out of
+points zero two points one two points -
+I forgot my law closing bracket there if
+the points dot length is greater than or
+equal to four that means we're going to
+have two triangles so we're going to
+create another triangle great triangle
+this one will go from points zero two
+points to two points three
+and we continue if points dot length is
+greater than or equal to five then we
+create a third triangle going from
+points 0 to points 3 to points for and
+finally if we have six points which I
+believe should only be happening in
+these diagonal cases here then we want
+to create a fourth triangle so if points
+dot length is greater than or equal to
+six then we create our fourth triangle I
+can spell create a triangle out of
+points 0 2 points for 2 points 5 alright
+cool so now we're pretty much done we
+really just need to assign this
+information to a mesh so let's save the
+script and let's go into unity go to our
+map generator I've got an error let's
+have a look at what's causing that yeah
+this should be dot position when we're
+adding the the point to the vertex list
+we want to add the position of the point
+not the actual point all right anything
+else nope okay cool so on our map
+generator I'm just enabling my main
+camera I'm not sure how that got
+disabled on our map generator let us add
+some mesh components so to have a
+visible mesh we need a mesh filter and
+we need a mesh renderer and let's just
+create a little material
+for our cave and we can just apply this
+to the material in the mesh renderer and
+we can just make this a black color for
+now so now back in our mesh generator
+script let's see we want to create a new
+mesh so it's a mesh mesh equals new mesh
+and let's say that our attached mesh
+filter the mesh of our touch mesh filter
+is equal to that new mesh that we've
+just made and we can then say mesh dot
+vertices is equal to vertices dot to
+array since we need to convert this from
+a list to an array and we do the same
+thing with mesh dot triangles this is
+equal to triangles to array and finally
+we can just call mesh dot recalculate
+normals we might not even have to do
+that but just to be safe we'll do that
+and now if I haven't made some tragic
+mistake this should work let's try it
+out okay I'm very apprehensive but let's
+press play error all right wait what did
+that error message say it said that
+object reference is not set to an
+instance of object what does that mean
+ah it means that our list of vertices is
+never being initialized so before we
+start triangulating all the squares we
+should actually say
+vertices is equal to a new list of
+vector threes and triangles is equal to
+a new list of integers okay and let's
+also just disable all these gizmos since
+we should now hold thumbs have a mesh to
+look at instead so let's play alright so
+we do have a very nice mesh it looks
+like I screwed up on one of the cases
+though there's some weird
+so we're twisting going on here so this
+seems to be the case what is it it would
+be this looks like maybe case 7 perhaps
+let me look at my case 7 case 7 I'm
+going from Center top to top right yeah
+I'm going to bottom left but really I
+should be going to bottom right over
+here and then to bottom left and then to
+Center left all right let's run that
+again and we can celebrate everything's
+working ok that was a very exhausting
+journey but we've got a pretty nice
+result at the end of it so high fives
+and back slats all around right I'll see
+an episode four Cheers

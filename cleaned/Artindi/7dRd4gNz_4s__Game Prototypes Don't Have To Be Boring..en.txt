@@ -1,0 +1,196 @@
+in the development of any game it's
+always a good idea to make a prototype
+first this way if anything needs to be
+changed later on you don't have to throw
+away many hours of work but that doesn't
+mean you have to use just colored shapes
+and there are ways to make it a little
+less boring here's how i made my current
+indie game project a little more
+interesting and how by doing so it
+actually improved my game development
+overall but first let me explain the
+concept of the game i'm working on void
+titans are massive terraforming machines
+with ai that got out of control and with
+the ability to portal themselves around
+the infinite world known as the void
+they are hard to keep track of avoid
+titan consumes all matter in front of
+them turning the matter they take in
+into more void titans the only thing
+keeping them in check is the void watch
+an organization that protects the
+infinite world and its people you play
+as jarek varon an elite soldier known as
+a titan guard with special training and
+equipment similar to the void titan
+technology just on a much smaller scale
+because the voidwatch is spread so thin
+only one titan guard can be sent at a
+time to handle a void titan when it's
+detected and this is where you come in
+it'll be your job to gather different
+kinds of matter they can help you create
+what you need to stay ahead of the void
+titan and eventually stop it each kind
+of matter will be harder to collect than
+the last building up to a device that
+can stop avoid titan completely i came
+up with this idea while thinking about
+side scroller games and thought why do
+we always run to the right and what if i
+were to make a game where the whole
+point is you really can't run to the
+left perhaps there could be something
+destroying the world behind you as you
+go the thought process continued and
+because i needed some sort of win
+condition i figured the player's goal
+would be to stop whatever it is that is
+eating the world behind you it seemed
+like a fun idea so i started on
+prototyping a lot of the time when we
+think of prototyping at least for me i
+think of really basic squares and shapes
+and that's what i've done a lot in the
+past i started this project with that in
+mind the first thing i did was create a
+procedural terrain generation because
+the player is always moving to the right
+i only needed to generate terrain in one
+direction so i came up with a system
+that would loop through a height value
+placing in one block at a time until
+reaching the height value then moving
+one block to the right and repeating the
+height value would randomly change up or
+down and with some guidance from a few
+other functions it would randomize the
+slopes in a more natural way it wasn't
+hard to add in stone spawning several
+blocks below the height value and even
+easier to spawn in other blocks that
+might be in the game the issue was all
+my blocks looked really stupid so by
+reminding myself that whatever i made
+would probably be changed later on i
+kind of freed my mind
+and i was able to quickly throw together
+some slightly more interesting textures
+this took a little to no effort and i'm
+not going to feel bad when i change it
+later it gives the prototype a closer
+feel to what the final game might be and
+who knows i might actually even keep
+these sprites either way it made
+deciding on actual game content a little
+bit easier so it's totally worth it even
+if i don't keep them creating the player
+character yaric was also pretty easy to
+make more interesting than the blue
+rectangle that i had i looked up some
+inspiration then quickly drew something
+that looked alright then for each of the
+animation frames i just used simple
+colors without detailing and in no time
+at all i had a prototype character that
+made the game feel a lot more real and
+to make animating him easier i decided
+to put the matter converting tech on his
+back that way i wouldn't have to worry
+about figuring out animating his arm
+position while he's running or jumping
+so prototyping him this way immediately
+helped with actual development choices
+the prototype of the actual void titan
+was also easy because it's just a big
+wall that moves across the screen and
+you see it infrequently enough that i
+didn't spend a lot of time on it and it
+is probably wise to spend less time on
+things you see less often but later on i
+will put many hours into the look and
+feel of the void titan let me know what
+you imagine it looks like as i still
+haven't pinned that down yet now i've
+already been self-play testing the
+prototype extensively and it's a lot
+easier to grasp how the game feels and
+what direction i may need to go in for
+example i found a round can be played in
+about 15 to 25 minutes so while trying
+to avoid scope creep i recognize the
+game will need certain elements to
+invite repeated sessions i plan on
+creating a hub or home where the player
+can hang out between missions here you
+can spend your mission payments to
+create and customize your living space
+fancier decorations or building material
+will cost more but just like in the
+missions you can convert anything in
+your living space into matter and build
+something new and if i had a few
+different game modes or map difficulties
+a player could challenge themselves for
+a chance at greater rewards now i might
+not have seen the need for this so soon
+if i wasn't able to accurately envision
+how the end game would be through a more
+detailed prototype one other tip for
+prototyping came with my biggest
+challenge i've run into so far which is
+lag it is very taxing to generate
+terrain as quickly as the player moves
+forward as well as storing everything
+between the player and the void titan in
+case the player needs to backtrack but i
+called up my friend robot and he helped
+me come up with a few quick lag reducing
+fixes to make the game playable some of
+these fixes include turning off
+visibility of any blocks not close to
+the player storing the blocks in chunks
+to make them easier to delete less
+taxing ways to store and decide on
+random textures for blocks and the
+obvious solution of reducing the overall
+world height i want this game to be
+playable on even budget computers so
+reducing lag will be an ongoing task but
+because i don't want to burn myself out
+during the prototyping stage i use these
+smaller fixes to make the game playable
+for now when prototyping it is better to
+get something done quickly than to spend
+hours and hours optimizing and fixing
+unless absolutely necessary then later
+on you can come back and improve
+performance this is what prototyping is
+all about know you can change and
+improve anything later on but getting
+off playable with enough details is key
+in quickly understanding the feel your
+game might have plus with these added
+features i'm sure even this video was a
+bit more fun to look at and understand
+and it would be helpful for pitching and
+marketing which is great because this is
+going to be my first commercial game
+i've never made a game to actually sell
+before by the way and so because you're
+hopefully better able to understand what
+the finished product will be i would
+love to hear what you think i should
+value it at i would love to hear your
+ideas as i'm sure you have some good
+ones what do you think i may need to add
+or subtract to make the game marketable
+and worthwhile due to a better
+prototyping method i'm really excited to
+be working on this game and i feel like
+i'm a little better off than i would be
+and i can't wait to hear what you think
+thanks for watching and have a beautiful
+day

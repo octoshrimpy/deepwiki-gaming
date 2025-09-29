@@ -1,0 +1,586 @@
+from the people who brought you the
+assembly language programming game
+nobody asked for comes the electronic
+engineering game T is fans asked for the
+manual concept returns only this time
+it's been expanded upon while T is only
+covered a few solid pages of material
+Schengen has roughly 45 full size sheets
+brimming with diagrams and explanations
+some of it useful much of it not it
+might seem as though a large part of the
+documentation is just fluff but really
+that's the facts s camouflage for the
+more important information making you
+work to understand all the possibilities
+most of this is very much in line with
+the last game just larger but it's in
+the final pages where Shin gen puts its
+own spin on the idea now individual
+challenges can have their own unique
+documentation which at its best
+immensely enhances the first stage of
+problem solving this ties into shen gens
+greatest strengths its multifaceted in a
+similar way as space cam but the
+challenge is more evenly distributed
+across its three layers first there's
+actually understanding the goal and what
+problems lie in the way of getting there
+in space cam this was invariably about
+turning one chemical into another by
+changing it around a bit
+where shen gens goals vary more from
+puzzle to puzzle sometimes it's about
+figuring out the most simplistic way to
+return the values on a given plot other
+times it's about arranging recipes into
+logical groupings the better you can
+parse useful information from the
+provided material the easier it'll be to
+implement your solution for the second
+layer you decide which components to use
+and where to place them in space cam
+this meant putting down reactors which
+were the same size and mostly function
+similarly in Shan gen there's a wider
+array of parts each with unique pros and
+cons connected by more versatile wiring
+arrangements lastly there's the
+manipulation of the inputs and outputs
+this is where most of space Kem's
+complexity arose and in this aspect it
+eclipses Chen Jien while those can
+perform a huge number of varied tasks
+with plenty of tricks to discover but
+the Assembly of Shen gen is no slow
+cheater predication provides room for
+interesting challenges and optimizations
+the point of that quick comparison
+wasn't to say that one game is
+necessarily better than the other just
+to show where their weaknesses and
+strengths light space cam is mostly
+about what happens inside reactors while
+Shenzhen is more broad individual
+microcontrollers don't have as much
+but the other layers have more
+complexity to make up the difference
+this spread of challenges means that no
+matter what your strengths as an
+individual player are there's likely
+some reasonably attainable way to
+improve any of your solutions at least
+until you get to the really hard stuff
+anyway in the previous three games those
+optimisation metrics were always just
+objective information number of reactors
+number of blocks number of nodes
+Shenzhen's equivalent is cost which is
+arguably more appealing to work towards
+but introduces a balancing aspect which
+didn't exist before it's obvious that a
+simple logic gate should be cheaper than
+the microcontroller both because it
+would be less costly to manufacture and
+because it's inexpensiveness acts as an
+incentive for players to build solutions
+with them conversely the relationship
+between microcontrollers is not so clear
+cut the larger MC 6000 costs 5-1 while 2
+MC for thousands cost 6 in some cases
+the increased number of ports and
+accumulators provided by to smaller
+chips will be more valuable but in many
+situations the MC 6000 is the better
+choice all-around parallelism isn't
+nearly as valuable in xiangjian as it
+was in t is and scores are no longer
+tallied based on cycles splitting a task
+across two processors will incur a power
+overhead which can usually be reduced
+just by running it linearly on one chip
+for the cost metric to be worth tracking
+cheaper solutions should be harder to
+create but the prices often won't
+reflect that take the harmonic Maximizer
+as an example the presence of three
+simple ports means a single
+microcontroller can't do the job but
+rather than find a clever workaround the
+cheapest solution is just to use a DX
+300 to convert one of the inputs to
+expose you would think using a component
+with three connectors just to move a
+single value would be cost and efficient
+but in this case it's actually the best
+choice it's impossible to provide an
+objective price list which would
+perfectly balance the difficulty for all
+components across all puzzles but
+therein lies the problem
+despite these concerns it could be said
+that the arbitrary values of Schengen
+are in a sense no different than the
+previous games block count is an
+objective number but in some situations
+even without the use of giant rotating
+arms rotators would be more efficient
+for movement than conveyors even though
+they both count as one their practical
+value changes on a puzzled by puzzle
+basis if instead of a cost metric
+Schengen simply listed the
+of components that would provide an
+objective measurement but it would make
+some pieces vastly more valuable than
+others
+maybe Shen gens only problem is that
+prices intuitively seem less than ideal
+not that they actually are the
+near-future presentation is one reason
+why optimizing for costs are still
+thoroughly enjoyable even though the
+price of each component was just made up
+a space chem reactor is almost
+unimaginable to us whereas you can
+easily picture yourself walking into a
+store and browsing for the cheapest or
+at least power-hungry version of some
+appliance Infini factories textured
+blocks may have resembled actual items
+and TAS may have tasked us with solving
+actual problems but Shenzhen offers both
+at the same time not only do you get the
+satisfaction of creating a product with
+at least a veneer of real-world
+application you even sometimes get to
+watch a custom visualization of it in
+action these diagrams as polished as
+they are we're never going to offer the
+exact same feeling of watching your
+fully player-created machine carrying
+out all of its complicated maneuvers but
+it's still a massive improvement aunty
+is his biggest flaw not to mention the
+deft touch of highlighting live wires
+which adds some much needed visual spark
+to the circuitry as well while obviously
+it would be ideal if every puzzle
+featured a visual component given
+limited developmental resources Zac
+Tronics have picked the most compelling
+ones to animate it's hard to find any
+complaints here except for the
+intersection signal which uses giant
+static arrows to represent traffic
+instead of little vehicles a reasonable
+compromise but a little disappointing
+all the same interestingly with so much
+emphasis on visualizations there's a
+complete lack of audio lies ations
+assuming that's a word a post release
+update added a nifty syn generator which
+is left unfortunately unused in the
+campaign
+insult to injury is the fact that one
+challenge actually does focus on sound
+but is completely silent instead of the
+Haunted doll it's easy to imagine some
+kind of doorbell chime that could play
+one of two selected jingles and any of
+the various instruments presumably Zakk
+Tronics wanted to avoid redundant
+puzzles but also wanted to avoid
+removing existing ones especially if
+they have supplemental data sheets
+it's a tough dilemma but speaking as a
+player I can say I would have loved to
+have an audio-based challenge even if it
+replaced the puzzle I'd already
+completed you know I'm tired of working
+on this review let's talk about card
+games instead I don't know much about
+solitaire but I do know that chin Jen's
+variant is a heavily modified version of
+freecell only instead of their strict
+movement rules it has a few other
+complications you're standing on
+schengen solitaire will depend on how
+you feel about those real changes but
+for me at least that makes for a
+superior version in regular freecell the
+two black and red suits blend together
+meaning after scrutinized graphics to an
+uncomfortable degree
+Shenzhen's focus on three different
+colors brings the simple but important
+benefit of making the entire board more
+easily readable interestingly that also
+increases their complexity by allowing
+it a shuffle stack surrounding creative
+ways to free up certain cards as well as
+acting as a pitfall you have to be
+careful not to build a large chain with
+only two suits or you'll end up with an
+awkward surplus of the other one there's
+a lot to consider if you want to have a
+good success rate you'll have to think
+several steps ahead
+but freeing up the Dragon cards is
+usually a clear goal to work towards
+basically it's got a nice balance
+between depth and clarity but more
+important than its individual quality is
+how well it complements the main event
+by allowing you to take a break from
+puzzles while still staying in game
+almost like exactly what we're doing
+right now what a coincidence although I
+do have to wonder whether it was the
+best thing to give players a break from
+intense mental exercise by having them
+do light mental cardio instead maybe it
+would have made more sense to include
+some old-school game and watch style
+LCDs to shoot for high scores on
+sometimes when I take a break with
+solitaire end up going back to the main
+game feeling just as mentally exhausted
+as before
+almost like exactly how I feel right now
+what a coincidence
+all right back to work visualizations
+are a welcome addition but they inherit
+a flaw from Shenzhen's based mechanics
+here's my very first solution to the
+pollution
+sensing smart window now here's one
+that's nearly four times as efficient if
+watching your solution come to life is
+reward for a job adequately done then
+watching it get faster is the reward for
+optimization or at least it used to be
+even the basic number crunching arrays
+of T is could be sped up but changjun
+only shows the result of each time step
+given the choice between jerky
+oddly paced animations that reflect
+optimization or evenly spaced ones that
+reflect what's happening from a human
+perspective Zack Tronics have opted for
+the latter there is no perfect solution
+apart from perhaps allowing players to
+choose for themselves while these games
+technically have no relation to each
+other they all scratch a similar itch
+and there are some design choices in
+common across all four perhaps it's
+because computer games are still in
+their infancy as a medium but the word
+sequel seems misused for games without a
+narrative focus their stories might be
+different but in almost every other way
+that counts space cam infinifactory T is
+and shen gen forma series leaping from
+visual programming to 3d factory design
+to stripped-down assembly it was easy to
+keep that series feeling fresh but gen
+gen has so many similarities to T is
+supposed a new problem
+electronics were almost certainly aware
+that having efficient and inefficient
+solutions both appear the same was a
+huge negative but viewed in the larger
+context of the series as a whole it
+could be seen as an acceptable trade-off
+in the same way that they strive to
+avoid redundant puzzles within each
+campaign the same could also be said of
+the entire games themselves granted this
+particular quirk was also present in
+cooked at bhaktapur but as far as ech
+Tronics commercial releases go Shen gen
+provides something you can't get with
+the others the challenge of having to
+output certain values on every single
+step this conceit means that
+verification also has to work
+differently even compared to T is
+fortunately the best features have been
+preserved edge cases are still usually
+presented early and while randomized
+tests no longer seem to be present the
+existence of a T tests instead is
+probably even better since it makes
+state machines practically worthless
+overall it's good news but at times the
+way these test cases are implemented is
+unnecessarily restrictive cutting off to
+potential for further optimization for
+the cold storage robot the arm movements
+are all strictly defined it has to grab
+a container store it then move back to
+the default position
+the event that a container is stored
+then immediately retrieved this results
+in the arm
+unnecessarily moving up and down the
+track a more efficient version of this
+device might only move the arm when
+necessary resulting in slower storage
+times but lower power usage in generally
+faster retrieval times
+ideally rather than specifying what
+every single movement of the arm should
+be the requirement should simply state
+that the arm be capable of retrieving or
+storing a container within a certain
+number of time units beyond that the
+inner workings are probably of no
+concern to the end-user to be clear
+moving the arm only when necessary would
+mean having to calculate each action
+from a relative position rather than an
+absolute one raising the difficulty not
+lowering it the challenge for the most
+simple solution remains the same more
+freedom just opens up to pursuit of
+better more difficult optimizations LCD
+screens actually do have this level of
+flexibility thanks to their unique
+behavior for these it doesn't matter
+what values are sent when as long as the
+screen displays the right thing at the
+right time it passes the test ideally
+most puzzles would have maximized the
+players freedom to optimize while
+preserving the base difficulty they have
+now I include this criticism with a
+healthy dose of trepidation as there's a
+chance some smartass will figure out an
+easy way to destroy the puzzle under my
+conditions this fear is probably present
+for electronics as well it would be
+ludicrous to expect them to know the
+exact possibility space for every
+challenge which is probably why this
+issue exists in the first place I
+suppose we can chalk this one up as a
+pitfall of making games that tempt
+engineers to break them as hard as
+possible so far the running theme for
+this review has been flaws that are
+easily excused if you view them a
+certain way but that doesn't mean Shin
+gen is exempt from any real issues after
+the complete non-linearity of T is the
+return to a somewhat more linear style
+can be especially frustrating since the
+main campaign culminates with an
+important project from Sun hoshin the
+earlier Sun ocean projects all act as
+bottlenecks ensuring the player has
+proved themselves beforehand it would be
+fair to say that the game benefits
+greatly from the increased narrative
+context provided by the email chains
+attached to every single puzzle not only
+do they give a greater understanding of
+what each product is supposed to be but
+they're often just entertaining in and
+of themselves
+this approach is almost identical to the
+bonus campaign of infinifactory but
+additional entertaining dialogue is
+held until right after puzzle completion
+turning it into an incentive as if
+engaging puzzles satisfying visual
+feedback competitive histograms
+leaderboards and narrative progress
+weren't enough of a driving force
+now you're guaranteed some amusing
+dialogue as a reward as well this
+approach to player motivation is
+scattershot but all the more
+devastatingly effective because of it if
+you're the type of person who doesn't
+care about the story at least you have
+the histograms and vice versa best case
+scenario you enjoy all of these features
+and get to experience them every single
+time
+still as beneficial as it is to have a
+story tying everything together it seems
+as though Zac Tronics have allowed it to
+take a greater priority than
+non-linearity rather than coexist with
+it
+there'd be nothing in Congress about son
+hiring the player for a big project if
+they completed four out of five major
+ones so far in fact the second and third
+bonus worlds of infinifactory worked
+that exact way linearity has its
+benefits calper vesting robot is not so
+much a difficulty spike as it is a
+difficulty space elevator to the moon so
+I'm not sure I ever would have plowed
+through it if I had the choice to go
+around in that case linearity pushed me
+beyond what I thought were my limits
+obviously this feels great after the
+fact but at the time it was a source of
+less positive emotions we're almost
+circling back around that is not being a
+flaw but I think the key here is that
+difficulty doesn't have to be sacrificed
+for non-linearity quite the opposite if
+instead of one calper vesting robot
+there were three puzzles of equivalent
+difficulty you'd still be forced to do
+something just as challenging only
+without feeling trapped
+maybe the puzzles can be made even
+harder with the assumption that at least
+one of them will click with each
+particular player ideally after leaving
+the tutorial there should always be at
+least two puzzles available especially
+considering how taxing these games can
+be at times T is benefit greatly by
+allowing you to walk away from a
+difficult challenge complete something
+else instead and come back to the other
+with a fresh mind in Shenzen you'll have
+no choice but to press on through
+something you may not be enjoying
+anymore or just give up altogether the
+effort made to differentiate gen gen
+from T is is admirable but in some cases
+also feels like overkill jro is removed
+and conditional logic is revamped to
+work through predication instead these
+two differences are extremely valuable
+because they substantially change how
+you need to think about logic and
+communication between chips but Zack
+tronics of over
+corrected and removed some other useful
+functionality like nagging swap as well
+as I mentioned in the TI s video
+programming under these unique
+constraints is the whole point
+but sometimes xiangjian suffers from a
+frustrating sense that the rules have
+been designed solely to make your life
+as difficult as possible dumping that
+data packet concept and the SLX command
+on the player at the same time could
+easily prove overwhelming so the
+non-blocking Expo sport represents a
+good compromise there are some limited
+situations where a non-blocking input
+makes sense but it's way over utilized
+in later puzzles adding a minor hassle
+which is solved the exact same way every
+time move the value into the accumulator
+before testing it in case it's not - 999
+then decide what to do based on the
+outcome of that test if you finish the
+game yourself I don't need to tell you
+how repetitive that can feel some
+individual puzzles suffer from an excess
+of hassle as well for the electronic
+practice target the most interesting
+part of the challenges is figuring out
+how to calculate the scores but that's
+just a tip of the iceberg
+a large amount of difficulty arises from
+the way the displays need to be
+refreshed for every step then flashed at
+the end at times it also feels as though
+chips have their ports placed in the
+worst possible arrangement with simple
+pins at the top on the right side and
+bottom on the left you're also given a
+vertical bridge but not a horizontal one
+again to be clear some level of hassle
+is actually desirable but if you look at
+similar constraints in T is there a lot
+more easy to accept because of the way
+they're presented you might find
+yourself wishing that a certain node
+could connect directly to five others
+but it's well established that 4 is the
+maximum that's just a limitation of the
+architecture conversely it's totally
+reasonable to question why a simple
+bridge can't just be turned the other
+way instead one area where these kinds
+of constraints and hassles aren't a flaw
+is the sandbox while infinite factory
+sandbox was good because it was block
+based and gave players a huge amount of
+space to build fun things with those
+blocks
+Shenzhen's is enjoyable because it's the
+opposite programmers already have the
+near infinite space they need to make
+interesting things the enjoyment of
+xiangjian sandbox is seeing what can be
+accomplished under the constraints and
+imposes the increased space and addition
+of larger memory chips makes it somewhat
+more freeform than the main game but
+it's still relatively restrictive in
+this area at least it strikes a nice
+balance
+while Schengen does have some minor
+flaws none of them get in the way of its
+seemingly wringing every last drop of
+potential out of its premise
+supplementary data sheets are each
+sourced from different clients with
+different tasks and styles of
+presentation custom visualizations for
+many puzzles addressed EIS is biggest
+failing the late introduction of the Jan
+command is an intentionally frustrating
+moment you can look back on and laugh
+about solitaire is enjoyable in its own
+right and allows you to stay in game
+while simultaneously taking a
+much-needed break the soundtrack finally
+hits the sweet spot where each puzzle
+plays a different tune the story once
+again presents some morally ambiguous
+situations giving you a taste of
+real-world ethical problems without
+being judgmental or preachy this time
+around you can even decide to go a step
+further the electronic door lock is
+crying out for terribly insecure
+solutions an entire data she presented
+in Chinese challenges you to figure out
+the inner workings of a complicated
+component for yourself unless you happen
+to speak Chinese in which case Niihau
+several additional parts expand the
+sandbox mode allowing it to flourish
+more than would be possible with just
+the basics and on top of all the
+aforementioned features there's a
+chronic staples like histograms friend
+leaderboards and custom puzzle creation
+at this point what more can you ask for
+lives up to its reputation as a
+rhetorical question an underlying theme
+of Shenzhen is the economical shift that
+has occurred between China and America
+it's true that Americans don't do as
+much manufacturing anymore but hey at
+least they still export some great games
+in the next video alchemy is the new
+chemistry so I hope you'll join me then
+thanks for watching

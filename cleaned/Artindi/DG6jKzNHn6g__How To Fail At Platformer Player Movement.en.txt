@@ -1,0 +1,12 @@
+remember a large part of what makes a
+platforming environment good is all
+about player movement so spend as little
+time as possible fine-tuning the player
+movement and platform size to
+accommodate your mechanic which you
+don't even need and instead just make
+the player movement quickly right at the
+very beginning and call it good enough
+so you can move on to more interesting
+and important parts of development like
+the main menu

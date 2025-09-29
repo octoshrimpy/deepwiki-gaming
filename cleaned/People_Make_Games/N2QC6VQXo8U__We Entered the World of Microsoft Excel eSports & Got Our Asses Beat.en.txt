@@ -1,0 +1,618 @@
+if you turned on ESPN in November of
+2022 you may well have seen something
+messed up the Microsoft XL world
+championship this ESPN broadcast was
+many people's first glimpse into the
+frightening world of XL Esports where
+data athletes duel one another using the
+world's foremost spreadsheet software
+the weapon of choice for the world's
+analysts actuaries and other jobs I
+Googled for this video but mostly still
+don't understand but whether any of us
+want it to or not the world of XLE
+Esports is growing speaking as someone
+who specializes in games that are
+esoteric unhinged or just absolutely
+cursed when I found out about these
+battles I simply have to find out more
+so come with me as I tell you all about
+the power of spreadsheets what separates
+the Exel all stars from the data entry
+wannabes and stick around to the end of
+this video to watch me and my colleague
+try an XL Battle of our own and race the
+world champion even though we both have
+basically no XL experience so I'm sure
+that'll go
+well
+right allow me to be your Guide to the
+world of excel Be not Afraid don't you
+know I'm a holder of a European computer
+driving license issued in 2005 that
+specifically says I understand basic
+concept and can use the computer while
+looking for this I also found my old
+fake ID look at that anyway let's start
+your
+journey so let me start by saying that
+if you think XL is boring you're right
+and if you don't know what the point of
+it is you keep that up as long as
+possible cuz figuring out how powerful
+spreadsheet software is it's like
+stirring Into the Heart of Darkness I
+lost my innocence re in this video I
+will never be the same again but here's
+the deal XL has all of these rows and
+columns because that's the most
+efficient way to store and reference
+data data being the raw stuff of human
+existence whether we're talking about
+finances the logistics of a company or
+charity or invading Army the statistics
+of a Nation or neighborhood or sports
+team or whether you're simply a tech
+company excited to sell your users data
+to advertising firms a program like
+Excel is how you keep that data and how
+you explore or extrapolate it to answer
+problems or maximize the efficiency of
+whatever you're doing on this Earth it
+is no exaggeration to say that this
+planet you're on runs on spreadsheet
+software and one more thing that should
+make the idea of XL as an ort just a
+shade less ridiculous is that it is a
+joke among the video game developers
+that I know that people get into video
+games because they think it's going to
+be a cool job and then they just end up
+staring at Excel all day you have just
+hundreds of columns of data that
+somebody has to keep track of you know
+somebody's got to make 10,000 files of
+sound and keep track of which ones are
+done and which ones suck and which ones
+need to send back or whatever right so
+game designers come come in and say
+Here's a column of Sword damage here's a
+column of hit points here's how many hit
+points they gain per level and build
+what is essentially a little Prototype
+game engine in these spreadsheets and
+say Here's here's what as I week the
+numbers I can see what this virtual game
+being played is on this output Tab and
+uh basically prototype the game without
+the developers having to build the whole
+thing to try these numbers out I could
+talk more about what EXL is for and why
+it's so powerful but frankly Microsoft
+isn't paying me and I don't want to so
+let's talk about the world of XLE Sports
+so how do you turn this world of
+rectangles and stab at the top I don't
+understand into an arena of champion I
+well the story starts about 10 years ago
+in 2012 when some Finance dudes made a
+contest for finance professionals called
+modeloff in which contestants were given
+a fictional companies finances like
+income and how much debt they had and
+then had to race one another to create a
+financial forecast for that company now
+when modeloff ended in 2019 one Andrew
+grigal yovich replaced it with a contest
+of his own design the financial modeling
+World Champ Championship which is still
+running today with a prize fund of
+$225,000 which seems ghost to me like
+surely a world leading financial analyst
+of need
+$25,000 I need
+$25,000 anyway Andrew had ambition not
+only did he bring out a line of truly
+striking EXL merchandise he also saw the
+potential to bring the contest to a
+wider audience this really deserves to
+be like something with you know with
+crowd big prize money you know all these
+huge paychecks uh hosts uh MC's on the
+stage uh you know big sponsorship money
+and so on and so on so like like imagine
+like a typical Esports that you have
+there was just one problem the contest
+was let's say inaccessible what do you
+think held you back from taking the top
+spot back then you know what uh I
+perfectly know what was that I had to
+calculate some Bank ratios there uh like
+uh to Abida and uh D dscr ratios and uh
+the problem was that uh we never
+calculated the uh interest income there
+because like the interest income levels
+were very low and like we just ignored
+them uh so Andrew had to reimagine the
+contest this time thinking about what
+would make it entertaining to watch and
+so he created the more accessible tense
+and strategic battles of XL Esports this
+is what was broadcast on ESPN last year
+here's how it works where the financial
+modeling World Cup sees players modeling
+finances contestants in an XL Esports
+match have no idea what they're going to
+be expected to do only that it's going
+to be bunkers and they'll have just 30
+minutes to do it here are just a few of
+the wild case studies that have appeared
+in the esport so far a country is trying
+out different styles of voting in a
+total of 100 elections contestants have
+to tabulate votes for different
+political parties however in some of
+these elections your vote counts double
+if you voted for the same party as the
+previous voter and in another set of
+Elections the voting machines broke in
+another case the celles of EXL had been
+turned into a city map and players have
+to calculate the shortest distances for
+dozens of possible Journeys or the first
+case of 20123 showed a nightmare game of
+whacka where certain cells contained
+moles except also some of these mes
+would multiply your score or reset it
+entirely contestants were then given
+long strings of cells that were being
+hit with a mallet and told to calculate
+total scores seriously these case
+studies are bananas and if you want to
+see exactly how bananas you can buy any
+of them or even try some of them for
+free from the financial modeling World
+Cup website the only thing that all of
+these cases have in common is that they
+all see players being given
+100 questions for a total of 1,000
+points and these all have to be done in
+just 13 minutes that's going to sound
+like a lot that would mean you have to
+answer a question about every 18 seconds
+but here's the thing these questions
+come in increasingly difficult batches
+of 20 questions for example please tell
+us how many votes the purple party got
+in each of the following 20 elections
+here are the election results now you
+could answer these questions
+individually by Counting the votes this
+is known as the manual route and XL
+athletes do it only in case of emergency
+what you instead really want to do is
+create a formula or function that can
+answer each of these 20 questions for
+you so you don't spend 18 seconds
+answering each question you instead
+spend 5 minutes creating a formula or
+editing the data so you can slap it with
+a function and then you just run it 20
+times Bam Bam Bam Bam Bam just a side
+note here VBA or Visual Basic for
+applications is a coding language that
+runs within Excel and lets you modify
+excel's functionality so a great Excel
+athlete might know excel's 484 features
+back to front or they might just be good
+enough at Visual Basic that they can
+just code the function they want during
+the battle now ideally Andrew says these
+case studies offer three things one they
+rely on a game or system that the
+audience understands
+two there's a variety of ways to get to
+the solution using Excel and three a
+really strong player is able to solve
+all the questions within 30 minutes this
+doesn't always go to plan in 2021 a case
+called Exel opolis that was Loosely
+based on the video game civilization was
+so hard the deed early aka the LeBron
+James of XL got a total of eight points
+out of a thousand narrowly beating his
+opponent who got just six points and
+actually de and his opponent both got
+those points by guessing which is not
+only a legit strategy in Excel battles
+if you want to do so quickly and with
+some Excel flare you can use the command
+Rand between to have Excel generate your
+answers for you because who has the time
+to invent answers to 100 questions I had
+a chat with Oz deay XL Esports
+commentator and The Man Behind the XL on
+fire YouTube channel to talk about what
+makes a great XL athlete I don't think
+of myself me as an Excel Beast I look at
+people like John piler um Ryan Wade
+George Mount those people are scary s
+Serge baklan they start merging Excel
+with with r and uh
+python I see myself as just this dirty
+Road I know how to get some done I
+know
+that and it might be ugly it might take
+me a long time these are a different
+breed of people and they're using all
+these keyboard shortcuts and they've got
+their strategies and they're pulling out
+all these obscure functions what what to
+you is an obscure function of excel
+could you name a couple of them uh I
+would say m mol but I don't know how to
+use it I couldn't explain it I saw it
+yesterday you
+know what that M Mal M Mal yes yes woo
+that I
+I um but another obscure function I
+could name a lot like
+curtosis that measures the skewness of a
+bell curve I've never used it I've seen
+it I've fiddled with it you
+know there's also no question that speed
+is an issue it's hardly debated within
+the competitive scene whether Esports
+combatants should use a mouse or just
+blast around the spreadsheet with
+keyboard shortcuts and Andrew and Guy
+the current world champion does
+regularly reach speeds of
+270 actions per minute which isn't far
+off the 350 APM of the average
+professional Starcraft player but
+according to him winning isn't about
+speed it's much more about strategy so
+it's not so much um you know I move the
+mouse fast or um click around fast and
+that sort of thing so you have to think
+ahead to what you're trying to achieve
+like you can't just uh look at you know
+question one or the first thing and then
+just just solve question one you you
+want to yeah think ahead and create a
+spreadsheet that can basically solve all
+of the questions in the case in other
+words according to our world champion
+these contests aren't about answering
+any of the 100 questions you're being
+asked but are instead about whipping up
+an architecture within the spreadsheet
+so you never have to but according to
+him this is also a very good way for a
+novice to score zero out of 1,000 points
+I would be worried that I get in the
+situation where I try and build a
+solution but it's you know I need a bit
+more than half an hour so let's say I
+need 40 minutes to solve the whole qu
+the whole case if I try and build the
+solution then and then get up to like 28
+minutes and then realize oh I'm nowhere
+right then I'm actually on zero points
+so it's all or nothing with all that in
+mind it was time for me to try one of
+these cases myself
+and so I went to my colleague Chris's
+house to see if we could overcome our
+total lack of EXL experience by working
+cooperatively all right Chris before we
+begin we've got an inspirational message
+that I'm now going to play you sent To
+Us by Oz du thanks
+emotionally you go in emotionally saying
+this thing is not g to beat my ass I'm G
+to beat its ass that's the thing right
+right you got to you know cuz you might
+get a busted lip but you respond with a
+mean left hook Jesus exile's so much
+more violent than ipated all right are
+you ready to see the uh the actual case
+we're doing I'm ready I'm ready that man
+is amazing that man he he knows he can't
+save us so all he can do is gas us up
+I'm gassed okay right here we go in this
+task fmwc open participants are military
+advisers to the warlord of a fantasy
+medieval country of wincha wincha is
+always at
+War their goal is to model a possible
+outcome of a military engagement between
+the two armies under various
+scenarios the answer should be the total
+number of Health points HP remaining for
+the winning arm speak my language both
+armies employ the same types of military
+units Knights infantry and archers
+that's a horse each unit has its own
+characteristics Health power shooting
+power and attack power the model assumes
+that the battle takes place as a series
+of turns it's basically a paradox every
+turn both armies make damage to each
+other
+simultaneously the total amount of
+damage is attack power times the number
+of attacking units right that's that
+seems very all the damage initially goes
+to infantry then to Knights and then to
+archers okay wait say that again say
+that again we we'll have all this
+written
+down I'm star again stressed as well if
+the windian Army does 1,000 points of
+damage to the linian Army 33 linian
+infantrymen are killed and one is
+wounded the wounded infantrymen will be
+able to attack in full next turn but we
+now have only 20 Health points left
+there are five levels of complexity for
+this
+task we would have 30 minutes to answer
+as many questions as possible and we
+would be racing the ghosts of the world
+champions playthrough which is available
+on YouTube also for some reason we
+decided that Chris would steer the mouse
+and I'd be on keyboard ready let's do it
+I hate this okay go okay right scroll
+down scr down right so level one how
+many hit points does the army of wsia
+have at the beginning of the battle at
+the beginning of the battle if they
+start with the following number of units
+that's easy that's easy okay okay wait
+so but wait uh archers 20 we can do a
+formula for this we have the power okay
+right hang on I'm going bring it bring
+it
+lower oh God is C great well should you
+not put like the 100 and the 30 and the
+20 in a sep doesn't matter then we can
+reference them okay okay oh yeah no we
+can okay right okay and then let's
+delete those and then didn't need to
+delete those did we oh no you oh my God
+Jesus you know what we could have done
+that was a minute and 10 you know what
+we could have done we could have just
+gone contr
+C that would have required real
+coordination okay right look uh okay so
+equal so equals Open brackets click on
+that cell times byis uh what is that
+that's no no you don't need to do oh
+well okay okay close brackets plus Open
+brackets that I love this yeah we got it
+we got it we're go I love this I'm
+having so much fun and then drag that
+down let see if that
+yes oh my God at 26 minutes and 30
+seconds remaining we were actually ahead
+of world champion Andrew and guy we had
+50 points out a thousand to his zero as
+he focused on developing his spreadsheet
+times how much they shoot which is five
+uh that's the answer c contrl v there we
+go okay that's the answer sweet now drag
+that why does that just say true over
+there why does that just say true the X
+has many Mysteries we're not going to
+solve them more than our first battle
+right scroll that down right 5
+minutes in Andrew had now answered the
+same questions we had with both of us on
+120 points but with the third block of
+questions things got ugly how many
+Health points will main for the winning
+team oh no infantry only why does it say
+infantry only there's only infantry oh
+this is it starts easy so we could math
+this out personally cuz it's two
+infantry dealing oh pasted off thing
+right oh bringing this down again yes
+all right oh what what who's
+this yeah so so each one that is a point
+on its own yes okay right should we get
+our working out just don't know have
+some water otherwise you're
+not while Andrew had been making a table
+for fun 5 minutes our team had a genius
+realization oh my God that's we need to
+we need to make a table we need to do
+something like this Army one Army two
+and then round one round two yeah you
+want to give it that c column a double
+click absolutely do there we go so okay
+then attack like listen if we don't get
+no I'm sorry if we mess around with the
+table now and we get everything right I
+you know what you know what this is this
+is the cor this kind of thinking is
+exactly what XL battles are all about I
+thought that was the dog staking your
+meat
+syntax of round down is to use the
+function no decimal points so comma
+zero one hey okay oh we need
+actually oh my God uninjured infantry we
+actually also need a is there a wounded
+infantry cuz there is we we're not
+running down we're rounding up but next
+time around the injured person has less
+hit points left we're not reflecting
+that we need a hit point column which is
+what we had before Oh I'm losing it man
+I'm losing it no no no no no we're good
+we're good we're good we're good that
+means that you know what I hate about
+this the fact that we've got perent
+recurring percentiles rather than hit
+points the actual answer is how many hit
+points do we have left no it's how many
+infantry it's this one here yeah so it's
+uh how many Health points will
+remain okay can we just drag this one
+down actually cuz sorry I dragged the
+other bit as well no that is the correct
+answer that is actually the correct
+answer but that's oh no but maybe this
+then Works maybe our our answer row will
+always be a bunch of error messages and
+the correct answer sure man that might
+be it and then and the same on one uh
+yeah no let delete this bottom line then
+and we can drag the can we can we get
+rid of you're stressing me out yeah okay
+okay 150 150 that's the answer that's
+actually the answer really yeah yeah
+done we done it but our horrible mutant
+table had one problem we had to paste
+the data to and from it for each
+question manually um um uh um 50 and 51
+50 51 let's let's pop pop the numbers in
+so 50 we got let's drag drag that that
+baby
+down wait no we went into the negative
+that's why put put put we put the answer
+okay right we can't be pasting this
+every time we don't need to well oh what
+is in like you there has to be a way
+can't be talk you can't be like
+generating some kind of crazy table that
+just does it on its own what are you
+talking about we okay fine fine
+f you can't it's only a computer program
+okay okay it's not a brain fine well
+then let's just keep pasting It 2 3 330
+that feels absolutely absurdly good okay
+no video game has ever made me feel like
+I know that count that
+count yeah well we were have about our
+table in the final analysis we got
+absolutely creamed within his 30 minutes
+Andrew had built something that looked
+like the accounts of a small business
+which automatically solved all but the
+hardest battles for him still Chris and
+I were over the moon with what we'd
+achieved I
+am shocked I really thought we would get
+like five points out of 100 look at all
+these juicy answers admittedly level one
+and two is something play but level
+three i' felt amazing to figure out the
+fact that wait where's I working out
+where's I working out the fact that look
+what we made look what we made with
+unnecessarily lock table you have to
+then search through for where it is how
+did that feel cuz I was genuinely not
+expecting that to be fun honestly like
+pure Elation getting that right they
+were absolutely right that all the tips
+about uh getting things laid out
+properly before you start I'm still not
+we don't really know what percentage
+infantry means but we do
+yeah no you're right you're right but
+it's funny that if we now scroll to the
+back of the case cuz the way that
+because the later questions are worth so
+much more like you work you know you
+have to work out level five at some
+point yeah so first strike possible no
+archers I mean just Jesus the idea of
+how would we have done Knights and
+infantry never mind archers Knights and
+infantry would mean we would need a
+separate yeah they're attacking the
+Infantry first oh the Infantry lose
+Health but the knights are doing damage
+oh my God so you'd need two tables that
+interacted with each other you've taken
+it you've taken I was I had ation and
+you've taken it from me you've made it
+look small and and worthless oh my God
+thank you so much for watching everybody
+but we've just got one more fun thought
+for you to end on we asked Andrew
+whether he thought any other programs
+from Microsoft's office suite would make
+good Esports it will be interesting to
+see uh tournaments in powerbi or in some
+dashboarding or starting I would
+probably say that uh it would be
+something similar like ice skating and
+ice hockey with with XLE Sports being
+the ice hockey like how many goals you
+score that's your score and like
+everything like more or less object
+objective for ice skating that would be
+something like you like what's the
+judge's mark on how beautiful is your
+chart looking how beautiful is your
+dashboard does it contain all the data
+you or not but that would be very
+interesting to see how people are making
+beautiful pictures big beautiful
+dashboards beautiful charts so who knows
+maybe people make games will be back in
+a couple of years covering the world of
+powerbi
+Esports thanks everybody and Hey Hey
+listen hey if you liked this video all
+the work that people make games does is
+because of our patrons over at
+patreon.com slpe make games seriously
+you get no money from YouTube
+advertising whatsoever so if you enjoyed
+this video and you want to see more
+content like this your donation
+absolutely makes a difference to our
+entire team me and people behind the
+camera thanks thanks you two thanks
+they're not speaking because they're
+professionals and they know we getting
+picked up oh okayo yeah
+thanks not all of this book is is
+exciting but I did highlight some of my
+favorite bits um this is from the author
+of this Edition huge thanks to the
+owners of cascade cigar and tobacco in
+Happy Valley Oregon where much of this
+book was written over
+cigars XL is your weapon and you get to
+pick is XL your sword magic wand tow
+truck soldering iron or is XL the web
+you shoot from your wrist to ins snare
+misant good honest people are counting
+on us how do I master XL short answer no
+one Masters XL but you use XL as a tool
+to whoop crap data into shape end misery
+save off confusion be the hero for the
+people the data is connected to that my
+friend is a venerable Mission you just
+received some data but can you trust
+this data do not just dive in that's
+Boulders it's like you're looking at
+beautiful blue water 10 ft below soft
+waves caress the white sand you tell
+yourself this is the definition of a
+Saturday morning 3 2 1 Splash straight
+into the smack of stinging jellyfish
+that is the world of gorilla data
+analysis to find yourself in the heat of
+data conflict without formal training
+and you need to make something something
+happen

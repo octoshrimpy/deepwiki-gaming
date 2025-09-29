@@ -1,0 +1,322 @@
+making the jump from a 2-d game to a 3d
+game is tricky namely because of how the
+brain perceives a 2d image if we look at
+any early platformer or run-and-gun it's
+easy to discern the location of the
+character enemies and obstacles because
+they operate on a 2d plane where
+distance is easily defined if we plot
+each element like a point on a graph
+with an x and y axis it's easy for the
+mind to calculate an actual distance
+between them the measurement of the gap
+is static and objective so at any given
+moment you know where your character is
+in relation to everything around them
+you can tell that your sword wouldn't
+hit a dude if he was like this far away
+and you can tell that if you hit him
+here he's probably gonna bounce back and
+fall into this pit and this works really
+nicely it's why even in 2018
+side-scrollers and arcade fighters are
+still thriving 2d is easy for visual
+perception but obviously games with
+three dimensions are a stable as well
+and work thanks to our good friend of
+the camera although distance between two
+points on a moving 2d image of a 3d
+world is not really static the camera
+helps position our view such that our
+minds can create a very temporary 2d
+plane to find the distance act
+accordingly
+and then even reposition the camera
+again if we need to so today on forging
+the level we're going to take a look at
+the fighting game why it hasn't strayed
+much from the traditional 2d formula and
+some of the camera tricks developers can
+use to help our visual perception and
+accurately convey 3d gameplay on a 2d
+screen in open-world games the camera
+needs to be able to move a lot for us to
+be able to really see in a 3d world the
+point of these is to explore so your
+view needs to be free-flowing we would
+never want to fix the camera angle to a
+single position in these but in a
+fighting game that might come in handy
+the goal is to focus on an opponent
+react to their actions and if you're any
+good when so we don't need a free moving
+camera for exploring a complex 3d world
+all we really need to be able to do is
+judge if we can hit the opponent or not
+if we are close enough to land a blow if
+the camera is stationary and positioned
+to the side so that you can place each
+fighter on a 2d plane you can easily
+tell
+if your attacks can reach the other
+player without the need to constantly
+adjust the camera the distance remains
+static since the fight takes place on a
+single plane but this angle doesn't
+actually restrict you to a 2d world you
+can maintain that camera angle and still
+operate in a 3d space so calibre does
+this in addition to moving away from and
+towards your foe you can also sidestep
+to dodge attacks which adds a third
+dimension to the gameplay but thanks to
+the camera resting on the side of the
+fighters you can still freely move in
+three dimensions without sacrificing
+your view so you're still playing on a
+2d plane just a rotating one the
+sidestepping adds depth of the game and
+the view keeps it simple to understand
+everyone is happy
+but maybe you want to stray away from
+the traditional arcade style fighting
+game maybe you want to spice it up a bit
+and move the camera behind the character
+and wipe the floor with your friends all
+over the XY and z axis if so you would
+need a targeting system that keeps the
+camera locked on the other fighters
+because again the focus is the opponent
+not exploration and there are some cool
+things that you can do if you make this
+change yes you'll have to adopt
+split-screen if you play local
+multiplayer but unlike the Soul Calibur
+turntable model you can typically bring
+in larger scale environments and have
+more movement options like in Dragon
+Ball Tenkaichi or as in averse but there
+are some issues that you need to address
+if you want to make this change for one
+each punch kick and grab here has a
+defined distance both in xenoverse
+and Street Fighter a punch goes about
+this far so if you add a big environment
+well suddenly these physical strikes
+become pretty irrelevant sure you could
+spam Hadouken x' or kamehameha strum
+before but then is it really a fighting
+game so there needs to be some way to
+easily close the gap between fighters
+and so that you can bounce back and
+forth between large and small-scale
+combat one solution that Tenkaichi
+developer spike came up with is the rush
+in a fight at any given time you can
+just press a button to speed directly to
+your opponent and if you time a punch or
+a kick just right you can use the
+momentum and send them flying in the
+event that your opponent sidesteps
+or blocks you and you enter close combat
+that essentially becomes a
+traditional-style fighting game
+however one key difference here is the
+camera we need to quickly address that
+when a fighting game places the camera
+behind the players character during
+gameplay it's incredibly difficult to
+judge distance between the two fighters
+which of course means you can't tell if
+your attacks are reaching or not it'd be
+like trying to read a line graph from
+this side so when you play a
+third-person fighter the camera will
+almost always do what pokken tournament
+10k eg and naruto ultimate ninja storm
+do cheat the camera out to the side 10k
+a cheese camera stays swung around to
+the side a few degrees so that you can
+see in front of you but you can also
+perceive the distance between you and
+the other guy from a far away distance
+and ninja storm will keep the camera
+swung around behind the player but when
+you run in for close combat the camera
+moves to the 2d fighter perspective and
+then we're back to our 2d plane poke and
+tournament does something that shek foo
+poke and tournament does something
+pretty cool it has these phase shifts
+where you fight for a bit in the
+traditional 2d plane and then when
+someone lands a certain combo it
+switches to the third-person style but
+here the camera also kind of cheats up a
+little bit so that you can look down on
+the action which again helps you judge
+the distance if you wanted to get really
+fancy you could have a smart camera that
+always finds the right angle like in the
+xenoverse series although always may be
+a strong word to use so what if we
+wanted to completely abandon the arcade
+fighter and any camera angles that use
+its 2d plane for gameplay what if we
+wanted to do a completely behind the
+back fighter
+well since judging distance from this
+angle is about as easy as cooking a
+steak with an easy-bake oven we'll need
+to be creative we could just eliminate
+the problem of distance altogether and
+keep both fighters constantly at arm's
+reach
+like in Wii boxing this way we can
+consistently ensure that attacks will at
+least reach but then we scratch the fun
+of long-range combat and controlling
+space so that may not be ideal our
+brains need to be able to judge distance
+from this angle in some way so I think
+we start by tackling depth to do so
+we'll take a step back from fighting
+games and focus on a less obvious
+reference
+mario kart racing games are some of the
+first to capture distance and the third
+person view successfully because their
+developers understood linear perspective
+and relative size if you've ever taken
+an art class you'll know all about
+linear perspective but what I'm most
+interested in here is the relative size
+one of the first racers to use this well
+was Namco's pole position where the
+signs in the distance would get bigger
+as they got closer which makes a sense
+visually our brains perceive smaller and
+less textured objects as far away and
+they perceive larger more defined
+objects as closer when we see objects
+change from small to large like this we
+perceive them to be moving in our
+direction the faster it grows the faster
+it appears to be approaching and the
+reverse is true if it were shrinking
+relative size is why you can dodge
+obstacle as a Mario Kart you see an
+object on screen small and unclear and
+think there's something in the distance
+there and as it gets bigger and more
+detail do you think it's getting closer
+I'd better move and keep in mind in
+Mario Kart the camera is behind you you
+don't see your cart and the obstacle on
+a 2d plane and yet you can still play
+still dodge and still react even if you
+don't know the exact distance you know
+in time to make a decision and this is
+something that Co sky Ibuki the producer
+of Mario Kart 8 deluxe was keenly aware
+of when he and his team were developing
+arms at a recent Game Developers
+Conference mister Yabuki recognized
+mario karts design as the key behind the
+functionality of arms they discovered
+that the solution to judging depth and a
+behind the back view fighter was to draw
+directly from Mario Kart and use the
+relative size and motion and a match you
+see very clearly that a punch is coming
+at you because it gets bigger and
+clearer just like a Mario Kart obstacle
+so distance at least in terms of
+blocking or dodging is solved we can
+just replace it with time so how did you
+bookies team deal with distance in terms
+of attacking well the solution is the
+name of the game literally that the
+games the games called arms arm arms as
+the solution is that did I make that
+clear earlier we established that
+punches and kicks that have a defined
+short distance are sort of incompatible
+with larger environments where as long
+range attacks like energy blasts or
+great you Bugis team decided to meet in
+the middle and create a mechanic where
+each fighters arms extend far across the
+field like a projectile with a long but
+limited range unless you're exceedingly
+far away each punch is guaranteed to
+have the length to get to your opponent
+what this means is that during a fight
+you don't need to calculate if your
+attack will reach your opponent instead
+you can focus on aiming and timing your
+attacks this keeps the fights easy to
+understand without placing too many
+visual restraints on the player it also
+means that the camera can sit squarely
+behind the character without the need to
+cheat around or above so as it turns out
+the solution to making a completely
+non-traditional behind-the-back
+perspective fighter is to do what we
+boxing does keep each fighter at arm's
+length but to add some heat just make
+those arms really really long arms is a
+great example of Nintendo's philosophy
+that form follows function the unique
+characters in this game we're all
+created because of the need to guarantee
+reach and a behind the back view fighter
+and that's pretty cool but this game is
+not for everyone and I think that's
+because although it's a gamer you fight
+it doesn't exactly play like a fighting
+game all you can really do is dodge
+punch and grab after all so if you're
+craving a deeper more combo heavy and
+technical experience is probably best to
+stick with the classics changing to
+third-person or adding a dimension
+changes the experience altogether and
+not just in Fighters you're never going
+to get out of doom what you get out of
+contra just like a 3d platformer will
+never play quite like a 2d platformer so
+even though you can adapt a game by
+making a third person or adding a third
+dimension it'll always make for a new
+experience ultimately I think arm's goes
+to show that if you want to make a good
+game in one genre you can still learn a
+lot by taking influence from other
+genres and even other art mediums mister
+Yabuki used a party racing game to
+develop his fighting game so I really
+don't think there's a limit to how
+creative we can be if we put our minds
+to it good ideas are never out of arms
+reach thank you all so much for the
+continued support whether that be
+through subscriptions comments or likes
+and if you've ever sheared
+my videos I really cannot thank you
+enough if you want to see the channel
+grow and get bigger sharing is probably
+one of the biggest things you can do to
+give back
+one guy was kind enough to share the
+reduce to stimulation video to the game
+dev subreddit and seriously within 24
+hours the channel jumped up by like 1000
+subscribers so sharing these not only
+makes me feel warm and fuzzy but it may
+bring more folks into the party so
+definitely consider sharing this if you
+enjoyed it thanks again for being a part
+of the community and I will see you next
+time

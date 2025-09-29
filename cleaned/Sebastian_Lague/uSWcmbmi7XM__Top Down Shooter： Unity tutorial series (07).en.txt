@@ -1,0 +1,524 @@
+Hi guys, welcome to part seven. So
+today, as requested, we're going to be
+taking a look at weapon reloading. So,
+as one might imagine, this is going to
+take place mostly in the gun class. So,
+let's go over there and create a public
+int for our total ammo and another
+public int for the um amount of ammo
+that you have in each mag. So, we can
+just call this ammo per mag. And I'm
+going to just set these to default. I'll
+set it to
+maybe 10 and 40. Whatever. Each each gun
+will actually set um to its own unique
+number. But for now, that'll do.
+And in the start
+method, we just want to set a variable
+um current ammo per mag equal to ammo
+per mag. So, let's create that variable.
+priv private
+int current current ammo in
+mag and this should be set
+to ammo per
+mag. Okay. Now, each time that we
+shoot, we use up one bit of our ammo in
+our magazine, of course. So, ammo per
+magus minus, which is just the same as
+saying minus equals 1. Um and at the
+beginning if you remember we do this
+check if can shoot and let's go to that
+method if can shoot the where is it
+here. So if you remember can shoot is
+being set to true at the beginning and
+we're returning it at the end and we're
+doing all our checks for why it might be
+false. So the first is if uh our gun
+hasn't had time to sort of load the next
+bullet and the next will be
+if current ammo and mag is equal to
+zero then can shoot equals
+false. Okay, but now we'll run out of
+ammo quite quickly. We need some way to
+reload the weapon. Um, now just remember
+that the
+gun this gun class is going to be
+attached to weapons both owned by the
+player and by the enemies. So we don't
+want any input here. We want the input
+to come from the player controller and
+later on the the enemy controller. So
+we'll just have methods that are called
+from there. Um a
+public reload public void
+reload.
+Um and a public void finish
+reload. Um so what we're actually going
+to do is we're going to make this reload
+a
+bool. And uh we're going to
+say
+if total
+ammo is not equal to zero and double
+emperand
+um current ammo and mag is not equal to
+ammo per
+mag
+then return true.
+Otherwise, we'll just return
+false. So, this is saying basically if
+we've got ammo left and our current
+magazine isn't already full, then allow
+the reloading process to commence.
+Otherwise, just don't uh don't do it.
+And in the finish reload, which is going
+to be called when the reload animation
+is finished playing, we want to say
+um that the current ammo and mag is
+equal to ammo per mag and total ammo
+minus equals ammo per mag. Now, of
+course, we might have less total ammo
+than is required to fill an entire
+magazine. So, what we're going to do is
+um we'll say
+if total ammo is less than
+zero, then um current ammo in mag plus
+equals total ammo and total ammo equals
+zero. This probably isn't the most
+intuitive way to write this, but it's
+it's I mean it's it does make sense if
+you think about it.
+Basically, we're subtracting the amount
+of ammo that we've used up from our
+total ammo. If we've used more than we
+can take,
+then add the add the amount um which
+would be a negative number to the
+current ammo.
+So now basically we've um we've taken
+away the extra that we added and we just
+set then the total ammo to
+zero. Okay. And uh now we need to go
+into our player
+controller
+and in the update method if current
+gun now we'll do the reload input. if
+input get button
+down reload. Of course, we still have to
+set that up. And then current gun
+reload. And remember, this is going to
+return a bool. Um, telling us if we can
+actually go ahead with the reloading or
+not. So, we're going to turn this into
+an if statement. If current gun.reload,
+reload. Then we say
+animator set trigger. A trigger um in
+the animator is is kind of like a bull
+except when you set it, you always set
+it to true and as soon as it's executed,
+it will set itself back to false. Um, so
+we'll set
+trigger
+reload and uh we want to set a bool
+reloading equal to true. So we know that
+we're busy reloading. Let's create that
+bool. Private bull
+reloading.
+Um, and
+now while we're reloading. So if
+reloading
+then what we want to do is we want to
+see if
+the reload animation has finished
+playing. Uh so before I get into this,
+let's actually set up a reload
+animation.
+Um, and actually before I do that even
+to test that this is all working, let's
+just um comment out this animator code.
+So let's just double backslash. And if
+reloading, we'll just say
+um current gun dot finish
+reload. Okay. And in the gun class
+again,
+um, let's also have a private bull here
+for knowing when we're reloading.
+Private bull
+reloading. And we'll set that to true if
+we allow the reload. So here, reloading
+equals true. I've just remembered I've
+zoomed out the text again. I'm so sorry
+if you haven't been able to see nicely.
+um reloading equals true and when we
+finish the reload then reloading equals
+false. All right.
+Now in our can shoot that's one more
+condition. Oh I meant to put a zero
+there. My bad. That's one more
+condition. If we're
+reloading if
+reloading then uh we can't shoot. So,
+can
+shoot equals
+false. Okay. And let's also every shot
+that we take, let's just do a little
+debug.log
+uh current ammo and mag plus a bunch of
+spaces plus
+um total ammo.
+Okay, let's see if this is
+working. Hold on. We need to set up that
+uh reload button. Edit project settings
+input. Create a new
+access. And I'll name this
+reload. And I'll set it to the R
+button. Okay. So, let's see. We should
+have about 10 shots. I think I set it
+to Okay, so this is
+actually allowing us to shoot forever.
+What mistake did I make?
+Um Oh, okay. So, I I was decreasing the
+ammo per mag when of course I want to be
+decreasing the current ammo in the
+magazine. Sorry about that. can be uh a
+little difficult to keep track of things
+when you're trying to talk at the same
+time. Uh okay, so here we run out of
+ammo. If we press R, let's see if we can
+shoot again. No. Okay, so that is not
+working yet.
+Um let's go to
+the reload method here. See if this will
+tell us anything.
+Um, if the total ammo is not equal to
+zero and the current ammo is not equal
+to ammo per
+mag, then allow this reloading
+process. That seems reasonable. Um, in
+the player controller class, let's have
+a look here.
+If current
+gunreload reloading equals true if
+reloading finish reload
+um could the problem be in finish
+reload? I'm not sure where the problem
+is. Let me just make sure I didn't name
+my button incorrectly. No, that looks
+good.
+Let's just if something's not working,
+what you got to do is you've got to add
+debug.logs everywhere. So finish reload.
+We want to see if this is being called.
+So finish
+reload. Now let's play and see if that
+if that much is
+working. Okay. So finish reload is being
+called over and over and over and over
+again. Interesting.
+So, I guess the problem is in our player
+controller when we finish reloading, we
+haven't actually set reloading to false
+in the player class. We did it in the
+gun class, but not here. So, reloading
+equals false. Let's see if that's what's
+calling all our causing all our grief.
+Shoot and press R. Finish reload. And we
+can shoot again.
+Perfect. Okay. So
+now with that problem out the way, let's
+uh just remove that little
+debug.log
+and we can see that this whole system is
+working. So before we actually do the
+animations, I want to set up
+a little um bit of heads up display so
+we don't have to have all this
+um stuff being printed to the console.
+So, let's go into our gooey camera and
+we can just duplicate the level
+text and uh let's just drag it across to
+the other side. And I'll call this my
+ammo text.
+And uh one thing I do want to do just so
+that all of the stuff isn't being
+rendered um in my scene view and just
+sort of clogging things up. Remember all
+of these elements have got the GUI tag
+or rather layer assigned to them. So we
+can go into our layers here and we can
+just turn the visibility
+off for gooey objects and now they won't
+be uh rendered in our
+scene. And I'm going to make this
+character size a little bit bigger, like
+maybe
+1.5. And I'll just call this
+ammo. And we want to go into our game
+gooey or GUI, whichever way you prefer
+it said. And we'll create a public text
+mesh mo text. And we also want a public
+void
+uh to set
+the set
+ammo info. I don't know something like
+that. And it needs to take in a int for
+the total ammo and another int for the
+um ammo and
+mag. And you can format this however you
+want. I'll say ammo text.ext is equal to
+ammo in
+mag plus uh
+slash and then the total ammo. I think
+that's quite a popular way of writing
+it. Um
+uh what could it be complaining
+about? Oh, that's meant to be an equals.
+Sorry.
+Um, and before I forget, let me just
+assign this ammo
+text into the game gooey script. And uh,
+now we actually have to call that method
+which is going to happen from the gun
+class. But once again, we need to just
+consider the fact that enemies are also
+going to be using this class. So we
+don't want them uh tampering with our
+user interface.
+So, we only want guns that belong to the
+player to actually to call the user
+interface. So, how we're going to make
+this happen is we're actually going to
+have the um we're going to have a
+private actually let's make it public
+just to make this a little bit easier. A
+public uh game gooey here which we can
+just call guey. And I'm going to add the
+tag hide in inspector. So let's just
+hide an inspector in square brackets. Um
+which will just even though this is
+public, it will make it so that it
+doesn't appear in our inspector view.
+And uh we'll set this variable not from
+the start method like we usually do with
+get component etc. But rather from the
+player controller class. So we need a
+reference to the game gooey here as
+well. Private game gooey gooey. And
+uh we can set this as we normally do
+with guey equals game object dot find
+with
+tag
+guey and we get the
+component
+gui. For some reason, I keep alternating
+between saying gooey and gui. I don't
+know. Um, can't decide which way I like
+best. Um, now when we equip our
+weapon, we want to
+say current
+gun dot GUI is equal to GUI. So, we
+won't do this from the enemy controller
+classes. So this way only the guns
+belonging to the player will actually
+have a reference to the guey and um in
+the gun whenever
+we whenever we want to use this guey we
+say if guey so in other words if it's
+not null then you can use it because you
+belong to the player controller. So,
+guey set ammo info total
+ammo and current ammo in
+mag. And um so we want to do that each
+time we shoot, but also we want to do
+that when we finish
+reloading. Right
+there. Okay, let's see if this is
+working properly. We've got an error
+somewhere. gooey equals game modifying
+tag gooey get component. Oops. Game
+gooey. Okay. Is that
+everything? Oh, I forgot. We also of
+course want
+to call that from
+the start
+method right here.
+And well, let me just see if this works
+before I try fix something
+else. Okay, now if we press
+R, we
+uh Okay, so it seems to work. Let's just
+go all the way down to zero to make sure
+that nothing funny happens there. If we
+press R now, yeah, you can't reload. So,
+that works perfectly.
+Um, all we really need now is a reload
+animation. So, what I'm going to do is
+I'm going to go into my models, find my
+player model, open them up, and I'm
+going to create a reload
+animation. Now, if you don't feel like
+creating this yourself and you're using
+the same character as I am, then you can
+download from the description. It will
+be called something like extra assets
+for part seven. And you can just
+download the player model which will
+contain this new
+animation. And then open up the player
+model that you're currently using in
+your Unity project and press shift
+F1. And you just need to go to wherever
+you've saved the model you've just
+downloaded. You just click on it, find
+the action
+folder and look for the animation called
+reload_01 and say link append from
+library. And now if you just change your
+view to a dope sheet like this part of
+my screen is here. And just make sure
+you run the action editor. Oops. On the
+action editor, go onto this list and
+find reload 01. And you just want to
+press this F key. And um you can see
+this animation is very basic. Just
+something like
+that. And um now that I've imported it,
+I'm just going to
+save.
+And make sure that it's in my Unity
+project by pressing this plus. Reloader
+one. And we want to change the mask to
+just the
+arms. So we can just turn everything
+off. And I'll select the
+arms. Hit
+apply. And in our player
+animator, we're going to create, just
+make sure you go to
+the
+arms. We want to create another blend
+tree. And we can call this reload.
+And let's create that
+trigger
+reload. And so we'll transition from
+weapon hold to reload if reload if that
+trigger is set. And we'll come back if
+the exit time is say 95 which just means
+95% of the reload animation is played
+then we'll start transitioning back. Now
+in here let's create two motion fields.
+And we want to turn off automate
+thresholds. So we don't need to just
+remember this threshold. What this
+represents in in our case is the weapon
+ID. Um so make sure you change the
+parameter to weapon ID. And our weapon
+ID starts at one. So we're going to
+change this threshold over here to one.
+And we'll set this one to two. So I
+haven't created a reload animation for
+the pistol in this part. So, it'll be
+without an animation. So, we'll just
+leave this at none, but we'll set that
+later. Um, and reload 01. We can just
+drag in
+here. Now, let's go back into the player
+controller. And where I commented out
+this code for set trigger reload, we can
+just get that back.
+And now we don't
+want finish reload to be called
+immediately. We want to actually wait
+for the animation to finish playing. So
+the way we're going to do that is we're
+going to get a
+reference
+private
+animator transision
+info. And we can call it something like
+arms transision info.
+And this is something that needs to be
+set every frame because it constantly
+changing. So this is equal to
+animator dot get animator transision
+info. And it's asking for a layer index
+which is basically we've got our base
+layer and then we've got our arms layer
+that we created. So like an array starts
+at zero. So this is layer one.
+Um, so we just put one in there. And now
+what we can do is go where is it? Here.
+And we want to basic basically say if
+the arms transision info name hash. So
+what the animator what mechanum does is
+it takes the name of an animation. It
+converts this into a sort of number. Um,
+so if that is equal
+to animator, so we want to convert the
+name of our clip to a name
+hash. animator dot string to hash. And
+now we'll just pass in the name of our
+transision there. We'll get to that in a
+moment. So if that transition is
+playing, then we'll uh finish the
+reload. So that transision is this one
+here. Going from the reload back into
+the weapon hold. If this is playing,
+then we're ready to finish our reload.
+Um, so the name of this, you can see
+right at the top here, in fact, you can
+see it in many different places. It's
+over here, it's over here, and it's over
+here. Uh, basically, it's the name of
+the layer that you're in. Arms followed
+by a dot period, full stop, whatever you
+want to call it. Arms dot then the name
+of this and then a little dash and arrow
+thingy and then the name of this
+animation. So we've got arms.reload to
+arms.weaponhold.
+Um so we just need to pass that in here
+as a string remember. So, quotation
+marks arms do reload space dash little
+arrow thingy to arms dot weapon space
+hold. So, make sure you get that name
+exactly right. Um, and if you've named
+your animations differently, make sure
+you use your name, not my
+name. And now, let's see if this is
+working.
+Okay, so we reach zero ammo and I press
+R. Reload animation plays and as it
+finishes our number updates
+here.
+Brilliant. Okay. Okay. So, the way it's
+set up at the moment, um, it seems that
+we're discarding extra ammo. So, if we
+fire one shot and now reload, it
+discards that entire magazine with all
+the ammo that was in it. So, um, you
+know, that's a little bit more
+realistic, but maybe you want to be more
+forgiving than that and let the player
+keep that extra ammo. Um, but for now,
+I'm not actually going to worry about
+that. The main thing is we've got this
+basic reload system implemented. And uh
+just remember
+the animation that you put in
+corresponds to the ID on your weapon.
+Um so both the assault rifle and the
+shotgun have got a ID of one and the
+pistol has an ID of two. So, if we try
+to reload the
+pistol, it's it seems to just be playing
+the
+um the reloader one um instead of its
+own reload animation because it doesn't
+have one.
+So, I think that that's everything for
+this part. This has been going for 27
+minutes. Sure. It's a bit of a longer
+longer episode. Well, it can be a New
+Year special. So, uh hope you've enjoyed
+and I'll see you in part eight.

@@ -1,0 +1,225 @@
+Two dimensions are all very well and
+good, but even the earliest game
+developers yearn to extend into the
+third. The ability to craft a virtual
+space, the forging of a polygon
+realm. Of course, with limited hardware,
+it was no mean feat. Early 3D games were
+burdened with heavy
+compromise. The very first were limited
+to wireframe representations.
+And although simple, games like Atari's
+Battle Zone could paint an immersive
+scene with just a few vector lines.
+Similar tech was used to great effect in
+1983's Star Wars arcade, putting the
+player in the pilot seat of an X-wing to
+recreate the attack on the Death Star,
+complete with Trench Run. Even the 8-bit
+Home Micros managed to get in on the
+wireframe action. Space Trader Elite's
+visuals might have been spartan, but the
+game offered a huge swath of space to
+explore. The next logical step from
+wireframe polygons was to fill them with
+flat
+shading. A simple effect, but still
+tricky to achieve on early systems
+without dropping the frame rate to
+unacceptable
+levels. The very first flat shaded
+polygonal game was arcade title I Robot
+all the way back in 1983.
+It was definitely ahead of its time, but
+a new paradigm is always a tough sell,
+and the game would not prove a financial
+success. The advanced hardware needed
+for 3D games, and the decline in arcade
+interest over the next few years
+rendered them prohibitively expensive,
+so it wouldn't be until the end of the
+decade that 3D games would become more
+prevalent. As home computers became more
+powerful, certain genres would embrace
+flat shaded polygons, a trademark of
+early flight simulators, which valued
+full freedom of movement over arcade
+action or graphical
+detail. Some driving games employed this
+technique, too. Jeff Kraman's stunt car
+racer in 1989 had you driving at
+breakneck speed around a fanciful track
+complete with three dimensions.
+Not content with dull flat shading, some
+turn to hardware tricks to simulate 3D
+worlds, and the Super NES's Mode 7 could
+be considered a rudimentary form of
+texture mapping. It was only a half
+measure, but an ideal way to introduce a
+3D feel to classic 2D action, and games
+like Super Mario Kart maintained a
+healthy frame rate while still giving
+the illusion of into the screen racing.
+The Super FX co-processor included in
+carts like Star Fox enabled polygonal 3D
+graphics blended with sprite scaling
+effects and other 2D
+elements. Offloading graphics onto
+another processor would prove a useful
+technique in the future, but some
+machines would rely on sheer grunt
+instead. IBM compatible PCs had the
+benefit of a modular design along with a
+price point far aloft from console
+hardware.
+This meant that by the early '90s, they
+could start to push graphical
+boundaries. However, early PC games
+could be pretty ugly. Fourcolor CGA and
+16C color EGA modes often left games
+with a distinctive, simple
+look. VGA graphics were a step up,
+offering 256 colors with far more nuance
+and a break from unnaturally bright
+shades.
+Early PC titles would sometimes make use
+of pre-rendered backgrounds. Games like
+Alone in the Dark reserved polygons only
+for the player and enemies with the
+remainder of the world painted as a bit
+map. This technique is a useful one for
+preserving limited graphical power.
+Instead of rendering a full 3D scene,
+you can instead divert attention to more
+detailed character models.
+Some early games were more ambitious,
+taking a firsterson perspective instead
+of a fixed camera view. Ultimate
+Underworld: The Stigian Abyss was an
+impressive game that took RPGs into the
+third dimension and in turn would
+influence the rise of the first person
+shooter. One technique that made early
+texture map games viable was raycasting.
+It's an efficient approach to scene
+rendering that focuses solely on what
+the player can see and when combined
+with simple level geometry can be made
+quite
+performant. Wolfenstein 3D's levels were
+built on a simple square grid all on a
+single level. This meant that the walls
+could be fully texture mapped while the
+game remains playable even on a modest
+PC.
+Wolfenstein is the grandfather of 3D
+shooters, but in terms of overall
+impact, Doom was the
+daddy. Building on the Wolfenstein
+engine, Doom extended its feature set to
+permit levels with more organic design.
+No more fixed grid maps and the addition
+of variable lighting and elements at
+different elevations.
+As a result, Doom was more atmospheric,
+its locations more believable, and
+paired with high octane action. It
+proved quite the
+success and inspired a huge number of
+clones and paved the way for the FPS
+genre as we know it
+today. Many of these early games were
+reliant on tricks to simulate a 3D
+world. limited geometry, the use of
+sprites or other time-saving hacks. True
+texture map 3D games required a great
+deal of processing power. And so it
+wasn't really until the second half of
+the 1990s that such games took
+hold. Vanguards of hardware, the arcades
+led the way with titles like
+Ridgeraer. Although dated today, at the
+time it was universally praised for its
+sound and graphics.
+Treading in the arcade's footsteps, the
+fifth generation of consoles could more
+confidently tackle full 3D graphics. And
+so, platforms like the PlayStation and
+Nintendo 64 saw the rise of the polygon
+within a home
+setting. Super Mario 64 transplanted the
+previously plain plumber into a colorful
+3D world and would prove to be arguably
+the first successful 3D platform game.
+It blended the finest elements and charm
+of previous Mario titles with new
+technology. Full freedom of movement and
+a dynamic camera system that permitted
+exploration without
+frustration. The PlayStation had its own
+3D platforming heroes with games like
+Crash Bandicoot. And despite the low
+polygon count afforded by the hardware,
+its characters are expressive and its
+art style charming.
+These games were not only technically
+impressive, they were fun to
+play. True 3D games were a novelty no
+more and instead an integral part of
+mainstream
+gaming. While console hardware arrives
+in discrete generations, the pace of PC
+development is continuous, and with the
+popularity of PC gaming post Doom, there
+was no shortage of 3D titles.
+Magic Carpet was an interesting attempt
+at transplanting Bullfrog's earlier god
+game formula into a firstperson
+perspective. Hugely impressive from a
+technical perspective, although its
+gameplay was slightly lacking, and it
+was otherwise overshadowed by more
+conventional games of the
+era. Descent was notable for its six
+degrees of movement, permitting full
+exploration of its maze-like minds.
+A peculiar blend of space shooter and
+Doom clone. It stands as an important
+example of early software rendering.
+Full 3D without shortcuts or
+compromise. Its software were prime
+innovators within the PC gaming space.
+And not content with the countless
+clones their creation spawned, they set
+the bar even higher with the release of
+Quake. Quake was very much a true 3D
+game. Gone were the sprites and lack of
+vertical aiming of Doom, instead
+replaced with polygonal enemies, weapon
+view models, and baxial
+aiming. Quake in all its brown hued
+Lovecraftian glory was a prelude to the
+next wave of 3D graphics
+development. One final footnote worth a
+mention are
+voxels, volutric pixels, an alternate
+approach to polygon construction.
+Instead of triangular faces, objects are
+built from 3D pixels, essentially
+building blocks in a manner similar to
+Minecraft. Ideal for carving out terrain
+from height maps, games like Delta Force
+and Outcast are an interesting example
+of what would prove to be an
+evolutionary dead end.
+Olivo showed some promise. Any progress
+was nipped in the bud by the rise of 3D
+acceleration. With dedicated hardware,
+games now had the power to construct
+smooth and detailed worlds without
+compromise. The magic of hardware
+acceleration was about to unfold.
+Join me in part four as the pace of 3D
+technology quickens and we near our
+approach to the modern
+era. Until then, farewell.

@@ -1,0 +1,188 @@
+Hi guys. So, a recent request that I got
+was to um make a tutorial on the uh the
+ricochet system that I had set up in my
+old unfinished game called Ninja Ball.
+So, yep, that's what we're going to be
+covering this tutorial. Um it's just
+going to need
+uh very basic knowledge of um ray
+casting and uh and a little bit of trig.
+So, yeah, let's get started.
+Okay, so this is the starting file which
+you can download from a link in the
+description. Um, it's basically just got
+a little cube that will follow your
+cursor around and uh it shoots out a
+little shuriken um in the direction that
+you press.
+So basically there's just two scripts
+here. Um a player script which you don't
+need to worry about at all. This just
+moves the player around and when you
+press left mouse button, it uh
+instantiates a shuriken at your
+rotation. Um, and then the shuriken
+class, which we're going to be working
+in at the moment, just moves the
+shuriken forward and it rotates the
+shuriken around. So, um, we're going to
+be adding in now all the, uh, all the
+code to make it bounce off
+surfaces. So, um, we're going to be
+using ray casting to do this. And uh
+we're also going to be using a method
+called vector3.ref
+reflect. Okay. And as you can see, this
+takes in a direction and a normal. So
+before we get into any coding, I just
+want to explain what those two things
+are. So a normal can be understood quite
+simply as just the direction that each
+surface is facing in. So if I turn on
+the display of normals here, you can
+quite easily see how it
+works. So
+now the direction um so say we had a
+direction that looks something like
+this. Say it was one
+comma 3 and then it' also be a z
+coordinate but we're going to ignore
+that for
+now. So something like that. Now let's
+say let's draw a little graph here.
+Um so this is the x and this is the y.
+So basically that's saying that for
+every one in the x it's going 1 2 3
+along the
+y. So we'd have a direction that looked
+something like that.
+So say that we had our shuriken going
+like this and then we used the vector
+3.ref reflect method and gave out this
+direction 1a 3. Now we want to work out
+how must the shur shuriken be rotated to
+be facing in this direction. So what we
+want to work out is this angle over
+here.
+And uh that's quite simple to find using
+trigonometry because we know the uh the
+length of this side over here because
+that is
+three and over here this is of course
+one. So all we need to do is use the arc
+tangent function to get this angle here.
+So we can say the arc
+tangent of the opposite which is three
+over the adjacent which is one. So arc
+tangent of 3 over 1 will give us this
+angle here in radians. Radians are just
+another way of measuring angles and
+there's a simple conversion we can do to
+turn this into degrees. So let's go into
+mono develop and uh code
+this. Okay. So let's set up our raycast
+variables. So, first we're going to need
+a ray. Just call it
+ray. And
+um arrays need an origin point and a
+direction. So for the origin, we're just
+going to say the
+transform.position. And for the
+direction, well, we just want the
+forwards direction of our shuriken. So
+transform.
+And we're also going to want some
+information about the
+um about the object that we've collided
+with, namely it's normal. So we'll need
+a raycast hit. And let's call that
+hit. And now we can just say if physics
+docast and we can pass in our
+ray and our hit variable. And now we
+want to give it a distance.
+And for that we can just pass in the
+amount that it's moved which as we can
+see here in the um translate method is
+just time dod delta time multiplied by
+speed. We can just put that there as the
+length of the ray. And we might want to
+add in a little bit like 0.05 um just to
+stop it from ever going through
+something accidentally. You could even
+increase that a bit if you wanted if
+it's um ever goes through an object.
+And now we also want our collision mask
+just so that we can specify what it must
+bounce off and what it
+mustn't.
+Okay, that looks good. And now inside of
+here, well, first we're going to have a
+um a vector 3. And this is just going to
+be the
+direction. We can just call this reflect
+direction.
+And this is going to be equal to vector
+3 reflect. And as we saw earlier, this
+takes in a direction which will just be
+transform. And we've all we can just
+call rate of direction if we want
+because we've already set that to that.
+And it also wants the um surface normal.
+So we can get hit dot normal.
+Okay, so now we know the out direction.
+Um, we just need to figure out the angle
+at which the player must be to be facing
+in that
+direction. So let's create a float and
+we can just call this rot. Um, and this
+is going to be equal to math
+f.cangent as we discussed and that's
+just a tan 2.
+And now um we want to give it a Y and an
+X. So for the Y, we're actually going to
+do reflect direction zed because if you
+think about it, we're going from the top
+down and this Y direction is actually
+the Z direction because Y here is is up.
+Um so in this case, zed is going to be
+our
+Y and for the X. That's just reflect
+direction.x. And now,
+um, as I said, this is going to be in,
+uh, in radians, not in degrees. So, we
+want to multiply this by 180 / pi. Or
+it's just got that value stored for us
+nicely in math
+fraians to degrees.
+And now there's one more thing um of
+concern which is just that
+um let me open this
+up. In uh in maths
+usually if we've got a circle this is 0
+degrees over here. This is
+90 180 270 and back to zero or
+360. Um but in Unity as you can see this
+has got a rotation of zero and yet it's
+facing in this direction not in this
+direction as we think. So you can see
+that it is offset by
+90°. So all that we have to do is we
+have to take this into
+consideration and add in that 90°
+offset. So we can just say 90 minus and
+then we've got all of this. So that is
+the y rotation of our shurikens. So here
+we can just set um
+transform dot ular
+angles and this must be equal to a new
+vector 3 and for x rotation we can just
+have zero. Our y is the rot and z can be
+zero as well. So now we go to
+unity. Let's see if this is working.
+And it is. Yay. You can see things are
+just bouncing around
+merrily. So that's everything. Thanks
+for watching. If you have a uh question
+or some feedback to give, just leave a
+comment. That would be appreciated. And
+uh yeah, cheers.

@@ -1,0 +1,240 @@
+hi everyone in this episode we're going
+to continue our look at the transform
+component looking at the differences
+between global object and local space as
+well as how to parent rotate and scale
+objects from
+script so I have the simple scene set up
+with a sphere and a cube object and I'm
+just going to go up to the top here and
+make sure that I'm in global space mode
+as this is what I want to talk about
+first so as you know our 3D space is
+defined by three axes the forward to zed
+axis the vertical y AIS and the
+horizontal xaxis
+Global space refers to the fact that the
+directions of these axes are constant
+throughout our world I could rotate an
+object to face a different direction but
+the global directions of course still
+remain the same let's now change to
+object space the label here says local
+but you'll see a little later on why I
+prefer to call it object space instead
+so in object space all directions are
+considered from the point of view of the
+object so having rotated the cube
+forward is now in this direction and the
+x-axis is in this
+direction let's have a little discussion
+about parenting so I'll reset this Cube
+object that it's back to 00 0 in the
+world and notice that the sphere object
+is positioned at 2 0 if I now grab the
+sphere object in the hierarchy and drop
+it onto the cube object I've
+successfully parented it to the cube so
+we say that the sphere is a child of the
+cube and conversely of course the cube
+is the parent of the sphere all all that
+this means is that the position rotation
+and scale of the sphere are now all
+relative to that of its parent so in the
+inspector the values we see for position
+rotation and scale are all relative to
+the parent and we call them local
+values this is why if I were to move the
+parent say two units to the left the
+position of the sphere in the inspector
+still reads 20 0 as it is indeed still
+two units away from the parent on the
+x-axis the sphere's position relative to
+the world that is to say its Global
+position is of course at this point 0 0
+as we can see if I quickly unparent the
+sphere from the
+cube I'll reparent the sphere and let's
+look at what happens if I now rotate the
+parent so of course the sphere rotates
+along with it looking at the values in
+the inspector once more we can see that
+the local values remain unchanged as
+despite the rotation it remains two
+units on the local x-axis away from its
+parent all right now let's say that I
+rotate the sphere a little bit so it's
+no longer facing the same direction as
+its parent here's a quick test if I were
+to manually increase the sphere's Zed
+position in the inspector over here what
+direction will the sphere move in
+forwards globally forwards relative to
+its parent or forwards relative to
+itself the correct answer is forwards
+relative to its parent so this is the
+distinction between object space and
+local space which I alluded to earlier
+local space is relative to the parent
+while object space is relative to the
+object
+itself all right so I've reset the scene
+back to how it was at the start and
+let's experiment with some of these
+things now through script so I'll just
+right click create a new cop script and
+maybe call this something like Cube
+script and I'm just going to attach that
+to my Cube object and then we can open
+it up so let's say that we want to
+parent the sphere object to the cube
+object the first thing that we'll need
+is a reference to the sphere's transform
+so the easiest way to get this would be
+to just make a public transform variable
+up here we can call this sphere
+transform and then if we save that
+because it's a public variable it will
+show up in the inspector here and we can
+just drag the sphere into that slot and
+then in the start method we just want to
+set the sphere transforms parent so we
+can write sphere transform do parent
+and we want to set this equal to the
+transform of the cube so since the cube
+script is attached to the cube we can
+simply write is equal to transform so if
+we save that and go into Unity you can
+see that in the hierarchy the sphere is
+not parented to the cube but as soon as
+we press play it will it will be
+parented through our
+script we haven't yet looked at how to
+rotate objects with our code so so let's
+have a look at that in the update method
+if we just write transform. rotation you
+can see that rotation is stored as a
+coronian value cians are a little bit
+tricky and we'll definitely discuss them
+later on in the series but Unity does
+provide a much more intuitive way of
+working with
+rotations uh with the oiler angles
+variable which you can see is just
+stored in our familiar Vector 3 format
+so if we wanted to increase the Oiler
+angles over time we could just say
+transform. Oiler angles plus equals and
+we could create a new Vector 3 say we
+want to rotate it on the Y AIS so we
+just say zero for the X and then for y
+we could say maybe give it a speed of
+180° per so we'll need to multiply that
+by time do Delta time and then just zero
+for the Zed
+AIS let's save that and give it a try so
+if we press play
+now the cube is rotating around and of
+course since the sphere is parented to
+it that is rotating around with it as
+well I think it's definitely worth
+mentioning that an alternative way of
+writing this would be to just say new
+Vector 3 0 1 0 and then to multiply that
+by the speed so what you'll often see
+people do is instead of writing it out
+like this they'll use the Shand Vector
+3. up which as you can see from the
+summary here is just another way of
+writing 0 1 0 and uh this short hand
+does exist for all other directions for
+example forward or left and so on but
+let's just leave that at
+up and if we go back into Unity now and
+just press play you can see that it's
+still got the same
+result but let's now grab the cube and
+just rotate it a little bit and if we
+press play now we can see that it's
+rotating around its Global y AIS um in
+other words this would be rotating
+around its local y AIS and it's instead
+rotating like this so let's see how we
+could change that so in mon develop we
+can use the proper rotate method so you
+can see this takes in Oiler angles so we
+can just pass in what we had before
+Vector 3. up multiplied by time. Delta
+time multiplied by
+180 and now by default the rotate method
+Works in object space so if we press
+play we'll see automatically this is now
+rotating around its local y
+AIS if we want to specify that it should
+work in global space then we can just
+add a comma and we can add this extra
+space parameter space Dot and we can
+choose between self which is object
+space and World which is obviously
+Global space so if we change that to
+world and Save and press play uh we can
+see that we'll have the behavior that we
+had
+earlier now last episode we looked at
+the translate method and that method
+Works similarly to the rotate method so
+if we say transform do
+translate and say we just want to rotate
+Vector 3. forwards uh multiplied by
+time. Delta time and multiply by some
+fixed speed say maybe seven
+by default this will also be translating
+in object space so we can see that if we
+press play as this is rotating around it
+will move
+forwards in the direction of the
+rotation if I change the visualization
+over here to object space you can see a
+little bit better what's happening it's
+just following its own forward axis
+around and
+around if of course we change this in
+the same way as the rotate method to be
+uh space. World we'll see that it now
+operates of course in global space and
+just heads off uh along the global Z
+axis all right let's perhaps try setting
+the scale of our sphere object from the
+script so maybe in the start method we
+can say sphere
+transform. local scale is equal to and
+we can set this equal to a new Vector 3
+say 2x 2 by two and a sort of
+alternative short hand once again for
+writing that would be Vector
+3.1 multiplied by two so if we just try
+that out when we press play the sphere
+should increase in size as it did um
+finally just to experiment with setting
+the position versus the local position
+let's say that if the player presses the
+space key so we can say if input. get
+key down key code.
+space let's first say sphere transform.
+position so in other words the global
+position is equal to Vector
+3.0 so in this case if we play and press
+space bar you can see the sphere will
+keep getting reset to Global 0000
+0 and uh if on the other hand we change
+this to local position you can probably
+figure out what would
+happen when we press space bar it will
+just snap to the position of its parent
+since of course a local position of zero
+indicates a zero offset from the
+parent all right that is everything for
+this episode thank you very much to
+those of you who support these videos on
+patreon I hope you enjoyed and until
+next time cheers

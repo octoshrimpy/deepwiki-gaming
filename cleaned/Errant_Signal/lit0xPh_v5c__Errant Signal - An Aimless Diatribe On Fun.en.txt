@@ -1,0 +1,340 @@
+if you've read War inspector's Escapist
+article fun is a four-letter word you've
+heard most of what I'm about to say here
+before but much like the gamification
+episode this is a discussion that
+happens a lot in the realm of Academia
+and design that doesn't really filter
+down to us common folk besides the
+internet voted on it being the next
+episode and well here it is if you ask
+people why they play games the most
+common answer you're going to get is
+because they're fun but that's really
+sort of a dismissive incomplete answer
+that's not to say games aren't fun a lot
+of the times they're fantastically fun
+but fun is also sort of a fluffy
+meaningless word like saying that I like
+tacos because they're tasty yeah it may
+or may not be true but it doesn't really
+meaningfully answer the question despite
+that it's our go-to word for describing
+whether a game does or doesn't work this
+is problematic for a lot of reasons not
+the least of which is that fun is wholly
+subjective and impossible to quantify
+what's fun for one person might not be
+fun at all for another some people who
+dig abstract puzzle games might not care
+for sprawling RPGs and vice versa even
+within a single game some people might
+enjoy playing the game for the story
+some for the combat some for the single
+player some for the multiplayer and some
+for the spectacle of the rendering
+engine and the art assets there's no
+magic formula to getting people to enjoy
+a game and almost any aspect of a game
+can contribute to the giant bundle of
+responses we call fun even so it hasn't
+stopped designers from trying to develop
+some sort of grand fun unification
+Theory arguably best exemplified by rfh
+coster's a theory of fun it's probably
+the most well known book on the subject
+of engineering fun in video games but to
+successfully make its arguments it ends
+up alarmingly reductionist in its views
+of what games are and what makes them
+enjoyable in order to postulate on what
+makes them fun Coster posits that fun in
+games is the slow Mastery of pattern
+recognition inherent in the way a system
+behaves and that as long as the
+challenge and complexity of the game's
+patterns manages to scale with the
+players Mastery of those patterns the
+game will remain fun and this idea
+actually isn't that bad when it comes to
+balancing a game like rock band or Super
+Meat Boy or The Legend of Grimrock as
+you master certain mechanics and certain
+difficulty levels the game throws new
+problems and harsher versions of old
+ones at you ensuring that the game is
+often challenging but never frustrating
+and yeah that could well be argued as a
+strong point of what makes playing these
+sorts of games so enjoyable but what
+about expressive fun like customizing
+your character in Saints Row or building
+a castle in Minecraft where's the
+pattern matching challenge there what
+about the sort of fun that encourages
+you to make a story through mechanics
+like in The Sims what about the sort of
+fun in a game you've mastered but like
+zoning out to like mindlessly clicking
+away at mind sweeper or Beed because you
+have 15 minutes to burn what about the
+fun in being scared stupid like in
+Amnesia none of these fall into the
+formula Coster as established for
+engineering fun because none of them are
+necessarily dependent on pattern
+recognition or system Mastery my point
+is that while much has been written
+about how to engineer certain kinds of
+fun fun is a broad emotional response to
+countless stimuli that makes it really
+useless when talking about what makes a
+game work or not work the result is that
+the word is more or less the void of
+utility is a term for developers and
+designers fun can't be baked into a
+design Dock and no one talks about
+upping the amount of fun in level three
+and practice fun is usually chased
+through feeling it and coaxing it out of
+the design rather than baking it right
+in and that fun feeling can come from
+any number of unexpected sources like
+how the Sims started as an architecture
+simulator that turned into a soap opera
+narrative generator when the AI patterns
+of the people living in fake houses
+proved far more interesting than the
+houses themselves so the word is sort of
+meaningless in most contexts but the
+broad ambiguous subjectivity of fun is
+probably most abused in the realm of
+game journalism the word pops up all the
+time in the field from game reviews to
+GMA Sutra posts and almost always as if
+it's as quantitative as asking what the
+temperature is outside but it just isn't
+that simple if I review a game and say
+gee it really is fun you guys without
+explaining how that feeling gets
+elicited from me I've effectively given
+you no useful information about the game
+and if I do tell you how the game got me
+to enjoy myself then yeah I don't need
+to tell you whether it's fun my six
+paragraphs about how the game made me
+feel should tell you if I found the game
+fun or not much as in the realm of game
+development design in the realm of game
+journalism fun doesn't have much utility
+but more than being impossible to
+meaningfully recreate and discuss is
+limiting and inhibitive to games as an
+expressive medium given that the
+medium's audience expects to get it as
+an emotional response I mean think about
+what it does to a potentially vibrant
+art form when out the gate the
+expectations for its emotional range is
+just this one thing it's tantm out to
+stating that pictures need to be pretty
+or that music needs to be catchy but
+some of the most powerful pictures of
+all time are anything but pretty and
+some of the most powerful music ever
+composed defies toet tapping catchiness
+while the most popular games may be fun
+in the same way the most popular songs
+or earworms neither fun nor catchiness
+are necessary or even required
+attributes of their respective media
+take Terry Kavanaugh increpar iawa it's
+a short top down Adventure game about a
+little girl who's abused by her parents
+and without spoiling too much it doesn't
+really have a happy ending there's
+nothing traditionally fun about it it's
+not scary there isn't a ton of funny
+dialogue there are no combat mechanics
+to Delight in it's an experiment in
+presenting a dramatic narrative in a
+game space and whether or not you find
+the results to your tastes there's no
+denying that while it isn't fun it's
+certainly captivating or look at the
+admittedly hamfisted but the never less
+preent September 12th which which asks
+players to shoot or not shoot terrorists
+only to find that interaction with the
+system is itself inherently harmful you
+can't win and every time you try your
+situation gets worse but because it's
+about a contemporary and relevant topic
+to modern society it's certainly a game
+that holds your interest long enough to
+make its point and there are countless
+other examples Dark Souls attempt to try
+the will of its players the pain station
+device that inflicted physical pain and
+injury to players bogus cow clicker was
+designed to almost be an eye gouging
+boring anti-game and people still played
+it spec Ops the Lin's use of dissonance
+between what the player had to do
+mechanically and what the narrative told
+the player those actions meant to
+generate a feeling of guilt
+self-loathing and even anger towards the
+game itself at what point do we stop
+using the word fond to compare and
+contrast these sorts of responses why
+can't these experiences be gauged for
+what they actually provide instead of
+what our expectations are for an entire
+medium but even within the realm of
+games that are trying to elicit
+traditional feelings of fun the need to
+take every interaction and tickle the
+pleasure centers of our brains handicaps
+developers take dead rising's much
+malign save system the original game
+gave you exactly one save slot with the
+idea being that it created a sense of
+wait and finality to your actions if you
+only have time to save one group of
+survivors and not another the people you
+Let Die are dead in your game there's no
+branching your way through the
+possibility space with multiple saves in
+order to try both Solutions and see
+which one you like better you decide
+right now whether these people will live
+or die or if you spent too much time
+experimenting with photography or
+exploring the mall and ran out of time
+to save people you might put yourself in
+a situation where you couldn't beat the
+game and would have to start over if you
+wanted to try to generate a different
+outcome The Hope was that you could have
+fun killing zombies with wacky items but
+still have some gravity to your
+decisions in the overall game because
+every decision was irreversible and
+permanent and Gamers hated it because it
+meant there were times they couldn't
+rewind to ensure a perfect score or had
+to live with saving their character
+progression at the cost of NPC's lives
+it was a mechanic that was interesting
+gave weight to gameplay forced players
+to think about their actions and they
+rejected it outright they raised such a
+stink that blue Castle the developers of
+Dead Rising 2 quote unquote fixed the
+problem and gave everyone three save
+slots but whether your goal is to make a
+deep artistic statement or just to make
+a traditionally fun game more gripping
+the idea that games don't need to be fun
+is always met with the same response no
+one plays games that aren't fun but
+really I think that statement comes
+about both because fun is the
+predominant emotion that the majority of
+games try to evoke but also because fun
+is such a blindingly broad category that
+it more or less overlaps with what games
+really need to be in order to have
+people play them useful and engaging
+look games that meet traditional
+definitions of fun will always be among
+the most profitable and successful in
+the same way that pretty pictures or
+catchy songs are but we consume media
+not because it approaches some abst ract
+idealized form or emotional response but
+because it fills a purpose it has a
+utility to the people who enjoy it it
+engages us on some level emotional or
+otherwise for example films can be used
+to celebrate the holidays by watching
+horror movies around Halloween or corny
+Christmas films in December they can be
+social events that everyone's going to
+be talking about come Monday and they
+can be a great Icebreaker for a first
+date and music has tons of uses
+everyone's got their pump me up workout
+song their swave sexy time music or that
+perfect song that lifts them up when
+they're feeling down people consume
+media because they get something from it
+whether it's as simple as a song that
+resonates with their current emotional
+state or as complex as being able to
+engage in a culture wide dialogue driven
+by popular media and games are no
+different offering a myriad of uses and
+ways to engage players they offer social
+experiences like MMO Guild memberships
+FPS Clans or Team Fortress 2 hangout
+servers they offer us a chance to be
+creative in building cities and cars and
+even whole worlds they test our spatial
+reasoning critical thinking and problem
+solving skills they can be training
+exercises educ ation simulations or
+Recreations of historical systems like
+feudalism like films they can be somber
+narrative delivery vehicles they can be
+major cultural events and they can be
+played to celebrate holidays they can be
+a multi-billion dollar Nationwide
+phenomenon or a tool to bring friends
+and family together they can be ludic
+autobiographies offering Keen insight
+into someone's life or they can be a
+political statement about the very
+platform the games themselves are
+running on but despite their ability to
+fill all of these roles and tons more I
+haven't named games have been burdened
+in the popular contra with just one that
+of Simply being fun diversions and that
+role is at best tangential too and at
+worst directly opposing a lot of those
+other really cool things games are
+capable of to single a random game out
+Day Z isn't fun it's dark and depressing
+most of the gameplay is abject boredom
+punctuated with a few moments of intense
+fear confusion and stress it's easy to
+die and lose everything the interface is
+atrocious and the game's atmosphere is
+oppressive and empty but it's also a
+game that has created tons of genuinely
+human stories stories of friendship of
+sacrifice and of regret people have
+befriended others only to separate from
+them and Days Later shoot their former
+friends and self-defense some players
+learn that trusting others is the only
+way to survive While others learn that
+trust is a weakness it's a game where
+the simple Act of sharing a can of soda
+confers genuine kindness and meaning but
+it's also a game where if raw and
+filtered fun was the game's only goal
+all of that meaning would be quashed
+under awesome ways to kill zombies or
+streamlining the experience to remove
+all of the bonala parts of the game that
+give everything else it's meaning and
+really that's the danger with fun when
+games can elicit it from you that's
+fantastic but we also need to be able to
+look past Petty amusements and want for
+games that fill other roles or we're
+going to be enjoying games straight into
+irrelevance

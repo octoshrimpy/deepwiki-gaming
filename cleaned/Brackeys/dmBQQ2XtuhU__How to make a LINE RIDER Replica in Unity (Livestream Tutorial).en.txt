@@ -1,0 +1,1510 @@
+hello everyone welcome to this video on
+creating a Line Rider replica this is a
+live stream recording so if something
+messes up H well there's not much I can
+do about it so this is what we're going
+to be doing today we're going to be
+making this uh game here where if we hit
+play we can draw out a level using our
+Mouse and we can draw as many lines as
+we want and then we can hit enter or uh
+space and the player will play through
+it and you can see that I've even added
+some forces to these lines that's
+totally optional you can pretty much do
+anything um you want with it and it's
+just something that's really really fun
+to play around with we can even make
+lines while the game is s of say um
+playing uh so yeah really really fun
+thing and uh let's just jump right into
+it so let's start by creating a new
+project let's go to file new project and
+let's call this something like line uh
+Rider replica there we go and let's
+check off 2D and I'm just going to put
+it in my project folder go ahead and hit
+create project and unity is going to
+create all the necessary meta files in
+the background here while we wait and
+I'm just going to see if everything's
+working uh looks like it could you get
+stuck could could I get it stuck in a
+circle yeah I definitely could there's
+many ways to mess this up that's how it
+is when you create a Sandbox game and uh
+let's start by taking our main camera
+here and just changing the background
+color to a complete y as in the original
+and I'm also going to uh change the size
+of our orthographic camera here to eight
+just to zoom things out a little bit um
+and yeah let's actually begin by just
+bringing our player into the scene so
+that's uh I have this player graphic
+here it's a PSD file again this will be
+on GitHub when I upload the entire
+project after we're done um or at least
+before or at least sometime tomorrow
+depends on when we uh when we get done
+here um but you can pretty much use
+anything you like you can even use uh
+the default Sprites that come with unity
+so let's just drag this into the project
+panel and I'm just going to go ahead and
+change the pixels per unit here to
+something like 800 and change the max
+size to something like uh 128 I think is
+going to be pretty good just so when we
+drag it in here it's not going to fit
+the entire screen let's also maybe take
+this guy and drag it up a bit just to
+place him in the kind of up left C
+Corners that we have some space to work
+with and that's also a thing that you
+should really go ahead and create if you
+are serious about making this game is uh
+some way to move around the camera so
+you can create levels that are bigger
+than what you can fit on a single screen
+and then when you play have the camera
+somehow follow the player but we can
+talk about ways of doing that um uh
+later now let's get the basic things in
+place and that is of course a rigid body
+so let's add a rigid body 2D and um I
+don't think we really need to change
+anything here you might want to bump up
+the gravity scale and that kind of makes
+the game feel like it plays a lot faster
+because all player Falls faster and so
+um he de forces or he rides down slopes
+faster um but I'm just going to leave it
+at one and I'm going to change the body
+type to static so that when we play uh
+he's not going to fall anywhere he's
+just going to sit there for now I'm also
+going to focus on him by hitting F in
+the scene View and add another component
+and this one is going to be our capsule
+collider 2D this is also a fairly new uh
+nice addition to the 2D system the
+capture collider and uh I'm just going
+to go ahead and uh change this to
+horizontal and um I think the x x value
+is is fine somewhere around here
+somewhere around one and I'm just going
+to bump down the y a bit and I'm also
+going to kind of shift it down just to
+place it where his um
+let's see here just to place it kind of
+at the bottom here um we don't want it
+to be affecting the stickman uh just the
+um vehicle cool so now that we have him
+there and he has physics and everything
+we can go ahead and create something for
+him to ride on and um yeah people asking
+what this is it is a guy on a sled I'm
+really sorry sorry that it looks so bad
+um I tried to create something that was
+kind of like the original but still I
+didn't want to be copyright slap so yeah
+this was all I could come up
+with it's pretty
+embarrassing all right so um let's go
+ahead and do some scripting so the first
+thing that we need is some way for us to
+create a line and change the points in
+that line and to do that let's go ahead
+and create an empty game object let's
+reset the transform and call this one
+line let's also add a component called
+the line renderer and we'll also add a
+um Edge collider so this is responsible
+for graphics this is responsible for
+physics conditions then we can take our
+line render here and we can open the
+positions array and this defaults to two
+positions one at 0 0 and one at 0 01 and
+because one is in the depth we can
+actually see the line so let's change
+that to zero and instead have it go like
+one by the X and now we can see a
+ridiculously large line that is also
+purple so let's go ahead and bump down
+the width here to change the size of it
+and I'm just going to say to something
+like
+08 and let's also uh add some other
+color and we can do that by first adding
+a material some people just go down here
+and try and change the color that's not
+going to work because we need a material
+to actually use that color to display um
+to display the object on screen so let's
+go down here and right click go create
+and then material and we can call this
+something like line mat no need to
+complicate it further than that let's
+also select the line and drag the line
+mat into the material
+slot now of course our line mat is
+currently a standard Shader I think it's
+a lot better if we change this to
+something like a Sprite default and this
+will allow us to change change the color
+through the color mode here so or
+through the gradient editor and that's
+that also means that we could have the
+first part of it be black and then have
+it fade out but I'm just going to make
+the entire line black one thing that
+could be pretty cool to experiment with
+is having kind of the edges of It Fade
+Out and we could do that by having a
+very very narrow fade out here at the
+end I'm just going to fade it to White
+here so have this be black and then this
+be
+um black as well and this then this s uh
+the final part here be white but you can
+see the problem with this occurring and
+that is we can't have a fade out uh
+between um the two points so yeah it
+doesn't look too good I experimented
+with that but I wasn't too happy with it
+so I'm just going to cut it off and we
+can also give it some Corner vertices
+something like um and actually we might
+need to uh have it be something like
+five here just to kind of smooth it in
+the ends actually we might need to do
+more three five I think five could be
+pretty good but um because it's so small
+and our line is has a very very low
+width uh I don't think we're going to be
+yeah using this too much I'm just going
+to set both of them to five now and then
+we can always experiment with it later
+um this will just smooth off the ends
+and round off the corners that's all
+we're doing iner inserting some extra uh
+extra vertices and this is going to cost
+a little bit on performance so now that
+we have our line set up we need to
+control it through a script and we do
+that by adding a new component and we'll
+call it something like well we can just
+call it line let's double click this to
+open it up in visual studio and I'm just
+going toit wait for visual studio to
+load up
+here take a s of sip of
+water and it's loading up on my
+secondary monitor so let me just drag it
+over cool so the first things that we're
+going to be needing um is references to
+of course the line renderer and the edge
+collider so let's go ahead and create
+two public variables and so we can just
+drag them in in the inspector so we'll
+have a public line renderer and we'll
+call this something like line renderer
+and we'll have a public Edge collider
+and of course it's an edge collider 2D
+and we'll call that one H coal or H
+collider if you will I'm just going to
+call it hge coal and um yeah so now we
+can already go inside of unity if we
+save that and reference the two just to
+make sure that we don't
+forget there we go and uh next up we
+need um some kind of way to store the
+points so I would like to create either
+an array or much easier a list of all of
+the points that we're going to be using
+for a line and uh in order to use a list
+make sure to be using system.
+collections generic this way we can go
+ahead and write list here and we want
+the list of vector twos a list of two
+dimensional points and we'll call this
+one points remember the difference
+between a list and an array is that an
+array is great for storing um x amount
+of items but only if you don't need to
+change the size of it if you need to
+change the size of an array you actually
+need to create a whole new array and set
+it equal to that so it's not resizable
+but it is more performing however if you
+do need uh to resize your list use a
+generic list this allows you to add
+things at the end remove things add
+index points it's super awesome uh but
+it is less performant so it's always a
+decision you have to do do I need to
+resize or do I not and we do so we're
+using a
+list then we need some kind of um public
+void and the reason why I'm making this
+public is because I want it to be
+accessed from the script that is going
+to be creating these lines and we are
+going to call it something like update
+line and this is a method we'll call in
+the update Loop whenever we are actually
+still working on the line as soon as
+it's finished we're not going to be uh
+using this script at all and so this
+function is not going to be called but
+each frame that we're currently drawing
+on the line we're going to be calling
+this update line method and that means
+that it allows us to do different points
+it allows us to or different things it
+allows us to insert new points and also
+to set up the line if it hasn't already
+been set up for example we need to check
+if points is equal to null because if it
+is we need to go ahead and make sure
+that points equals a new list of vector
+twos so this way we instantiate our list
+and now we can go ahead and add elements
+to it so we'll create some kind of set
+point or add Point U method and we'll
+add that in a second and then we can
+just return out of the function then
+down here under this uh in case we um
+have already set up our points array and
+and this is not our first point we can
+go ahead and
+check check if the mouse has moved
+enough for us to insert new
+point and if it
+has insert point at Mouse
+position and we'll go ahead and do that
+in just a sec first off let's create our
+set point method so let's go void set
+point and of course whenever we are
+setting a point we need to insert the
+position of the point and we'll do that
+as a vector 2 so this is going to take
+in a vector 2 called point and we'll
+make sure to also feed this into the
+update line um because we could of
+course just get our Mouse position
+here do we want to do that I don't
+actually think we do
+kind of debating on that no I think we
+want to feed it into the function it's
+it's cleaner this way so we'll pass a
+vector 2 point on into this function as
+well and we'll pass that onto the set
+point method so that means that when
+we're creating the line and updating it
+we're giving it our Mouse position
+calling it point and we're feeding it
+into the set point method so that down
+here we can again use our Mouse position
+referred to S point and um in here we
+can then go and access our points array
+so we can go points do add add a new
+point and we're just going to be adding
+the point Vector 2 that we feed into the
+function which is going to be a mouse
+position all the
+time and uh then down here we can say
+line renderer Dot and we need to say
+something like um points non positions
+that's the name equals points
+dot count so we're going to um or we
+currently keep track of the points
+locally we have an array or a list up
+here of points and we add points onto
+that list but we need to also apply that
+to the line renderer and the way that we
+do that is first of all set the number
+of positions on our line renderer the
+number of points equal to the length of
+our points list then we also need to go
+and add the new point to that list so we
+go line rendera do set position and the
+position that we want to set here is at
+the
+index which is at the bottom of the list
+so the point that we just added we want
+that index and we want to insert that
+point so in our case that's going to be
+points do count minus one because
+remember if we have indexes that go 0 1
+2 3 Let's imagine uh that we have a
+length um a a list length of three so we
+have one or Z 1 two and so the last
+index is going to be 2 which is 3 - 1
+yeah so that's why we take the length
+here or the count and um subtract one
+and so we get the last index in the uh
+list and we're also going to of course
+feed in now the point cool and this is a
+lot easier for the edge collider
+actually for the edge collider we simply
+go edge call do points and set it equal
+to points however there's one slight
+problem with this and that is Edge
+collider do points is actually an array
+and it's kind of weird for me that it's
+an array when it needs to be resized at
+runtime I don't know why Unity chose to
+do do that I'm sure they had a good
+reason uh but we do uh therefore need to
+convert our points list here into an
+array before we could feed it in and the
+way we do that is by using points do to
+array boom and we're done it's that it's
+just a single function call uh really
+really easy to do so now we should be
+setting points and um we should be able
+to update our line but we still don't
+check or we currently only insert a
+single point and that is at the very
+beginning when we set up our line we
+still need to check if the mouse has
+moved enough for us to insert new points
+and if it has do it and that's what
+we're going to be doing now so in order
+to do that we need some way of checking
+the distance between the previously
+inserted point and the current Point uh
+or the current Mouse position and the
+way we do that is by using an if
+statement and we're going to check if
+and we're going to get the last point in
+the array or in the list and we do that
+by using points DOT and this is very
+nice currently we don't have access to a
+function called last which which simply
+just gets us the last point in the um in
+the list so what we need to do is
+actually go in here and access using
+points. count minus one and we can
+totally do that that's legitimate and it
+should get us what we need uh the
+problem with this or or I mean it's just
+not very clean instead we could go up
+here and say using
+system. link and this simply allows us
+to convert this piece of message code
+into points. blast there we go and it
+gets us the same thing so that's a
+really nice thing to to to use if if you
+need to do this sort of calculation a
+lot and of course we need to check the
+distance between so we will say
+something like vector 2. distance
+between points. last and the current
+point and if that is um let me see if I
+got the syntax right looks like it if
+that is greater then and then some value
+I'm just going to space my points out
+with about 0.1 you can turn this into a
+float up here if you want it to be
+configurable in the uh inspector I'm
+just going to hardcode it in here and if
+it is meaning if the distance between
+our last point and our current point is
+greater than one we'll go ahead and
+insert it so we'll see uh say set point
+and feed in the point if not nothing is
+going to happen the point here that
+we're trying to update with is just
+going to be ignored so really really
+cool uh we could also maybe rename this
+one to Mouse position I think that's a
+little clearer because um currently it's
+not a point it's only a point when we
+insert it down here so here it's just
+our Mouse position it's it's better this
+way it's cleaner and by the way the way
+that I did a quick renaming of all of
+the variables at the same time is by
+using control r r so hold down control
+and press R twice and this allows us to
+refracture the variable and you can see
+just how nice that is just hit enter
+when you're done
+cool so um I believe that's all we
+needed to add to the script one final
+thing um and this is something that's
+also a bit weird with the uh Edge
+collider and that is we can't actually
+have an edge collider with only one
+point it needs to have at least two
+points um it makes sense because you
+cannot create a line from a single point
+uh but it will go ahead and throw an
+error so what we'll do instead uh that
+instead of just inserting it down here
+is we'll check if
+points. count is greater than one and if
+it is we'll go ahead and do this so we
+need to make sure that we have at least
+two points before we try and uh create
+some kind of Collis so let's save that
+and head into unity and of course the
+annoying part of this is that we can't
+actually see this in action because we
+need a script to control it so let's
+take a line and create a prefab out of
+it and let's delete it from our scene
+let's then also maybe save our scene
+create call it something like main level
+I think is going to be good let's also
+create another empty again reset the
+transform and this is going to be our
+line
+Creator and uh or our draw manager or
+whatever you want to do I'm going to
+call it the line Creator and I'm also
+going to create a script Cod line
+Creator and this is what is going to
+take actual input from the player and
+then create these lines procedurally as
+we go so this is going to be controlling
+and spawning in lines as we go all right
+so let me just have a look in the chat
+here if everything is looking good
+um
+uh everything looks good that's awesome
+um yeah
+cool um let's do
+it okay so the line uh the line Creator
+here
+what do we need first off we need some
+way of getting input from the player and
+of course whenever we want to check for
+input we do it in the update method so
+we check every single frame we want to
+check if we press the mouse button and
+we do that by using
+input. get mouse button down and the
+mouse button that we want is zero
+meaning the left Mouse button it's the
+first one so we index it with zero one
+is the middle and two is the right so
+I'm just going to be using using zero
+here if we actually get this mouse
+button down we want to instantiate a new
+line so let's go up here and let's
+create a
+reference of type game object to our
+line prefab and let's call this one line
+prefab then down here if we actually
+press the button we'll go and
+instantiate online prefab and the
+position really doesn't matter so we can
+just go ahead and ignore that I will
+however store this in a variable of type
+game object
+and we can call this something like line
+go for game object then we can use this
+game object to get the line script
+sitting on the object so we'll go up
+here and create a uh line and we'll call
+this something like active
+line then down here we can set active
+line equal to line go. get component of
+type
+line and that's all we need to do so if
+we now head into Unity we should be able
+to now uh access our line prefab and
+we'll just drag that in there and not
+much is going to happen because we are
+only actually creating the line and
+setting our active line equal to it um
+but we're not setting any points yet so
+if we hit play and we start drawing here
+we can see that we spawn in a line and
+we keep doing that every time we click
+but you can see they aren't really
+following the position of our Mouse
+so to uh change that and let me just see
+here yep to change that what we do is we
+go in and call the functions that we
+just created more specifically we go in
+and say active line Dot and then update
+line and what we want to feed it is our
+Mouse position so let's go ahead and get
+the vector 2 with our Mouse position and
+this is equal to um input. Mouse
+position but remember Mouse position is
+in uh
+screen coordinates when pixel
+coordinates and we need to convert that
+to World coordinates we do that by
+saying camera.
+main. screen to World point and then
+inserting
+input Mouse position there we
+go and then we can take our Mouse
+position and feed it into the update
+line method so that should actually make
+sure that when we draw a line here
+whoops and of course we need a reference
+somewhere what's going
+on oh of course we're doing this before
+we actually have an active line and so
+we're getting null reference exceptions
+so what we need to do is only do this if
+active line is not equal to null then we
+can go ahead and access it and change or
+uh call the update line um method and
+also we can just put this in here as
+well we'll have another if state
+statement saying if input. get mouse
+button up of again zero index Zer the
+first Mouse button which is left Mouse
+click um we'll go in here and set active
+line equal to null so we'll just go
+ahead and make sure that this is no
+longer going to be called when we
+release the mouse button and that should
+actually be most of it I think now when
+we clear hit
+play and try and draw voila it's working
+oh my God this is awesome and we can of
+course try this out if we go and and
+select our player and change his body
+type to Dynamic he's going to fall down
+and you can see him interacting with the
+physics here we can actually even draw
+on top of him and create some weird
+Behavior here probably shouldn't do that
+but you can see that we can now draw
+anything that we would like and you can
+definitely very easily turn this into
+some kind of artistic application you
+can see I'm kind of doing that already
+it's a smiley it's really creepy
+one okay that's bad yep uh not the best
+of artists um but it's actually working
+and all of these lines um as we can see
+if we go and hit play here all of these
+lines have both line renderers with all
+these points but Edge colliders as well
+as you can see are represented with the
+green line here so that's really really
+nice so the next thing is of course
+having some some kind of release um
+mechanism for our player so that he will
+actually be able to interact without us
+having to go through the editor and
+change the body type so all we need to
+do is access the rigid body and change
+the body type to Dynamic uh through
+script and we'll do that by add a new
+script and we'll call this
+one let's just call it
+player we'll double click it to open it
+up in uh visual studio and in here we
+can uh first of all create a reference
+to our rigid body so we need a public
+rigid body 2D and we'll call it RB then
+in the update method we'll check for
+input and we'll check if input. getet
+button down and the button that we want
+to check for uh it's currently called
+jump It's the space button and it's
+called Jump by default I'm just going to
+call this one something like start and
+then we can go and change the default uh
+value or the default name and um if we
+get the button down start we want to go
+ahead and say
+rb. body type equals rigid body type 2D
+Dot and then
+Dynamic cool so that should actually be
+all of course we still need to go into
+the input manager and actually change it
+or it's not going to register and we
+also need to reference our rigid body 2D
+there so let's go and say edit project
+settings input under our axis we'll Now
+find find find the jump and actually
+it's this one because this one is for
+the controller and we don't really care
+about that right now and we'll change
+the name here to
+play oops if I can spell that cool so
+now we should be able to hit play draw a
+oh oh start did I call it start I meant
+to write play here whatever start or
+play same thing um save that and
+hopefully now it gives us no errors oh
+it's so neat that it actually complains
+When We Run the game and not only when
+it's used that's that's amazing uh I
+would have been stuck on that for way
+too long so we can draw a line hit space
+and boom our character is standing on
+the
+line okay I think it's boring
+too to get him moving a bit more um what
+we need to do is change the physics map
+So currently by default uh on any kind
+of uh physics object in unity whoo the
+light just flashed um the um friction is
+going to be turned up fairly high and we
+don't want this for this game of course
+because on snow and ice the friction is
+of course low which is what enables you
+to ride fast with your sled that's why
+we go sled riding in the winter and not
+on grass so let's go in here in the
+project panel let's right click and hit
+create and then select the physics
+material 2D make sure it's 2D and we'll
+make this the line fist mat and we'll
+set the friction to zero you can add a
+bit of bounciness and you can definitely
+uh CH play around with this so you can
+create separate lines with separate
+physics materials some with more
+friction some with bounciness that's I
+mean Endless Possibilities you can
+create trampolines and have them fly
+around we we'll have a look at that in a
+second but for now we'll just go under
+our line here and we'll take the line
+fist mat and and drag that under the
+physics material on the edge collider
+now when we hit play we should already
+see
+that our player actually
+slides and that's a lot more
+exciting cool and and let me just show
+you what that looks like if we change
+the boun on this we can change it to
+something like
+seven um let's see what that looks like
+way I mean this is not really playable
+but it's it's it's a lot of fun so you
+can see how you can play around with
+this for some reason that wasn't
+registering but that's just probably
+because I drew on top of him so I'll
+just set the bouncing this back to
+zero and the final thing that I did in
+the demo I mean we're pretty much done
+with what I I originally set out to do
+um was add kind of a um Force surface
+platform surface effector 2D thing
+component and the cool thing about this
+component is that it will kind of drive
+your player forward because right now if
+you go ahead and make a um a um Flatline
+here a player is just going to fall down
+and not much is going to happen he is
+going to move a little bit probably uh
+but then come to stall and that's not
+really exciting of course you want some
+lines to be like that but the original
+game also have these red lines um which
+boost the player on and that's what we
+can do really easily so let's select our
+line here and let's let's actually
+create multiple versions of the line
+we'll have this one be line underscore
+uh normal we'll have this one be line
+underscore
+bouncy um and I'm just going to go in
+here and duplicate the line Fist matat
+and make this the line thismore
+bouncy not bounce bouncy
+and bump up the bouncing to something
+like 7 and have this one be
+the standard or normal and this way we
+can go into our line bouncy here and
+select the bouncy one uh we can also go
+and duplicate this one more time I'm
+just going to duplicate the normal and
+have this one be our
+boost cool and on our boost here we'll
+go ahead and add a new component and we
+can go under physics 2D and you can see
+all the fun stuff that you you can do
+with this you can add area vectors and
+all this stuff I'm just going to go
+ahead and add the surface VOR 2D uh I'm
+just going to set this to everything and
+also make sure that on the edge collider
+you click used by fector this will kind
+of Link these two components together
+then on the force um we can add
+something like maybe eight on the speed
+and we'll leave the speed variation and
+force scale as is there are also some
+other options down here to play around
+with so if we now go under our line
+creator here and change our line prefab
+to boost we should be able to use this
+line
+so draw it here and we can see just how
+much quicker this guy will ride along we
+can even ride directly up steep hills so
+just kind of makes it more fun if you're
+able to do that and it actually whoa
+okay so that's an eror that you might
+run into in order to fix that let's
+select our player and let's make sure to
+go under Dynamic and check off uh
+continuous instead of discret that's
+going to help you a little bit that
+means that when um that we shouldn't get
+those kind of passing through collider
+problems you can see it's a lot more
+accurate now good thing that we noticed
+that I completely forgotten to do that
+so we now actually have all of the
+elements that was in the original game
+um even a bouncy one we can also go
+ahead and add a separate line here
+called pass
+through pass through
+and um all we could do for this one is
+simply disable the edge collider and
+this just means that whenever we
+are let's take our line Creator whenever
+we draw with this
+one uh it's going to have no effect
+whatsoever so you can see we can draw a
+bunch of lines here we can then switch
+out with the normal one here uh we can
+then switch out with the um bouncy one
+for for this one and then we can switch
+out with the boost for the last one and
+you should now see that when we play it
+we pass through those this one is normal
+this one bounces and this one kind of
+boost us upwards so we already have a
+lot of stuff to play around with and all
+you need to do is insert a bit of code
+here to switch between them preferably
+some UI to do it as well so you don't
+have to remember a lot of shortcuts uh
+it's really really easy to do if you
+don't know how to hook up uh UI with um
+standard game play functions you can
+always check out my crash course on the
+unity 4.3 guy I believe that's what it
+was called uh I have a crash course on
+on the unity GOI and how you can link up
+buttons with functions so uh that's
+probably the next natural step here you
+could also go ahead and program
+something for the camera that will allow
+you to follow the position of your
+player as soon as you um unleash him and
+also have a script that allows you to
+move around the camera when dragging or
+something like that maybe using the
+arrow keys uh would make it a lot better
+so that we uh can create much larger
+levels and if you want to go completely
+nuts uh you could even uh create um uh
+flags for checkpoints or end uh end
+screens or whatever a way to restart the
+level would be really nice and maybe
+even a way to save and load levels but
+that's a completely other thing that
+would be something like storing um all
+of the different lines and all their
+points and then insert them again at a
+later point it's a bit more complicated
+but it's a challenge that that I think a
+lot of you is uh are good enough to uh
+to kind of take on so yeah I hope you
+enjoyed the uh tutorial part of this
+live stream I think we'll transition
+over to the Q&amp;A part as at least if uh
+if everyone is cool with it
+um um yeah just looking in the chat here
+to see if everything's good it is cool
+so yeah I think we'll wrap up the
+tutorial pretty uh pretty quick one
+today but I think that's all right and
+uh we'll just get going with the Q&amp;A
+just leaves us more time to do that so
+let me switch over to my other layout
+here there we go hello guys I'm on the
+big screen and you guys are in here as
+well so ask away with anything that you
+would like um I am here to answer your
+questions um um this game would be cool
+with multiplayer yeah that that could be
+really fun actually create kind of an um
+kind of a co-op experience where you
+have to complete different things with
+one guy drawing and the other guy moving
+around that could actually be really
+really fun I think you could hook that
+up pretty easily using the unity
+networking system so if one of you guys
+make that definitely posted on the
+forums and I would I would love to see
+it that could be really
+fun um
+let's see here can you add one video to
+how to make a quiz game which will teach
+us how to save unanswered questions
+slash list for later use um I'm probably
+not going to be adding another video on
+the course because it's it's pretty much
+wrapped up in my opinion um but it
+should be pretty easy to do you should
+look into player prefs and if you want
+some more sophisticated saving and
+loading you should look into uh some
+kind of uh data saving system like XML
+Json something like that but just begin
+with player prefs it's it's the easiest
+and fastest to get
+running
+um let's see any marketing tips
+especially about getting YouTubers and
+streamers to feature your game yeah see
+that's a that's a difficult one um when
+I originally created a game
+before um before YouTube or anything
+like that um my strategy was to do
+YouTube I mean this this channel was
+created with the sole purpose of um of
+kind of being a way of me to create an
+audience to direct towards one of my
+games and it it ended up being a
+standalone thing um but it's it's
+definitely a kind of hard hard thing to
+do because
+marketing quickly requires a budget I
+think the first thing that you can
+probably do is design your game with uh
+YouTubers and um streamers in mind make
+it attractive for them to play it make
+it something that's fairly easy to pick
+up and maybe something that has a fun
+twist to it um I mean Daniel snd is a
+good example of a guy who's really
+really good at that and who's also um
+done a lot of collaborative work with
+different YouTubers uh who who um who
+could then feature him when he released
+his games um I believe he he made what
+the box I believe that was the name of
+the game what the box am I correct here
+um yeah and that's been a huge success
+for him as far as I can tell and it's
+been played a lot on YouTube so if you
+want to kind of see how to do it right
+check out what the
+box um why you disable image upload on
+your Forum um because I'm afraid for my
+servers um that's actually the simple
+answer um and I had some issues with it
+um when testing out and I can see a
+friend is in the Stream who's answering
+a or asking a lot of stupid questions so
+so I'll kill you uh and uh also you will
+be banned
+sir um when are you putting out the next
+video for the run a game
+tutorial I'm not sure what tutorial
+you're talking about the run a game H is
+it the platformer
+one have I created an in and in this
+running game I don't I'm not sure have
+to specify I'm
+sorry um yeah see even people in the
+chat here know what the box so it's
+really really well done
+um what game would you I like to uh
+recreate
+next uh I have no idea I actually had a
+hard time coming up with this one today
+but when I did I just had so much fun so
+I had to do it um but yeah let me know
+if you have some good ideas of what you
+want to see in the live stream of course
+make it something that could
+realistically be done within like an
+hour time frame but yeah I'm I'm very
+open to
+suggestions
+um do I have any tips for new Unity
+users when it comes to practicing Unity
+features and scripting in
+C um yeah I I might have a few tips um
+first one is use tutorials and don't be
+afraid to copy code um that's that's
+probably the first thing if you can just
+get something working then that's
+amazing no matter how much of it you've
+copied no matter how little originality
+is in your original
+idea doesn't matter just try and get
+something working I promise you it's
+going to be harder than you think and
+then you're going to learn so much
+trying to do it and that that's the most
+important thing um try and set realistic
+goals don't start with I'm going to make
+the next Call of Duty start with
+something smaller like I'm going to make
+something where when I click the screen
+the Box will turn red and you learn a
+lot of stuff by doing that you learn
+about materials renderers properties you
+learn about input um there's a lot of
+stuff in that and variables and
+references and functions and all that
+stuff so start small and um yeah
+definitely just use as many resources as
+uh possible if it's available to you why
+not use it um so yeah you can always
+learn the hard way at a later point
+um and also copying people's code is
+amazing you you have to read it and kind
+of adjust it to your own game and maybe
+even experiment with it in order to get
+it to do something a bit different and
+that's a perfect learning process when
+you don't feel totally familiar with the
+syntax or don't know the API and so you
+have to sit with the scripting reference
+for a long time it's what I
+did um aest remake that could be fun um
+what's my favorite uh Unity feature
+that's a really good question I I don't
+think with unity it comes down to one
+feature because I don't think that Unity
+necessarily is leading in any kind of
+particular uh subject I mean Graphics
+wise there are engines that are pretty
+ear um more advanced than Unity um
+programming wise in order what in terms
+of what you can do with performance that
+are there are custom engines that are
+are quicker there are engines that can
+do more impressive physics stuff and
+stuff like that um and unity only
+recently did stuff like really move into
+Version Control and collaboration and um
+Unity cloud services is is is pretty
+impressive I must give them that but I
+don't think it's with unity that it's
+one particular thing I think my favorite
+Unity feature is the first of all how
+quick I can work in unity and also just
+the EAS of views it's it's just so quick
+to get something working in unity and
+that's because of the way that they've
+designed the Ed
+and some of the choices they've made
+when it comes to
+scripting and um and their whole
+component system it's just it's awesome
+so yeah that's probably the best the
+best part um will I ever do a big and
+scary project like cool 18 does um I
+think recently I've enjoyed a lot to do
+very small isolated projects and if I'm
+working on a series it's going to be a
+small one and the reason why is I think
+big scary Pro projects often get very
+hard to maintain and most importantly
+you lose 95% of your audience after the
+first 10 videos and that's not something
+that I necessarily want to do because I
+I feel like a lot of the stuff that I
+explain later on in the videos it's not
+because it's too hard for the other 95%
+to understand it's just that there's so
+much stuff in such a series when you
+create a big game that is not really to
+each and every person that is only
+specific to the game and it's not that
+it's hard or that it's particularly good
+to learn it's just something that you
+have to go through and that's not really
+something I want to focus on I've done
+um courses that are really long that
+teaches you how to create a game from
+scratch and then to completion pretty
+much and and exporting make a game is an
+a good example of that uh the 2D
+platform of course um while maybe being
+into the bit of probably shows a lot of
+the game design process uh so I would
+like to focus on more smaller Standalone
+subjects and I can see my black screen
+there um but um but then again I'll
+Never Say Never I mean it's also there's
+also a lot of fun stuff about working on
+a larer project especially if I had the
+ability to um to include you guys more
+as cool 18 did so
+maybe uh favorite Unity components that
+are under used by other
+developers oh that's a good question
+that are underused by other
+developers ah I don't know about that
+one I feel like Unity really excels at
+their 2D physic stuff it's been so easy
+I mean I just found the um the surface
+effector here a lot of that spring and
+bancy and all that physic stuff it's
+just so handy to have at your
+fingertips um other than that I don't
+know favorite component the reg your
+body it's just so much fun underused
+component I don't have a good answer
+sorry uh do you have any videos on pein
+noise W generation if not is that
+something you'd like to do I'd love to
+do something with procedure World
+Generation especially using pein noise
+because it's available um through the
+unity math F Library by default and so
+be pretty relevant to just pick that up
+create a procedural terrain U maybe even
+a procedural mesh if we don't want to
+use the default terrain system because
+that drives me crazy every time I look
+at it um that could be really fun um
+there are really good tutorials on that
+especially a written tutorial that I saw
+at one point um but still yeah if it can
+be done in a one to two videos I would
+love to pick it up but it is for
+advanced users and um might be too no I
+would love to do it yeah
+when a good
+time
+um let's
+see how can make a tutorial uh can you
+ever make a tutorial on how to make a 2d
+platform or if I'm going to make a new
+video uh I'll probably not publish a new
+video on that for a long time um I don't
+know if I'll ever publish a new video in
+that particular series I feel like I
+covered everything that I wanted to
+cover in that particular series however
+I do want to do more 2D videos and I do
+um want to create more that could be
+relevant for this series I would just
+wrap it up in a standalone thing so I
+don't think I'll necessarily continue uh
+the course um with another
+video um let's
+see
+um what game genre is the easiest to
+work
+on you guys are asking the hardest
+questions um that's a very gen General
+generic question and I'm having a hard
+time to say only a single genre I mean
+uh game
+playwise it's often easiest to get
+something arcade up and running pretty
+quick and that's also been the theme of
+these videos I mean um something with
+simple movement something where the core
+gameplay rests on very very simple uh
+mechanics might be something physics
+based is often the easiest thing to get
+up and running because phys physics just
+so quickly feels fun um if you give a
+bit of control over some kind of physics
+object uh it gets it gets it gets fun
+really quickly
+but uh some harder stuff is the opposite
+where where you content creation is so
+important and you have to create a lot
+of levels and items and objects and
+characters and textures and um where you
+have to do a lot of coding that only
+applies to certain part of parts of your
+games stuff like RPGs especially if
+multiplayer and especially if massive um
+but also stuff like RTS games is very
+very programming intensive so um I would
+say uh easiest is probably something in
+the arcade genre but it's a
+generalization that's that's just how it
+is
+um how do I get good inspiration for new
+game ideas that's a good question I
+actually do that by playing old games I
+feel like like um I'm not the best when
+it comes to game ideas often I'll rip
+off a game and kind of do a twist and
+I'll call it my own thing um but I think
+that's how pretty much the entire game
+development industry works it's very
+rare to see a completely unique gameplay
+element that's never been done before
+and frankly you can never guarantee that
+your game um idea is unique of course if
+you're going to claim that it's an
+unique idea you need to do a lot of
+research but I never do that I just make
+something and if it's fun it's fun um I
+mean the biggest games ever have all
+been rib offs of some games that have
+done the same thing before them but in a
+slightly different way or with less cute
+Graphics or smaller marketing budget um
+example Angry
+Birds it's probably one of the biggest
+mobile games ever and it's just the same
+thing as a million other Mini Clip games
+um before it so yeah it's how it is but
+I I would say playing playing games is a
+good source of inspiration sometimes I
+just browse mini games looking for
+something that feels fun to do and U
+maybe gives me some kind of
+inspiration
+um uh let's see oh the okay you were
+asking for the that's um for the how to
+make a video game series sorry of course
+that's kind of endless Runner I see it
+um
+yeah I
+mean new video out probably
+Sunday I
+think I try and upload a video for that
+series once a week and then um normally
+that's Sunday and then wednessday I try
+um or Wednesday sorry someone pointed
+out that I pronounce it wrong I say
+Wednesday now um yeah upload that either
+Wednesday or Sunday and then the other
+day I would like to do a standalone
+video each week so you can be pretty
+sure to see a sing at least one video a
+week in that series don't worry about it
+and so fun series by the way I don't
+think we'll go on much longer because um
+I've pretty much cover uh covered all
+the essential things that I wanted to
+have in the series and again I don't
+want to create a very long one uh but
+we'll probably land around 10 videos or
+something like
+that uh what would you say is the best
+software for Pixel 2 design it has to be
+free oh if it has to be free I don't
+know uh is good for pretty much
+anything um it's good piece of software
+and it's free I use Photoshop so that's
+not free um there are a lot of online
+tools if you just want to do easy pixel
+art um just search for Pixel Art online
+and uh there are a bunch of web um in
+web services that help you do that that
+you could use one of those I even
+created an ed editor extension for Unity
+at some point that um that allowed you
+to create pixel art it's called pixel
+art
+toolkit uh it's available on the asset
+store for free um it's not been
+maintained for a long time so I have no
+idea if it still
+works um but yeah the chat is saying
+piscal um check out
+Pisco what is the weirdest game I made I
+ever made um I've made some weird games
+with friends it's always really fun to
+put your friends in games uh recently um
+we had a a a day here where we just um
+thought let's make something together
+and and most of my friends are not game
+developers developers actually pretty
+much none of them are like real life
+friends um but still they think it's
+really fun to participate and uh we try
+and try and make something together
+where I basically put them in front of a
+green screen and had them do R
+ridiculous thing in stop time motion put
+them into the game and they could be the
+main characters of of a
+platformer uh it was about my friend who
+lost a guitar and uh he wanted to find
+it and we had him do some voice acting
+as well really silly my other friend was
+the evil villain gave
+him uh kind of bad like wings and had
+him Chase around yeah stupid things
+that's probably the answer probably not
+but it's the one that I can remember um
+yeah I'm from I'm from Denmark um where
+and what did you study um I did not go
+to university I fairly recently about a
+year ago finished up not a year ago a
+little under a year ago finished up uh
+gymnasium which is pretty much like high
+school and I uh went to aahai if you
+know it it's in the it's pretty Central
+to the
+city um and thanks for all the
+compliments guys you guys rock um can I
+please make make a quiz tutorial with
+the crossroad or scramble playing system
+maybe could be fun to do I've never
+played many of those games myself I
+don't really enjoy them too much mostly
+because I really really suck at quiz
+games I know I've made a quiz game
+tutorial but it's ridiculous how bad I
+am um but yeah I might consider it um
+do/ will you do a lum uh LM dar live
+streams so I haven't actually done a lum
+di live stream and that's for a few
+reasons the first one is I'm not a very
+experienced live streamer and so I get
+really exhausted when uh when live
+streaming I can pretty much only live
+stream for like one and a half hour and
+I am tired um of course it's doing a lum
+di live stream is a different thing you
+don't have to interact this much with
+the camera and such because yeah you
+would have no time to do coding um but I
+I just dare idea of streaming for such a
+long time it messes me
+off um yeah but again maybe sometime
+right now I'm just enjoying uh doing a
+lotm diary recording some stuff where I
+where I want to and mixing it up into a
+standalone video that's normally what I
+do and you can check those out if you
+want uh you can just search for Lum Dar
+on my YouTube channel and there are some
+pretty tightly edited videos uh showing
+how I created my games um please stop SP
+spamming guys um please do a draw my
+life that's a really really good idea I
+don't know why I haven't done those yet
+um probably because of my drawing skills
+oh no you you guys saw them before I
+should do a draw in my life where only
+draw in the line writer replica we just
+made no promises um but yeah a drama
+life could actually be really really fun
+I would love to do
+that
+um can you make a tutorial on XML
+serialization
+perhaps or
+Json something along those lines I would
+love to do something with saving and
+loading um I think it's time I bring up
+my notes here to try and write down some
+of these ideas because um there's no way
+I'm going to remember all of them if I
+don't do this so let me just give me one
+second so
+saving
+loading uh XML Json and of course um
+maybe just unities player prefs we'll
+see and Draw My
+Life
+cool um will you ever make a small RPG
+game tutorial maybe maybe at sometimes
+if you decide to make a new tutorial
+series can you make an RTS that's a very
+very big game to make so I don't think
+I'll be making an entire RTS might do
+parts of it might do unit control or you
+can kind of control those guys around
+and have them stand in different
+formations that could be pretty fun
+maybe do something with camera panning
+there are a lot of lot of
+possibilities uh you can hire an artist
+for drama life oh that's cheating no
+don't want to do that
+um can I do a tutorial on adding
+multiplayer to things it's fairly
+generic subject it really depends on the
+game what you need to do but maybe
+um let's see
+um I love of RPG games would be awesome
+to see a tutorial on it yeah RPG games
+are really really fun to work on they
+are just so huge I mean they're require
+so much
+code
+a maybe parts of it again we can maybe
+break it up into small the segments I'll
+think of it think about it um
+yes this is the end we went through the
+entire uh tutorial part and this is the
+Q&amp;A and I think we'll also wrap this out
+uh fairly soon so final questions guys
+um I had a lot of fun I mean I always
+love doing these live streams um you
+guys are just awesome to um to hang
+around with and uh yeah so what's my
+favorite
+game Jesus with the hard questions can
+you guys ask something that doesn't
+require a lot of thought ah I should
+prepare chrans in
+advance my favorite
+game probably the game that I spend the
+most time playing is World of Warcraft
+and I have a certain love for the
+blizzard style the art and the
+characters everything's just fun so if I
+had to pick a single one it would
+probably be that then again Counter
+Strike is really good really fun played
+that way too
+much ah do I really have to
+choose
+um will you keep this video in vs or
+upload to Youtube for us um it will be
+available just after we have finished as
+a VA on Twitch but it they take it down
+after two weeks so make sure to also
+upload it to YouTube tomorrow afternoon
+don't worry about it uh you will have it
+as long as you want um
+what class did I have have in wo um in
+World of Warcraft that is I played a lot
+of different classes
+Paladin uh they all gone
+Hunter Warrior
+warlock had pretty much all of them in
+max level at some point again I played
+way too much guys way too
+much um I don't play Too Much Anymore uh
+once once in a while I pick it up played
+recently with a friend that's that's
+always fun but I I can't stand playing
+it alone I have to play with
+friends
+um let's see train simulation would be
+great yeah
+maybe
+um tutorials on specific components and
+some ideas on what to do with them yeah
+example line renderer can be used to
+draw Trails attack and explain the
+variables of the components that could
+be a pretty fun thing to do actually
+kind of Base an entire series off a
+component
+yeah I'll consider that I'll write it
+down
+video based on
+component uh do I know 3D modeling if
+yes please make a tutorial I know a
+little bit of 3D modeling I'm very I'm a
+really really bad artist so what I can
+do with it is very limited but I know
+many of the tools and I know my R around
+blender and my uh and some other 3D
+modeling softwares that you probably
+don't know um so I I know the whole
+slang I know the ways that things are
+done I'm just really really bad at using
+them so uh I might be able to do a
+tutorial uh at blender some point um a
+tutorial on blender at some point but
+it's not going to be right now um I'm
+going to write that down here as well
+blender
+tutorial and that's going to have to be
+a small
+series um a 3D racing game I would love
+to do that as well actually um a cool
+guy called Theo is currently working on
+a realistic car for Dev assets and uh
+when that gets done I will probably have
+a look at creating something with that
+that could be really fun uh it looks
+amazing currently the rendas are
+beautiful he's still working on it but
+it's going to be really good also I
+haven't mentioned that at all if you
+guys like this live stream the reason
+why we are able to do it is because of
+the patron supporters patreon is a way
+for you to donate a monthly amount of
+your choosing and uh it's cancelable at
+any time and it's really awesome it it
+what allows me to do this and uh if you
+want to support me and uh the videos and
+the live streams you can go to
+patreon.com Brees it also is a good way
+to socialize I'm it's hard for me to get
+in contact with all of you guys uh but
+I'm I I I ride a lot with the patreon
+supporters so if you want to get kind of
+become friends or something uh it's a
+good place to reach me so patreon.com
+Brees and thanks to the people who are
+already supporting you guys rock um and
+also if you want to get cool fre 3D
+models um you can go to Dev assets.com
+it's pay what you want so you can choose
+any price whatsoever you can even
+download them for free and uh there's a
+desert environment that looks awesome uh
+that we just released I'm actually just
+going to go ahead and switch my screen
+over here so you can so you can see it
+here uh whoops there we go it's here so
+if you if you go to Dev assets.com you
+can see here there's the new FPS
+environment and it looks just amazing
+it's created by a guy called Sam Troth
+awesome guy and uh here's the video for
+it so you can get an idea of how that
+looks um everything is just rendered in
+unity e ready to use out of the box it
+comes with an example scene um like over
+30 or 40 models all PBR really high
+quality and it's yeah it's just aw aome
+there also modern weapons a Wern props
+pack and a variety of other stuff so um
+you can also check out the 2D mega pack
+which I created which seems to be very
+popular so has stuff like Platformers
+top down Shooters Tower Defense Gold
+Miner stuff all kinds of
+Sprites check it out so yeah dev.com
+just wanted to give that a mention um
+and yeah okay so I think that is it for
+now can we create 2D asset for Dev
+assets um if you want to create some
+assets you can write to apply at bra.com
+apply bra.com uh it's the email address
+uh I definitely want to bring some more
+2D stuff on there since it seems to be
+pretty popular So currently it's almost
+only 3D stuff cool thank you so much
+guys I'm going to wrap up the stream now
+I had so much fun you guys rock and uh
+yeah I'll see you in the the next video
+so thank you so much bye bye everyone
+thanks to all the awesome people who
+donated in February and a special thanks
+to Derek hirk fa marifi James Kellan and
+Jason litto if you want to become a
+patron yourself you can do so at

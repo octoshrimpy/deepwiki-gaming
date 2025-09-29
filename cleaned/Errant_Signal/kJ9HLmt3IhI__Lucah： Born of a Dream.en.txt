@@ -1,0 +1,354 @@
+in the broadest view Luca born of a
+dream is a semi abstract top-down Souls
+like you kill things to gain experience
+that you can spend to level up at
+campsites using a campsite saves your
+game but responds all the monsters
+around you and there's an animation
+driven combat system that has a stamina
+bar to control the flow of conflicts and
+which uses iframes when dodging to help
+you avoid damage
+you play as Lucca and Angel after
+apocalypse in Paradise a person caught
+in a dream wrestling with their
+subconscious anxieties a lost soul
+wandering purgatory looking for release
+all of the above it's not really clear
+they awaken in an unknown clearing with
+a vague sense that they've been there
+before a vague sense that they must move
+forward and a vague sense that the world
+is out to stop them from there Luca sets
+out on their adventure battling
+nightmares and finding memories of
+people they may have known along the way
+to whatever destination it is that keeps
+calling to them it has a sketchy art
+style that at first blush looks like a
+mature ish for its primary colors and
+it's low resolution but it quickly
+becomes clear the game is using this
+abstract representation to invite your
+own interpretation of the game's world
+Luca zone marketing material mentions
+quote striking colors and evocative line
+work elicits an impressionistic sense of
+ambiguity and tension and it really does
+feel that way this is a Unity game
+believe it or not and it's not easy to
+make the engine look like this and this
+sort of outlined without details
+approach that begs players to fill in
+the blanks themselves is found
+throughout the whole work if it isn't
+clear yet the game is obtuse perhaps too
+obtuse
+it uses abstract animations to convey
+the mental state of characters that may
+or may not be the protagonist it cuts
+the full-screen text and an interactive
+fiction sort of interface when it wants
+to narrate characters are referred to by
+names some places but other times are
+associated with a color or a particular
+sprite making it hard to match names
+with sprites and thus know who did what
+or who's talking to you when characters
+appear on screen and this is what makes
+it hard for me to kind of spoil this
+game first because I'm not really sure
+that I've seen all of the branching
+narrative paths and second because I'm
+not even really sure what happened in
+the path I experienced I have theories
+but it's not the sort of game that's
+meant to be read literally it's
+difficult to follow in order to invite
+interpretation and the refusal to
+comfort or concede to its audience's
+needs from a narrative perspective as
+very arthouse game dev but it never
+quite veers over into pretension its
+themes are pretty clear it just doesn't
+tend to engage with them directly or in
+any literal way it's all subtextual the
+game's marketing might argue that its
+line based art style is impressionistic
+but I would argue it's a surrealist game
+at heart like the title implies it's all
+about dream logic and dream feelings
+deep felt anxieties that manifest in
+abstract ways and an abstract
+iconography half-remembered through
+blurry lines and neon colors cast
+against an endless void of black and
+while a traditional here is a linear
+sequence of causal events narrative
+isn't really on the game's agenda it
+regularly evokes a few recurring themes
+namely a subdued queer subtext cast
+against a suffocating religious doctrine
+that seems to delight in self-denial and
+even self-harm the game casually
+suggests that Luca is non-binary they
+use they/them pronouns and it's
+established that one of the characters
+who knew you before you died or from
+your waking life or from the before
+apocalypse times mentions that you go by
+a different name now than you did then
+and one of the games extended
+interactive fiction bits introduces two
+characters Anna and Naomi who are
+clearly in love with one another in a
+not super straight relationship they
+also both have other names assigned to
+them by the church which they are forced
+to repeat back to a mother Olivia
+it's unclear whether that's meant to be
+queer coding or just an identity one
+must present to the church versus a
+personal private identity but it's easy
+to read it either way
+and speaking of mother Olivia that
+brings us to the big obvious theme of
+the whole game religion if there's one
+thing that is not at all subtle about
+the game's abstract imagery it's the
+game's take on organized theology the
+religious order of the land seems to at
+best enjoy the carnage wrought by and at
+worst actively control the nightmares
+that hunt you
+acolytes eternally sell flagellate well
+priestly their flocks to the sacrifice
+and Cardinals oversee gladiatorial
+tournaments where children fight their
+nightmares for the entertainment of the
+clergy for a game that is largely about
+abstract interpretation there's not a
+lot of wiggle room here where the queer
+subtext is kind of a blink and you'll
+miss it thing this is a hammer to the
+face and pops up pretty much
+consistently throughout the game from
+the fact that Luca has angel wings too
+the fact that you can buy prayer beads
+to enhance how many upgrades called
+virtues you can equip to the fact that
+all of the Kickstarter backers are
+various religious positions the game is
+very much about wrestling with one's
+religion in theology especially in a
+context where it's both your path to
+salvation and a thing that summons your
+nightmares finally the game alludes to
+themes of suicide self-harm and
+depression again there are the
+self-flagellating acolytes but there's a
+lot more than that falling from Heights
+is a recurring theme it comes up again
+and again given the angel motif it could
+be a metaphorical fall from grace but
+I'm not so sure
+there's also a lot of memories you
+collect about souls not wanting to exist
+to find a way to stop waking from the
+dream and struggling with finding
+meaning in what they sense is an eternal
+struggle without a point it's heavy
+stuff but because it's obliquely
+referenced through metaphor it never
+feels overwhelming taken all together
+these sort of underlying themes make it
+clear what the game is at least loosely
+about it's a game about young often
+queer coded people fighting
+manifestations of their own nightmares
+and internal demons in the face of
+personal and systemic oblivion brought
+onto them by religious forces but there
+are no details here ultimately these
+ideas are drawn up like the game's art
+style hinted at in sketches and flashes
+but not really they're not fully fleshed
+out you fill in the blanks with your
+views and your understanding of those
+themes and I don't know if that's the
+right answer in a game that's gesturing
+it themes this heavy it seems to be
+interested in a vocal a specific
+desperate claustrophobic anxiety some
+people are probably all too familiar
+with and other people might not ever
+know and I guess I'm not sure whether
+the developers would view that as a
+feature or a bug given that the game is
+so interested in being open to
+interpretation otherwise and all that
+may sound like I just spoiled the game
+but I really haven't there are twists
+and turns and multiple endings and I've
+barely mentioned any of the characters
+by name just high level concepts and
+imagery and the game is so cryptic about
+what's going on I could show you
+spoilery scenes and without any of the
+other context they wouldn't necessarily
+mean anything anyways quotes where you
+don't know who's speaking or why or
+imagery that is abstract makes some more
+sense in context but without any context
+you're lost besides if I'm being totally
+honest it's the combat systems that are
+the real draw here
+I mean yeah it's the souls like but that
+doesn't mean it doesn't have an idea or
+two of its own to throw into the mix the
+most notable of which is the rewind
+mechanic
+unlike Dark Souls which has just
+monsters everywhere Luca born of a dream
+is actually kind of like doom 2016 and
+as big arena fights that you get blocked
+into when you trigger them and if things
+start going bad for you and they easily
+can you can use one of your rewinds to
+start the encounter over your health
+goes back to what it was when the
+encounter started and all the monsters
+and the encounter are alive and at full
+health again but it gives you another
+chance to use your skills to beat them
+more cleanly it's a far more interesting
+mechanic than just having health files
+though Luca has a few of those too it
+causes you to think about whether it's
+worth replaying an encounter in order to
+complete it more cleanly and with more
+health at the end versus finishing the
+current encounter heavily damaged and
+just drinking one of those more limited
+health potions if nothing else that
+helps players learn the timing for
+parries and dodges because you can
+replay a specific encounter over quickly
+rather than in say Dark Souls we're
+dying on a new monster means trekking
+all the way back to it just to have
+another shot to learn how to handle it
+Luca also has familiars that float
+around their head and give them the
+ability to use ranged attacks the
+developers balance this by having the
+familiars attacks consume charge that
+you rebuild with melee attacks giving
+the game a back and forth between melee
+and ranged and giving you the ability to
+deal damage remotely when waiting for
+your stamina to recover without really
+opening up some easy cheese mechanic of
+just hitting the ranged attack there are
+also a surprisingly robust number of
+attack styles each with their own range
+speed and damage patterns you can equip
+two at a time and shift between them
+whenever and Luka encourages you to mix
+and match your loadouts putting
+different ranged familiars with
+different primary attack patterns all
+together giving players the ability to
+set up dynamic builds it can vary in
+damage output range and speed it's a
+surprisingly deep combat system for a
+game that's maybe only four to five
+hours long on first playthrough speaking
+of length the game also has something of
+a timer solely counting down
+that's your corruption meter hey look at
+that two games in a row with corruption
+meters and every time you die it fills
+up a little more
+and towards the end of the game there's
+also a transformation move that can
+increase your power and abilities
+temporarily but also increases
+corruption growth it is nearly as strict
+or as threatening as prey moon crashes
+corruption meter I finished my first
+playthrough comfortably under the 100%
+cap and there are some ways to change it
+down the road that I don't wanna spoil
+but it does apply attention throughout
+the whole game as each death or
+transformation comes at a cost of your
+humanity purity sense himself again
+unclear but it does a good job of adding
+tension and adding a cost to death
+without feeling like there's a sword of
+damocles constantly hanging over your
+head pushing you forward now now go
+faster and I like that none of that is
+to say the game's perfect there are a
+few times where the bottom of the scenes
+geometry can block your fights and not
+being able to see you or your enemies is
+kind of a big deal in a game like this
+also enemies step back into attack
+patterns a little too quickly on rewinds
+making it very possible you'll rewind
+straight into enemy slices and dices
+which occasionally sucks the game's
+difficulty also spikes way up towards
+the end on the good ending path with a
+particularly difficult final boss that
+was satisfying to eventually beat but
+incredibly frustrating to fight against
+and after you beat the game it's got a
+new game plus mode that is effectively a
+mad dash to the end with a corruption
+bar that fills up way faster but scores
+you on each combat encounter and lowers
+the corruption based on how well you do
+so it turns the whole thing into sort of
+a speedrun perfect run challenge thing
+I'm sure it will delight hardcore
+players and people really in love with
+perfecting parries and souls like combat
+systems or aiming for a perfectly
+efficient runs but it also makes what
+seems like the true end of the game
+ridiculously out of reach of the average
+player still it's hard not to enjoy the
+game the dreamlike space its narrative
+occupies might be hard to follow but
+it's never dull leading you from trailer
+parks to forests a subway systems to
+cities under construction to snowy
+mountain paths creating a world that is
+rendered in rough scribbles but with
+just enough specific details to provoke
+you into envisioning them as more than
+just stock backgrounds and hey you can
+go to your familiar garden and hug all
+your pets and I don't know I just I
+think that's adorable and honestly
+though it just plays really well once
+you
+how to parry and avoid attacks and have
+a few of the better virtues like the one
+that slows down time after a
+successfully time dodge it turns into
+one of those synesthesia experiences
+where the screen is a blur of pixels and
+colors that looks impossible to read but
+you know exactly what's going on because
+you're one with the game in being so
+open to interpretation Luka risks
+confusing or even alienating its
+audience but even if you aren't
+particularly interested in piecing
+together meaning in the story of sad
+angels haunted by nightmares it's still
+a pretty phenomenal little game to play

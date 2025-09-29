@@ -1,0 +1,733 @@
+- Where on planet earth
+was Cyberpunk 2077 made?
+This is a trick question, I'll admit,
+but just play along with
+it for now, would you?
+If you said here,
+which I think says Poland
+but it's upside down,
+then of course that is the correct answer,
+but it's not the whole answer.
+Although the majority of the game
+was made in Poland by CD Projekt,
+they also contracted a
+team of about 20 artists
+from Saint Petersburg to help them out,
+plus another 40 working out of Valencia.
+There's a dozen animators
+from Santa Monica involved,
+15 artists from Budapest,
+around 25 more from
+Manila in the Philippines,
+plus actually another 30
+from a different team based there as well,
+and, in fact, a further 15
+from a studio in neighbouring Quezon City.
+And that's not to mention the 70+ folks
+from Quantic Lab in Cluj, Romania
+credited with providing
+additional QA testing.
+And actually, that's still not even close
+to everybody involved in this game.
+There's a reason Cyberpunk's
+credits are 40 minutes long.
+The point I'm making here is
+not unique to CD Projekt RED.
+So many of the games that you've played
+in the last year have relied heavily
+on outsourcing in order to get made.
+The Last of Us 2, Final
+Fantasy VII Remake,
+Star Wars: Squadrons, Marvel's Avengers,
+Resident Evil 3, Ghost of Tsushima,
+they all required a tonne of external help
+in order to get made.
+And so what?
+Why does that even matter?
+Well, although there
+are thousands of people
+working in outsourcing
+studios across the globe,
+most of us know very
+little about their work.
+And that fact alone makes them
+a potential target for exploitation.
+Last year when CD Projekt
+boss Marcin Iwiński promised
+that developers wouldn't be forced
+to work excessive overtime, or crunch,
+in order to make Cyberpunk 2077,
+I don't think he was talking
+about the 200+ people
+I just mentioned at the
+beginning of this video.
+- [Jason Schreier] So if I'm
+a designer at CD Projekt RED
+and I say, "You know what,
+I have kids, I have a family,
+I'm gonna work from 10 to
+6 every day and that's it.
+And even until the very end,
+am I gonna be okay with that?
+- [Marcin] Yes, yes.
+- [Jason] No matter what?
+- [Marcin] Yes, yes.
+- [Jason] Okay, so you can commit to that?
+- [Marcin] Yes, we've
+committed to that already.
+- [Host] In the end,
+that promise wasn't something
+he was able to keep anyway,
+even for his own staff
+working within CD Projekt,
+but lets imagine for a
+moment that it had been kept.
+Cyberpunk 2077 would've been celebrated
+as perhaps the only Triple
+A game being made right now
+which could come out and say,
+"Hey, nobody needed to
+work 60-70 hour weeks
+for months on end in order
+to get this thing made."
+But, if you're only
+looking at the home studio
+when you say something like that,
+then it's just not true.
+Again, this is not a video
+about Cyberpunk specifically,
+I just think it's a useful
+example to start with.
+No, this is a video about
+how most big budget games are being made.
+So here's what I'd like to find out:
+how does outsourcing work
+and are the people that
+do it treated fairly?
+Over the last month,
+I've interviewed 19 current
+and former developers
+from two different outsourcing
+studios in Southeast Asia
+in an effort to answer those questions.
+And what I found, unfortunately,
+is yet another example of
+the games industry profiting
+from what is a huge
+amount of unpaid labour.
+I've spoken to people
+who've worked 70 hour weeks
+for months on end,
+although they're only ever paid for 40,
+staying in the office late
+into the night and at weekends,
+to keep up with unrealistic deadlines.
+Many hope these outsourcing
+jobs could be a stepping stone
+to a potentially more sustainable,
+healthy career in the games industry,
+perhaps eventually working for a developer
+that's focused on making its own games
+instead of someone else's.
+But not everyone is making
+it through this gauntlet.
+I've interviewed former employees
+who feel completely
+burned out by this work,
+who have suffered mental
+health issues as a result,
+and some who just feel
+exploited by their bosses.
+Now really quickly here I do want to say
+that I don't think outsourcing
+itself is a bad word.
+If you're running a games
+studio, for example,
+and you decide to outsource
+some motion capture performances
+because you don't have
+the necessary equipment,
+or skillset, or just time to
+do it yourself, then sure.
+If you pay that team what they deserve
+and give them a fair deadline
+to complete their work,
+then that's potentially
+some ethical business
+you've just gone and
+done. Congratulations.
+However, problems do start to crop up
+when outsourcing is seen primarily
+as a way of cutting costs.
+Let's say you're now a
+publicly listed company,
+where every decision
+you make needs to factor
+in the effect it will then
+have on your share price.
+Imagine you're working on
+some huge open-world game
+and it's gonna require a tonne of testing
+to eliminate as many bugs as
+possible before you ship it.
+And you want to outsource that testing.
+What are your priorities
+here, do you think?
+Is it to make sure that
+everybody involved in the project
+is getting paid a fair wage
+and gets to go home at a reasonable hour?
+Or, do you just wanna
+get that testing done
+as cheaply and as efficiently as possible
+and everything else is just
+somebody else's problem?
+Because that's the outsourcing
+that we're interested in here.
+The "somebody else's problem" bit.
+One company that's found itself
+fitting into that particular category
+is Malaysian-based, Lemon Sky Studios.
+If you take a look at their site
+you'll see a client list
+that contains some of
+the biggest names in both
+video games and animation.
+Blizzard, Bethesda, Ubisoft, Bandai Namco,
+you'll recognise so many of
+the brands listed on here.
+They've helped create games
+like The Last of Us Part 2,
+Spiderman: Miles Morales,
+Marvel's Avengers,
+Command and Conquer Remastered,
+Warcraft III Reforged,
+Gears 5 and Final Fantasy
+14: Shadowbringers.
+This is an art studio, first and foremost,
+with around 300 employees specialising
+in concept art, 3D modelling,
+rigging and animation.
+And it's also a studio with
+significant crunch problems.
+I've interviewed 11 current
+and former Lemon Sky employees,
+all of whom have asked to
+remain anonymous in order to
+be able to speak freely
+without risking their careers.
+And rather than reading
+their quotes myself,
+we've instead hired several
+Malaysian voiceover artists
+to help us out.
+- [Former Lemon Sky Employee 1] Typically,
+the normal working hours are 8 hours a day
+but frankly speaking,
+I'd be very lucky if I could
+go back and rest on time.
+I frequently worked for 12+ hours,
+usually until 3 or 4 in the morning
+and I also still need to go back to work
+on the weekends for many times.
+- [Lemon Sky Employee] If the
+project isn't going smoothly,
+on the weekend you have
+to come back to catch up.
+During weekdays,
+you also have to OT
+until midnight sometimes.
+- [Former Lemon Sky
+Employee 2] Everyone was
+so stressed out,
+I had a friend who cried at work,
+in the bathroom too,
+because she couldn't handle it.
+Another friend would often
+get only 3 hours of sleep
+and basically only go home to shower.
+- [Former Lemon Sky Employee
+3] During the longest OT,
+I would stay until 5AM
+on rare occasions.
+I always see the same faces
+of people doing OT too
+and some of them have
+even worked for 10 years.
+It makes me wonder if my
+future would be similar.
+- Not every project is
+like this at Lemon Sky,
+but many of them are.
+One former concept artist told me
+how they went from doing almost no crunch
+while working on a TV animation,
+to suddenly being required to do it
+almost every single day to keep up
+with their strict deadlines
+for Warcraft III Reforged.
+Now, Malaysia does have an employment act
+that says employees who overtime
+are meant to be paid at a rate of no less
+than one and a half times
+their hourly rate of pay.
+But that's not happening here, why not?
+Well as another former
+employee explained to me,
+of all the overtime they did
+while working at the company,
+which was a substantial amount,
+they were only ever officially
+asked to do so once.
+- [Former Lemon Sky Employee
+4] That's the thing,
+the company never asked for it.
+Therefore, they do not
+have to pay for our OT.
+But we weren't given enough
+time to complete our tasks.
+If we work overtime is only because
+we are "slow" and need to "catch up".
+It's always our fault that we
+couldn't complete it on time.
+That's how Lemon Sky puts it.
+- [Former Lemon Sky Employee 5] Of course,
+they're not going to say,
+"Oh, you have to work overtime."
+But behind-the-scenes,
+it's just an unspoken rule.
+- [Host] We did ask Lemon Sky directly
+if the studio wished to
+comment on these statements,
+but received no reply.
+One 3D animator told me that
+they'd worked on average
+about 70 hours per week
+over a 5 month period.
+That equates to hundreds
+of hours of unpaid labour.
+The starting salaries at
+Lemon Sky aren't too bad,
+with most junior staff I
+spoke with having been paid
+somewhere between 2500 and 3000
+Malaysian Ringgit per month.
+That's roughly 600 to 750 U.S. Dollars.
+However, almost everyone I spoke to said
+there's no clear route within
+the company for promotion,
+and with it a more senior
+role and a higher salary band.
+As a result, there's a
+huge turnover of staff
+each and every year at Lemon Sky
+as new, young, fresh graduates come in,
+work really hard,
+and potentially burn out
+after just a couple of years
+only to be replaced by more young,
+fresh graduates should that happen.
+- [Former Senior Lemon Sky
+Employee] So, you suddenly
+get this recipe for...
+I don't want to say abuse,
+but a recipe for eventual abuse.
+- It shouldn't be overlooked, by the way,
+that the work these people
+are doing is impressive.
+If you take a look at the credits
+for Warcraft III Reforged, for example,
+you'll see nine Blizzard
+artists listed right at the top
+followed by more than 200 from Lemon Sky.
+The staff I spoke with
+who worked on that game
+told me that the vast, vast majority
+of the art remastering for
+that project was done by them,
+with the approval of Blizzard of course,
+and there was a similar set up
+for StarCraft Remastered, as well.
+I'm desperate for that not to get lost
+in what also needs to be an
+important conversation here
+about working conditions.
+The artists I've spoken
+with are just as much
+a part of the games
+industry as those you'd find
+in California, or London, or Tokyo,
+even if they don't typically get
+the same kind of recognition.
+So why not treat them better?
+- [Former Senior Lemon Sky
+Employee] This is where
+the monster of the
+industry really comes out.
+In order to be appealing
+to a Triple A client,
+like Activision-Blizzard,
+you need to say I have 100 or 150 people
+and we can do this much in this much time.
+That gets you in the door
+and after that you
+negotiate a price point.
+Oftentimes, the artist's scheduling
+is the part that ends up getting squeezed.
+Sometimes it doesn't sound like a lot,
+maybe you're just going
+to squeeze it by 5%,
+but 5% suddenly becomes two
+weeks of really late hours.
+But on paper it's 5% to get a Blizzard job
+and are you not going to take it?
+- He told me that, in his opinion,
+this was unlikely to change anytime soon.
+If an outsourcing studio
+like Lemon Sky decides
+on the next project they take
+to prioritise their employees wellbeing
+and refuses to squeeze that extra 5%,
+then he said another studio elsewhere
+in Malaysia, or Vietnam, or China
+will take that work instead.
+That's not to say that
+this company's management
+isn't at fault.
+Plenty of current and former
+employees believe they are,
+but it would be unfair to
+suggest there aren't also
+some much more systemic
+issues at play here.
+A similar story can be
+found at Brandoville Studios
+in the Indonesian capital of Jakarta.
+This company actually started
+as a sort of Indonesian branch
+of Lemon Sky back in 2018
+until management at both sides fell out,
+and, eventually, Brandoville became
+its own independent thing just last year.
+They originally helped out with some
+of the Lemon Sky projects
+like Warcraft III: Reforged,
+but are now building their own portfolio
+of both games and TV work,
+including an unannounced
+Naughty Dog project.
+I felt compelled to speak
+with some of the people
+who've worked at Brandoville
+after reading some of
+the employee feedback
+left on company review site, Glassdoor.
+With a current rating of
+just 1.2 stars out of five,
+the sentiment ranges from, "Ok first job"
+to "Working here will take
+the joy out of making art"
+and "Hell on earth, but without the fire."
+I've interviewed eight
+current and former employees
+of Brandoville, who again
+asked to remain anonymous.
+And so we've hired several
+Indonesian voiceover artists
+to read their quotes.
+- [Former Brandoville Employee
+1] I would work everyday
+until like 3:00 am during
+my first few months
+and when I say every day,
+that's including weekends.
+I actually lived at the office
+because it has its own dorms.
+There was around seven
+of us who would do that.
+- [Former Brandoville
+Employee 2] You have to do it
+or leave.
+I worked OT almost every day,
+between 10 and 30 hours per week.
+- [Host] Again, this
+overtime is entirely unpaid.
+When asked for comment,
+a representative from Brandoville's
+management team told me:
+"It's true that we don't pay the overtime
+because we also spend a lot of resources,
+and we're still new.
+Most of our artists are entry level
+and some of them are not
+familiar with our technology yet.
+So we spend the cost for
+that first, for the training.
+Now, Brandoville might argue
+that this overtime is voluntary
+and the employees are just so
+passionate about their work
+that they choose to put
+in all those extra hours.
+And in fact, that's exactly
+what some employees said to me.
+- [Brandoville Employee 1] If I like
+the project I'm working on,
+then I'm willing to spend more time,
+even Saturdays or sometimes
+I sleep in the office
+because I really want to finish my work.
+- But many others described
+a toxic company culture
+that demands such commitment to the job
+and punishes those who
+don't make the right kind
+of sacrifice for Brandoville as a company.
+Multiple sources told me of one example
+in which two employees
+hadn't come into work
+on a public holiday with the
+CEO himself having promised
+they can take the next
+Monday off to make up for it.
+The following morning,
+the pair received a long
+message from their other boss,
+who also happens to be the CEO's wife.
+It reads: "I really don't
+know how the situation was
+when Ken said switching
+the holiday for you,
+the thing is you should
+reject Ken's offer."
+She asks how others might feel
+about them taking the day off
+and then @'s two other employees
+who she feels have been
+working hard recently
+and says, "They still need to work
+on Friday, Saturday, and Sunday.
+I didn't exchange any holidays for them."
+She then speaks to each of
+the two employees directly.
+To one she says that they're "new here"
+and that maybe this has happened because
+they're unfamiliar with
+the company's culture.
+And to the second employee,
+she takes a stronger tact.
+"You kind of disappointed me.
+Your friend," and then
+she @'s his colleague,
+"is there fighting every
+day so hard for the team,
+and you work with us for awhile,
+you should know the culture and standard.
+It continues:
+"In conclusion, please don't get me wrong.
+I am not blaming anyone
+plus it's no one's fault.
+In fact, I don't want
+anyone to get spoiled."
+She then insists that
+the two employees send
+their own messages to another chat
+that includes the entire company,
+and for them to say that it's
+their pleasure to work hard.
+When asked about these messages,
+a Brandoville representative said,
+"I understand there must be some employees
+who are disappointed
+with this kind of policy.
+We always try to treat them fairly."
+These two bosses,
+who also live at the
+studio on a separate floor,
+have created a culture at Brandoville
+in which employees tell me,
+you're either seen as a hardworking,
+passionate member of their family,
+or you're not welcome.
+- [Brandoville Employee 1] If you OT a lot
+and never complain,
+that's what the company likes.
+- As for the hours you do get paid for,
+the base salary here
+is significantly lower
+than Lemon Sky in Malaysia.
+Most of the junior employees I spoke to
+get paid between 4 and 5
+million Indonesian Rupiah,
+which equates to something
+like 300 U.S. dollars
+and is around minimum wage.
+- [Former Brandoville
+Employee 3] Honestly,
+it felt very off.
+That was the first thing that I realised.
+When I finished my first month there,
+I was wondering if we
+got overtime time pay.
+I had a talk with my parents
+and they kind of yelled at me,
+like, what hell are you doing?
+Why are you being an idiot?
+That sort of thing.
+- [Former Brandoville Employee
+4] You are not treated
+as a human, you're just
+treated as a disposable artist.
+I'm not going back.
+- Now, we've looked at
+Lemon Sky and Brandoville
+in this video because these two studios
+are based in countries
+with rapidly growing
+video game outsourcing industries,
+but that's not to say that
+the issues we've talked about
+are at all limited to Southeast Asia.
+Dr. Anna Ozimek is a research associate
+at the University of York who
+specialises in digital labour.
+In 2019, she published a paper
+on the working conditions
+of Polish game testers employed
+at outsourcing studios in Warsaw.
+What she found was a badly paid workforce
+that relies so heavily on overtime
+that she also questioned
+how voluntary it truly was.
+In your paper, you talk about
+the effect of "hope labour"
+on people's decisions in those conditions.
+What is that referring to?
+- Basically, you know,
+promoting work in
+underpaid or unpaid tasks
+in hope to receive future exposure
+and rewards and social
+recognition for this.
+So obviously the problem
+with this narrative
+is that it doesn't include
+discussion about lots of,
+you know, structural
+barriers or other factors
+that influence our career decisions
+and our career progression.
+And especially in entertainment industry
+and also in video game industry,
+it really matters, you know,
+what kind of your access to networks is,
+your background, where you are
+placed, and so on and so on.
+So there's the hope that,
+you know, in the end,
+everyone will find a place in the industry
+or, you know, I will find my dream job.
+So even if this is not
+my dream job, you know,
+this will lead to this final destination.
+- How often in your research
+does that pay off in the end?
+How often do people end
+up making that transition?
+And that hard work they did
+was all worth it in the end?
+- So yeah, it's not like it's impossible,
+but it's extremely hard
+and obviously putting lots
+of emphasis on individuals.
+If you cannot make it,
+it means that you are a failure.
+Like you didn't try hard enough, right?
+This person didn't succeed
+because I know someone from my colleague
+who managed to become
+a producer in the end.
+Which is fantastic,
+but there are a lot of barriers
+and a lot of problems
+around this thinking.
+Especially in the industry
+that is actually exploiting passion.
+- The issues facing
+outsourcing workers are,
+in many ways, a reflection
+of the very same issues
+facing the rest of the games industry.
+According to the International
+Game Developers Association,
+some 41% of game devs crunch
+as part of their jobs.
+This industry has always
+been built on hope labour.
+However, I think it's
+super important to note
+that while these last
+few years may have seen
+a much needed increase in the reporting
+of working conditions at
+video games companies,
+as well as a growing
+unionisation movement,
+outsourcing studios in
+lower income countries
+are almost never a part
+of those conversations.
+There's a concern here, I think,
+that as video game's most successful names
+like Naughty Dog, Rockstar
+Games, and CD Projekt
+face growing pressure to improve
+their own working
+conditions for their staff,
+they may simply decide to
+just outsource the crunch.
+Because when companies like
+Lemon Sky and Brandoville
+are so incentivized to
+do everything they can
+to keep costs down and
+just squeeze the extra 5%,
+then surely it will always get squeezed.
+And at some point, if
+that keeps on happening,
+then crunch culture is no longer
+an unfortunate side
+effect of the business.
+It is, in fact, the product
+that's being purchased.
+Thank you so much for watching.
+A tonne of work went into this video
+and to be entirely honest with you,
+the only reason we can
+afford to spend a month
+conducting interviews
+with 20 different people
+to make sure we get this
+story right is Patreon.
+Simple as that.
+So if you'd like to chuck us a few quid
+to help us keep making video
+journalism just like this,
+we would really appreciate it.
+Patrons get access to a PMG Discord server
+and other cool bits and pieces,
+like this month, my old
+high school asked me
+to record a video for their students
+about what it is that I do for a job,
+which I'm terrified about, by the way.
+Kids can be cruel.
+Anyway, if you're a
+People Make Games patron,
+you can take a look at that
+video that I've sent them.
+It involves an old picture of
+me that I'm not wild about.
+Yeah.
+Support our work at
+patreon.com/peoplemakegames. Cheers.

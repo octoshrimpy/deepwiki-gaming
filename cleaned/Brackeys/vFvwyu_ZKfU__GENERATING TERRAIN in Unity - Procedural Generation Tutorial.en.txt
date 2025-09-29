@@ -1,0 +1,272 @@
+In this video, we'll continue the topic
+of procedural generation. We'll be using
+what we learned in the previous video
+about pearling noise to generate a
+terrain in Unity. So, let's get started.
+So, we're going to be generating our
+terrain using the built-in and fairly
+old terrain engine. Why? Because it's
+super easy to get working, but it's also
+a bit clumsy. We'll talk about
+alternative options later in the video.
+To create a terrain, let's right click
+in the hierarchy, go 3D object terrain.
+We can now see in our scene view that a
+huge terrain has appeared. By default,
+if we go under settings, this is going
+to be 500x 500 units. We'll have a look
+at changing this through script later.
+For now, let's just go in here and add a
+new component. We can call it pear and
+noise or terrain generation. I'm just
+going to call it terrain generator.
+Let's double click it to open it up in
+Visual Studio. Let's delete the two
+using tags at the top. And both are
+methods for now. First off, we're going
+to be needing a lot of the same
+variables that we used in the last
+video. We're going to be using a public
+int width. And we'll default this to
+256. Again, the same thing for our
+height. But height here can mean
+different things. It can either mean the
+length of our terrain or the depth when
+viewed from above. In our case, this is
+going to mean the length. And then we'll
+create another variable, a public
+integer that is going to specify the
+depth, meaning the height on the y-axis
+of our terrain. And we'll just default
+this to something like 20. Now, let's go
+and make a start method. In here, we
+want to get a reference to our terrain
+component so that we can change the data
+of our terrain. To do that we use get
+component of type terrain and we can go
+ahead and store this in a variable. So
+let's create a terrain variable and
+let's also call it terrain. And whenever
+we want to change properties of our
+terrain we have to access what is called
+terrain data. To do that we go terrain
+dot terrain data. And if we now write
+dot you can see all of the different
+things that we can modify in here. So
+let's go ahead and generate a new
+terrain data using a separate function
+which we're going to call generate
+terrain. So this generate terrain method
+is of course going to return a terrain
+data. We're going to call it generate
+terrain. Instead of creating a terrain
+data from scratch here, let's use some
+of the settings that we set up inside of
+the inspector. To do that, we pass in
+here terrain. Terrain data and we take
+this in as an argument. This is of
+course going to be terrain data and
+we'll call it terrain data as well. So
+we are saying that we want to set our
+terrain data equal to a newly generated
+terrain which is going to be based off
+of our current terrain data. And now in
+here we can go and populate it. So first
+off we want to set the dimensions of our
+terrain. We do that by going to rain
+data dot size. We'll set that equal to a
+new vector 3 where the x is going to be
+our width, the y is going to be our
+depth and the z is going to be our
+height. And just like our texture was
+made up of a whole bunch of different
+colors, one color for each pixel, our
+terrain data consists of a
+two-dimensional array of floats where
+each float is the height of our terrain
+at a given point. And we can modify
+these heights really easily. All we do
+is go terrain data dot set heights. We
+then give it the starting point which is
+going to be 0 0 in our case. And then we
+give it a two-dimensional array of
+floats. But of course, we want to
+generate this using pearl noise. So
+we'll write another function here. We'll
+call it generate heights. Let's close
+that off and let's begin creating our
+generate heights method. This is going
+to return a two-dimensional float array.
+Its name is going to be generate
+heights. And that's it. Now, first we
+want to create our float array. To do
+that, we write float, mark it as a
+two-dimensional array. We'll give it a
+name. Let's just call it heights. And
+we'll set it equal to a new float array
+where the width of our array is going to
+be width and the height of our array is
+going to be height. So you can now
+imagine this float array as a grid of
+floats so that each point on our map has
+a float associated to it. And if we now
+loop through each point, we can set the
+float value equal to assemble from our
+pearl and noise. So we'll go for int x
+equals zero. We'll keep looping as long
+as x is less than our width. And each
+time we'll increment by one. Inside this
+we want to create another full loop
+which is going to loop through the y's.
+It keeps going as long as y is less than
+height. And we increment by one each
+time there as well. So now in here we
+can say heights at the x and y position.
+So the current x we're looking at and
+the current y we're looking at is going
+to be equal to some pin noise value. And
+this is what we'll generate. And we'll
+do this in the exact same way we did it
+in the last video. So we'll go here and
+call it something like calculate height.
+And we'll input the x and the y. Then
+we'll create a method that returns a
+float called calculate height. It's
+going to take in an integer x and an
+integer y. We're going to make sure to
+calculate the noise coordinates not as
+whole numbers but as decimal place
+numbers. So we'll write float x chord
+equals then we go x / width. And the
+same thing with our y chord y / remember
+we multiplied both of these with a scale
+in order to be able to zoom in and out.
+Let's go up here and add a public float
+called scale and set it equal to
+something like 20 by default. And then
+we can multiply with that after each
+calculation. And we'll then return a
+sample of our math.pear and noise at our
+x chord, our y chord. And now up here we
+are grabbing the appropriate float and
+setting it into a heights array. So up
+here we are calculating our height at
+the x and y position. We do that by
+taking our coordinates and converting
+them into our noise map coordinates and
+then we're returning the value of a ple
+and noise function at those coordinates
+and we are feeding it into our heights
+array. So now all that's left to do is
+return this heights array as soon as we
+are done looping through it. And so we
+are now generating our heights correctly
+and we can also return our terrain data
+because we have now both set the size
+correctly and populated it with a bunch
+of height data. And that means that up
+here it's now correctly generating the
+terrain and feeding it into our terrain
+component. So if we now hit save, we
+should see that if we hit play inside of
+Unity, it does indeed do something. But
+what's going on here? Well, the first
+thing is that it's only affecting a
+quarter of our terrain. That's because
+there's one more value that we need to
+adjust other than the size. The other
+thing is that well, we aren't getting
+that much data. It looks like everything
+is just clamped to a single value. The
+reason for that is that we forgot to
+cast these values down here in true
+floats. So we'll write float in front of
+both of those. And up here before we set
+terrain data size, we'll go in here and
+say terrain data dot heightmap
+resolution and we'll just set that equal
+to our width + 1. So now when we save,
+go into Unity and hit play, we should
+see our terrain correctly generating,
+and it looks really cool. If we stop
+playing here, we can go into our scene
+view, position our camera the way we
+want it, select our camera, switch to
+the scene view, and hit control shift F
+or command shift F if you're on the Mac.
+So now we should be able to see our
+terrain in the game view. We can then go
+into Visual Studio and change this to
+the update method, and I don't recommend
+doing this in the update method unless
+for testing. But if we now hit play and
+switch to our terrain here, go under our
+terrain generator script, we can see
+that we can now update the scale in real
+time. And we can also update the depth,
+which is going to mean the influence of
+our noise on the terrain. And just like
+in the last video, if you want a random
+terrain each time, well, then you're
+just going to randomize the offset. So,
+we'll just go in here and create a
+public float offset X. Default that to a
+100. And we'll create one for the Y as
+well. Then down here where we calculate
+our coordinates on our noise map, we'll
+add offset X and offset Y. And at the
+top we'll create a void start where we
+set offset X equal to random range
+between zero and a grade number. And we
+do the same thing with offset Y.
+Let's save that. Head into Unity. Hit
+play. And we can now see that each time
+we play we get a random terrain and that
+we can scroll through this to create
+really interesting effects. In fact, you
+could have a look at animating this
+number over time. Let's go into Visual
+Studio into our update method and let's
+just say that offset X plus equals time
+dot delta time. And we can add a speed
+onto this. Let's say five. If we now
+save, we should see that every frame our
+terrain is going to be moving. And this
+actually already works with colliders as
+well. If we go in here, go 3D object
+cube, reset the transform on this cube,
+move it into somewhat of the center of
+our scene. I'm going to drag it up and
+size it up as well. Let's add a rigid
+body to this. And we can see that it
+falls down and collides with our
+terrain. That's pretty much it for this
+video. If you want to learn more about
+procedural generation, which I
+definitely think you should, I will have
+some good resources for you in the
+description. The primary things that I
+would want to do different is probably
+creating a mesh from scratch instead of
+using the built-in terrain engine, and
+also having a look at how you can make
+the noise more interesting. A very
+common method is layering multiple pearl
+and noise functions with different
+frequencies on top of each other to
+create variety and detail. These
+different layers are commonly referred
+to as octaves. Sebastian Lake has some
+really cool tutorials on this and some
+other cool stuff on procedural
+generation. Again, check out the links
+in the description. Other than that,
+thanks for watching and I will see you
+in the next video. Thanks to all of the
+awesome Patreon supporters who donated
+in April. And a special thanks to Derek
+Heimskirk, Fasel, Marfi, James
+Kellhound, Cyborg Mommy, Cole Cabral,
+and Jason Dito. If you want to become a
+patron yourself, you can do so at
+patreon.com/brackchies.

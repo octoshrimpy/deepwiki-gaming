@@ -1,0 +1,399 @@
+hey everyone welcome to episode 12 So
+today we're hopefully going to be
+wrapping up our work on the map
+generator script uh I'd like to start
+off by creating a map class uh which
+will essentially just store all of the
+sort of defining characteristics of a
+map such as its size obstacle percent
+seed and whatnot um and that will allow
+us to store an array of
+maps and in that way we can sort of save
+the maps that we create here in the
+editor uh so let's let's go into the map
+generator script I'm going to go down to
+the bottom and create a a public class
+uh just called
+map all right and I want that to show up
+in the inspector so I'm going to add
+system.
+serializable I'm also going to add that
+system. serializable to the co-ord so we
+can have that show up in the inspector
+as well if we want which which we do
+because in the map uh I've been
+previously defining the size of the map
+as a vector 2 but it makes more sense
+for those to be integers so I'm going to
+use the Cod struct we created public
+cord we can use that for Map size and
+then what else do we want we want a
+public float for the obstacle percent
+all right and we want a public int for
+the seed and then just some other stuff
+that we're going to be implementing
+today let's create a public float for
+the minimum obstacle height and a public
+float for the max obstacle height so
+we're going to be randomizing uh the
+height of each obstacle and then also
+let's create a public color for the
+foreground and uh oops the foreground
+and background
+colors just create that quickly
+background
+color Okay and like we have at the top
+of this script for the obstacle % I'm
+just going to clamp that in a range of
+uh of 0 to
+one okay so now that we've got this all
+stored in our map class uh we can delete
+these uh these old
+variables delete obstacle
+percent and the seed and the map Center
+as well since that will now be defined
+in the map class I should create that um
+let's maybe just create a little uh
+public accessor here we can say public
+uh
+cward and we can call that the map
+Center can just say get and this will
+just return a new coordinate and it can
+just divide Map
+size dox by two and map size dot y by
+two okay so that Returns the map Center
+um
+now we are probably getting a whole lot
+of red because all of these variables
+have been deleted so what we want to do
+is uh create a map variable for the
+current map that we're working with and
+we'll Define the current map as being
+the map in the array we're about to
+create so public map array maps and
+we'll also have a public int uh we can
+call this our map index so that's the
+map that we're currently looking at so
+when we start generating a map we'll
+first set our current map equal to maps
+and we'll get the map index of that
+array okay so now for all of these
+variables that have turned red we uh
+just want to add current map dot before
+them so I maybe just going to select all
+of this up to the map class and just
+quickly do a find and replace so
+everywhere that it finds Map size I'm
+going to replace that with current map
+do Map
+size all right and the rest maybe just
+do by hand I'll just copy current map
+Dot and uh add here current map. seed
+this line over here where we actually
+set the map Center is no longer
+necessary since that's being uh
+calculated inside of the map class
+itself all right but just paste it there
+and there and we probably got a couple
+more down
+here all right that should be all of
+them great so I'm going to going to save
+that go into Unity see if this is
+working so in a moment we should get
+errors because we don't have any Maps so
+let's set the size of that to one and uh
+let's create our first map here make it
+10x 10 give it some obstacles the rest
+of these variables obviously haven't
+actually implemented yet and let's test
+this out by creating a second
+map um so I'll set my map index to one
+for this and we could change this to
+maybe be 50 by
+five all right so we can now switch
+between the two maps that we've created
+map zero and map
+one cool so I'm just going to clear all
+of these errors here and let's go on to
+implementing some of these things so
+maybe we'll start with uh randomizing
+the Min and the max obstacle height so
+uh to do this we're going to want to get
+some random numbers based on our current
+map seed so let's create a system.
+random object which we can just call our
+pseudo random number generator prng for
+short it's equal to a new system. random
+object and we can pass in our current
+map seed
+variable all right um I think I'd like
+to just very quickly add some comments
+just so it's easier to find uh sort of
+the section of our generate map method
+that we want so over here I'll just say
+uh here we're generating code rewards um
+here create map holder
+object over here we are spawning
+tiles here we're spawning
+obstacles and here we
+are uh creating the nav mesh mask okay
+so now it's just easier to find our
+place so I want to go down to where
+we're spawning the obstacles
+and over here if we create a new
+obstacle in this block uh right
+here um we want to do this where we're
+setting the local scale uh let's let's
+at the top let's say um say float whoops
+float uh we can call this our obstacle
+height is equal to and we're going to
+want to do a lurp
+between the current map's uh Min
+obstacle height and the current maps Max
+obst obstacle height and we want to give
+it a random percent value so we'll get
+prng
+dot uh what's it next uh next Double
+okay um since Unity works pretty much
+exclusively with floats and never with
+doubles we're going to have to convert
+this to a float just like so okay and
+uh we'll obviously want to adjust the
+obstacle position to account for its new
+scale uh so we can just say instead of
+vector 3. up multiplied by a half we can
+multiply it by the obstacle height over
+two okay and for the local scale um
+maybe the easiest way to do this we'll
+just be to say new Vector
+3 and uh
+pass in this for the
+X pass in the obstacle height for the Y
+and pass in that same thing again for
+the Zed
+value okay
+um that could be working let's try it
+out nope error where is this error
+coming in um something dodgy about all
+my brackets it would seem yeah so there
+shouldn't be one there and there
+shouldn't be one there either
+okay so going to go down here um seems
+like all of them have been set to scale
+zero which is
+good okay so that that's nice we can get
+a sort
+of staggered height effect can even get
+them going below the map if for whatever
+reason that was a thing you
+wanted Okay cool so the next thing to do
+do is to uh get our foreground and
+background colors working um so the way
+that materials work in unity with sort
+of instances of the material only being
+created at runtime that means that when
+we're in the editor we can only access
+the shared material of a particular
+renderer uh meaning that all our
+obstacles have to have the same color
+which is not ideal since we want to have
+the sort of interpolation between them
+which we can preview in the editor so
+we're going to have to use a slightly
+hack roach uh and the result of that is
+just that in the editor we might
+sometimes get some material leaks and uh
+Unity will probably give us a friendly
+warning message about it from time to
+time but it's it's really nothing to be
+too concerned about it will uh it will
+manage all of that for us clean it up um
+I've just realized this this random
+object should really be created after
+we've set our current map uh since it
+references the current map I'm actually
+surprised that wasn't giving me a uh an
+error um okay so down here let's get a
+reference to our obstacles renderer we
+can call this obstacle
+renderer that's equal to new obstacle.
+getet component
+renderer all right and we can also
+create a new material called the
+obstacle material I guess this is equal
+to new material and we want that
+material to be based on the uh the
+shared material of the obstacle renderer
+so you can see when we create a new
+material we can give it a
+source um so we can say obstacle
+renderer do shared material all right
+then over here we will set the obstacle
+material and once we've done that we can
+then say that obstacle renderer do
+shared material is equal to this new
+temporary obstacle material that we've
+created okay so we want to interpolate
+between the uh background and foreground
+color so let's create a float uh we can
+call this our color
+percent and to get our color percent we
+really just want
+to see uh how far forward this random
+coord is on our map so we can just
+divide random coord doy by the current
+map the current map's uh Map size on the
+Y AIS these are both both integers so
+that's uh just going to round down and
+probably give us zero so we need to cast
+at least one of them to a float so we
+get the correct floating point value and
+then we can say um we can say obstacle
+material do color is equal to and we'll
+use the colors interpolate method to go
+from uh current map. foreground to
+current map do
+background and for the p ENT color
+percent and that should be working I
+guess let's try it out
+um can just set my foreground color here
+seems to be working
+nicely um maybe make this an orangey
+thing or blue yeah you can experiment
+with that get some nice
+combinations um okay so one thing
+that one thing that we've caused to
+happen by uh using integers as our X and
+Y values that if if I make this an
+uneven number say
+15 um you can see that our map is no
+longer centered and more importantly
+than that even our navigation is
+slightly screwed up since uh well once
+again we're we're dividing an integer by
+an integer so we're not getting the
+exact correct
+floating point value which we want so we
+can we can easily fix this um mostly
+it's this nav mesh mask bit and uh also
+the cward to position method that we
+need to fix and uh we can we can fix it
+very simply by whenever we divide by
+something we just want to add an F on
+there to say that it's a floating Point
+number which will uh make the division
+correct so we want to do that here as
+well for all of these twos and fours
+that we divide by I'll just do a little
+find I guess um I'll replace two by 2 F
+replace all of those and I'll replace
+four by 4f replace all of those okay so
+if I save now uh that should hopefully
+be fixed let's just go into the
+inspector here so it updates and yeah
+that's correct again so that's that's
+good um there's really only one thing
+left to do I guess before we import this
+into our game which is uh to make a sort
+of ground collider so that the player
+can walk on
+it so let's uh let's give the map a box
+collider component just over here and if
+we go into the map generator script
+right at the top of the generate map
+method we can just say get component box
+collider and we just want to set the
+size of that so box cider do size is
+equal to a new Vector 3 for the x-axis
+we can give it
+current map. mapsize dox multiplied by
+tile size for the Y we can just maybe
+give it something small like uh
+0.05 and for Zed Uh current map dot Map
+size doy multiplied by tile
+size okay uh that should be set of
+parentheses
+there whoops I didn't mean to open
+blender Okay so as you can see we've now
+got a little ground collider around it
+that we can walk on so I guess one last
+tiny thing that I'd like to do just
+before we go ahead and import this all
+into our game scene is uh just make a
+small modification to the map editor
+script at the moment it's regenerating
+the map uh sort of every moment that
+we're that we have the map generator
+script open in the inspector which means
+this is getting deleted and
+reinstantiate a lot uh and if we've got
+larger Maps then that's um going to be a
+bit of a bug on performance so instead
+of using this space.on inspector goyal
+we can instead use the draw default
+inspector method and the advantage of
+this is that this method actually
+returns a bull which is only true if a
+value has been updated in the inspector
+so we can put this in an if statement
+like
+so uh let me just move this to the top
+up here
+so only if a value
+changes do we actually regenerate the
+map um of course if we change something
+in the script uh we might want to sort
+of uh have the map regenerate then as
+well so let's give an option to do it
+manually by creating a little button so
+we can say uh gooy
+layout do button so if the button's
+pressed and we can call this button
+generate
+map if it's pressed then we want to
+generate the map as well okay so I'm
+going to save and basically to get this
+into our game scene we go
+copy we go to our game scene we
+delete this stuff that we have there and
+we press
+paste and
+now not sure why everything's pink if I
+hit generate map okay that's fixed it
+already a use for that button amazing um
+let's get our player outside of all
+these obstacles I'll just position him
+on the center tile somewhere around
+there
+and we go into navigation and we'll just
+have to hit bake so that should all be
+sorted um okay there some little Cuts
+there I think I'm just going to change
+the agent radius down to
+say4 okay that should fix those up and
+and let's try
+playing okay so things are super cramped
+in here um I died very quickly let me
+just move my my map camera out a little
+bit uh maybe I'll split up my game
+window over here so I can see what that
+looks
+like
+um all
+right can maybe make the outline percent
+a little bit bit
+less and maybe make these obstacles a
+little bit
+lower and a little bit more
+Spar
+okay that should give a slightly better
+gameplay
+experience all right so that's that's
+looking quite nice um I shouldn't be
+able to walk over those we'll have to I
+guess if they're if they're so small
+then the rigid body doesn't really mind
+um we might have to fix that at some
+point but otherwise looking good um so
+yeah hope you enjoyed and I'll see you
+in the next episode cheers

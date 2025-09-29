@@ -1,0 +1,91 @@
+hey everyone my name is art indy and
+this is a tutorial of sorts that will
+explain some of the logic needed to make
+a tile set for your 2-d game I've
+learned a lot while making my own game
+and this is what I have found while
+thinking things through so let's just
+keep it short and simple and get right
+into it
+quick disclaimer the tasks that I'm
+using here is extremely simple and is
+only for the use of this video trust me
+I can draw much better than that also
+the logic here is meant only for
+collidable surfaces
+most basic tile sets will include the
+following tiles corner tiles floor wall
+and ceiling tiles if the game is a
+platformer or just all wall tiles if
+it's a top-down and an inside tile I
+don't know if it has an official name so
+we'll just call it Fernando
+one thing that we still need is inside
+corner tiles such as these with just
+these tiles we can make all the walls
+and corners that can exist on the 90
+degree angles sweet and simple but do
+you see what we're missing
+I didn't tell I actually tried to use
+this mini tiles to make some levels the
+problem is that with only these tiles
+any walls between rooms or platforms we
+make will have to be two tiles wide for
+it to look good so we can add these
+tiles you have your double-sided wall
+tiles and some three sided wall tiles
+this will help us make most platforms
+and most walls between rooms but now we
+have another problem if the double or
+triple sided tiles or wall tiles connect
+in any other way than just this or two
+other things than just multi-site tiles
+then we will need a few more tile types
+we will need double inside corner tiles
+then triple inside corner tiles and
+double corner tiles where the corners
+are across from each other but this is
+for if one wide tiles are connecting to
+a larger section of wall or floor if we
+have one white tiles connecting to other
+one wide tiles we will need some more
+tiles for that these tiles will include
+elbow turns t-intersections and a
+four-way intersection then for when a
+single one white tile connects to a
+corner of a larger section of tiles you
+will need these and their inverse
+version hopefully you can kind of see
+how these would be important maybe it is
+surprisingly hard to explain each of
+these now after you have all of these
+you may want some ramps and one wide
+ramps if you want shallower ramps that
+extend over several tiles then you will
+have to figure that one out yourself
+sorry there are just too many
+combinations for me to list them all
+here I don't have that kind of time
+maybe in the future if people want it
+there's still one tile we're missing
+pause the video now and see if you can
+figure it out
+no just kidding I'll tell you it's the
+opposite of Fernando a tile with a
+surface on every side we will call it
+Helga
+depending on the needs of your game you
+will need about this many tiles for
+whatever situation may come up and this
+is what your tile sheet might look like
+hopefully this is was or will be helpful
+to you it definitely was for me so when
+it comes to tile set logic
+thank you so much for watching I really
+enjoyed making this one so hopefully you
+enjoyed watching it if you did and you
+want to see more you know what to do
+otherwise I appreciate any feedback that
+you send me it's just really helpful so
+I don't know rambling at this point have
+a good day

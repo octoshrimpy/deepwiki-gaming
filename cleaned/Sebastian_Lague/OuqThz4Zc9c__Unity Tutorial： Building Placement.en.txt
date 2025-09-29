@@ -1,0 +1,573 @@
+hello and welcome to this Unity c
+tutorial on creating a strategy game
+style building placement um
+setup so basically I'll be showing you
+how to create a simple menu and when you
+click on them it uh it instantiates an
+object which you can then drag around
+with the mouse and place it with a
+click and um when you select these it
+will it will register that you've
+selected it and um a menual pop up so
+here obviously if you select your
+barracks you might want a couple of
+buttons to pop up with different units
+you can buy um
+Etc so yeah going to create a new
+project and walk you through how to
+create this so I just have a simple
+scene setup here with a tower a fort and
+a Barracks model as well as a ground
+plane and a camera just looking down on
+them all now the first thing that we're
+going to do is we're going to take these
+three models here and uh we're going to
+create a empty parent for each of them
+which is just going to contain some
+standard
+information um which will be just a tag
+and a
+layer both of which you can just call
+building
+um let's quickly assign those
+okay now we're also going to want to add
+a rigid body component and we'll just
+change that to kinematic um so this
+rigid body component is just so that uh
+we can have access to the ont trigger
+enter and on trigger exit those me those
+methods and uh we can also just add a
+box collider here now I'm going to
+duplicate this
+um and just move these
+away from each other and we're just
+going to drag each of these models into
+um into
+there and uh let's open these up and
+just make sure that they're
+all zeroed out just at the same position
+as their
+parents um I did do that one
+okay and now we want to create the
+bounding boxes
+so um we're starting with the barracks
+we'll just drag this out just a little
+bit past
+this um and same thing for the
+Fort and finally for the tower uh we're
+actually going to have
+a sphere collider I'm just going to
+replace that um
+so just something like that should be
+good um so it doesn't matter that it's
+not
+encapsulating the entire Tower uh
+basically the idea is that um on on this
+actual like Tower model here you could
+have your um your actual like collider
+if you don't want stuff to be able to
+walk into it or whatever this is just
+the um the sort of bounding box that
+we're going to be using to make sure
+that um you can't put a tower inside of
+another building um so it's basically
+just the radius that we're worried about
+here so um let me just name each of
+these properly so this is the Fort and
+finally the
+barracks and we'll just
+um can see I've already got them set up
+from when I was testing but just drag
+them in
+and there they're now prefabs and and we
+can just delete them from our
+hierarchy now um we're going to create a
+new
+script and we're just going to call this
+the building manager so this script is
+going to
+um it's going to contain uh some guey
+code so
+um it will it will show a list of
+buttons over here and when you press one
+of the buttons it will then send the um
+the one that you've selected it will
+send it to script which will be called
+um building placement so obviously the
+script will manage the actual movement
+and
+placement and um attached to each object
+is going to be a a last script called um
+placeable
+building okay now um
+both of these the building manager and
+the building placement are going to be
+attached to the camera now if we just
+open up the building
+manager uh the reason why I quit mono
+develop just a moment ago was because it
+was for some reason not showing my
+cursor
+um so now let's just create um the onui
+method and um we're also going to make a
+public array of game
+objects and um we can just call this
+buildings okay so in the UI we're going
+to Loop through each of those we're
+going to say four in um into I equal not
+I less than buildings. length and just
+increment I as
+well now in here we're going to say if
+you um if you press the button which
+we're about to Define with a rectangle
+as its
+bounds so for its width we can just say
+I mean not for its width for its X we'll
+just say screen um do width over
+20 for its height we will have uh screen
+do height over 15 and then um we also
+want to make them appear one um like
+each each one under each other so
+um we'll just add say screen do height /
+12 and then multiply that by I so each
+time that it runs through this the
+button that we will create will be below
+the the previous
+one and then for the actual width and
+height of the button we can just have
+maybe 100 by 30 should be
+fine and then we'll just get the name of
+the
+building
+um just say the I element.
+name um just like that should be good
+and we're also going to want a reference
+to the building placement script we just
+say building placement and we can just
+call that building placement as
+well now these are both attached to the
+camera so to instantiate this we can can
+simply say building placement equals get
+component of type um building
+placement except not the variable but
+the
+script just like that okay now in here
+we are going to have
+a public method which we are going to
+call set
+item and this is going to take in a game
+object called b as its argument so this
+will be passed in when you press the
+button and for now just to make sure
+that it's working we'll just log um B do
+name okay so here we want to say
+building placement and set item as uh
+buildings the I element
+and that should be
+it so the last thing we need to do is go
+into
+unity and um hold on we have a
+error um just forgot an s on the end of
+building that should get rid of those um
+now we want to assign everything to this
+array over here so if we go into our
+prefabs we can just assign them one by
+one
+um actually just as a matter of Interest
+I want to see I haven't checked yet can
+you add them no there's no way to add
+them as a group would appear um that's a
+Pity maybe they'll add that sometime in
+the
+future uh now let's test if this is
+working so I've got barracks and you can
+see that it is printing out whichever
+one you press over here
+here so the next thing that we need to
+do is actually to instantiate the prefab
+and be able to move it around so let's
+go back into monod develop or whatever
+other um program you're using for your
+scripting and go into building
+placement and here we're going to
+replace this log with um an
+instantiate but first um let's create a
+private transform
+and we'll just call this current
+building and then we're going to
+instantiate this game object b as a
+transform so we'll just say um current
+building equals
+instantiate
+B now I don't think that will work at
+the moment because instantiate returns
+an object I think and this is a
+transform so the way we'll do this is we
+will cast it as a game object
+and then just get its transform
+component just like
+that and that should
+work so in the update we're now going to
+say if the current building is not null
+just because there's no need to move
+something around that doesn't
+exist then over here we are going to put
+our code to move it to the mouse's
+position um so let's just create a
+vector free call it m and just set that
+to the mouse position now
+um the if if you're if you're using a
+orthographic camera then it's slightly
+simpler to do this but if you want to
+use perspective
+um then uh there's just something that
+there's just a line you have to add in
+manually basically which is just setting
+this
+m to a new vector three and you've just
+got to get m.x and m.y must be the same
+so that's obviously just across the
+screen and up and down the screen and
+then for your Zed value you just want to
+get um how far away the camera is from
+the from the ground plane which in this
+case is um you can see it's 15 so with
+orthographic camera it seems to do this
+automatically um so you can just pass um
+Mouse position straight into the method
+that we're going to do next but for here
+we have to do it manually we can just
+say transform. position
+doy
+um then we're going to create a new
+Vector 3 called p and we'll just set
+this to camera do screen to
+worldpoint and so this will just convert
+um the value that we're passing in m to
+um World coordinate and now we are going
+to set the um the current buildings
+position just to a new Vector 3 and so
+we want that to be the x that we've got
+and we want it to be at zero height so
+it's positioned on the ground and P do
+Z so now let us check if that is working
+um go into Unity
+so we can move the tower around um yeah
+obviously we can't place it yet so let's
+just go into orthographic mode and see
+if um it's working as well see both of
+these modes are working so you can have
+a perspective or or a orthogonal camera
+um now we want to make it so that you
+can place it so we'll create a bu called
+has
+placed and um basically we'll just say
+that when you press down the left
+Mouse so Mouse button down
+zero then has placed equals
+true and um we'll just say that you can
+only move it around if the current
+building isn't null and it hasn't been
+placed and then of course if um if you
+add a new item then you want uh you want
+has place to equal false again so that
+you can move the new item around so
+let's test if this is working Tower we
+click and it's placed yep it's all
+working good but unfortunately we do
+have a problem and that is that you can
+put things inside of other
+things which you probably don't want so
+we're now going to use the bounding
+boxes that we set up right at the
+beginning to make sure that
+um that they are not going inside of
+each other so let's just create a method
+here called um we'll call it is legal
+position um and we can just make this a
+bull so that um
+let's just for now just make it return
+true otherwise it's going to moan at us
+for um not having a return statement now
+in here we'll say
+if is legal
+position and only then if it is a legal
+position can we place the object so
+obviously in here we are going to have
+all the code that will test if the
+colliders are well
+colliding um now in the placeable
+building um this script is going to be
+attached to each one of these let's just
+quickly do that now add a placeable
+building um so this placeable building
+you might want to um extend it with
+other classes called like Tower and Fort
+to add functionality to each of these
+buildings but um for now basically all
+that this building is going to have is a
+list and to get a list we need
+to import um the systems.
+collections.
+generic um so it's going to have a list
+basically of all the
+colliders that are currently colliding
+with this object so we'll make a public
+list and it's going to be of type
+Collider
+oops type collider and we can just go
+ahead and call this
+colliders and instantiate it as a new
+list okay now we don't want this to show
+up in the inspector so we can just use
+this command here hide in inspector so
+we can still access it from other
+scripts but yeah it went up in the
+inspector now um we'll have a void on
+trigger enter
+collider C so this is why we added rigid
+bodies and made the Collide the bounding
+colliders triggers at the beginning so
+we want to say if C do
+tag is equal to building so this is
+where the building tag comes
+in then um colliders oops there's an i
+in there colliders do
+add and we'll add in
+C and then in the on trigger X exit
+method it will be pretty much just the
+exact opposite on trigger exit instead
+of add we want to remove it so basically
+As you move your Tower around as it
+enters um the collider that it enters
+will be added into this list and as it
+exits it will be taken away so here in
+um building placement we want to have a
+reference to the current buildings um
+placeable building script such that we
+can access its colliders variable so
+we'll say private um placeable
+building and we can just call it
+placeable
+building and then when you set the item
+we'll just set placeable building Equal
+to um the
+component uh ible building of the object
+so just like
+that so now in here we're going to say
+if the
+um if placeable building dot
+colliders do count which is basically
+the same as length for an array is
+greater than
+zero then return false because then
+obviously it's colliding with something
+so um we don't want to be able to place
+it now let's check if that is working um
+cidor yes I'm not surprised that can't
+be
+found new
+collider I don't know how I spelled that
+so
+wrong um let see that should get rid of
+the
+error now if we put a fort down then a
+Barracks you see it's not letting us
+place it inside there but as soon as we
+are outside it is still not letting us
+place it so um we have half the intended
+Behavior working um we have just got to
+figure out why this isn't working and it
+isn't working because I spot xit is
+xed so now let us see if this is
+working um
+thought we can place it there but can we
+place it here no we can't so that is
+absolutely perfect can't be placed
+inside any of these but as soon as we
+move it outside it
+works so the last thing that we want to
+implement is something like if you put a
+Barracks down and now click on it um a
+menu comes up with say like um units
+that you can buy from it or or you know
+whatever whatever you might want in your
+game so
+um we're going to use raycasting to
+detect what um or rather which building
+has been hit so um over here we'll say
+else so basically if you haven't got a
+building that you're currently moving
+around then if um can just copy this
+over here if you press the left Mouse
+down then we are going to do a ray cast
+so the things we need are a raycast hit
+called Hit and we'll just instantiate
+this and we also need a ray which you
+can just call Ray equals new Ray and um
+we need to give it a position and a
+direction to fire this Ray in so um
+we're going to want to use these um
+Mouse positions that we set up
+earlier so um I'm just going to take it
+out of that if statement and just put it
+up here so that we can access them um
+both from inside this if statement and
+from inside
+here and uh we'll
+say new Vector
+3 and we will just
+get p.x
+we'll pass an8 as our y value that
+should be above your tallest buildings
+easily and um P do
+Z okay and then we also need a Direction
+so for that we want to fire it straight
+down so we can just say Vector 3 do
+down okay and then finally we want to
+have the actual if statement which is if
+physics.
+raycast basically if this Ray hits
+something and um we need to pass in the
+ray that it's going to fire and now
+we're going to say
+out and we're going to pass out the hit
+variable that we created I'm going to
+explain in more detail what this out
+actually means in the
+moment and then finally we want to pass
+in a
+a layer mask and a distance so for the
+distance we can
+just um fire it for
+infinity and for the layer mask we'll
+have a buildings
+mask
+okay um we're going to create a public
+layer mask over here called buildings
+mask so basically this is going to be um
+just the
+buildings layer that we set up right at
+the beginning
+so um this if statement will only return
+true um if the ray hits one of the
+buildings and um then to test we'll just
+say debug.log
+hit. collider do
+name um now I just want to demonstrate
+what this
+out does where is it um yeah over here
+so um say you have a string sorry small
+s called
+T
+and say that is
+old okay so string T equals
+old then um we say set string and pass
+in
+T and then d
+log
+T and if we make a method over here
+called set
+string that takes in a string t as an
+argument and then sets T to
+new you'll see that when we run
+this it's um it's printing out old even
+though we set it to a new over here
+which is just because string T here is a
+is a copy of this variable so what out
+does if you say out T and over here we
+say out string T then when we run
+this you can see it's actually been set
+so um basically it tells it not to make
+a copy of this to just set its original
+value
+directly okay um
+now let's just test if this is working
+so if we place a for and then click on
+it you can see it's printing out its
+name over
+there yep
+working okay so in placeable buildings
+we're going to want
+a new method called
+um set
+selected and into here we can just pass
+a Bo s
+and we'll just say is
+selected equals s so we'll just make um
+private pool over here called is
+selected and then um we can just have a
+void on
+guy just to test that this um selection
+code is working and we'll say if is
+selected and then we can just um can
+just make a button would't add any
+functionality to it
+but so rectangle at maybe 100 by
+200 just like that and
+um we'll just pass in the name just so
+we can see what is currently
+selected okay and then back in the
+building placement over here
+here we want to say
+um hit. collider do game
+object. get
+component and we want to get this um
+placeable building
+component dot set
+selected
+true okay so when you click on it it
+will set its is selected variable to
+True um so let let's just make sure that
+this is all working up to now so if we
+put a tower down and we click on it
+prints out
+Tower Barracks now you can see it's
+printing on top of each other because um
+when we're selecting this one it's not
+setting the others to
+false so we want to make a um a private
+reference to this placeable
+buildings component but we want to call
+this placeable building
+old okay now um in here we'll
+say placeable building old equals and
+then this component
+here okay so now we have a reference to
+the last object that we
+selected so
+now we
+um we first want to say
+um if you don't um if you don't hit
+anything
+then can just say Place Building
+old uh do set
+selected
+false and
+um also if if we click on
+a we just have to make sure that
+um old the uh the placeable building old
+isn't
+null we don't want to get a null
+reference exception somewhere along the
+line um and then we want to do the same
+thing above here so this would be in the
+case that you've you select a building
+and then it menu pops up and then you
+select another building so it will set
+the old building to false and then the
+new building to true and then the old
+building will become the new building so
+I hope you follow that so we place a
+tower down and a bars down and a fort
+down now if we click on Fort Fort if we
+click off it
+disappears if we click on this it turns
+into a tower if we turn in this a
+Barracks so you can see this is all
+working um working quite nicely so I
+think that is everything for this
+tutorial I hope that uh has been helpful
+that you've learned
+something and uh yeah good luck with
+your game cheers

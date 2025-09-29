@@ -1,0 +1,1939 @@
+hello everyone and welcome to this video
+on creating a um Angry Birds replica
+inside of unity this is a live stream so
+I'll be looking at the chat once in a
+while and answering some questions
+towards the end we'll do a full Q&amp;A
+that's a lot of fun um a lot of weird
+questions normally but also some
+constructive ones and uh basically let
+me just show you what it is we are going
+to be creating in unity here so if I hit
+play it's in Angry Birds replica and we
+can see here that I have some Cool
+Spring physics working and we can drag
+this guy back to gain some momentum and
+I basically just killed both uh enemies
+with uh one uh ball there so that's
+pretty cool and if we expand all of our
+cannon balls it's going to restart the
+level and it's just so fun creating
+these physics based games because
+they're really really easy to edit and
+create multiple uh multiple levels from
+I mean uh if we wanted to create
+something bigger here we could take some
+of these walls move over stack them on
+top of each other and now it's an
+entirely different level in the way that
+it feels here so now we have this to get
+to get past and it actually might help
+us a little bit that we have those but
+you can see just how quick it is to
+prototype these sort of games so there
+it really didn't act in our favor we can
+maybe try shooting over it and this is
+pretty embarrassing I never do game
+playay because I really really suck at
+it um but but we can try no this is
+going to be so hard to get
+to yeah I failed um so you can see just
+how fun and easy this is um to to mess
+around with so yeah let's just get
+started by creating a new Unity project
+so let's go to file new project and uh
+let's begin by naming it something like
+Angry
+Birds um please do not Sue uh okay we'll
+do something else we'll just call it
+replica and then we can call it U make
+it a 2d project hit create and uh yeah
+let's just go ahead and save the changes
+to that by the way the Sprites that
+we're going to be using today are of
+course going to be made available after
+a downloaded to YouTube and the entire
+project will also be uploaded to GitHub
+so that you can download it and have a
+look at all the source code and uh yeah
+the entire project really all of the
+settings all that stuff so um I will
+make everything available if you're
+watching on YouTube there's a link in
+the description for sure unless I
+forgotten in which case you can go ahead
+and be really angry in the comments so
+um now we're basically ready to start
+sketching out our level and that means
+we'll begin with kind of a um background
+and a ground plane and then we can have
+a look at getting our um first physics
+objects in there so um in here I have a
+folder called Sprites it's just
+something I have on my local system I
+just created a bunch of Photoshop uh
+files with some well decent graphics and
+I'm just going to take all of them
+basically into Unity at the same time
+here so we have them uh to mess around
+with and you can see there's a
+background that's a ball an enemy a
+ground I also have a white square really
+don't know about that we'll just delete
+him a wood block a wood normal and a
+wood tall so we can go ahead and create
+a new folder for all of these called
+Sprites and just shift select them and
+drag them in there
+cool and then we can drag our background
+inside of our Unity level and let's just
+scale this up a tiny bit so let's reset
+the transform and just scale it up so
+that we're sure it's going to fit our
+entire camera even though we go full
+screen and U basically what I want to do
+with this background is kind of lock it
+on its own separate layer because when
+when we start bringing uh bringing other
+stuff in here such as the ground we want
+to make sure that this always stays on
+top and right now it's really just a
+coincidence that this ground object is
+on top so to do that let's select our
+background layer let's go under sorting
+layer hit add new sorting layer let's
+hit the plus plus sign and we can name
+the Sorting layer background for all of
+our background object in our case it's
+just going to be this guy here and we
+can drag that on top of our default
+layer that means that it will be
+rendered first and therefore drawn
+underneath cool so then we can select
+our U background and we can set the
+uh set the Sorting layer to background
+as well and the cool thing now and this
+is something a lot of people don't know
+is we can go up here to where it says
+layers in the top right corner and we
+can select oh we can go to where it says
+background sorting layer and we can hit
+the lock and that means that now we are
+unable to select it inside the scene and
+so if we want to select multiple object
+say we have a bunch of stuff in here
+that we want to select at the same time
+we don't have to be afraid of just going
+like that to select all of it it's so
+much nicer and when you click away you
+don't have to scroll out and click away
+from the background and go back so a
+really really handy feature so let's go
+ahead and delete these uh three guys
+here and let's position our ground
+correctly so let's reset the transform
+let's shift drag him down to only drag
+on the Y and let's see inside the game
+view something like this already looks
+pretty good and then we can maybe just
+uh scale it on the X here and again to
+make sure that it's going to be wide
+enough that even if we go full screen um
+it's still going to cover the entire
+screen um cool yeah so now we're
+basically okay let's just save the scene
+here so let it's control s or commanders
+if you're on the Mac and we can go ahead
+and call this something like main level
+it's going to be fine right now we're
+just going to be creating this single
+level but really you can go ahead and
+create multiple levels so easily and
+transition between them using the scene
+manager so really really easy thing to
+set up so um yeah let's bring something
+in here so let's start by maybe creating
+our um ball and some wooden blocks so
+let's bring our ball in here let's just
+go to the scene view take our ball drag
+it in there and we're pretty much uh
+done with that then we can hit add
+component and we want to add a new
+physics component called the circle
+collider 2D so that will make sure that
+he collides with the environment and I
+just want to configure the uh collider
+here a tiny bit I want to offset it by
+something like 01 on the Y just to get
+it in the center and also maybe edit the
+collider and just drag it in a tiny bit
+something like that we want that to feel
+pretty accurate cool so then we want a
+rigid body because we want him to bounce
+around the scene so let's go ahead and
+create a physics 2D rigid body 2D and we
+want him to be Dynamic by uh default so
+that when we hit play he's going to
+start falling but of course he is going
+to fall through the ground right now
+because the ground does not have a
+collider so let's select that go add
+component physics 2D and then select box
+collider 2D and uh yeah I think that's
+pretty well configured right off the bat
+so now we should be able to hit play and
+he'll fall to the ground however I want
+a bit of bounciness on this ball I mean
+it's pretty boring if he's just going to
+fall flat and every time he hits the
+ground he's just going to stop that's a
+bit boring so to edit some of his
+properties when it comes to uh his
+physics interaction with other objects
+we create what is called a physics
+material that's going to allow us to
+Define two properties one is the
+friction so uh the uh forces that act
+when you rub him against another object
+and the other one is the bounciness so
+let's go ahead and right click in the
+protic panel and go create
+and we'll find it here physics material
+2D and let's call this one the bow and
+uh we can basically just take our ball
+and drag the um physics material into
+the material slot so uh yeah he should
+act and now we can basically select the
+ball physics object and uh change the
+friction I'm just going to leave that at
+point4 but I definitely want a bouncing
+this of about 0.5 so now you can see if
+I hit play it's going to bounce up and
+down a bit just already feels a lot more
+Kony and uh fun so this way you can use
+the bounciness to your advantage or
+maybe it's going to just jump over what
+you want it to hit and be really
+annoying I think it makes it a bit more
+uh skill
+oriented cool so um yeah now that that's
+in there I think that we're ready to do
+the shooting of the ball and this is
+probably the part that most people are
+watching this tutorial for because it
+can feel really scary I mean we want
+some nice smooth physics we want him to
+be hinged kind of on a joint and then
+when we click and drag him he should
+follow our Mouse but then as soon as we
+let go he should start shooting based on
+what we just did and then not be
+affected by the mouse so we kind of have
+different stages uh to go through uh for
+our bowl and the way to most I mean
+there's a lot of way ways to get around
+this one way is to just just script
+everything yourself so basically give
+him some kind of Anchor Point some kind
+of hook and we'll be doing that uh and
+then as we drag him around uh will
+calculate the trajectory of how he needs
+to Land Based on the distance from the
+hook and based on the um direction that
+he um aims through the hook so that's
+that stuff quickly becomes fairly
+Advanced I mean we could definitely do
+it and it's just if you've had physics
+in in our college or whatever you would
+hopefully be able to do something along
+those lines um but uh what is much
+easier is using just Unity buildin
+spring component because it does all
+that stuff and it does it in a much
+nicer way that we would be able to do so
+in order to do that let's create a new
+um new 2D object a new Sprite and let's
+just select a knob here for the Sprite
+that's part of the build build in our
+Sprites here and let's just scale that
+up to something like 2x two just to make
+it visible we'll make it totally black
+and we'll make it pretty see through
+something like that and this is what
+we're going to use for the base of our
+um ball so if we just go ahead and place
+that here um we can take a ball here and
+whoops and move him away and on this
+object we're going to go ahead and call
+it something like anchor or hook
+whatever you want to do um we are going
+to not have a collider but we are going
+to have a rigid body 2D however this
+hook here is not going to move and it's
+not going to be moved through script
+either so what we go ahead and do is
+change the body type to static and this
+way Unity knows that we need this to
+calculate physics but we don't need to
+calculate any movement on this object
+whatsoever and that's just going to
+optimize things quite a bit then what we
+can do is on our ball create a new
+component on physics 2D and then we It's
+called Spring joint there we go spring
+joint 2D and basically what we need to
+do here is first off set our ball to be
+angered to the hook so let's just take
+our hook here copy the uh component
+paste it onto our um ball here paste
+component values and it was scaled up so
+we'll just reset the uh scale and we'll
+take the ball here and uh change his
+sorting layer to something like two just
+to move it up so it will be drawn on top
+of the hook then what we do is drag the
+hook into our connected rigid body slot
+and uh that should mean that when we now
+move our ball you can see that there's a
+green line drawn from a bow to that hook
+and that basically means that they are
+currently connected through a spring
+then if we hit play we can already see
+this um this spring at work so it looks
+already fairly
+decent um if we want to uh change kind
+of how the spring interacts with our
+object let's say we want to uh give it
+less
+um let's say we want to give it uh less
+bounciness so that um it's going to be
+more strict and pull in the object a bit
+quicker um we can go ahead and bump up
+the frequency I mean at higher number
+here as you see here the frequency in
+hertz for the oscillation while trying
+to achieve the specific by distance that
+means that the higher the value the
+quicker it's going to get back to the
+distance that or get back to the point
+that we've specified as the anchor in
+our case the hook and that means that if
+we lower this it's going to be really
+really sloppy so you can see this effect
+here so that's at 0.1 this is at 0.5
+okay didn't do anything this is at one H
+okay if we I think we have to change
+this before playing the game so this is
+at two really really strict there if we
+just put it at 0.5 let's see what
+happens yeah so really large spring
+there uh so that's that's kind of how
+that works I played around with it and I
+found that a value of 1.5 looks uh
+pretty good or works pretty good but
+really you should just mess around with
+it all you want so I'm just going to
+have a look in the chat here to see if
+everything's
+working
+um all right a good nice microphone
+discussion I'm not going to put this in
+the video so I don't really want to talk
+about it now but man I could talk about
+microphones
+forever but yeah not going to get into
+that um cool so now that we have our
+ball spring working we have to of course
+connect this with a script so that we
+can when we hit play actually grab the
+object and then at some point release it
+and it's going to use the spring to gain
+some momentum so to do this let's create
+a new component let's just call it ball
+and it's of course going to be a c
+script and let's double click it to open
+it up in Visual Studio my preferred
+editor of
+choice and uh it's opening up here let's
+see um cool so there it is so basically
+what we want to do here is we want to
+keep track of whether or not we are
+currently interacting with the bow and
+we can do that uh by using two Unity
+call back methods the first one is
+called void on M Mouse down 2D I believe
+does it need
+2D uh let's figure it
+out and the other one is called uh on
+Mouse up 2D maybe not 2D but we'll
+figure that out so on Mouse down and um
+we'll just throw a debug.log statement
+here saying something like um Mouse
+click and if we save that now hit back
+into Unity uh go into the game view here
+and click it yeah it's not 2D I knew it
+ah unity and their naming I always get
+so confused with that yeah so it's not
+2D um so we have on Mouse down and we
+also have void on Mouse up and basically
+let's go ahead and create a Boolean up
+here so a private bll called something
+like is pressed or is hold down is
+dragging whatever and we'll call default
+that to false when we get a down press
+we're going to set is press to true and
+when we get a release we're going to set
+it is pressed back to false this way in
+the update method we will be able to do
+some stuff on the object only when we
+are pressing it so here we can basically
+say if is pressed is equal to true we're
+currently holding down on the object
+well then we can change its position to
+match the position of our Mouse but we
+don't want to do that as long as a
+spring joint is active that's going to
+interfere uh with our moving of the ball
+and it's going to be a a battle between
+us saying that the ball should move to
+The Mouse and the spring joint saying
+that it should move back again applying
+forces in the other direction and it's
+going to look weird so what we want to
+do is actually disable the spring joint
+while we are not uh trying to change its
+position and the uh way to do this is by
+first getting a reference to it and we
+could do that up here or we could also
+just use get component I think we should
+do it up here that's probably the best
+way and um actually we don't have to
+disable the spring joint probably even
+better would be to uh set the rigid body
+to kinematic and then move it so let's
+do that so let's do rigid body 2D RB and
+then down here we go RB do K is
+kinematic and we set that
+to to true and then down here we said r
+uh rb. is kinematic to false I
+believe that should indeed work so if we
+try now and hit play here and of course
+we need to reference the rigid body so
+let's just drag in the rigid body 2D
+here in order to get it to work so now
+we can hit him hit him here and you can
+see that something weird happens and
+that weird is he's just going to
+continue in the direction he was going
+when we uh actually click him but he's
+no longer affected by any other thing
+than what we are trying to do that means
+that now inside of our is pressed we can
+basically just set rb. position equal to
+and then of course we need to get the
+input from our Mouse so input. Mouse
+position and input. mouse position is in
+screen coordinates so that means it's
+basically how many pixels from I believe
+it's the top left corner or the bottom
+left corner I believe it's the top one
+how many pixels from that point it goes
+on the X and then on the Y and that
+means if we just convert that directly
+like this our object is just going to
+fly off the screen because a lot of
+pixels go into very little movement
+inside of unity so we need to convert
+this into World points and the way to do
+that is by going camera do main do uh
+screen to World point and then feeding
+it our Mouse position so now we should
+be able to hit save and camera. Main of
+of course just re uh references our
+camera here which is tagged as main
+camera so now when we hit play we should
+see that when we are holding down on the
+object that he will follow the direction
+of our mouth that's awesome it's
+currently non-restricted and when we let
+go you can see him bouncing back but
+he's of course not going to shoot off
+and this is the next thing that we have
+to look at because currently if we start
+dragging him and we pull him back here
+what we want to happen is we want him to
+shoot over and then about here when he
+reaches this point we want the um we
+want the spring to let go and just be
+just stop working and then we want him
+to go flying but currently he just
+bounces back and the spring is still
+applied one thing you could do is you
+could check the um distance to the hook
+in order to determine if he gets close
+to the hook and if he does you can make
+it break stuff like that but it quickly
+becomes complicated and I found a pretty
+easy way to cheat this stuff and that is
+by going into visual
+studio and basically just setting a
+small delay actually let me just
+demonstrate this so if we um drag him
+here let down we're just going to set a
+small delay say it 0.1 seconds and after
+that 0.1 second say it reaches about
+here we're going to let it go that also
+means that if your delay is too um too
+long say we set it to half a second we
+have a situation where he goes like this
+bounces back and then it's released and
+he's going to be thrown over here that's
+not what we want so we have to set set
+our delay right but as long as we do
+that it actually works really well and
+feels really nice and definitely feels
+like something that you're able to
+control as long as you get the hang of
+it so the way to do this is by using a
+CO rotine of course whenever we need to
+delay something in code and wait a
+certain amount of seconds there's a bit
+of very weird syntax um ass so assciated
+with that and um yeah there's really no
+way around it I'm sorry just follow me
+if you don't know what cortines are and
+have never written an iron numerator
+statement in your life if you have
+that's awesome if not right after me so
+the first thing is make sure you have H
+system. collections imported up here
+make sure you have this line then we go
+down here we write I
+enumerator and we write something like
+uh release or unhook something like that
+I'm just going to call it release and we
+basically just yield return new wait for
+seconds and that means that we are going
+to wait a number of seconds and the
+amount of seconds that we'll wait we'll
+put in here and instead of hardcoding
+that in let's make it into a public
+float and call it something like release
+time set that to 0.15 is what I
+discovered work pretty well but you can
+of course edit that all you want I will
+say that the higher you make your
+frequency the lower you want your
+release time because the quick the
+higher the frequency the quicker it's
+going to travel from the place you've
+draged to to the hook and so the quicker
+you want to release it unless it's going
+to go yeah bounce back and yeah it's
+going to act weird so in here let's put
+our release time and uh then after we've
+waited that amount of seconds we
+basically just want to grab our um um
+spring joint Tod component just using
+get component is fine and going do
+enabled equals false so just disabling
+that component and we're not going to be
+doing this more than once per ball and
+that's exactly when we release it and
+that's why using get component will be
+just fine and uh we're never going to be
+re-enabling it um so once it's fired
+it's fired and uh that's it so I think
+this
+looks pretty good um let me just think
+if there's anything else we need to do
+well we can pretty much just test it
+inside of unity now and uh see if it
+works so if we select our ball we have
+our release time now if we hit play and
+drag a
+ball it doesn't
+release all right so what's going on
+here well of course inside of our script
+we also have to call this release method
+and the way to do that is not by and we
+want to call it inside of the on Mouse
+up because that's when we release our
+button and we want it to go flying but
+we can't just go release like this which
+we would do with a normal method when we
+have a cortine meaning a method that is
+of type I numerator we have to uh say
+start Co rtin and then input the release
+function into that it's just another
+step uh that makes the syntax a bit
+weird but you just have to do it and
+learn that that is the way that things
+are done so now when we drag this you
+can see woo we have flying cannonballs
+that's awesome so you can see that we
+can really uh shoot this in a lot of fun
+ways we're not replenishing it we don't
+have a lot of cool stuff to show it on
+yet and currently we don't have any
+restrictions on this guy so he can come
+flying really fast uh but it is indeed
+working so I think the next part is
+probably just getting some other objects
+in here so that we can see the game kind
+of working and then we can have a look
+at adding all of that that I just talked
+about in a second so let me just take a
+sip of water here
+let's see
+here
+um everything is looking pretty
+good
+um so um one guy asked why I cannot use
+the wait for seconds in a non numerator
+you can do that in JavaScript but you
+are not able to do that inside of C in C
+you have to mark
+on the function as an iron numerator
+because that means that it will be at
+cotin and that allows you to do a uh
+wait for seconds you cannot do that
+inside of a normal function it's not
+going to work um what you can do is make
+a normal function and then use invoke to
+call that function and in the invoke you
+can then specify a delay before the
+function is called but you can't wait
+inside of the function itself the whole
+thing about Co Rines is that they are uh
+kind of pieces of code that run um um in
+a way that's not directly connected to
+your order of method so you can go ahead
+and call one Co rotine um in one line
+that Co routine is going to go off
+waiting for 5 seconds until doing
+something else then right after you can
+call another Co rotine and if that Co
+routine doesn't wait that's going to be
+executed before your other co-routine
+and so it doesn't have to go back and
+finish before continue a normal method
+it's going to call that method it's
+going to execute it and then go ahead
+and call something else so cortines are
+basically methods that the compiler when
+running it or that at runtime aren't
+waited upon before continuing so that's
+kind of what it does behind the
+scenes uh cool so will I upload this to
+YouTube yes this will definitely be on
+YouTube when we're done so now we're
+basically uh ready
+to um
+to get some other physics objects in
+here so if we go into our Sprites here
+we have the wood normal and wood tall
+and we also have the wood block I'm just
+going to take a normal wood here and
+let's go ahead and add a new component
+and the component is going to be a box
+collider 2D hit F to focus on it let's
+edit the collider to match it up because
+I have a bit of shattering on the object
+here and so we want to make sure that
+this aligns perfectly with the actual
+block and not the shadow and we can uh
+stop editing that collider and we can go
+ahead and add a rigid body 2D as well so
+now this should already be working
+inside of the unity physics space and
+actually want to take our ball and hook
+and move them back a tiny bit as well to
+increase the distance that we have to
+aim so something like that looks pretty
+good and you can see that that is
+already able to be knocked over so now
+we essentially have a game here so what
+we can do now is maybe just build a
+small Castle thing or whatever build
+something that feels a little fun let's
+actually before duplicating this let's
+turn this into a prefabs let's go and
+create a prefabs prefabs folder and
+let's take a wood normal drag it on drag
+it onto that and uh let's also do kind
+of the same thing to our wood toall here
+so we can basically go in here add a
+rigid body
+2D add a box collider 2D and I think on
+this one we probably want the mass to be
+twice as big and uh we can go in here
+and edit the collider so let's take the
+collider here drag that down drag this
+in to adjust it drag this in as well and
+this one and we can stop editing the
+collider and we should see that
+interacting already so let's go Ahad and
+knock those two over that's awesome and
+you will notice that it does have a
+bigger Mass if we were to change this to
+something like 10 it will be a lot
+harder to knock over there you go so uh
+definitely play around with having
+objects of different masses and maybe
+different materials you can create some
+metal uh that's a lot harder to knock
+over that's that makes the game a lot
+more fun now let's take this wood toall
+and drag it onto the prefabs folder as
+well if I'm able to hit that with my
+mouse and uh let's just build out a a
+level real quick here so we'll have this
+actus our base this one is going to be
+flipped over uh 90° please there we go
+why is it rendering so weird there we go
+so we can place this here maybe you can
+take an enemy and place those here but
+we'll do that in a second when we've
+actually created those um so far we can
+just take another normal block here and
+maybe we can take a a tall block here as
+well uh to kind of hinder you or we
+could put it I don't know I'm not very
+creative when it comes to making levels
+to be honest uh it never really struck
+me as a thing that I'm good at um but
+let's just go ahead and see what we can
+do here actually they want to duplicate
+this one and move it up something like
+that that that looks fun it looks
+something that could be in flabby bird
+is or I keep saying flab be Jesus Christ
+I said the same thing in the uh YouTube
+U video it's it's really bad I think I
+have a problem with that so uh now let's
+head play and just see if uh if this is
+working that already looks really fun
+and for some reason this
+one ah I dragged in the Sprite see I
+have to drag in the actual object there
+we go so now that should be working
+let's just test it out and here we go
+and of course I didn't hit it yeah there
+we go awesome so um yeah the next thing
+is of course getting some enemies in
+here and uh the way that we do that is
+by of course starting by um taking an
+enemy Sprite dragging it in there adding
+a new component and we're going to be
+using the circle collider 2D again we
+want to probably give this a tiny bit of
+offset on the why I'm just going to do
+one and maybe also uh lowering the
+radius down to say. 3 and then we can
+add a rigid body to the component as
+well to this one and I think I want to
+scale it down to something like8 just to
+make it a tiny bit smaller than the
+player I think that's going to look a
+bit better and we can take this guy turn
+him into a
+preab sorry about that duplicate him
+moveing over um and maybe even duplicate
+him once again and move one up here that
+looks pretty fun something like that and
+we should already see that these guys
+are now interacting in the level and I'm
+just going to go ahead and try and knock
+those over that is already working and
+one thing that I do want to edit and I'm
+editing the preap here so that it will
+affect all of them at the same time is
+give them a tiny bit of linear drag
+something like 0.1 and setting the
+angular drag up to 0.1 as well just so
+they won't be moving until we actually
+uh start hitting them I think that looks
+pretty good uh next up we of course want
+to detect uh when these guys are hit
+that means that we want to have
+something happen when they are struck by
+something really hard and we want uh uh
+them to die when they fall from a
+certain distance and there's a lot of
+different ways to do this the main or
+probably the easiest way is by going to
+our enemy and we're going to have to add
+a new script here we'll call that the
+enemy script script and uh let's say
+create an ad to um create this as a c
+script let's double click it to open it
+up in mono in visual studio and uh what
+we can do here is just delete those two
+functions and instead we'll use yet
+another Unity callback we'll be using
+void on collision enter 2D and on this
+one I know you have to put 2D so don't
+know why you don't have with the other
+one but you do have to do that here and
+basically on collision enter 2D allows
+us to gather some information about the
+Collision such as the difference in
+velocity between the two objects that
+has collided so to do that we go up here
+and we say that we want some Collision
+2D info and we can call this whatever we
+want I'm going to call it call info for
+Collision info and we can basically go
+in here and say that we uh want uh to
+debug.log
+Collis info do relative
+velocity and um we want to use do
+magnitude and that should be it so
+basically what we're doing here is we're
+saying that um I mean relative velocity
+is a two-dimensional Vector saying the
+velocity of one object compared to the
+other object and that means that the
+speed that they are moving at compared
+to each other in both the X Direction
+and the y direction and then we use dot
+magnitude on top of that to convert that
+into a single number that represents the
+length of that Vector meaning um kind of
+the um velocity that they've collided
+with so if we go ahead and save this now
+we should see that our three balls here
+give us some information about their
+fall apparently what they hit were
+objects where the collision had a
+relative velocity of 1 one and 1 1.6 if
+we now take one of these guy and drop
+him from a large height you will see him
+reporting back with 9.6 and if we drop
+him from a bit lower down he will give
+us a 6.6 if we then take this object
+drop it on top of him from here it's
+going to give us a 2.9 and if we drag it
+from oops if we drag it from all the way
+up here it's going to give us a 11 so
+you can see how that is going to be
+pretty
+representative of How High part we were
+hit so I'm going to have to take some
+more water here guys
+sorry I was sick recently as
+always so um yeah so now we can
+basically just use this number to check
+whether or not it's higher than some
+ratio what we could do is create a
+health variable and say every time we
+are hit by something we're just going to
+subtract this number from our health and
+when our health reaches zero we're going
+to die uh but I think in most of these
+games they actually have uh have it set
+up in such a way that the Collision has
+to be bigger than one set number or
+nothing is going to happen basically so
+that's what we'll be doing here and
+we'll still be creating some kind of
+Health variable we could call it
+something like
+um uh
+minimum or U Max damage taken or
+something like that something like Max
+velocity to be hit by something like
+that but we can also just go yeah health
+and U we'll default that to a number of
+four I think that's going to be working
+quite fine makes it a bit difficult of
+course this is a float a bit difficult
+to get rid of these guys some sometimes
+but it also makes it a bit more
+competitive and then basically in here
+we can just say that if this number Co
+do uh Co info. relative velocity.
+magnitude is greater than our health in
+that that case we can go ahead and die
+so we'll just call some kind of die
+method and then down here we'll create
+that die
+method and right now we're just simply
+going to destroy this game object
+without anything else happening so let's
+see how that works if we hit play now
+they shouldn't die right away because
+their collisions here are really small
+we then go ahead and rig some
+Havoc yeah awesome so those collided
+with each other and died this guy didn't
+really fall anywhere but uh you can see
+that working
+now ah they collided with each other and
+notice by the way that we can still mess
+around with our ball here and that is
+causing some really really weird
+Behavior but we'll go ahead and disable
+that in just a
+second cool so uh now on our ball uh
+just to get rid of that annoying
+behavior let's just go in here and say
+that when we release we also want to
+take this uh component and uh disable it
+so this do enabled is going to be false
+and that means that we can now not mess
+around with our ball
+anymore whoops you can see here that
+after we drag on him you can see I
+cannot click him cool so next up is
+probably creating something like a cool
+puff of smoke that these disappear into
+we could also do something like um
+limiting the radius that we're able to
+drag the ball away from its hooken and
+we can of course
+also
+um uh what do we else have here let's
+see um of course keep track of our
+number of enemies and some restarting
+and replenishing cannonballs there's
+plenty of stuff to do so um I think
+we're just going to start by limiting
+this guy in his radius then we'll create
+some particles and then we can have a
+look at everything else uh hopefully let
+me just check time here yeah that should
+be should be doable but I don't want
+this to run too long uh let me just see
+if everything is all right in the
+chat
+um
+see some guys are saying that the screen
+is
+flickering um sorry about that I don't
+really know what could be causing that
+let me know if more people are getting
+that error someone is saying that I
+should draw draw the trajectory of the
+ball that's actually really easy we just
+have to go onto the ball
+add a line or not a line render a trail
+renderer like that and we should pretty
+much be ready to go here so whoops no
+for some reason we're not and this is
+why you never decide to do stuff like
+this uh on the live
+stream um maybe we have to go ahead and
+add material for this to work it's
+actually been a long time since I missed
+with the trail renderer see here okay so
+it's working uh inside of unity but um
+it's not showing in the game because
+it's not drawing on top of everything
+else so um what we could probably just
+go ahead and
+do is um inside of this add some kind of
+default material like the Sprite default
+material if we do that it might go ahead
+and render yes it does so this is of
+course a really really ugly material but
+you you probably get the idea we can go
+ahead and make the color here of
+something like black to
+Black actually I'm just going to go
+ahead and uh delete this last key frame
+and we can make uh this a really really
+faded black probably so delete that key
+frame as well we can take the alpha here
+and drag it down quite a bit and we can
+also uh decrease the width here to
+something like 0.1 and now we should
+actually see that this is working yeah
+awesome so um you can of course mess
+around with that this is by no means
+pretty but I just wanted to show you
+that that can be done really really
+easily cool so now we're pretty much uh
+ready to go ahead and limit this guy so
+if we jump inside of Visual Studio what
+we want to do is we want to check uh for
+uh how for the distance from our ball to
+the hook and to do that we basically
+just add an if statement here up in our
+update saying if it is pressed well then
+we want to check if Vector 3. distance
+and then we want to have the distance
+between a hook and a ball
+and um our ball is currently the mouse
+position so let's go ahead and store
+that up here so let's take this
+one and store that in a vector 2
+variable here called Mouse pus we'll set
+that there so distance between the mouse
+position and and then we need a
+reference to our hook so we'll go up
+here and create a public rigid body to
+the called hook and we'll say the
+distance between our Mouse position and
+the hook variable that we just created
+if that is greater than and then we can
+insert some number say two or three I
+don't know exactly how large we want
+this to be probably somewhere around two
+and we can make that into a public float
+as well something like um max
+distance um or Max drag distance we
+should probably say and that will just
+be defaulted to two and we can say that
+if that's greater than the max drag
+distance uh then we want something to
+happen here and if it's not then we're
+going to set rb. position equal to our
+Mouse position so basically um oh hook.
+position awesome so what we're doing
+here is we are getting the position of
+our Mouse in well space we're storing
+that in a two-dimensional um Vector then
+we're checking if Vector 3. distance
+meaning if the distance between our
+Mouse position and the position of our
+Hook is greater than the distance that
+we wanted uh specify which is to units
+well then we want to go ahead and make
+some special case where we only use the
+direction and not the length uh
+specified by our Mouse so we can still
+aim but it's going to be locked inside
+of our two units distance and uh else we
+are going to be just setting it directly
+equal to our Mouse position so if this
+is not the case what we can or if if
+it's greater than the max drag distance
+we can go ahead and set rb. position
+equal to and here comes a bit of Vector
+math so basically we want to get the
+direction from our Mouse position to our
+hook and we do that by saying
+um what is the order so from a mouse
+position to a hook that means hook.
+position minus Mouse
+position and then we want to use do
+normalize to make sure that the length
+of that Vector is one and then we can
+multiply that with our Max drag distance
+and that means that it will now be a
+vector pointing from our Mouse position
+over to the hook position that is two U
+uh units long and we want to add that on
+top of our current uh hook position so
+hook. position plus that stuff that
+should hopefully work so now if we go
+into unity and uh drag here we of course
+need to reference some stuff so uh let's
+find our ball and drag in our hook rigid
+body there we go hit play and we should
+see okay so it flips so of course I
+messed it up I always messed this stuff
+up so now we have to do mouse position
+minus hook up position instead Mouse p.
+minus hook. position there we go save
+that hit hit back into unity and we
+should see
+now um that we can drag him only yes
+only two units out so in here we have
+full control and out here we can only
+control the direction it will not go any
+further and we can just adjust this down
+here and you can see everything else is
+still working we can still fire him in
+any direction that we
+want yay it's working oh I'm really
+happy that that worked on the first try
+I didn't think it would almost on the
+first try on the second
+try cool
+um uh
+um yes there will be a video on YouTube
+and yes there will be a project download
+on GitHub as as well as a download for
+the uh Sprites that I'm using so don't
+worry you'll have everything to play
+around with uh you don't really need to
+of course you need to stick around
+but you you uh you don't need need to be
+scared if you're not able to follow
+along uh for some reason um also yeah
+just going to check let's see here how
+we are doing with the follower count
+actually that's not updated on my system
+here so I don't know how are we got how
+we doing guys in the chat uh oh we are
+over 7,000 or are we wait wait no wait I
+I don't have the number do you know
+what's going
+on where are we guys it's not updating
+for some reason I'm live streaming and
+yet it looks like I've lost the internet
+connection it's really bad
+yeah okay I'll just continue with the
+with the tutorial so
+um yeah what were we let's getting
+sidetracked as always this is live
+stream footage there's bound to be some
+trial and error cool so um now that we
+have our
+7.1k is it true that's awesome thank you
+guys um so uh we can go ahead and finish
+up our enemies now because we have our
+ball working way that we want I think we
+need a bit cooler uh of an effect when
+these guys die at least we need an
+effect uh so let's just go ahead and
+create a particle system so let's right
+click in the hierarchy let's go um
+particle system and uh let's reset the
+transform on that let's go in here
+change the shape to a uh sphere and
+let's definitely make this sphere a lot
+smaller let's position it here near
+these um enemies so that we know kind of
+the look of those and can compare it uh
+let's also change the start the start
+Speed is actually fine I think um maybe
+we should make that a random between
+zero and five that's probably going to
+be a lot better I want to give this a
+negative gravity modifier so negative
+one so that it will start flying upwards
+I definitely think we should change the
+start size to a random between two
+constant and have something like0 4 and
+point
+eight or something like that and we also
+need to make this not blend in so much
+with the background so let's just go
+ahead and change the start color to fit
+the color of our enemies something like
+that by the way I just used the Color
+Picker there allows you to pick any
+color from the unity scene so I just
+picked that one and uh we also want
+these to fade over time so the way to do
+that is just going into our color over
+lifetime here and then simply animating
+the alpha channel to fit
+out I think that actually looks pretty
+good then of course we don't want this
+to emit in just um or over time we
+wanted to admit admit in burst so let's
+set the rate to zero and then instead
+add a burst here and and uh it's
+freezing up there we go and we want it
+to be a burst of say between 15 and 20
+and we can go ahead and set the duration
+here to one only and uh that's actually
+gives a fairly nice effect I think we
+can definitely lower the start Speed to
+be between zero and three but overall I
+really like the look of this I think it
+gives a really nice rewarding feeling so
+um yeah if we're satisfied with that um
+we can pretty much just go ahead and
+wrap this into a prefab let's also turn
+off
+looping and uh let's Ren name this to
+something like enemy death effect and
+let's drag it into our prefabs folder
+and it's deleted in our SC and now we
+can head into Visual Studio go to the
+enemy where it dies and we can go ahead
+and
+instantiate the enemy death effect that
+we need a reference to so let's go up
+here and create a public game object uh
+death effect and we can go down here and
+say we want to instantiate the death
+effect at our current position so
+transform. position and the rotation
+doesn't matter so we'll just do uh Quan
+do
+identity so now we hit
+play and um oh did we reference it I
+don't think we did so let's go to our
+enemy indeed we didn't and drag in the
+enemy death effect and make sure to do
+that in the project panel so that it
+will apply to all of our guys at the
+same time so now if we kill off one of
+these dudes yes we have a much better
+death effect that just improves the feel
+of the game so much that was really
+rewarding cool uh so the next thing is
+uh keeping track of how many it enemies
+we currently have alive in order to make
+ourselves a win condition so um let's
+see
+here uh yeah so you guys are making fun
+of me in the chat I see yeah when I said
+over 7,000 I meant views of course
+that's awesome but we are also over 1K
+followers so you guys rock thank you so
+much that's that's so fun I'm really
+enjoying these live streams um yeah
+sorry for messing up the view part um
+but I I know we don't have 7,000
+followers I'm getting ahead h of myself
+but I mean we can get there so yeah okay
+enough about that let's continue with
+the uh tutorial here
+so now that we have that working um
+let's go ahead and keep track of the our
+enemy count and there's a bunch of ways
+to do this I've basically demonstrated
+each single way so far in different
+tutorial series um but I think the way
+we'll go with here is probably also the
+easiest and that is by having a public
+static integer called the
+enemies
+alive and uh we'll default that to zero
+then in our start method each enemy is
+going to increase that uh by one so
+we'll go enemies alive
+Plus+ and uh that means that if we have
+three enemies our in our scene each one
+is going to call the start method and
+increase enemies Alive by uh one so so
+yeah enemies alive will be three then in
+our die method we'll go ahead and set uh
+or Inc or we'll go ahead and decrease
+enemies alive so enemies alive minus
+minus and then we check if enemies alive
+is less than or equal to zero well then
+we can go ahead and restart the game and
+the way we do that is by going um up
+here and using Unity
+engine. scene
+management we can go in here and we can
+say uh scene
+manager uh dot um actually I don't think
+we necessarily want to restart the game
+what you would do is transition to a new
+level but I think in our case we're just
+going to go ahead and write a debug.log
+statement you can also make a win level
+or whatever you would really just load
+the next level here but let's just go
+ahead and throw debug.log saying
+something like a level
+one cool and that should actually work
+right off the bat except when we go in
+here later and then restart the game we
+can have a situation where it's going to
+restart without killing all the enemies
+and that would mean that the uh static
+variable here wouldn't reset and so we
+would add on to the amount of enemies
+and then even if we kill all the enemies
+we would still not reach zero and that
+would cause a bug but we'll have a look
+at that at that in uh in a second so now
+we should be able to hit play here and
+oh no I'm never going to be able to do
+this guys I have to
+perform oh I didn't kill them no no this
+is not going to happen uh what we can do
+disable those two have this one drop off
+roof and when we play and he dies yeah
+level one we killed all the enemies
+awesome so that is indeed working and if
+we say start with with two enemies in
+here I'm just going to make this guy
+drop off a cliff minus one and then we
+can kill this guy I'm sure yes and it's
+going to say level one so it is indeed
+uh
+working and that is again uh where you
+would transition to a new level or
+transition over to some kind of uh wind
+screen so uh yeah next up is uh
+replenishing our balls here so if we go
+ahead and make this ball into a prefab
+like we've done with everything else we
+can easily duplicate him a few times
+here and move that up here so we have
+all of them in the same place the reason
+why I'm duplicating him is because I
+basically just want to enable another
+bow when the uh current one is um
+released and the reason for that is you
+can go ahead and spawn in another ball
+uh each time that um uh that you want a
+new one to to play around with but the
+problem with that is that you would have
+to connect the hook through script you
+would have to set up the spring joint
+you will have to connect the ball hook
+down here and set up the anchor and all
+that stuff through script and that's a
+lot harder so what we'll go ahead and uh
+do is just have these two as disabled
+objects and it's also going to be a lot
+more performant uh because we have a
+limited amount of balls that we want to
+be able to shoot then inside of our
+first ball here we'll go ahead and uh
+throw in a reference a public um game
+object and this is going to be the next
+ball and then down here under the
+release we will go ahead and return
+yield return new wait for seconds and
+we'll go ahead and wait a certain amount
+of seconds I think we should just wait
+two seconds again you can expose this as
+a variable up here if you want and uh
+basically we just want to set our next
+ball to active and I think we have a cat
+that is waking up here so let's have him
+say hi to the stream see he's there
+playing around with the microphone he
+just woke up so he's a bit grumpy yeah
+I'll I'll let you down before you do
+something evil to me awesome so um we
+basically just go next ball. set active
+and then
+true and uh that should be all so if we
+just save that we should see now that if
+we link these up so uh this one is going
+to reference ball one and ball one is
+going to reference ball two uh then we
+can actually go ahead and do this two
+times so we can drag this guy over shoot
+him we actually won that one first try
+and drag that guy over and a new one
+spawns that's awesome except now we're
+going to get an error because there are
+no more balls so what we'll uh do there
+is say that if next ball is not equal to
+null then we'll go ahead and and simply
+whoops I wanted to make some curly
+brackets then we'll go ahead and set the
+next one to active and um else meaning
+that the next bow is equal to n
+well in that case we've pretty much lost
+because if we haven't transitioned to a
+wind screen or a new level and we' run
+out of
+balls there's nothing left to do and
+that means that we failed this level so
+in here we would do something
+like um restart the scene have some game
+over screen some stats something like
+that in our case we're just going to
+restart the current level so we'll go up
+here and say are using unity and whoops
+that's a weird symbol using Unity engine
+do scene management and down here we'll
+say scene manager do load level or load
+scene and then scene
+manager. get active scene um and then we
+want to do do build index and close that
+off so now we should see that if we are
+unable to complete the level here so
+I'll just be really really bad on
+purpose and I'm just yeah on
+purpose uh we can go ahead and shoot all
+of our cannonballs and they didn't hit
+anything and so the level restarts
+awesome so we are basically at the point
+that we were when I showed this in the
+video I don't think there's too much
+left to show for this game really uh you
+should go ahead and play around with it
+expand on it um make sure that it uh
+transitions to new scenes makes some
+better um uh some some better um game
+over screen all that the only thing that
+we have left to fix is of course the bug
+that I mentioned and that is if we go
+into um a visual studio here um we can
+go and say that when we load the current
+scene reload the current scene here we
+want to go enemy. enemies alive equals
+Zer so that we make sure to reset that
+number just so that if we uh fail in one
+level transition to the next one it's
+going to reset the amount of enemies and
+not just add three more onto that so
+we're going to have six level uh enemies
+that we have to kill and that's pretty
+much impossible if they're all um if
+they're not on the screen and you can
+see stuff can fall off the screen here
+you can add some colliders if you want
+uh if you don't want that to happen or
+you could have it as part of the game
+that's totally up to you you could also
+one thing that could be really fun to do
+is add a camera that follows around our
+ball and I've shown how to do camera
+smoothing uh in a lot of videos also in
+some of the live streams I believe so if
+that followed the ball around that would
+look super cool uh when it's fired here
+that the camera went off with it uh but
+yeah really just play around with it
+create a bunch of levels go knuts and I
+I believe that's pretty much all for the
+uh video part of this tutorial so uh let
+me just um check the chat
+here um if everything is uh
+going uh
+correctly let's see
+here yeah everything is pretty much
+looking
+good yeah
+awesome so um I think we're now ready to
+transition over to the
+Q&amp;A and um so yeah it's beer time
+basically yeah I don't have a beer lined
+up um
+but I will drink some water instead I
+don't think my throat will handle a a
+beer right now um but uh let's go ahead
+and see if we can line this up so let's
+go to chat here I hope you guys like
+that tutorial so um this is Q&amp;A so just
+fire away with all of your questions
+guys let's see how to do life have
+fun but not on the on the behalf of
+others have fun in a very respectable
+and yeah don't break
+loss um so let's see um I'm just going
+to put you guys over on my main monitor
+here so that I don't look over there
+while I'm trying to answer some
+questions I hope you guys like the video
+and um uh yeah everything will be up on
+YouTube again and on GitHub that will be
+links to all of the source and stuff
+like that uh again I will mention that
+if you haven't checked it out go check
+out Dev assets.com uh it's a website I
+worked on for several months I think
+it's it's really awesome so go check
+that out we are really really really
+really really close now to hitting
+200,000 uh subscribers on YouTube uh
+which is just amazing I'm just going to
+switch to the live count here just a
+moment uh so let me see here whoops that
+looks pretty crazy so here is the live
+count this is how close we currently are
+uh that's that's so awesome guys thanks
+for all of the support um let me switch
+back to the chat here and let's answer
+some questions so um will there be a
+bullet Trace in the FPS series I believe
+you mean the multiplayer FPS um I
+haven't thought about doing a bullet
+Trace but I am currently doing kind of a
+few uh Standalone uh shooter videos that
+I don't wanted to bury in a lot of
+multiplayer FPS videos like the sniper
+scope one I would like to do some more
+in in that style so bullet traces could
+definitely be a thing there I definitely
+also want to redo the uh shooting
+tutorial because the one I have it's
+fine but it's very old and I cringe when
+I see it so I really want to redo that
+one um let's see what's what else is
+going on here what was the funniest bug
+I ever had that's a good question I
+don't really keep can bugs be
+fun that's new to
+me um I don't know um when when you mess
+around with um procedural mesh
+generation some really weird stuff can
+happen especially if You' ever tried
+doing procedural animation that stuff is
+really difficult and it's bound to be
+messed up messed up and if you don't get
+it right you can get the weirdest of
+shapes and movements uh that is
+definitely something you guys should try
+out if you're really looking for a
+challenge uh the best place to go there
+would probably be um a talk the creator
+of overgrow growth made at um at GDC
+game development uh
+conference a few years back it's amazing
+procedural animation overgrowth just
+search for that and uh you're going to
+be amazed by some of the guy uh some of
+the stuff he
+did um let's see here who is typing in
+the background who's typing in the
+background that is of course my lovely
+girlfriend who is assisting me in the uh
+chat as the Sophie Bob moderator hello
+everybody she is saying Hi and um yeah
+so that's just her is this the end of
+the stream I mean it's the end of the
+tutoral but we are still doing some Q&amp;A
+and answering some questions but yeah uh
+it is kind of revving up slowly so right
+away um what's the most complex game I
+ever made um I think the worst games I
+ever made were the more complex ones uh
+really if you make something that's too
+complex you're not doing it right um
+really every every game should be really
+easy to look over and understand if it
+gets too complex
+you're not writing proper
+code it's one of the most difficult
+things uh one that I'm really uh guilty
+of is um having an hard to maintain code
+base um will I publish videos about game
+optimization that's actually a really
+interesting subject Unity has a lot of
+great uh uh blog posts about game
+optimization that are worth checking out
+so maybe do that um I'll consider doing
+a video tutorial with more
+more
+people um ask for that can I make a full
+game please I don't necessarily know
+what you mean by a full game I I've
+pretty much showed the game creation
+process from start to finish or at least
+to the point where you get it on a store
+um but of course all of the store and
+marketing and all that fixing bucks and
+maintaining users and all that is a
+whole other part and it's something I
+haven't really covered so if that's what
+you mean I guess I'll think about it
+um let's see what else here unre
+tutorials I would love to do some
+tutorials on Unreal Engine at some point
+but right now there's just so much
+demand for Unity tutorials that I would
+feel like I'm letting you guys down by
+C by suddenly sorry just pivoting to
+something
+else um do I have any tips on how to
+make a text Adventure Games uh no not
+really too many tips on that um I know
+that
+yeah I would probably not use Unity for
+that I would use something just maybe
+just a console really um if you check
+out my c tutorial course I basically
+make some text based games in that it's
+just a lot of if and switch statements
+to be honest um let's see um how old
+were I when I started coding good
+question I don't remember it depends on
+what you mean by coding because I tried
+out a bit of uh coding when I was really
+really young like yeah before I hit 10
+definitely um but I was so ridiculously
+bad and I stopped so quickly that I
+wasn't really coding I mean I checked
+out some HTML wanted to kind learn that
+I mean everybody has to look over HTML
+at some point checked out a tiny bit of
+CSS and uh I've also done a bit of
+Visual Basic before I really got into
+programming but uh when I started with
+unity is about I don't know five six
+years ago something like that um that's
+where I really f bu like a programmer is
+is actually in unity and yeah C is
+definitely my favorite language um it's
+it's what I feel most comfortable with
+um but
+really it's it's hard because for web
+development uh my favorite language is
+not
+CP so
+yeah
+um could I let's
+see um I was wondering if you would make
+some B basic SL Advanced AI tutorials
+with more complex
+enemies um I I think it would be a good
+idea to make a separate enemy AI
+tutorial actually using something like
+the AAR pathfinding algorithm or
+rain um by rival Theory um I will
+definitely uh think about that one put a
+pin on it so um yeah that could be
+really fun but I have shown how to do
+some uh AR icial intelligence in some of
+the other videos like the 2D platform
+and one has a fairly relevant still um
+or few fairly relevant videos on just
+doing enemies that will follow you
+around the uh screen and find the
+shortest path and avoid obstacles and
+all that stuff it's really what all you
+need for most games um at least can act
+as a good
+base
+um which one is good on real Unity
+they're both really really really good
+pieces of software I mean Unity is
+probably my favorite piece of software
+of all time um just because of how
+convenient I find it to use I find it's
+pretty much just an extension of myself
+and there's just so little to do from
+IDE dear to having something working I
+mean prototyping in unity is amazing and
+what they're doing now uh some of the
+tweaks that they've made recently since
+they became a bigger company has made
+roading from uh the way from prototype
+to actually publishing a working game
+and maintaining it a lot better as well
+so I just love unity uh but unre is
+amazing software as well some of their
+technical guys are just on a whole other
+other level so that's really awesome
+what do I think about Unity 5.5 I love
+it some very uh much needed changes in
+that one
+um still waiting for nested prefabs
+though um and building volumetric
+lightings but if you want volumetric
+lighting I showed you in a recent video
+check out out on the YouTube channel how
+you can get that uh using the current uh
+version um seems unrealist Graphics more
+good than unities or is it just you um I
+mean it really depends on what you mean
+with good graphics unreal out of the box
+will probably look better when it comes
+to 3D with a lot of image effects and
+motion blur and Lighting baked and all
+that stuff then Unity but it really
+depends on what you mean with good
+graphics because if you want to do 2D
+stuff Unity probably has more control
+and if you want to do a certain look
+Unity can be tweaked to pretty much
+anything and now Unity also has a full
+PBR workflow and Enlighten with super
+awesome realtime Global illumination and
+all that stuff so unities come really
+long way but it's it's true that when it
+comes to really powerful 3D graphics
+features
+especially the particle system uh unreal
+is is is still ahead they've already
+always been uh been leading in that
+stuff but I mean if you want to have say
+GPU accelerated particles where you can
+have a million particles floating around
+with noise and all that stuff there are
+definitely guys working on that um I
+found a guy I don't remember his name
+who created an awesome plugin for that
+he had an amazing GitHub something uh I
+think it was called Kent like KV a n t
+but
+yeah so it's it's a really hard hard
+thing how did I learn to code SL program
+please no capital letters in the chat
+give everyone an even chance but I
+shouldn't answer the question when you
+do capital letters I'm going to do it
+anyway so I learned to code and program
+by watching a lot of tutorials now I'm
+making them that's that's life I guess
+um and uh by reading a book I was about
+to say a few books but that would almost
+be a lie I pretty much just read um
+something like introduction to
+programming by Jason Lynn uh which is a
+C sharp book um that helped me out a lot
+but really just by practicing and
+watching tutorials just practice
+practice practice
+guys
+um did I make the website on my own um
+if you're referring to bre.com almost on
+my own I had a guy help me with that
+that's so long back it's uh it's running
+on WordPress it's back when I had almost
+zero uh web development experience and
+we wanted to do some custom things that
+I didn't know how to do and so I had a a
+guy or a friend of mine helped me out
+with that but uh now I'm doing all
+website development for myself and have
+have been for a few years and the dev
+abets website is Created from scratch by
+me yeah it's created in uh something
+called jaal which is basically just a
+static site generator that allows you to
+ride HTM CSS SAS stuff like that from
+scratch and then write templates for it
+and reuse parts of your code so it
+becomes really awesome and then it just
+spits out really basic HTML and CSS code
+so it loads really really quickly and
+you don't have to access a database I
+could talk about that forever it's
+really really
+cool um and then of course a bit of of
+JavaScript and jcu on that
+um how often do I plan to update Dev
+assets as often as I possibly can uh I'm
+mean the artists working there right now
+are awesome uh they're really spitting
+out a lot of great content and I'm doing
+my best to also um get it on the side as
+quickly as possible there's a lot of
+work that goes into each asset pack I
+mean the stuff that is on there right
+now such as the Sci-Fi vehicles and the
+modern weapons um each pack has probably
+taken over A month's over a month of of
+work both for the artists and for me to
+get everything um totally solid in unity
+all of the textures and models and back
+and forth and fine-tuning and polishing
+and doing the promotional renders and
+videos and descriptions and getting
+everything needly organized for you guys
+and testing it oh that's so much work in
+each pack so that's why it really makes
+a huge difference if you can support us
+for um because um yeah we basically so
+far we've basically been doing it for
+free and while I like free I can't live
+off free so yeah the more you guys
+support us the more we can focus on that
+instead of having to do client work or
+whatever might be distracting us so yeah
+it's really up to you guys how many
+updates um we can
+have um which software do I use to
+record my screen I use OBS right now
+open broadcaster service I think
+software software probably yeah OBS um
+it's Mo what most live streamers and
+YouTubers use to capture their screen
+it's both on Windows and Mac and
+sometimes I use nvidia's Shadow play if
+that is lagging so if if I'm having some
+frame rate issues for something really
+taxing say hardcore render and unity I
+switch over to nid Shadow
+play uh why I'm not streaming on YouTube
+don't know if you want me to stream on
+YouTube instead I will do that I just
+really like twitch I mean twitch is
+awesome it has a lot of custom features
+that Unity does uh not so I wanted to
+try out twitch but let me know if you
+guys would much have rather have me
+switch or stream on YouTube I'll switch
+to
+that um let's see please create an uh if
+AQ I have an if AQ but it's really old
+and really bad and I don't want you to
+see
+it I don't know what I would write in my
+FAQ oh for Dev assets yeah we should
+have an FAQ that's true we should
+definitely have an
+FAQ yeah I I'll write that
+down uh someone says stay on Twitch
+that's awesome um
+let's see wonder if I could make
+intermediate Sprite kit tutorials I tend
+to stay away from tutorials based on a
+certain asset or smaller software I like
+to keep it very neutral so that people
+aren't forced to use any kind of
+thirdparty stuff and let yeah sometimes
+I don't know U if Sprite kit is paid or
+not but um I definitely stick to only
+free
+software uh when I can
+uh if you want to make GTA you can do it
+that's good to
+know um have you ever released a game
+you made on Steam I haven't actually
+released something on Steam now I had
+once had a game plan for release on
+Steam but we chose to to go other other
+places uh so I haven't been that through
+that process I'm not one to advis on
+that um do I go back and update Dev
+asset content to the latest Unity
+version um I hope to do so again I am
+working really really hard on everything
+right now so I can't promise that I'll
+do that um but I
+mean I would love to really and if
+something just breaks or stop working
+let me know anywhere and I will fix it
+immediately of
+course um so yeah I think we're pretty
+much uh can you show us how you did the
+algorithm in geogra
+um yeah can
+I uh I don't think I saved that
+one uh I believe it was just a fairly
+simple
+algorithm I don't think there was any
+special part to okay I'll just switch
+over here so this here okay I'm going to
+whoops all of the live stream software
+this here is geam if you haven't watched
+the latest game mod Theory video uh
+that's what oh not gameer Theory I
+always use geogra for that uh if you
+haven't watched the latest video showing
+the making of my ludum Dari entry into
+the uh 37 combo it was called um or the
+theme was one room and uh my submission
+was called Maniac Inc I basically used
+this to prototype an algorithm I wrote
+and basically I mean in here you just
+write something like y equal and then
+you do like
+1/x and it's going to display that for
+you and you can just edit the formula in
+here it's so super nice for um
+visualizing stuff like this and you can
+even automate it with with sliders so
+you can input slider values into uh this
+function and then you can see it
+updating it's it's an awesome piece of
+math software that's basically all I did
+and I think I just had like in some kind
+of um um function that would decrease
+over time and then I just slapped a
+sign uh wave on top of that to give it a
+tiny bit of variation and Randomness so
+yeah that's basically how I did that let
+me bring back up the chat here and uh
+yeah final questions guys and we're
+going to close the stream in just a
+second again thank you so much for uh
+helping the uh the twitch here reach a
+uh thousand followers that's
+awesome so cool and uh if you guys
+haven't already check out
+patreon.com brais patreon is what we
+have to thank for being able to make
+these um monthly um live streams and
+really having a fixed video schedule
+it's because of you guys who are
+donating if you don't know patreon is a
+way for you to make a monthly recurring
+donation of uh you're choosing and it's
+cancelable at any time so check that out
+and consider becoming a patron I offer
+some humble rewards in return it's just
+so awesome it really um I wouldn't be
+able to do this full time if it wasn't
+because of Patron so thanks guys um yeah
+final questions let's see here whoops I
+just moved something inside of OBS that
+was not on purpose uh let's see
+um uh let's
+see
+uh what is my Unity layout I want to
+copy it and I don't know how um well my
+Unity layout is is really really really
+simple I haven't really edited too much
+so um let me just show you that if I go
+into main here I keep on uh going away
+from the chat uh this is what my Unity
+layout looks like if we go ahead and
+reset it I'll just quickly recreate so
+uh reset the layout here to default this
+is what it looks like out of the bat the
+first thing is changing this project
+panel here and uh we do that by uh going
+and pressing this little button and
+selecting one column layout dragging
+that over here into the hierar key then
+we drag our console into the scene View
+and we drag our inspector out a tiny bit
+and now we've basically gone ahead and
+recreated it so it's it's really easy to
+set up I like it a lot better than the
+default one uh back into OBS back into
+the chat uh
+um cool will I do 2D racing car tutorial
+I would actually really love to do
+something with racing games I don't know
+if it will be 2D just yet we have some
+guys working on a really really cool
+photo realistic car asset for Dev
+assets don't tell anyone and uh I would
+really love to do something with that
+getting that up and running with some
+vehicle controllers I mean I'm so
+excited about that one so um that's
+probably what I'll aim for but I mean it
+could be the subject for the next live
+stream maybe is creating some small
+racing game could be really fun when
+will this be uploaded to YouTube I hope
+to upload it as soon as we're done here
+and then it will um be
+out um this Sunday so this Sunday is
+when um we should have that going cool
+so for some reason I just disabled the
+preview on my own OBS but hopefully it's
+still running let's see there we go and
+uh yeah last comments here uh make a 3D
+drifting game that would be so awesome
+especially if we could get some cool
+engine signs
+like oh so much fun um yeah and yeah as
+Sophia has written in the uh chat my
+video visual studio theme is called
+monokai check it out it's an awesome uh
+theme so that's pretty much it I might
+make a blended tutorial at some point um
+that could be pretty fun so that's it
+for the stream guys I hope you enjoyed
+it just as much as I did I thought it
+thought it was freaking awesome really
+fun game to play around with and a good
+Q&amp;A session here as well um so and I'm
+not going to save room
+again so thanks again for the stream
+again if you want to support stuff like
+this you can go to patreon.com Brees and
+uh support me monthly it's of course
+totally optional uh this video is going
+to be live on YouTube soon it's going to
+be up on Sunday and we'll also have a
+link to the GitHub project and so you
+can download everything and you can go
+to dev.com to download some highquality
+3D asset packs and yeah all that jazz so
+I'm not going to be mentioning anymore
+now thanks guys so much and uh have a
+good day bye thanks to all the awesome
+Patron supporters who donated in
+December and a special thanks to Sultan
+El Sheriff Derek hirk facal marifi James
+Kell Hound Robert bham and Jason latio
+if you want to become a patreon yourself
+you can do so at
+Brees

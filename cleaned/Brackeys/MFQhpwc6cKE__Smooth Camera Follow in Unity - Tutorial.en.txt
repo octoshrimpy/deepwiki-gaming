@@ -1,0 +1,230 @@
+in this video we're going to have a look
+at creating a smooth camera follow
+script this is something that I see a
+lot of beginners having trouble with a
+lot of people either get weird controls
+or jittery movement and are just
+confused about the whole situation in
+general so hopefully you will find this
+video useful also special thanks to
+Commander Firestone 38 for his support
+on Patron if you want to support these
+videos you can go to patron.com Brees
+all right let's get started so I have
+the scene set up with a simple Cube that
+we can control around the platforms but
+the camera of course is currently
+stationary let's change this by
+selecting the camera going add component
+and we want to create a script called
+camera follow let's choose C and hit
+create an ad let's double click it to
+open it up in visual studio now first
+off we can go ahead and delete the two
+using tags at the top and we can also
+delete both our methods the first thing
+that we need is a reference to what we
+want to follow in our case that's going
+to be the player let's go ahead and
+create a public transform remember we
+use transform whenever we want to get
+information about position rotation and
+scale and we can call this variable our
+Target we'll also need a variable that
+defines how quickly our camera will snap
+to the Target because we'll be smoothing
+out our camera movement we need to be
+able to adjust the smooth amount so
+right below this we'll create another
+another public variable this one is
+going to be of type float and let's call
+it our smooth speed so the higher this
+value is the faster our camera is going
+to log on to our Target and so the
+smaller it is the more time we're going
+to spend smoothing you want to place
+this somewhere between 0er and one I'm
+just going to default it to
+0.125 so let's start locking onto a
+Target we want to do that inside of a
+method so let's go void and this is
+where I see a lot of people going wrong
+especially people new to Unity because
+the logic here goes well I want to snap
+my camera to the Target and I don't want
+to do this only in start because if our
+Target moves well then we want the
+camera to move with it and so the
+reasoning goes let's do this every frame
+and so people write update here the
+problem with this however is that our
+Target's position is often also edited
+in the update method and so we get a
+situation where the Target and camera is
+kind of competing to go first and that
+results in weird jittery Behavior what
+we can do instead is actually change
+this to something called late update
+late update is the exact same thing as
+update except it's run right after and
+so now we know by the time that this
+function is called our target has
+already done all its movement so let's
+test this out by first setting
+transform. position our camera's current
+position equal to our targets position
+so target. position and when we now save
+this and head into Unity we can see our
+two variables appear in the inspector
+let's take our player and drag it into
+the target slot now when we hit play we
+should see that our camera snaps
+directly to the position of our player
+so our camera is currently inside of our
+player this is not really something we
+want we definitely want to offset the
+position of our camera but you can see
+that it does follow the player around
+and that everything feels very smooth so
+let's go and add an offset let's create
+our offset as a variable so that we can
+easily tweak it in the inspector we'll
+create a public vector 3 and the reason
+that I'm creating a Victor 3 here is
+that I want to be able to offset our
+camera on all three axes I want to be
+able to pull it back on the Z move it up
+on the y a little bit and maybe even
+play with the X so let's call this
+variable offset and we don't need to put
+in any defaults here then down here
+where we set our current position equal
+to our Target position we can actually
+just add our offset onto that position
+so we simply write plus offset if you're
+unfamiliar with Vector math this might
+seem weird we're not adding to numbers
+here we're adding two vectors but this
+actually works out in the simplest way
+possible when adding two vectors
+together we simply add together each
+component so we add the x of our Target
+position with the x of our offset and
+the same thing with Y and Z so now when
+we save this and go into unity and hit
+play we have an offset variable and we
+can control this at runtime so I'm just
+going to take my zv value here and bring
+it back and you can notice our camera
+zooming out I can do the same thing with
+my Y and with my X I'm going to set my X
+to Zero y to q and Z to -10 we can then
+right click on the component hit copy
+component exit play mode right click
+again and hit paste component values and
+now when we play we should actually
+already have a nice camera follow script
+but we have just a few things missing we
+still need to make our camera smoothly
+lag behind our player and we also need
+our camera to always face the player
+because right now if I increase the Y
+well then we lose track of our player to
+smooth out our movement let's take the
+position of our Target plus the offset
+and store this in another variable we'll
+make this of type Vector 3 and we can
+call this desired
+position and so if we don't want any
+smoothing we can simply set transform.
+position equal to decid position
+directly and if you want to smooth we
+simply add another step in here we
+create another Vector 3 we call this the
+smooth position and set it equal to
+Vector 3. lurp lurp stands for linear
+interpolation and it's the process of
+smoothly going from one point point a to
+another point B so this method first off
+takes in our current position which is
+our starting point for that we'll write
+transform. position it then takes in our
+desired position our end point so let's
+put in our desired position and finally
+it takes in a float called T it's called
+T here because we often want to lur over
+time but T is actually just any value
+between 0 and one when it's zero this
+method is going to give us the first
+position which is currently transformed.
+position when it's one it's going to
+give us the second position which is
+Curr the desired position and if it's
+anywhere in between well then it's going
+to give us a mix of the two so what we
+want to do here is actually input our
+smooth speed and we then set our current
+position equal to our smooth position so
+what's happening now is that every frame
+we get the position that we want to snap
+to we use Vector 3. lurp to get a bit
+closer to that position and how much
+closer we get depends on our smooth
+speed if our smooth speed was one well
+then we would move the entire way on one
+frame if it was 0.5 well then we would
+move half the way each frame if this is
+hard to wrap your head around I totally
+understand it definitely was for me at
+first I think we should just try it out
+in unity and you can see what it looks
+like now depending on the way that
+you're currently handling movement this
+might turn out really smooth or you
+might get a bit of jiggery motion I've
+searched around the forms trying to
+figure out why this happens according to
+Unity documentation late update should
+always be called after everything else I
+did however find a solution to this if
+we go into Visual Studio we can simply
+go in and replace late with fixed update
+and so now we're actually updating our
+position in the fixed update physics
+Loop don't ask me why this works but
+when we now hit play you can see just
+how smooth that is if anyone has a good
+explanation for this please post it in
+the comments finally we can have our
+camera always look at our player this is
+super simple to do we simply want to
+call transform. look at and the object
+that we want to look at is our Target
+this way Unity will do all of the
+rotational calculation for us let's save
+that go into Unity hit play and voila
+our smooth follow script is working and
+we can see just how easy it is to update
+the way that we view our player there
+are of course a million ways that you
+can expand upon this system if you want
+you can also pick up a camera solution
+from the unity asset store some of these
+allow you to do much more advanced
+camera stuff like having multiple
+targets setting up framing camera shakes
+transitions all that stuff I'll have
+some links in the description so that's
+pretty much it for this video I hope you
+enjoyed it if you did make sure to
+subscribe so you don't miss a future one
+also if you have any questions you can
+go to f. bra.com thanks for watching and
+I will see you in the next video thanks
+to all the awesome Patron supporters who
+donated in May and a special thanks to
+Derek hirk facel marifi Stone gamer cmdr
+Firestone 38 Thomas vley James cound
+cyborg Mommy and Jason the Tito if you
+want to become a patron yourself you can
+do so at patreon.com Brees

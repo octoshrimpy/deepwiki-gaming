@@ -1,0 +1,61 @@
+what's up guys welcome to update seven
+of my unity game sort of first person
+shooter project uh as you can see I have
+ditched the the old test room and I've
+now started making a
+Laboratory um yeah it looks it looks
+terrible at the moment I've I've only
+just
+started uh I'll uh over the course of
+the next few updates I'll detail it and
+we hopefully look quite good so um
+I've basically been rewriting the sort
+of whole gun script you can see there's
+now like a idle
+Sway and there's an aim reticle and also
+a Sprint
+animation I've also improved the recoil
+system such that under continuous fire
+you know you'll gradually lose control
+like you can see
+here so if it's advantageous now of fire
+and bursts
+like I've
+also Rewritten the weapon box codes so
+um I can now add in equipment and
+grenades and
+uh the weapon switching and aiming down
+sights and such is also
+improved
+just trying to get to that
+shotgun
+oh okay so um as you can see here we now
+have
+grenades uh it's all just sort of
+placeholder at the moment the uh the
+animations and the the model is quite
+definitely placeholder it's just
+untextured
+sphere but uh it works quite nicely you
+just press middle Mouse button and your
+gy lobs a grenade and after a few
+seconds boom so um you can of course
+hold hold down middle Mouse button to uh
+to cook the grenade as I'll demonstrate
+here see if we can time this
+nicely
+yep
+so um yeah that's pretty much
+everything uh see am I missing anything
+no just quickly want to show you this uh
+little bug in my grenade code that I
+thought looked uh pretty
+cool where you just lob multiple
+grenades and then just blows everything
+up it's uh it's quite
+fun anyway yeah that's everything and uh
+yeah you can press F to open these doors
+and obviously I'll add
+in other parts of the map when I have
+finished this run so yeah
+cheers

@@ -1,0 +1,515 @@
+Hi guys, welcome to this Unity series on
+creating a 3D top-own shooter. Um, we're
+going to start from scratch and end up
+with a small but pretty cool little
+finished game. So, um, this will be our
+result at the end of part one. We'll
+have a character which can move around
+and, uh, detect
+collisions and the camera will follow
+it. Okay. So, to get started, let's
+create a folder. And um this will be our
+scenes folder. And in it, we can save
+our current scene. And I'm just going to
+call it um sandbox. It will just be like
+our testing area for new features that
+we want to implement. And um going onto
+the main camera, let's just rotate it
+90° on the X-axis so it's looking
+down. And um just position it a little
+bit higher up. I'm going to change this
+color to a nice soothing gray and
+um create a plane. I'm just going to
+make about three on the X and Z axis.
+This will be our ground. And I'm going
+to create a cube which will be our
+player for now. I'll put them at about
+five on the Y. Um and now let's get some
+lighting set up. So create a directional
+light. And this first light will be our
+sun, our sort of primary light. And give
+it a sort of yellowish tint.
+Um,
+and just doesn't make a difference where
+you put it in your scene since it's a
+directional light, but uh I'm going to
+put it at 10 Y.
+Um, and I'm just going to rotate it down
+a little bit like that. And I'm going to
+duplicate this. And this will be our um
+secondary light. And just make it
+slightly less intense. Maybe 0 2 or
+0.15. And just rotate this to face the
+other direction. And you can fiddle with
+the rotation a bit. Whatever looks good.
+Um and I'm going to create an empty game
+object just to keep things organized.
+I'm going to call this
+lighting. And I've put this at
+010. and just
+um hide my two lights under there. Um
+now let's create a folder for our
+materials. Um and we're going to want a
+ground material and a player
+material. So let's do that. Ground.
+Command D to duplicate
+player. And for the ground, we can just
+have
+a gray
+brown. Oh, I made that the player. My
+bad.
+Um, so the player should be Well, I mean
+any color you want, but I'm going to
+make mine a soft
+red. And the ground I'm going to make
+like
+a some sort of gray brown. It doesn't
+matter at this stage.
+Um, if you're using Unity Pro, you can
+add in a shadow just for fun. Uh, it
+doesn't matter at
+all. And
+now, one thing that I do want to do is I
+just want to well, first of all, I want
+to play I I want to name the cube
+player. And then I want to create an
+empty.
+And we'll call this hands. So our player
+is going to have some empty object which
+will um act as the origin point for all
+weapons and items that the the player
+holds. So just offset offset that a
+little bit to the right. Um, and now if
+we were to create another cube and put
+it under the hands and maybe call it
+weapon and just put it at 00
+0 and scale it sort of to the size of a
+weapon. Um, now it's positioned sort of
+how we want it. And I'm going to create
+another material for it. Just call it
+weapon.
+Um, something like
+that is good. And, uh, now we're ready
+to start making things work. So, let's
+create a folder for our
+scripts and create a new C script. And
+I'm going to call this one player
+controller. And open it up.
+And our player controller is going to
+use the character controller, one of
+Unity's components. So, we're going to
+say require
+component type
+of character
+controller. And we're going to keep a
+reference to this character controller
+just by saying private character
+controller controller. And in the start
+method, we'll say controller equals get
+component
+controller. Not that um I mean character
+controller. Okay. Now we want to
+actually make our player receive input.
+So we're going to create a vector 3
+which we can call input.
+Um and this is a new vector 3. And
+basically on the x- axis it's going to
+have our horizontal input. On the y-
+axis it's just going to be zero and on
+the z axis it will be the vertical
+input. So unit has those buttons set up
+by default. We can just say get access
+raw. Um the difference between get
+access and get access raw is that get
+get access raw doesn't sort of um
+accelerate from 0 to one or to negative
+one. it just um it just snaps to those
+values. And we're using this because
+we're going to implement our own
+acceleration later on um but not for
+this part. So get access
+raw
+horizontal and zero for
+y. And now we can just copy this and
+change that to
+vertical. Okay. Okay, so we have our
+input. Now, um what we want to do is we
+want
+the we want the player to actually look
+in the direction that uh that we're
+pressing. Um so we can just say
+transform rotation. So we're setting our
+rotation
+to
+quartian. Where is Cortian? It's telling
+me it doesn't exist. It's fine. I know
+it does. equals cautionian
+dot look rotation
+um of input. So what cottonian.look
+rotation does is it takes in a direction
+and this input that we've set up here is
+essentially a direction and uh it will
+make our player look in that direction.
+So if we just
+save and go here the name I think it's a
+u before the a actually.
+Yeah, there we
+go.
+Um, if we
+play now, pressing the keys does
+absolutely nothing. Let's go back to the
+script and see what we could be doing
+wrong. Well, probably what we're doing
+wrong is that we haven't even attached
+the script yet. I can be so absent-
+minded sometimes. Let's attach the
+script. And you see because we had that
+require component thing, it's
+automatically added a character
+controller. Um, we can remove the box
+collider because the character
+controller comes with its own capsule
+collider, which of course is not ideal
+for a cube, but um, of course this won't
+stay a cube for very long, so that's
+fine.
+Um, so let's just press
+play. And now you can see that we're
+looking in the direction that we're
+pressing. Of course, if we let go of the
+keys, we snap back um to forwards again,
+which is not ideal. And you can see we
+get this little um exclamation mark
+saying look rotation is zero. And uh we
+don't really want that. Um first of all
+though, let's just move our player up a
+tiny bit. Um, when we add in gravity,
+the problem is being flush on the floor
+plane will just make it fall through. It
+needs some space to detect the the
+collision. So, we'll just move it up.
+Um, and let's quickly go into our input
+settings. And just by the way, you can
+see here's horizontal and vertical that
+we just accessed, and it's already got
+left and right and A and D set up.
+That's where we can use them. And I'm
+just going to delete most of these
+default buttons. And I'm going to call
+this one
+run. And it's going to be triggered by
+the left shift
+button. Okay, that's good. Let's open up
+Mono Develop. And um as I was saying, we
+don't want this to snap back when the
+viewing vector is zero. So we can just
+say if input is not equal to vector 3.0.
+So in other words, if there's no input,
+then um just stay looking in the
+direction you were looking. Don't
+execute this command. Um now we want to
+smooth this rotation a little bit. So
+instead of directly setting transform
+rotation to this, we're going to instead
+have a private
+cortium, which we're going to call our
+target rotation.
+And we're going to set target rotation
+to
+this. And um now the
+transform.rotation is basically always
+going to be
+um moving towards that rotation. So I'm
+actually going to say transform. Angles,
+which is using a vector 3 instead of a
+quturnian. It's just a little bit easier
+to work with. transform doyuler angles
+is equal to vector 3. Okay? because we
+only want to modify the y value. So
+vector 3 up is x= 0, y = 1, z= 0. And so
+if we multiply this by some value, we
+can easily set the the rotation along
+the y-axis to some value.
+Um in uh in JavaScript or the unity
+script, you can say angles.y equals, but
+in uh in C, unfortunately, we're unable
+to do this. So we can just say equals
+vector
+3.up multiplied by and now
+um some of you may be familiar with the
+lurp function which basically um moves
+towards
+um one value to another um based on a
+percentage. Um what we're going to do is
+kind of like that except with angles.
+We've got math f do move towards angle
+and we're going to give it two angles.
+The current angle which of course is
+just transform.
+Anglesy and what I was saying earlier is
+you can't set doy. You can access it but
+you can't set it. You can't say it
+equals uh one or whatever. So
+transformuler angles doy is our current
+rotation. Our target rotation is of
+course the target rotation that we set.
+target rotation dularer angles.y
+y and our max delta that's how much can
+I rotate
+um that is going to be rotation speed
+multiplied by time do delta time don't
+forget the time do delta time very
+important um so we're going to create a
+public float or you can make it private
+if you want public float um rotation
+speed and now if you set this to 360
+then it means that the player can rotate
+all the way around in 1 second. Um, so I
+wanted to be a little bit faster than
+that, I'll make mine
+450. Um, and just to organize our code a
+little bit better. I'm going to call
+these my handling variables. And under
+here, we also come things like public
+float walk speed equals 5, public float
+run speed equals 8. These are all the
+things that um directly affect the
+player. things like cortian target
+rotation. Um, we're never going to want
+to change those. They all be set by the
+code here. So, I've come to just calling
+these my system variables. I'm sure
+there's a better name from for it. Um,
+then over here we have all our um
+components. So, you can just
+components. Yeah, just like that. Um,
+I'm sure we'll have a bunch more by the
+end of this.
+Okay. So, let's see if this is working
+at all.
+Um, first of all, any errors?
+No. And now let's play. And you can see
+we're moving smoothly. And if we let go
+the keys, um, we stay in the direction
+we're looking, which is very nice. Um,
+now we want to actually implement some
+movement. Uh before the before we do
+that, let me add in a couple of cubes.
+Um simply for the reason
+that on
+a blank background, um once we get our
+camera following the player, we're
+really not going to be able to see that
+we're moving at all. So, we might as
+well add some points of reference now.
+And uh my hierarchy here is already
+getting messy. So, I'm going to create
+an empty. And I'm going to call this
+level. And under it, I'm going to add in
+the plane, which I'm going to call
+ground right now. And I'm going to add
+in all these little
+cubes. And now things look a little bit
+neater. Okay. So, back in Mono Develop,
+we're going to do our
+movement. So,
+um, for the movement, we'll say
+controller domove. Okay. So controller
+remember is our character controller and
+if we want our player to uh to detect
+collisions we'll move it not by saying
+transform.t translate or anything but
+rather controller.mmove which does that
+except it constrains for collisions as
+well. Um so we want to pass in some
+motion. So we'll pass in motion. We
+still have to create that. Um and we'll
+multiply that by time delta
+time. Uh it doesn't like that we haven't
+created already. Let me just Yeah, there
+we
+go. Now vector 3
+motion we have to set and we want to set
+it to input.
+So let's do that. And we also want to
+apply some gravity. So we can say
+motion plus equals
+um vector
+3.up
+times8. So now it will always be
+subtracting negative well subtracting 8
+from the from motion.y
+essentially. Um, and if we implement
+jumping and stuff, we'll want a slightly
+more advanced um, physics or gravity
+system where, you know, the it sort of
+accelerates. But for now, that's fine
+cuz the player's just going to be on the
+ground all the time. And, um, now let's
+see how that
+works. Okay, so we're moving along um,
+rather slowly, but we're moving. Um, you
+can see if you hold down um both the
+vertical and horizontal arrow keys at
+the same time, in other words, you're
+moving diagonally, you can of course
+move faster than if you're moving just
+um horizontally or just vertically. And
+that makes sense, of course. Um, you
+know, we all know by Pythagoras, if
+you've got a right angle triangle and
+the x is one and the y is one, then the
+hypotenuse is going to be the square
+root of two and that's about 1.4. four.
+So it instead of moving just one every
+frame, it's now moving 1.4. So we'll
+have to rectify that. Um so we need to
+think what do we multiply 1.4 by to
+equal 1? Um and if you want you can just
+pull out your
+calculator and we can say
+um what is 1 / the&lt;unk&gt; of 2 which is
+the same as 2 ^ of a half and the answer
+is 771067
+etc. Um and we can just say that it's 7
+because all the rest of those numbers
+aren't going to make any noticeable
+difference.
+So here we want to
+say
+input times equals and now we want to
+give it a condition. So only multiply by
+this if this condition is true. Uh so we
+open with a bracket and now we give it a
+condition. We say um the absolute value
+so that's just always positive of
+input.x
+X is equal to
+1 and the absolute
+value of
+input.z is equal to 1. Now we want to
+say then so we add a question mark then
+multiply by 7 otherwise so we give it a
+colon otherwise just multiply by one
+essentially leave it the same if we're
+not moving diagonally.
+Um, and we want to do a similar thing
+for walking and running. We can say
+input times equals and give it the
+condition that the run button is held
+down. So, input get
+button
+run. And if the run button is down, then
+we want to multiply by run speed.
+Otherwise, multiply by walk speed.
+Simple
+enough. And um, that should be working
+quite well now, I hope.
+Let's
+see. Still something feels wrong to me.
+Let me just see. Okay. So, what's wrong,
+of course, is that I'm
+being absolutely silly. I'm saying input
+times equals. We're we're dealing with
+motion here, not input. Let's change
+those to what they're meant to be.
+Um, and now we can see our change is
+actually reflected in the code. This is
+our walking speed. Maybe it's a little
+bit brisk. I don't know. We'll see when
+we have um our character model in and
+everything. And this is our run speed.
+And if we're moving diagonally, you can
+see we're not moving faster than we
+would be normally.
+Um, so now all that remains for this
+part is to make the camera follow the
+player.
+So, let's create a C# script. And we can
+call this game
+camera. And our player, we just want to
+give it a tag. There's a default tag
+called player. That will do just fine.
+And if we open up the game
+camera, we want to get a reference to
+our player or players transform. So, we
+know where it is. And I'm just going to
+call this
+target. And in the start method, we'll
+say target is equal to game
+object.find. Game object with tag. Um,
+by the way, just two things about game
+object.ind. First of all, finding with a
+tag is a little bit faster than finding
+um just by name. And also, never, please
+never put this in an update method
+because it takes up
+um a bit of resources. So, you only want
+this in a start method. You just want it
+executing once. Um, just something I
+thought I should mention. Um, find with
+tag. And the tag that we want to find
+with is
+player. And we want to get the transform
+component of
+that. Now, we can create
+a private vector 3 which we can call our
+um what we call it our target position.
+Um, uh, I'm going to call it my camera
+target. And now we'll say camera target
+is equal to go
+away. Camera target is equal
+to a new vector
+3. For the X, we want our
+target.position.x. For our Y, we just
+want to stay at our current Y height.
+So,
+transform.position.y. And for zed, of
+course, we want
+our What is it complaining about?
+Target.position.y. I mean,
+doz. So, that's our target. Now, we want
+to actually set up our camera's
+position. So, we'll say
+transform.position is equal to vector
+3.lap. So, we're just going to have a
+little bit of smoothness here. It's
+going to lurp from the current position
+transform.position to the target
+position.
+Target.position by time dodlta
+times, I don't know, 8. Um, we're going
+to ramp up the complexity of our game
+camera in future episodes. For now, this
+is all we want. Of course, these two
+need to be in the update method.
+Otherwise, it's only going to follow for
+one frame, which is useless.
+Um, so now if we just run the game,
+uh, it's not working. Hold on. Let's
+actually attach this. I keep on making
+this
+mistake.
+Um, and now, whoa, what's going
+on? Let us go into the code. What we do
+wrong target.position.x X
+transform.position.y
+target.position.z that much looks
+good from transform.position to
+target.position. No to camera
+target.
+Okay. What's wrong now? Camera target is
+a vector 3, not a transform. So we don't
+need to say our position. All right.
+Hopefully that's all the errors I've
+made for now.
+Perfect. Let's play. And the camera is
+now moving with us. And you can see we
+are colliding with things because of the
+character controller. So that's nice.
+Um, and yeah, that's everything for part
+one. In part two, we're probably going
+to look at making this weapon fire and
+stuff like that. Um, so hopefully you've
+enjoyed, learned something, and I'll see
+you then. es.

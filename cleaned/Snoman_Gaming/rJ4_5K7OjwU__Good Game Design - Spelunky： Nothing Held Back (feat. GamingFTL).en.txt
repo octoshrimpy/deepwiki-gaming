@@ -1,0 +1,230 @@
+What defines a roguelike game?
+You see, roguelikes are some of the most creative
+and fun games I’ve played, but the rules
+seem to vary quite a bit from game to game.
+It used to include parameters such as turned
+based combat, or “it had to be a dungeon
+crawler”, but they’ve changed and adapted
+so much over the years, that for the purposes
+of this video I’m going to define a roguelike
+as a game that has randomly generated elements
+every time you play, and death permanence
+– a game over means starting from the beginning
+(but even that has some exceptions).
+It’s a loose definition, but those are the
+main aspects that set roguelikes apart from
+most other games.
+Perhaps a harder question is “what makes
+roguelikes fun to play?”
+I asked my Twitter followers why they enjoy
+roguelikes, and I’ll be referencing some
+of those answers throughout this video.
+I’ve also asked Josh from GamingFTL to help
+me out with this one, say hi Josh!
+Hi folks!
+Today on Good Game Design, let’s talk about
+the “nothing held back” principle.
+Man that's a nice accent!
+I wanted to discuss Spelunky today, and use
+it as a springboard to talk about roguelikes
+on a broader spectrum.
+Spelunky quickly became one of my favorite
+games a few years ago, and actually is how
+I got my start here on this channel.
+Yeah, Spelunky Let’s Plays for the win.
+I tried to focus in on why I loved this game
+so much, and I think it comes down to how
+it and many other roguelikes handle difficulty
+and replayability.
+Let’s start with the difficulty.
+If you’ve never played Spelunky before,
+it is brutally hard.
+Despite its cartoonish atmosphere, Spelunky
+will kick your arse, over and over again.
+As your treasure hunt leads deeper into the
+earth you’ll face all sorts of hazards,
+monsters and even aliens!
+Equipped with only a whip, some bombs and
+ropes, every step needs to be carefully considered,
+as it may be your last.
+But why is it so hard?
+Well, it employs something we’ll call the
+“nothing held back” principle.
+You see, unlike most games where the difficulty
+rises as you get farther into the game, many
+roguelikes don’t change the patterns of
+enemies over time at all, and will just be
+at the same level of difficulty from the first
+time you boot up the game to the hundredth
+time.
+Of course the game technically gets harder
+as you enter new biomes, but a giant spider
+is always going to behave the same way no
+matter when you encounter him.
+This is necessary because of how roguelikes
+are designed – if its going to be randomly
+generated every time you play, it has to have
+all the elements present from the get go.
+Unfortunately this just means that its going
+to be a larger hurdle to overcome in the beginning.
+Now, on the surface that might seem like bad
+game design – why would you make your game
+so tough from the start?
+Wouldn’t that make players want to quit
+if its too frustrating?
+And while that can be true to an extent, the
+challenge is actually a big part of what draws
+players in.
+As Perrydactyl put it “it’s THE genre
+that encourages you to get better because
+each experience will be different so you really
+gotta know your stuff”, or as Zet237 said
+“they are unforgiving.
+They don’t say “oh was that too hard,
+sorry!” but more like “git gud or die
+trying”, but when you finally mastered them.
+Oh boy, you feel like a god.”
+So there’s a little bit of the motivational
+punishment principle going on too.
+I can’t say that I’ve thrown my controller
+out of resentment more than I have at Spelunky,
+and yet I kept coming back to it.
+As you learn to not break open pots with your
+whip cuz there might be an enemy hiding inside,
+or to look out for arrow traps before you
+jump down a ledge, you adjust your playstyle
+to overcome the obstacles that bested you
+so many times before.
+Except for the shopkeepers cuz those dudes
+are just MADE to ruin your day.
+But seriously, I’ve only beaten Spelunky
+a handful of times, and every single win was
+such a triumphant victory, BECAUSE of the
+challenge - that’s what made it so sweet.
+But all of this would be for nothing if the
+game didn’t feel fair.
+There’s a fine line between hard and cheap,
+but Spelunky never feels like it wrongs you.
+Everything is telegraphed, and once you learn
+and enemy’s set patterns, you can predict
+how they’ll react to you, and how to take
+them down.
+Once you’ve played a roguelike enough times,
+you will have an in-built understanding of
+it’s systems.
+That lets you adapt to any variation in it’s
+environment.
+And that’s why Spelunky has replayability.
+If you felt like every hit wasn’t justified,
+you would quit after the first few lives.
+But it does feel justified, and you know how
+to respond differently the next time.
+But the fact that everything is random keeps
+you on your toes every playthrough.
+As HeavyEyed put it “It’s like gambling,
+the game of chance in a new setting makes
+you be like “this time I will get lucky
+and get it” or SnoopingTurtle who said “roguelikes
+have replay value because it feels like you
+are improving with each run.”
+And the length of Spelunky, as well as many
+other roguelikes helps with replayability
+as well.
+Most of them are on average around an hour
+or so to complete, you just have to actually
+survive long enough to finish them.
+But this fast “pick up and play” approach
+makes the replay value shoot through the roof.
+Everything is there from the start, you won’t
+have to go through the “easy levels” to
+get back to where you were, and you know each
+attempt is only going to last you a short
+amount of time.
+AND the fact that every game is different
+keeps it from getting stale.
+The final element that keeps roguelikes interesting,
+especially for me, are the secrets.
+Sure there might be a normal way to beat the
+game, but a lot of roguelikes will have secret
+endings or special items that you have to
+work extra hard to find.
+Spelunky might be the best example of this
+– let me tell you all the requirements to
+unlock an entire bonus world and second boss
+fight.
+In the Mines, a golden chest will randomly
+spawn on one of the levels and you have to
+find a key on the same floor to unlock it.
+This will give you the Ud-Udjet...edit this so I don't sound like an idiot. Udjet Eye.
+Now, it does more just than show you gems
+in the wall, it will also start blinking in
+the Jungle when you are close to the secret
+Black Market entrance.
+This is always hidden behind some terrain
+so it would be really hard to find without
+the Udjet Eye – again randomly placed every
+game.
+In the Black Market you can purchase all kinds
+of upgrades and items, but the important one
+here is the Ankh.
+It’s $50,000, so you’ll have to save up,
+or brave the onslaught of shopkeepers if you
+try to steal it.
+But once you have the Ankh, you then need
+to be on the lookout for the Moai Head in
+the Ice Caves.
+When you see it, you actually need to kill
+yourself, as the Ankh will bring you back
+to life inside the statue, giving you the
+Hedjet.
+In the Temple, if you kill Anubis, and take
+his scepter, you can enter the City of Gold,
+but only if you have both the scepter and
+the Hedjet.
+Finally, you can get the Book of the Dead
+in the City of Gold, which will allow you
+to enter the secret area called Hell while
+fighting Olmec, the original final boss.
+You have to cause Olmec to fall into the lava
+right underneath the entrance to Hell and
+use him as a platform to enter.
+This place is mayhem, and will really put
+your skills to the test, but the final boss,
+Yama, is extremely satisfying to fight, and
+I just love that there’s all this extra
+game to play for those that are up for the
+challenge.
+So what makes Spelunky have Good Game Design?
+Well, Whats With Games might’ve put it best
+when he said that “roguelikes more than
+any other genre intertwine player growth AND
+character growth, the length makes them easy
+to just sit down and ‘have a quick game
+of’, and the randomized experiences of each
+playthrough lets them never get old.”
+Roguelikes have the ability to make us feel
+accomplished in ways that many other games
+can only dream of.
+It might take days, weeks, months of chipping
+away at it before we ever beat them, but the
+feeling you get when you finally do is unparalleled.
+Watching yourself go from clueless and getting
+destroyed in less than 5 minutes, to being
+able to react in every way that you need to
+in order to succeed makes you feel like a
+better gamer, and probably a better person
+in general - put that stuff on your resume.
+But I hope we’ll continue to see more elements
+of roguelikes inspire games in the future
+to branch out and try something new, because
+there’s nothing like them.
+Tell me in the comments below why you like roguelike games? I'd love to hear it.
+Thanks for watching another episode of Good
+Game Design.
+Stay frosty my friends.
+*ahem* (Josh impersonating snomaN)
+Thanks for watching, like, comment and subscribe
+to me, snomaN, and especially Josh, for more videos like this.
+And to keep up with what we’re doing follow
+us on twitter and support us on patreon.
+Until next time, stay frosty my friends!

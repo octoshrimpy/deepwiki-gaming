@@ -1,0 +1,582 @@
+hi everyone in this video we'll be
+modeling a very simple low poly
+character if you'd like to use the
+reference images I created you can
+download those from the link in the
+description okay in this new blender
+project I'd like to get rid of the
+default camera and light so I'm going to
+select those both and then press X and
+delete and then I'd like to bring in the
+reference images so I'll press n to open
+up the properties panel and down at the
+bottom here we have background images
+I'll just fold that out and say add
+image
+and I'm going to open up my front view
+image and then I want to add in a second
+image let me just fold this and this
+will be the side
+image all right so we can set the view
+AIS for the front image to be front and
+the axis for the side image to be
+right so now as you probably know we can
+press five on the npad to toggle between
+perspective and orthographic View mode
+and we have to be in orthographic mode
+to be able to see the images so I'll
+make sure my view is set to orthographic
+and then I can just press one to view
+from the front and three to view from
+the side okay just to clean up the
+interface a little bit let's press n
+once again to now close the properties
+panel and I'll press T to close the tool
+shelf can then go into front view and
+I'm going to select the cube object
+press tab to go into edit mode mode and
+I want to add in a vertical Loop cut
+with crlr like so can right click to
+make sure that's positioned at the
+center and I want to delete the left
+half of the cube so that I can add in a
+mirror
+modifier so with a box select we could
+try select all of these vertices but be
+careful of course if we're in solid
+shading mode because then these back
+vertices won't be selected so we should
+in fact first go into wireframe mode by
+pressing Zed and then if we do a box
+select it will select all of the
+vertices we can then press X to delete
+and let's just delete all of the faces
+on this half of the
+cube now I'll head over to the modifiers
+panel and add in a mirror modifier and
+just enable clipping so that these
+Central vertices can't get torn
+apart okay let's select everything with
+a and just grab this move it up to the
+base of the legs and I'll select just
+the top vertices and drag these up to
+the
+shoulders I then want to add in a couple
+of horizontal Loop Cuts so that we can
+start defining the shape of the Torso so
+I'll press crlr and then three which
+while in Loop cut mode won't change our
+view but rather just add in three new
+Loop Cuts we can left click to confirm
+those and then right click to just leave
+them in their default
+position and I'm now go into side view
+and press a to Des select all of those
+and B to box select just these over here
+and drag those to about where I think
+they should be and then I'll continue
+this process of pressing a to deselect
+the currently selected vertices and B to
+box select the next group and like so
+I'll just go through and position
+these all right
+something vly like that should be okay
+we'll also of course want to line these
+up from front view so let's head over
+there and I'll just grab each of these
+vertices and drag them in to roughly
+match the reference all right press Zed
+to go into shaded view let's just have a
+look around it's looking nice I want to
+smooth things out a little bit though so
+crlr uh to add in a loop cut vertically
+like so and I'll then press alt right
+click along this uh Edge and then alt
+shift right click to select the other
+entire Edge and so now we have all of
+these faces along the side selected and
+then I'll press s to enter scale mode
+and then y to lock this along the Y AIS
+and just thin it slightly like so can
+also go into side view to have a look at
+this and that looks about right if we go
+into wireframe mode we can see the
+reference a bit better and we can just
+drag this out a little bit so that it
+sort of matches the shape I've left for
+the armhole
+there the next thing I'd like to do is
+extrude out the neck so let me just
+change my view angle a little bit so
+that I can select this top face and I'll
+press e to extrude the neck out and from
+front view we can just adjust these
+vertices a little bit to match up
+better something like that and from side
+view as well let me just grab these
+and just something like that looks
+decent okay going into front view let's
+now shift our Focus to the legs so I'll
+grab these vertices over here and just
+bring them down and a little closer
+together to form the sort of nether
+regions of our character and then I'll
+grab these and move them up to make this
+line of the leg and then we'll want to
+even things out a little bit with the
+rest of these vertices so I'll just move
+these
+up like so just so that they flow a
+little bit
+better and just keep on adjusting like
+so and maybe bring these down a little
+bit something like that should be good
+then I'm going to go into face mode with
+control Tab and select face and just
+select this big fat leg face over here
+and from front view I'll extrude that
+down just left click let me zoom out a
+bit skip scale it and bring it all the
+way down to the base of the legs and
+just rotate it so that it's uh roughly
+flat with the ground like
+so all right I'll press control tab to
+switch back to vertex mode and then
+controlr to add in a new Loop cut right
+at the top of the legs here so that from
+side view I can just come in and uh
+Define some of the shape of the
+butto all right and I'll maybe move this
+down a little bit so that I've got space
+to add in a new Loop cut over here just
+to round things out
+slightly then from front view I'm going
+to press crlr add in a loop cut at the
+top of the knee and just rotate this to
+straighten it out a bit and maybe scale
+that in slightly and then I'll add in
+another one at the base of the
+knee and just scale rotate and position
+that and then let me add in a new Loop
+cut for the thighs so this should be
+just fattened out a little bit
+as should maybe these vertices over
+here something like
+so and then probably want a loop cut for
+the carves as
+well and let me adjust all of this from
+side
+view so I'll drag the carves
+out and maybe we want one Edge Loop uh
+for the knee itself so I can just give
+that a slight Bend
+and fatten the thighs a bit something
+like that looks good we can maybe just
+go into shaded mode and just have a look
+around the bum does look a little bit
+weird but uh we won't be seeing the
+character without his clothes on too
+often
+hopefully
+so we can maybe help things a bit by
+just pressing controlr and adding a loop
+cut all the way down the side and then
+with that Loop selected I'll press alt s
+which gives me the shrink fatten tool
+and I'll just fatten it ever so slightly
+uh so that things remain rounded
+out and then we can come around here and
+you can see this uh face down the inside
+of the leg is very flat so I'm just
+going to press control tab go into Edge
+mode and I'm going to alt right click on
+this edge here to select that whole Loop
+and ALT shift right click to select this
+other one and then just press s y and
+scale it a little bit on the Y AIS and
+then going to deselect these edges at
+the top and then continue to scale it in
+a little bit more along the Y AIS and
+deselect these scale it in a little bit
+more just so that sort of slowly becomes
+a little bit more
+round all right and we've got this weird
+protrusion coming out of the bum and out
+of the other end as well so let's let's
+go into wif frame mode and just fix
+that select all of these and just match
+it up
+slightly all
+right I'll fiddle a little bit more but
+this is mostly okay I
+think okay we can now maybe add in a new
+Loop cut all the way down the side of
+the character and press alt s just to
+fatten this once again
+and uh if you want to be able to make
+smaller adjustments you can hold down
+shift while you're dragging the mouse
+and that will make this uh a little bit
+easier to
+control so just like that looks good and
+maybe let's select everything with a and
+press W to bring up the specials menu
+and just ask it to shade smooth and now
+we can see what it looks like without
+all of those hard
+edges all right let's let's think about
+the arm so from side view I'm going to
+just zoom in a bit here and go into
+y-frame mode and we'll want to add a
+loop cut along here and I'll just scale
+that out and we can now just go and
+match these vertices up to the shape of
+the
+armhole all
+right and then in face mode I'm just
+going to select these faces here and I'm
+going to press shift d to duplicate them
+and I'm going to move them along the Y
+AIS just to line up with this drawing of
+the arm that I have from the side here
+then from front
+view I'm going to extrude this out just
+rotate it like so to line up with the
+reference and extrude it again to the
+Elbow like so and I'll double tap r to
+enter track ball rotation mode and just
+rotate this as that it's pointing
+forward slightly because as we can see
+from the side reference this needs to
+extend out uh like so rotate that a bit
+scale it a little bit and then extrude
+it down to the
+wrist all right and I'll add in a loop
+cut for the
+forearm and one for the sort of bicep I
+guess all right and let me go into
+vertex mode quickly just so that I can
+adjust these a little bit better
+okay I'll do some of these
+individually uh just make sure that this
+transition to the shoulder is a little
+bit smoother I can maybe grab some of
+these and change them like
+so that's looking a lot better I think
+uh it's still lining up roughly from
+side view so we now want to attach the
+arm uh onto the actual body so I'll go
+back into face mode let me change back
+to shaded and I'm going to select all of
+these faces here and also all of the
+faces at the back of the arm and press X
+and just delete all of those so we now
+have an actual armhole to attach the arm
+to and I'll hover over one of the faces
+of the arm and just press L to select
+this whole
+shape and then I'm going to go into my
+snapping options down here and change
+the snap element to
+vertex I'll then press G to move the
+arms around and I'll hold down control
+which is going to enable snapping and
+just move this over one of the vertices
+of the arm uh that's not quite right let
+me do this from another angle all right
+just so that it snaps like so and then
+if I go into vertex mode you can see
+that these aren't actually joined
+together yet so we want to select
+everything press W once again for the
+specials menu and just say remove
+doubles which will uh merge those
+vertices together that are on top of
+each other so the arm is now properly
+attached to the rest of the
+body let's very quickly do something
+about the hands so I'm just going to be
+making some basic Mitten hands not
+worrying about the fingers so I'll left
+click of the reference here to place a
+3D cut cless shift a add an a cube at
+that point and just scale it down and
+from side view can just put this over my
+reference and quickly position these
+vertices just something like that and
+from front
+view I place these at the
+fingertips and these sort of at the
+wrist I'll press controlr to add in a
+loop somewhere at the base of the
+fingers and then another the loop here
+sort of for the knuckles I guess and
+another one just in the middle of the
+hand and from side view again I'll press
+controlr add in two Loop Cuts along the
+length of the hand and just use these to
+uh roughly shape the
+fingers all right uh the sides of the
+hands are a little bit thick at the
+moment so I'll just hover over one of
+the edges here and ALT right click to
+select all of the edges along the side
+CR e to bring up the edges menu and just
+choose Edge slide and just slide this in
+slightly and I'll do the same thing with
+this Loop here Edge slide that in tiny
+bit and on the other side I'll repeat
+that like so and with this one as
+well just sort of like that so that the
+top here gets rounded out a bit so it
+will connect uh more nicely to the
+arm we can now press shift a and add in
+a new Cube for the thumb and let's scale
+this down and just position this from
+our different
+angles all right something like
+that and I'll extrude this up once more
+scale it up a little
+bit something like that looks
+okay let's just have a look around
+uh we want to bring this in slightly
+more towards the
+hand okay so now we just need to join
+the top of the thumb to the hand uh the
+rest of the body is sort of getting in
+my way a bit so I'll press L while
+hovering over one of the vertices to
+select it and press h to hide it
+temporarily and we can then zoom in on
+the hand here and I want to
+connect uh this face to this one over
+here now now currently they're not
+really lined up at all so I can maybe
+select this and use track B rotation
+with double tap r to just rotate it a
+tiny
+bit and move these up just so that
+they're roughly lining up and then go
+into face mode and just select both both
+of these faces and delete them and then
+in vertex mode I'll select this vertex
+and that vertex and ALT M to bring up
+the merge menu and just merge at the
+centers and I'll repeat that for each of
+these all right so this last one here
+alt M merge at Center all right so now
+it is
+attached and you can just go around and
+do
+some uh last
+adjustments all right uh let's now un
+hide the rest of the body with alt
+H and I'm going to go into face mode and
+select these faces on the bottom of the
+arm and also these at the top of the
+hand and delete
+those and we can then select the hand
+move it
+over and I'll go into vertex mode alt
+right click along this Edge Loop to
+select all of those alt shift right
+click to select the loop at the base of
+the arm and then I'm going to press
+space bar to bring up the search menu
+and I'm going to search for the bridge
+Edge Loops uh command and I'll press
+enter to select that and that's just
+join these Edge Loops up we can maybe
+rotate this a little bit just so that it
+lines up slightly better and we can also
+come in manually and just uh fix some of
+the twisting that's going
+on but mostly that's looking okay uh the
+hand is still flat shaded while the rest
+of the body is smooth shaded Ed so let's
+select everything press W and shade
+smooth we can maybe quickly press tab to
+go into object mode and just rotate
+around and admire our handiwork it's a
+little bit ugly admittedly but this
+should be okay for the purpose of this
+video at
+least let's Now quickly come down and do
+the feat so I'll once again left click
+to position the 3D cursor and add in a
+cube scale this down and then make it a
+little bit broader on the xaxis and from
+side view position this
+here and bring that out to the heel add
+in a loop and bring this up something
+like so uh we'll want it to be fairly
+narrow at the
+heel and then in the middle of the foot
+it starts getting a bit
+wider now I'd like to join this face to
+these four fa faces at the bottom of the
+leg so we'll need to make sure that
+there are four faces here otherwise it
+won't line up so let me add a loop along
+here and also a loop down the length of
+the foot and I'll just fatten that out a
+bit so we've now got four faces I'll
+delete these well let me select these
+ones at the bottom of the leg as well
+first and then delete all of them go
+into vertex mode alt right click to
+select all of those alt shift right
+click to select these here
+and then I'll use my bridge tool once
+again all right it's a bit of a messy
+connection at the moment but we'll worry
+about that in a moment I'll now add in a
+loop all the way down here and let me
+just press s z and zero to flatten that
+out
+completely and I'll grab these scale
+them in a little bit maybe add another
+loop here for the
+toes all right and we can make a slight
+arch of the foot here
+and just get the shape of the heel a
+little bit better and then I'm going to
+select all of these vertices press W and
+smooth at once I'm also going to make
+sure that it's uh shaded smooth as well
+and then let go to shaded mode and just
+look around I can maybe grab these here
+rotate it a bit along the Zed AIS so
+that the uh feet stick out at a bit of
+an angle and then I'll just fix up this
+strange twisting that's happening
+there that looks a lot
+better with the foot done I'm going to
+press tab to go into object mode and
+then shift C which is going to
+reposition the 3D cursor at the center
+of the scene and then I'll press shift a
+to add in a new Cube object so since we
+are in object mode we now have two
+separate objects this Cube which is
+going to act as our head and the actual
+body mesh so select in the head object
+I'll press tab to go into edit mode on
+that and press W and subdivide smooth
+then I'm going to go into wireframe mode
+and just select these vertices on the
+side here delete those so we've just got
+one half of it remaining and I'll add a
+mirror modifier and enable clipping and
+subdivision surface all right so if I
+now move this up we can try shape this
+roughly
+to the shape of the
+head and look at this from side
+view
+okay getting
+close let's press Zed to have a look in
+shaded
+mode uh just need to pull some of these
+out
+and that's roughly okay I suppose
+so I'm now going
+to apply the mirror modifier but we
+actually have to be in object mode for
+that so I'll press tab apply the mirror
+modifier apply the subdivision surface
+and then press tab to go back into edit
+mode and once again delete one half of
+the head and then press tab to go into
+object mode and with the head selected
+I'll shift right click to select the the
+body and then press contrl J to merge
+these two together all right so we can
+uh press tab to go into edit mode and we
+now have these as a single
+object and I want to now join the head
+to the neck so let me just select these
+uh neck vertices over here and bring
+these
+down so these are two faces here which
+we can perhaps join to these two faces
+over here so I'll press X to delete
+those faces I should also select these
+delete
+those and go into vertex mode and Al
+right click to select these two Edge
+loops and I'll use the bridge tool once
+again to join those together all right
+we can then adjust this a little
+bit and uh I want to grab this and bring
+it out slightly just to fatten the
+neck just so that uh we can get the neck
+flowing more smoothly into the head
+let's select everything and press shade
+smooth as
+well and we maybe want one more Loop cut
+along the
+neck just something like that should be
+good so if we have a look around that's
+looking fairly nice there maybe a few
+small tweaks we can do so uh for
+example the leg is a little bit flat
+along the front so I'll alt right click
+along here control e edge slide and just
+bring this in ever so slightly and same
+thing with this Loop down the side of
+our character and just Edge slide this
+in
+slightly and I'll grab some of these
+vertices along
+the uh front of the Torso and just even
+things out a
+bit and uh
+maybe along the arm this could
+be a little bit better spaced so I'll
+slide some of the
+loops all right and from the back we can
+also grab some of these and just Define
+the spine region a little bit better
+maybe grab some of these vertices along
+the spine and just uh move them in
+slightly all right
+and you can do the same thing that we
+did along the front of the character
+just sliding some of these Edge Loops
+in all right that's looking a bit
+better and some of these arm vertices
+are still a little bit twisted from when
+we added the hand
+on so just manually adjust some of
+those and get that looking a little bit
+better okay last thing that I want to do
+is just uh add in Some Loops in the
+areas that are going to be bending so
+basically the elbow and the knee so want
+a loop along
+here and just on the other side of the
+elbow Edge Loop just so that it can
+deform a little bit better when we
+actually start rigging
+and the knee we've already added these
+in uh so I'll just bring these maybe a
+little bit closer and can add in some
+additional Loops to just smooth out the
+geometry uh if need
+be I'm not terribly sure what happened
+over here some sort of disaster I'll
+just scale that back
+up I'll WR maybe another loop along the
+thigh here I'll bring this one up
+slightly
+all right uh very last thing just going
+to add in one more Edge Loop here under
+the arms just so that we've got a little
+extra geometry uh for the underarm here
+to help when we are uh lifting the arm
+up with our
+animations all right that is it for the
+time being in the next episode we'll be
+rigging the character but until then
+cheers

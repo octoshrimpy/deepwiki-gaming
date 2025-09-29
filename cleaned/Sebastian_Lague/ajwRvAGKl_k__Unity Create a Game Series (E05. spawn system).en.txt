@@ -1,0 +1,208 @@
+hi everyone welcome to episode 5 so uh
+our task today is to create a little
+spawn system so to begin with let's
+create a new C script which I'm going to
+call
+spawner and uh I want to create an empty
+game object which I'll also call my
+spawner um and for no reason in
+particular I'm going to make sure that
+that's placed at the center of the scene
+and I'm just going to drag the spawn
+script onto there and open it up so
+let's see um our spawning is going to
+happen in waves so we want to be able to
+uh sort of Set uh information about each
+wave like how many enemies are in a wave
+and uh the spawn rate of each wave so
+let's create a little class to uh store
+information about a wave we can uh can
+call it wave and uh in there we'll have
+as I mentioned public int maybe enemy
+count
+uh public float time between spawns and
+later on we'll probably have like stuff
+to determine the enemy speed for each
+wave so that we can make them get sort
+of progressively faster uh all that
+stuff but for now let's just keep it
+simple um then we can have a public
+array of waves um so we can call that
+waves now uh in order for this to show
+up in the inspector uh you can see at
+the moment nothing's happening
+uh we need to add
+the uh what am I doing add the system do
+serializable thingy to this and as soon
+as we do that can see that it pops up in
+the inspector we can say um maybe make
+two waves for now and I'll set the enemy
+count for the first one to five for the
+next one maybe it can be 10 time between
+spawns maybe 1 second and 3/4 of a
+second okay uh we also want a reference
+to our enemy so that we can spawn it
+into the game so let's create
+Public Enemy
+enemy and uh let's quickly go ahead and
+assign that uh we'll want to make a
+prefab out of our enemy so let's drag
+him into the prefabs folder and we can
+delete it from our hierarchy okay so on
+the spawner we'll now drag in enemy down
+there okay
+so let's create void
+update and uh in here we want to
+basically on a timer spawn however many
+enemies are in our current wave so we're
+going to need to uh keep track of how
+many enemies there are remaining to
+spawn let's create an INT uh enemies
+remaining to
+spawn and uh maybe a float for the next
+next spawn time and uh we might also
+just for convenience have a reference to
+our current wave and maybe an integer
+for our current wave
+number all right so let's let's make a
+method um called next wave which will
+sort of commence the next wave and in
+here we can start off by saying the
+current wave number increase es so the
+first wave number will be one uh and
+then we can say that our current wave is
+equal to and we'll take from the waves
+array our current wave number minus
+one and let's see we'll also want to set
+the enemies remaining to spawn equal to
+our current wave do enemy count all
+right and uh just to sort of get things
+started
+in the start method we can uh call next
+wave to begin Wave
+1 okay so now in the update method uh
+what we'll want to do is we'll want to
+say that if the number of enemies
+remaining to spawn is greater than zero
+and the current time is greater than the
+next spawn
+time then uh first of all we'll want to
+say okay we're going to spawn one enemy
+so the the amount left to spawn uh
+decreases by one and we can set our next
+spawn time equal to the current time uh
+plus
+the the um current waves time between
+spawn uh
+variable then we want to actually spawn
+the enemy so we can say enemy let's call
+it the spawned enemy is equal to
+instantiate we'll instantiate our enemy
+prefab
+and uh for now let's just put them dead
+center in the map um Vector
+3.0 with no particular rotation so quum
+do identity and we must just say that
+this is as
+enemy okay so this should be working
+um let's see if it really is uh press
+play and yeah they see to be being
+spawned with
+about about a second in between them and
+I wasn't counting but that that seemed
+to be about five so I'm going to assume
+that everything is working as it's meant
+to um what we need to worry about now
+is uh we want the next wave to start uh
+when all the enemies have been uh killed
+so we need some way of detecting the
+enemy's death all right so in the en
+enemy class uh we well rather not in the
+enemy class but in the living entity
+class which the enemy extends we've got
+this protected void die now
+um it's a bit clumsy for the enemy or
+the living entity to have to concern
+itself with the spawner we don't we
+don't want on death to be uh sort of
+finding the Spawner in here and and
+telling it that it's died uh rather we
+want to have what's called an event and
+the spawner can just subscribe to that
+event and be notified uh when the enemy
+dies so let's do that up here we can
+create a uh public
+event and then we can say uh
+system dot action which is just a
+delegate method uh which is void and
+takes no parameters so it's exactly what
+we want um we can call this on death all
+right right so now when uh when the die
+method is called before we actually
+destroy the object we can say that if
+this uh this on death um event is not
+equal to
+null then we can call it by saying on
+death just like a normal method and uh
+what we'll do now is in our
+spawner um each time we spawn an enemy
+let's let's first of all create a method
+here void on enemy
+death each time we spawn an enemy we'll
+say spawned enemy do uh on
+death and we'll add our on on enemy
+death method to that so when when the
+enemy dies on death will be called and
+we'll be notified via this on enemy
+death method so just to test this is
+working over here here let's uh let's
+just print out
+um let's just say enemy died
+okay let's open up our console and test
+it
+out so as you can see enemy died is uh
+being printed out in the console which
+means our little event system is working
+um let us create an
+INT
+enemies remaining
+alive so uh when we start the next wave
+we can set the enemies remaining alive
+equal to the number remaining to be
+spawned and uh each time an enemy dies
+we just say that the enemies remaining
+alive get decremented by one okay so now
+we can say that if the enemies remaining
+alive is equal to zero so there are none
+of them left alive um then then we can
+start our next wave uh of course we have
+to be careful uh there are only so many
+waves in our wave array at the moment
+we've defined two in the inspector so we
+want to make sure that we don't get an
+out of uh index
+exception uh so
+before we um we set our current wave
+let's make sure that the current wave
+number minus one of course since array
+started zero is less than
+the uh the length of our waves array so
+if it is then we can
+safely get uh to the next wave so let's
+uh let's see if this is working um I'm
+going to print out over here
+print uh
+wave plus the current wave number
+so after we shoot five of
+them um I can't get that guy okay so
+wave two has started and you can see
+they are spawning more quickly and there
+there are more of them as we defined in
+the uh in the spawner wave array uh over
+here so for the time being that is about
+all the functionality we're going to
+need from our spawner system um next
+episode we're going to implement the
+enemy attacks so uh yeah that should be
+fun um until then thanks for watching
+and cheers

@@ -1,0 +1,125 @@
+hey guys welcome to this behind the
+scenes video of sorts for infection so
+this is a game that I created with uh
+Daniel for the 29th lud Day game Jam uh
+in just about 72 hours so here is my
+setup at hofb 2 in the morning and we're
+just sort of waiting on tentes for the
+theme announcement which turned out to
+be beneath the surface so once we had
+the theme we started up an epic 2-hour
+brainstorm session over Skype and we
+discussed a bunch of ideas from being a
+sort of Psychopathic desk jockey to some
+large scale um ant Simulator game and I
+see actually iisi went with something
+along those lines and it turned out
+pretty cool um anyway what we decided on
+in the end was was to be some sort of
+antibody in a in a top down shooter SL
+Tower Defense setting obviously inside
+the human body um fending off all these
+viruses that are trying to infect your
+host so the first thing I started with
+was the topown controller just getting
+it to move around rotate um aim where
+your mouse is that sort of thing and
+then I did some uh some pathfinding
+stuff for the enemies and once they were
+sort of taking
+various routs around the around the
+level I moved on to the Tower Defense
+stuff um so you could spawn in a tower
+and rotate it around and make sure that
+it wouldn't be placed inside of another
+turret or inside of a wall that sort of
+thing and um meanwhile Daniel had
+started work on the character um based
+off the uh tremendously cute little
+Doodle that he did dur during the uh the
+brainstorm session and I continued on
+with my awesome coder art just getting
+some of the basic shooter mechanics in
+place and um also making it so that they
+dropped little cells when they died
+which the player could use uh for some
+sort of currency for the store um and
+Daniel continued working on the player
+as well as the various
+enemies um and once he'd finished
+animating he packaged the all up and
+sent them my way VIA Dropbox and I was
+able to pop them into the project and
+already this is um looking like
+something sort of relatively
+interesting and you can see the enemies
+will also Now sort of diverge from the
+from their set path to actually follow
+the player if uh if he gets too close or
+if they they get shot
+at so next up Daniel began modifying one
+of his old procedural level generation
+scripts to work with the project and you
+can see we're easily able to create lots
+of uh lots of variations of a level um
+we had at this point planned to have
+something in the range of 8 to 10 levels
+and uh that got cut down to two due to
+time constraints um and we barely made
+to the last level came in just about uh
+30 minutes before we submitted the game
+and um yeah so here's the first level
+completed and uh it's looking quite
+pretty and you can see it in game this
+is at about 10:00 a.m. on the second day
+which leaves us with about 41 hours
+remaining in the
+gam um so after a bit of coding and uh
+some messing around in unity I had
+created a game store so you just press
+space bar and now you can purchase your
+turrets you can see Daniel sent me the
+models for those as well and along with
+them he also sent a pretty awesome
+little menu scene so I started messing
+around with uh with unity's animation
+window getting a uh a cool sort of
+camera zoom in effect to to go down the
+character's throat and um here you can
+see the menu in action and soon after
+that he sent me a few more enemy models
+so we had quite a diverse bunch in the
+end end I continued working on the
+various upgrade levels for the weapons
+as well as the remaining two turrets
+that still needed to be done and um also
+coded a sort of area effect thing where
+they could walk through the fire and
+catch on fire themselves and take damage
+over a time just that sort of thing so
+with me a minister to spare I received
+the rather stunning looking uh second
+level from Daniel and I just had to rush
+to get it implemented into the game get
+all the essential stuff like the pathf
+finding uh working properly and then I
+pretty much just had to guess values for
+the enemy spawn rates and the store
+costs because I definitely did not have
+time to um to actually play test or
+balance the game in any way it's
+actually quite a miracle that turned out
+as well balanced as uh as it did um the
+final thing we did was just to quickly
+rush to um to make a game over screen
+with a simple scoring system just to um
+have some sort of conclusion to the game
+and then uh yeah we exported everything
+and just prayed that we could upload it
+on
+time uh yeah so that's the uh that's the
+story behind infection um hope you
+enjoyed and make sure to play it if you
+haven't done so already um yeah so I'll
+see you in the next video
+cheers

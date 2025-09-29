@@ -1,0 +1,313 @@
+welcome to this tutorial on high scores
+so online high scores can be a bit of a
+mission to implement at times because
+you're required to have a mySQL database
+and to know a little bit of PHP and all
+that so um what we're going to be
+looking at today is a fantastic resource
+called dream low and uh you can find
+this page at
+dream.com and uh what this allows us to
+do is to basically store and access
+information from a database uh right
+from our c shop script so this is uh
+created by a great chap called Carmen
+and if you'd like to thank him for the
+great work he's doing you can click the
+Donate button over here and uh to
+continue with the tutorial let's press
+uh get yours now and this will take us
+to our leaderboards page where we've got
+a bunch of codes so uh let's go to Unity
+and create a c script called high
+scores oops high scores and I'm going to
+create an empty game object I'm also
+going to call that high scores and I'm
+just going to drag our script onto that
+now let's open this up in monod develop
+or your script editor of choice and I'm
+going to delete all of this and create
+three constant string
+Fields um the first one will be called
+our private
+code and let's just copy this twice the
+next one will be called our public
+code and the last one is our web URL all
+right now let's go back to our uh dream
+low page and copy the private code into
+the private code
+field and the same thing for the public
+code um your codes should of course be
+different to mine and for the web URL
+we're just going to copy this uh first
+bit up to
+the/ lb/
+we'll copy that into our web URL
+field and now we're ready to create a
+bit of code to upload a score so um
+let's create a co- routine so that's I
+enumerator and we can call this
+upload uh new high
+school and it will take in a string for
+the username and an integer for the
+actual
+score and now the way you
+accesses web pages is using a variable
+called
+www and we can just call that www as
+well and this is equal to a new
+www and uh now we need to pass in the
+URL so we do this first by adding the
+web URL plus our private code since we
+don't want just anyone to be able to uh
+upload a new score so so we use our
+private code and then we use this
+command slash add slash plus the uh oops
+I need to end the string there plus the
+username and for the username we're
+going to use
+www. Escape URL to make sure that it's
+URL friendly and uh we'll pass in the
+username and then we add a slash
+and finally we add our
+score all right so the reason we're
+doing this all in a co- routine is
+because uh uploading to the database is
+not going to be
+instantaneous um we're going to have to
+yield return the www so this will uh
+wait until that's finished
+uploading and uh then we can check if
+there were any errors in the upload so
+um we can do this
+uh www has got a error string so we want
+to check if that is um empty so we can
+use string do is null or empty and we
+can pass in
+www. error and uh if that is the case
+then we can just print maybe um say
+upload
+successful otherwise we can print um
+error
+uploading plus the actual error
+message now let's just create a little
+uh public method called uh
+maybe add new high
+school and this will also take in a
+string
+username and an integer for the schore
+and all this is going to do is it's just
+going to this is what we'll call um um
+and then this will call the co- routine
+just that we don't have to say uh start
+co- routine each time we can just call
+the add new high score function so um
+start Co routine and just copy this name
+in as a
+string actually hold on we need to pass
+in uh two variables here so we can't do
+it as a string um instead we'll do it
+this
+way username comma
+score all right so now to test that this
+is all working
+Let's uh create an awake
+method and uh we'll say add new high
+school let's give it a username I'll
+give it my name
+Sebastian and a score say
+50 and let's add another two people
+maybe Mary got 85 and Bob got
+92 all right now let's go into unity and
+um because we're not really going to be
+using the game view I'm just going to
+drag that over there and the console
+view is going to be more important here
+so going to make that nice and
+big and uh let's run this and see what
+happens so we got three successful
+uploads let's go to our Dream L page and
+uh refresh the page and you can see
+we've got Bob Mary and Sebastian and uh
+their scores and they are automatically
+sorted from highest score to lowest
+score all right great so uploading is as
+simple as that um now let us look at
+downloading the
+scores so back in mon develop I am going
+to copy this entire upload new high
+schore code routine and uh I'll paste it
+down here and just rename it to
+something like download high scores from
+database and um it doesn't need any
+arguments so we can just delete that and
+instead of using the private code since
+we're not uploading we we can use the
+public code and we'll replace ad with
+pipe and the rest we can just
+delete so once again we will wait for
+the www to finish getting all the stuff
+from the from the site and uh this time
+if there is no error then we can print
+uh the information that it's fetched
+which is stored in www. text otherwise
+we can say error
+downloading uh plus the error message
+all right I'm going to do the same thing
+as we did for the upload new high score
+with this little sort of um helper
+method so I'll create a public void uh
+just call this simply download high
+scores and this will start the co
+routine we can just uh paste the name in
+there I'll do it as a string this time
+since there are no arguments to pass
+in and all right now just from the awake
+method after we've uploaded the scores
+let's say download high scores and going
+on to Unity let us see what
+happens so we have got three upload
+successful again and uh just looking at
+this text over
+here
+um we have got Bob Mary and sebasti and
+you can see how the uh text is formatted
+we basically got Bob then we've got a
+pipe or what you call it a vertical
+slash and then the score and then
+another vertical slash and then a whole
+bunch of other stuff like the date and
+and so
+on but what we're rarely interested is
+just these first two entries the
+username vertical slash followed by our
+score and also important to not is that
+each of these entries is on a new line
+so so we'll make use of that fact in our
+script we're now going to create a void
+uh called format high scores and this
+will take in a string which we can maybe
+just call the text
+stream and uh from this um point in the
+download high schools from database Co
+routine we're just going to say format
+high scores and we'll pass in the uh
+retrieve text
+all right so let us split up each of our
+high schore entries into its own uh
+string so we'll create an A String array
+um we can just call this um maybe
+entries and this will be equal to text
+stream dosit and uh we want to split it
+by line so uh the way we can do that is
+using a Char or character array
+um so we can say new character
+array and uh we open curly brackets and
+remember it's say single quote mark for
+a character and now we can use the um
+New Line symbol which is uh backwards
+sln and end the single quotation mark
+and end the curly brackets and now for
+our string split options we're going to
+say strings split options do remove
+empty entries and this will make sure
+that that um if there's like an empty
+line at the bottom that that doesn't get
+added as its own
+entry and now uh what we're going to do
+is we're going to go through each of
+these entries who will say for in I oops
+in I equals
+not I less than entries do
+length with I incrementing by One each
+time so inside of here we're going to be
+extracting the username and the score
+from the uh entries array and uh will'll
+be storing it in in some variable um
+let's let's create our own little uh
+data structure just to make things
+easier um make a public struct and we
+can just call this high
+school and this can have two Fields a
+public string for the username and a
+public integer for the
+score and now
+now let us create a public uh High
+schore
+array and we can just call this the high
+scores
+list and in our format high scores
+method we can
+say um the high score list is equal to a
+new high school array with a length of
+entries. length all right so now inside
+of this for Loop
+let's create a string array called um
+say entry
+info and uh this will be equal to
+entries uh we'll get the I uh index of
+the entries
+array and we will split
+this with a new character array the
+curly bracket thing again once again
+remember single quotation mark for a
+character and uh we're going to split it
+with this vertical line or pipe
+symbol so this is now uh split up into
+all of the sort of separate uh fields
+that that that I was showing
+earlier and um as we saw our
+username is going to be the first entry
+in that info so that's entry
+info
+Z and
+our score is going to be entry info one
+but um we're going to get this as a
+string so we need to pass this to an
+integer so we say int. pass and we pass
+in the string and that should all work
+fine so now let's say high scores list
+uh I
+is equal to a new high
+school and uh let's create a little
+Constructor over here um hold on I'm
+just going to comment that out so it
+doesn't give me funny line things here
+um we'll say public high
+schore and uh it will take in a
+string for the username and I'll just
+start it with an underscore so it's got
+a different name to uh this field over
+here and an integer for the
+score and now we say
+username is equal to underscore username
+and score is equal to underscore
+score and over here we can say new high
+school and now uh we can pass in our
+username and our
+score and everything should be great
+okay let's do a little print out to
+check that this is working uh so we can
+print high schore list I do
+username plus a
+colon plus high scho list I do
+score oops it's meant to be high scores
+list and let's run that to see if it's
+working and it is we've got Bob first
+place 92 Mary second place
+85 and uh last place is me with a score
+of
+50 all right so that was pretty simple
+to set up and we've now got a working
+high scores system um I do plan to do a
+part two where I show how to actually
+integrate this into a game um with a
+proper display and everything and as
+well as some modifications to the high
+score script to get some added
+functionality um but yeah that's
+everything for now I hope you have
+enjoyed um once again thanks a lot to uh
+kmen for creating the wonderful dream L
+resource and uh yeah I'll see you all
+next time cheers

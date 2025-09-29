@@ -1,0 +1,460 @@
+Hi everyone, welcome to episode 20. So
+drawing near to the end of the series
+now. I'd say maybe another five or six
+episodes still to come. Uh so yeah, hope
+you've been enjoying it thus far. Uh
+today what I'd like to do is get some
+simple recoil and reload animations
+going for the gun and also to just um
+fix up the aiming a little bit. So, I'm
+just going to go into the spawner and
+change the enemy count for this wave
+down to zero so that I can just sort of
+test things out without being harassed
+by loads of enemies. Um, so what I mean
+by the aim precision is just that the
+gun is slightly offent offset from the
+player center. So, of course, it's not
+aiming exactly at the crosshair center.
+So, just want to rotate it to look at
+that mouse point. Um, so I'm going to go
+into the gun script and just create a
+public method. uh called aim and that
+can take in a vector 3 for the aim
+point. And then we just want the gun to
+look at that point. So we can say
+transform dot look at aim point. Okay.
+So we'll want to call that from the
+player script since that has the mouse
+input. Um but as we've been doing in the
+past, all the input from the player is
+going to be rooted through the gun
+controller. So in the gun controller,
+we'll have
+public void aim also taking in of course
+vector 3 aim point and this will just uh
+first of all check if the equipped gun
+is not null I'll just copy that from
+here and then it will call equipped gun
+aim and pass in the endpoint all right
+so we can do that uh do that call in the
+player now so here where we get the
+mouse point we can say guncontroller do
+aim and pass in uh this
+point. Okay. So, if we try that out now,
+our aiming should be more
+precise. As you can see, it's it's
+looking exactly at the point. Um, one
+problem is that if we come too close, of
+course, the gun starts to sort of bend
+around and do all sorts of wacky things.
+So, uh, we'd like to sort of set a
+radius. Um, and if the sort of if the
+cursor comes too close to the player,
+then it stops aiming at the cursor. So,
+uh, let's let's just do a little print
+out of the distance between the cursor
+and the player, so we can see at what
+sort of distance the gun sort of starts
+behaving weirdly, and we want to cut out
+the aiming. So, when we're doing the
+distance check, we'll want to ignore the
+y-axis. Um, so let's just get two vector
+2s. So, we'll have a new vector 2 um for
+the cursor position. So that's point dox
+and point dotz. So once again just
+ignoring the y- axis. And from that
+we'll subtract a new vector 2 um for the
+players position. So uh that should be
+transform.position.x and
+transform.position.z. All right. So if
+we enclose this entire thing in
+brackets, we can now get the
+uh the magnitude of this vector which is
+just the distance between them. And
+let's print that out. So print and close
+all of that in brackets. Okay. So I'm
+going to go onto my
+console and let's
+see. Hm. Okay. So, at
+about once it once the value gets less
+than one, I'd say it's it starts
+um it starts rotating too much. So,
+anything greater than one is okay. Um
+so, what we can do is uh let's just cut
+out this little distance thing over
+here. Um and we'll put that in an if
+statement. We'll say if if that distance
+is uh greater than that threshold
+distance one only then will we actually
+aim and uh just because square magnitude
+is a little bit faster than plain old
+magnitude we'll use that and uh one
+squared is still one so we can just
+leave that and let's now save and see
+how that's
+looking okay so we've bypassed that
+problem that's Nice. So, the next thing
+to do is some little recoil animation.
+So, going to do that in the gun script.
+So, how this is going to work is in the
+shoot method. Each time we shoot, we're
+going to move the gun back a little bit
+and also maybe rotate it up slightly.
+Um, so say for example,
+transform.lo minus equals uh vector
+3. Times some value say 2. Uh later on
+we probably want to change this to a
+random value. So it varies slightly each
+time. Um and then now that we sort of
+kicked the gun back slightly, we want it
+to over time return back to its original
+position. So we'll create an update
+method to do
+that. So let's just add a comment here.
+This is to animate the the recoil. Um so
+we'll say transform.position position
+dot uh no not position dot local
+position is equal to and we'll use the
+vector 3 smooth dam function. So we'll
+pass in the current position which is of
+course transform.lo position and our
+target position which will be just where
+it started vector
+3.0 and then we need the current
+velocity of the smooth jam function. So
+we just create a little variable here
+vector 3 um recoil smooth damp velocity.
+So we never actually set that ourself
+ourselves. We just pass that as a
+reference into the uh smooth dam
+function. So ref recoil smooth dam
+velocity. And finally a smooth time
+which is just sort of how long it's
+going to take for the gun to return to
+its original position. So let's say.1 F
+for now. Um, so yeah, if we save that
+and try it
+out, just press
+play. You can see the gun is sort of
+kicking back a little bit, which is
+nice. Um, want to do a similar thing to
+just rotate the gun. Uh, so that would
+be on the X-axis, I think. Yeah, we want
+to rotate it up like that. Um, so I'm
+going to create a float over here for
+the recoil angle. So that would be on
+the x-axis. And uh when we shoot like we
+set the local position, we're just going
+to set the recoil angle equal to we'll
+say we can add uh 5° to it each time.
+And uh we'll maybe want to cap it at
+some maximum. So we can say recoil angle
+um is equal to math f.clamp
+uh pass in the recoil angle and say
+somewhere between zero and 30 for
+example. Um, we want to make all of
+these things public variables so that we
+can change them uh for each gun. But for
+now, let's just hardcode those.
+Um, so then we can say
+uh recoil angle is equal to. So we want
+to reduce the recoil angle back to zero
+over time. So it's equal to math f do
+smooth damp. Pass in the recoil angle,
+the target zero, um, current velocity.
+So we'll make a float recoil
+rotation smooth damp
+velocity. Okay. So pass that in once
+again as a
+reference. And then the time it takes to
+get back. So I'll just use 0.1 again. Um
+now if
+we if we save and try this out, it might
+not
+work. Um and yeah, it doesn't seem to be
+working. I'm seeing no rotation. And the
+reason for that is that
+um this aim method where it's looking at
+the aim point is completely overwriting
+that uh since this of course sets the
+rotation. So we can fix that by changing
+our update method to a late update
+method. So it executes after this aim
+method. So let's try that out now.
+Um, still not sure if we're getting any
+rotation. I think perhaps perhaps the
+reason is because I haven't actually set
+the rotation. Um, that could have
+something to do with it. So, let's say
+transform do.lo angles um
+is equal to
+transform.localer angles plus vector 3
+dot when we rotate on the on the xaxis.
+So, vector 3.ight multiplied by recoil
+angle.
+Um, it needs to be rotated negatively, I
+think, to go up in this case. So, I'll
+multiply it by negative recoil angle. Or
+maybe I can just change this to vector
+3le left. Let's do that. Let's do it
+that way. Okay. So, let's try it out
+now. And I think it's working. I'm
+seeing
+some Yeah, it's definitely working.
+Seeing some rotation there. Uh just to
+be completely sure uh that I'm not
+imagining it, I'll just change this
+recall angle something like 20. So it
+should be easily visible. Yeah, it's
+definitely rotating.
+Okay. So let's go ahead and just replace
+these things with some variables. So say
+a
+uh public vector 2 for the minimum and
+maximum um sort of kickback, whatever
+it's called in proper gun terminology.
+Um so I'll call this um
+maybe kick minmax. So I'll just use the
+x-axis as the min value and the y-axis
+as the max value. So over here we could
+say um minus equals vector3.forward
+times random.range between that
+kickminax.x and
+kickminax.y. Okay. And we want to do the
+same thing for the recoil angle
+um public vector to
+um recoil angle min max. And let's also
+have two public floats. Um the one for
+this value over here, the sort of um the
+movement return speed and the other for
+this rotation return speed. So, let's
+say
+recoil move settle speed. I don't know
+if that makes much sense. And public
+float recoil
+um rotation settle
+speed. Yeah, those or or instead of
+speed, it should actually be time in
+fact.
+Okay, those those names could maybe do
+with a little bit more thought, but it's
+okay for now. So, I'll paste those in
+here. That's the settle time, and this
+is the
+um the rotation settle time. Okay.
+And we can use our other variable over
+here, random.range
+um recoil. What did I call it? Something
+to do with rotation.
+I can't remember. Oh, was it angle? That
+was it. Recoil angle minmax.x.
+Recoil angle
+minmax.y. Great.
+Um, I'd like to give those some default
+values actually. So, let's
+say this is equal to 0.1. This is equal
+to 0.1 as well. This can be equal to new
+vector 2.
+um say somewhere between five and or
+three and
+five. This is equal to new vector 2
+between 05 and 2. Okay, just guessing
+some random values
+there. Let's go back into Unity and just
+make sure that we haven't broken
+anything. Nope, it still seems to be
+working. So, if we now just head on over
+to our gun prefab, um, we've of course
+got all of these little variables that
+we can play with here to affect the
+behavior of our recoil. Um, I'd like to
+organize things a tiny bit better,
+though. So, let's go back into the gun
+class and say, uh, over here, um, we've
+got all of our sort of main variables
+that define the behavior of the gun. Uh,
+then over here, we've got our recoil
+variables. So, let's just add a little
+header.
+um give it a name say recoil. Okay. And
+then we can maybe call these variables
+over here. These are kind of like the
+effects of the gun. So call that
+effects. And uh let's see that that
+should just help a little bit. Um keep
+things nice and organized. Okay. So I'd
+like to get a little reload system
+working now. So, of course, we're going
+to want to have an int for the number of
+projectiles that we can store in a
+single magazine. Um, so let's say
+projectiles per mag. And somewhere down
+here, we can have an int uh for the
+number of projectiles currently
+remaining in the magazine. Okay. And in
+the start method, we'll just want to set
+the remaining count equal to the number
+per mag. Okay. So then each time we
+shoot, we'll first of all want to check
+if the um if the remaining count is
+greater than zero. Okay. And then in
+this little for loop where we shoot all
+of the projectiles, we'll say that the
+uh number of projectiles remaining in
+the mag gets uh reduced by one each
+time.
+And we can say at the top that if the
+project tiles remaining in mag is equal
+to
+zero, then we just want to break out of
+the loop. Okay. So, let's go up here and
+create a bool to keep track of whether
+or not we are currently
+reloading. Bool is reloading. And of
+course, we don't want to be able to
+shoot if we're currently reloading. So,
+we'll say if not is reloading and the
+rest of the stuff. Um, so we'll create
+now a public
+void so that we can start a reload. And
+we also want a co- routine to actually
+animate that reload over time. So I
+enumerator animate
+reload like so. And the reload method
+will quite simply just call the the
+animate reload co- routine. So start
+corine animate reload. Okay. So at the
+top of this we'll say is reloading is
+equal to true. And at the bottom after
+we finish animating, we'll say is
+reloading is now equal to false. And
+our our projectiles remaining in the
+magazine is equal to
+uh the full magazine. Okay. So,
+um I'd like to have a slight pause once
+once we call the reload method. Say it
+pauses for 2 of a second. So, yield
+return new wait for seconds. two. Okay.
+And then it can actually start the
+reload animation. So we'll want to have
+a float percent for how far into the
+animation we are. And we'll have a while
+loop while percent is less than one
+since when it's equal to one uh we
+finish the
+animation. And we can have a float
+reload speed is equal to um let's go up
+to the top and create a public
+float. public float reload time. Okay,
+so maybe a normal reload takes.3 of a
+second.
+Um, so the speed will simply be 1
+divided by the reload time. So then
+inside of the while loop, we'll of
+course want to say percent plus equals
+time dolta time multiplied by the reload
+speed. Okay, and we'll want to have our
+yield return null. So it waits until the
+next frame before continuing the Y loop.
+Um, so we want to animate the gun simply
+rotating up and then rotating back down
+again. So we want a value that as
+percent goes from 0 to one, that value
+goes from 0 to one and back to zero. So
+we had a similar thing um in our enemy
+script in one of the early episodes. Um,
+what what's that error message that I
+was getting there?
+Um, oh, this should have double
+parenthesis there. Okay. Um, so let's
+open up the enemy
+script. Uh, so I can show you what I'm
+talking about.
+Um, in the attack method, we had this
+thing over here, this float
+interpolation, and we had this parabola
+uh that we're calculating over here to
+just go from 0 to one and then back to
+zero. I'm just going to copy that and
+use it in the gun class over here. Um,
+so just paste that in. Float
+interpolation. And we can now use that
+to set our current reload angle. Let's
+say float reload angle is equal to math
+f.lurp from zero to our max reload
+angle, which is a variable we'll create
+just now. Um, using interpolation as our
+percent. So since interpolation goes
+from 0 to one back to zero, uh our
+reload angle will go from zero to max
+reload angle back to zero. Okay. And so
+now we just need to set our actual
+rotation to that reload angle. So we can
+say transform dot uh local oiler angles
+is equal to the rotation at the start of
+the animation. So, initial rot uh which
+is a variable we'll also create in a
+moment plus vector
+3.ft multiplied by the reload angle we
+calculated. Oops. Reload
+angle. Okay, let's create those two
+variables in red. So, vector 3
+initial rotation is equal to
+transform.lo local oiler angles at the
+start of the co- routine and then the
+float max reload angle. Let's say it
+rotates
+30°. Okay, let's try that out. Um, so
+we'll want to reload
+automatically if we detect that we have
+no projectiles remaining in the
+magazine. So we can say if we're not
+already
+reloading
+and if our
+projectile remaining in mag count is
+equal to zero then we can call the
+reload
+method. Um we'll also want to be able to
+call this from the player script. Say if
+the player presses the R key for
+example. So, we'll go into our gun
+controller and as we have in the past,
+we'll create a public void reload method
+here. And we'll check if the guns not
+null and then call
+reload. Okay. And then we can call that
+from the player
+script which is over here.
+So here by our weapon input, we can just
+say if input get key down say
+keycode.r. Then we call
+guncontroller.reload. All right, let's
+try that out. So let's go into our gun
+prefab and we'll want to set our
+projectiles per mag. Let's say 10
+perhaps. So now if we press
+play, we should shoot 10 and then do
+that reload. So that that looks quite
+nice. Um can also press R at any time to
+do the reload. Um we could maybe just
+stop it from reloading if the magazine
+is currently full. So uh back in the gun
+class uh this reload method can say if
+first of all we're not already
+reloading and if our
+um remaining number of projectiles is
+not equal to the full number of
+projectiles per magazine. Okay. Okay.
+So, in that case, we start our new
+animation. And uh just to be just to be
+safe perhaps uh when we're aiming, we
+can say that we don't set the aim if we
+are currently reloading just so that
+there's no chance of that ever uh
+overwriting our reload animation. Cool.
+So, that should be all working nicely.
+And uh yeah, I think we'll leave this
+episode there and I'll see you guys in
+the next one. Cheers.

@@ -1,0 +1,628 @@
+thanks to my patreon supporters for
+making videos like this possible as well
+as exclusive videos you can only get
+over there for as little as a dollar a
+month thanks and now on with the show if
+you have been on the internet in 2024
+chances are you've come across some form
+of modern artificial intelligence its
+automated tendrils have now reached into
+every facet of online life as every
+company even vaguely related to Tech has
+veered direction to get in on the latest
+silicon Al Gold Rush Amazon has an AI
+chat bot now I can't for the life of me
+figure out why I mean at least in pulpy
+sci-fi AI would gain sentience and see
+humanoid robots and mechs Rise Up
+Against Humanity the reality we
+experience on the other hand is mundane
+it's boring but it's honestly far more
+Insidious one more stage in every part
+of the internet being centralized
+funneled through a handful of content
+platforms controlled by a handful of
+billionaires and all made worse for it
+the web is less usable and the humans
+capable of fixing it have been replaced
+by yet more chat Bots just trying to
+string together cogent sentences using
+data sets comprising work stolen from
+everywhere imaginable I mean my videos
+have been used by training models
+without my knowledge or consent in some
+areas sure the tech is advancing at a
+legitimately worrying rate even beyond
+the obvious ethical concerns of Simply
+Comm Deering someone's likeness deep
+fakes and voice modeling surface
+problems that say a justice system
+reliant on video evidence seems
+categorically unprepared for I don't
+think it's unrealistic to say that
+entire aspects of society as we know it
+are going to have to be re-evaluated in
+the face of this stuff with next to none
+of it being for the better and
+governments showing no real interest in
+regulating these companies to begin with
+in Creative Fields however while Tech
+CEOs are pushing AI into a position of
+similar ubiquity at this point it feels
+very much like these companies are
+rushing into something the results of
+which haven't been proven to their
+customer base in any meaningful way take
+the games industry where generative AI
+seems to be the nut that everyone is
+attempting to crack in their own manner
+graphics cards and processor
+manufacturers are seeing massive surging
+in both share price and environmentally
+catastrophic power consumption as they
+steam ahead with so-called AI ready
+chipsets and neural power units the talk
+of players getting to control their own
+experience with a game shape the very
+foundations of it as they see fit seems
+as frequent and remarkably similar to
+the rhetoric you saw around NFS a couple
+of years back where people could import
+their items from elsewhere to make the
+game more ident identifiably their own
+but regardless of this Vision it seems
+the most we've gotten so far when it
+comes to generative AI in games has
+mainly been limited to NPCs utilizing
+language learning models like chat GPT
+to generate realtime dialogue and voice
+acting to accompany it with a view to
+generating entire quests on the Fly and
+endless content Mill and the results
+have been as stilted as you'd expect San
+Francisco tech company decart is that
+what they're going for deart Dart well
+assume they're going with decart for now
+that company however has other ideas
+instead going one step further and
+attempting to cut out the middleman or
+middle engine and developers in this
+case and just generate a whole game
+before your eyes this isn't just a
+future Target on a presentation slide
+either the company has made available to
+the public a version of what it's
+calling the first realtime generative AI
+open world model in the form of Oasis a
+new era of realtime generative
+experiences enabled by Cutting Edge AI
+efficiency if the website is to be
+believed and what is the product of such
+lofty descriptors well it's Minecraft of
+A Sort like basically all of what are
+referred to as AI models at this point
+it's drawing from something that already
+exists that it was trained on and I
+guess a popular game with with a simple
+recognizable visual style is a good if
+ethically questionable place to start
+demoing the tech and after seeing a clip
+doing the rounds of said Minecraft world
+disintegrating in what seems like real
+time I knew this was something I had to
+check out for myself and well it's bad
+you know it's bad but you might not
+understand how bad it's bad in a way
+that got me thinking more widely about
+where we're even at with AI and very
+views of technological advancement as it
+relates to Art versus consumerism our
+views of emerging artistic media both
+then and now what that media is driven
+by in short this thing sent me into a
+bit of a spiral and I hope you'll come
+along for the ride as I try to explain
+it all certainly not from the
+perspective of someone who understands
+the technical fundamentals at play here
+I don't and that doesn't particularly
+move me either way but as a player
+presumably the kind of person these
+companies ultimately want to get on site
+at least eventually at some point you
+imagine they will be trying to sell us
+this stuff and if Oasis is anything to
+go by boy do they have a hell of a job
+on their hands it's hard to know where
+to begin here because its problems are
+so numerous and compounding that each
+problem brings to mind a whole new
+problem to deal with I guess first off
+to say that Oasis is something you play
+is already a bit bit of a misnomer the
+website touts itself as an interactive
+AI video game model but the most
+accurate way I could describe it is that
+you are placed in what if you squint
+hard enough you might be able to vaguely
+term control of an AI video generator
+materializing a series of images in
+close to real time it's that if someone
+typed Minecraft as the prompt but
+crucially at no point does it feel like
+you're actually playing anything because
+and I'm not exaggerating here if we are
+to briefly judge this as a game purely
+for the sake of argument by so many
+metrics it is by far the worst game I
+have ever played the least responsive
+the least readable the least coherent
+the most broken indeed once you get past
+the ambient synth pad lilting underneath
+the galactic screen saver promising a
+peak into the future of what AI driven
+game development can offer you select
+your Minecraft biome and as the tiny
+browser window whisks you to what
+appears to be a pre-rendered image for 5
+minutes you're dropped into a world I
+think because literally as soon as you
+are plunked into this visual mush any
+preconceived notions of how you might
+play a game go out the window and not
+because they've been replaced with a new
+exciting Paradigm of control no it's
+that this isn't a game it's the realtime
+video equivalent of a typical language
+learning model not sentient not
+intelligent or showing any spark of
+creativity but simply taking an image
+referring it against the data set it's
+been trained on and then producing
+another image to replace it and in the
+process to the best of its ability
+trying to remain coherent to the best of
+its ability and with that in mind think
+of the kinds of visual nonsense that act
+as a dead giveaway for any AI generated
+image like weird hands with too many
+fingers or text appearing as garbled
+gibberish and imagine that applied to
+every single frame of a video game
+you're trying to play where crucially
+the rules of that game what defines the
+very ground you're even stepping on
+melts away just as rapidly in short to
+try and play this as you would do
+Minecraft simply does not work press the
+left Mouse button to hammer away at
+block an action that in the regular game
+would see a few swings carve out a
+rigidly defined chunk of this cubic
+World leaving an item a crafting
+material ready to collect to use an
+easily definable visually recognizable
+process this is a game largely aimed at
+children after all in Oasis press that
+same Mouse button and it's a complete
+dice roll as to whether any recognizable
+action will even occur let alone be sure
+shown to you more often than not the
+texture will just start shuddering and
+morphing and being consumed by the
+writhing textural Mass similarly
+enveloping you there have only been a
+few occurrences in my entire play time
+where I have hammered on a block and it
+has disappeared in roughly the way you
+would expect it to try to place a single
+object a block or item you know the
+Craft part of Minecraft and I can almost
+guarantee you will not succeed your item
+will instead float away into the jittery
+ether like tears in erratically
+flickering rain but you know it's not
+like you could even reliably choose an
+item to place because inventory is
+simply not a consideration the
+associated text is that all too familiar
+nonsensical jumble accompanying what
+appears to be a completely random
+constantly shifting series of items
+warming their way around of vaguely
+recognizable crafting interface
+navigated via a cursor that once in a
+blue moon might go somewhere resembling
+the direction in which you point it for
+a second or two maybe before it melts
+away like everything else in this
+nightmare and you know what's funny is
+that at the side of the tiny window in
+which you play is a notice promoting the
+company's Discord server in which they
+apparently run competitions as to who
+can perform a certain Act in the world
+first and while I'm not joining that
+server I would be absolutely fascinated
+to know if anyone has managed to achieve
+any of them because what would normally
+be fairly trivial tasks in Minecraft in
+Oasis seem like physical impossibilities
+like say you did come up against a
+dragon in the 5 minutes you got to spend
+in the world before you got kicked out
+of the server how would you be able to
+reliably keep it in frame long enough
+that it didn't shift into a brick wall
+texture or something how would you
+interact with it in a way that the
+program was able to recognize your input
+as an attack and how in the infinite
+possibility realm of what the next frame
+will be would the software process said
+input what data set is it even drawing
+from to generate the vague idea of a
+Target the game Minecraft stolen YouTube
+videos of Minecraft as I hope you can
+see the most fun fundamental of
+mechanical interactions in any normal
+game pressing a button and expecting a
+response from the software are here
+subject to such an incalculable
+unknowable array of variables more so
+than any other game that there is almost
+zero way to accurately predict how the
+next frame will fundamentally alter the
+very world you inhabit let alone solve
+the simple problem of did my attack
+connect with a Target the the very
+concept of attack connect Target shift
+entirely on a literal frame byf frame
+basis in AI Minecraft you might see a
+point of interest only for the game to
+immediately tell you that you didn't
+this AI video game does not allow you to
+trust the most basic of sensory impulses
+and while people have described its
+logic resembling that of a dream I
+really think nightmare is the word for
+it the world doesn't so much evolve with
+everything frame as it decays rots
+before your very eyes plants previously
+designed to bring color to this world
+live out their entire life cycle in a
+second welting and warping and
+corrupting the rest of the world in the
+space of a few frames the soil textures
+below you wri against the constraints of
+physics like some pulsating brain matter
+trying to swallow you as it does the
+vague shapes of animals and enemies
+nothing can harm you here in the
+traditional video game sense and yet
+every moment is a torture inflicted
+beyond all things because everything
+about you your senses your control the
+markers of your well-being are all
+subsumed into the computational viscera
+less cozy more cronenburg long live the
+new flesh and before we continue I'd ask
+you bear with me here because I'm going
+somewhere with this but on some level I
+find that kind of fascinating I mean
+look this is not a video game you boot
+up and play to have any degree of
+coherent intelligible fun quite the
+opposite actually on its surface it's
+one of the most confronting ouse ordeals
+I've played in the same way that say
+harsh Noise music doesn't allow you to
+get comfortable in a rhythm or at the
+very least consistently coaxes your
+pattern addicted brain into trying to
+find one if we very Loosely Define a
+game as a set of constructed rules with
+which we interact with an environment
+then almost never has a game seen those
+rules shift beneath you so incessant on
+a frame by frame basis you are never
+allowed to get comfortable enough to
+figure out what it is the game wants you
+to do because the nanc you've given this
+Frame any thought what world you are
+running through has been
+catastrophically irreversibly contorted
+into something unrecognizable but for
+the occasional glimpse of an errant
+voxel passing you by like the Stargate
+in 2001 A Space Odyssey acting as the
+most fleeting of visual signifiers that
+this ostensibly is supposed to be
+Minecraft you're quote unquote playing
+in a total experiential vacuum separate
+from any context of how the tech was
+formulated and created one could
+feasibly argue that in an experimental
+sense there is something to be said for
+a game this genuinely destabilizing but
+the issue is that and while what I'm
+about to go into certainly doesn't get
+you all the way there labeling something
+as a certain kind of art usually
+requires at least some cursory reading
+of intent again to return to the
+previous example anyone can technically
+make noise with a speaker and a loose
+cable and look I've been to enough noise
+shows to know that so much of it
+absolutely sucks but what separates the
+deep from the chaff in my mind is this
+vague idea of questioning whether you
+have the fortitude to live noise as an
+artistic practice to dedicate yourself
+to it fully to give yourself over to
+that chaos push it beyond the boundaries
+of comfort popular taste or even safety
+in some cases to embody all of that as
+its own aesthetic of Confrontation it's
+the intent behind what you're doing and
+setting aside the question of how you'd
+even begin to talk talk about intent
+when it comes to a machine chewing up
+and spitting back at you a fact simile
+of previously captured Humanity the
+intent behind that machine and its
+development could not be any more
+different to what you end up
+experiencing you know Tech Bros aren't
+celebrating Oasis because it
+successfully recreates what it's like to
+exist in a nightmare a piece of
+deliberately punishing art aesthetically
+akin to the harshest of music and and
+literature the most aggressively
+postmodern visual art they made this
+because they wanted to show that you can
+generate coherent functioning video
+games in the moment with a machine that
+you can play them with AI that with that
+AI classic game engines become a thing
+of the past they wanted this to be fun
+Breezy they wanted to prove that you
+don't need humans to make games to play
+Minecraft this notion that AI might one
+day be Advanced enough to generate games
+in the moment is something that so many
+companies are wholly banking on
+investing everything they've got into so
+many people have already had their
+careers their lives entirely derailed
+because they're considered Surplus to
+requirements when the higher ups see
+that a machine can do all the hard
+creative work for us right just so that
+they can then Waltz into boardrooms and
+tell shareholders look we've got a fancy
+new thing that means that we don't need
+to pay those pesky salaries and then
+they can just watch that precious growth
+curve Ascend ever steeper and it's all
+in service of a product that is only
+usable in the loosest possible sense you
+can load it up you can technically
+change what the image in front of you
+looks like although your influence over
+that is to afford this sham a level of
+Charity it has neither earned nor
+deserves tenu is you can use it to look
+at the worst possible Minecraft video
+ever recorded while YouTube servers
+apparently go haywire and your internet
+is gobbed and it's all for Minecraft a
+game that already uses procedural
+generation that was already perfectly
+capable of creating entire worlds in
+seconds worlds that are random but that
+share a coherent readable visual style
+because a human being was able to curate
+and Define that style humans already did
+the work this just takes that work and
+makes a version that's not only inferior
+but completely illegible it's not even
+an artistic failure it's somehow worse
+it's nothing you know recently I watched
+a 1985 interview between Larry King and
+band leader and drummer extraordinaire
+Buddy Rich where the force of nature
+both on the kit and notoriously away
+from it was asked about his thought
+thoughts on then modern music an aging
+buddy in the last couple of years of his
+life not long following a quadruple
+bypass surgery resulting from a second
+heart attack makes a distinction between
+electronics and what he calls real music
+by the80s in the minds of many players
+such quote unquote real music was in
+danger of being replaced by the
+synthesizers and drum machines that
+characterized the pop rock and New Wave
+dominating the charts back then there
+was a real anxiety that musicians
+themselves would be shifted out in favor
+of said machines that Reliance on
+electronics represented a lack of
+artistry of skill of humanity that it
+represented a deadening of a once
+vibrant art form and of course looking
+back such anxieties have proven more
+than a little quaint their mouthpieces
+wreaking of a kind of snobbery bordering
+on ignorance you know music made by
+humans didn't go anywhere even as the
+technology advanced in the following
+decades what we saw was a democratizing
+of tools once and arguably still heavily
+gatee kept by a vampiric music industry
+interested in nothing but raw Capital
+not only have more people gotten to make
+music now that home Studios have become
+more accessible and widespread you do
+still need to learn them to get the most
+out of them and above all else the idea
+that electronic music is isn't real is
+utterly ludicrous hell Jazz before it
+merely a few decades prior to the
+interview in question was itself being
+decried as an explicitly lesser Savage
+art form that's the words of the New
+York Times right there it's enough to
+make you feel a bit queasy if not for
+the explicit racism then for the fact
+that electronic music like jazz
+previously has been and continues to be
+responsible for some of the most
+genuinely transcendent art ever produced
+and I say all of this because as we've
+seen across all art forms across all
+media the new cultural or technological
+thing has consistently been heralded as
+the harbinger of Doom for art for
+civilization and as such the immediate
+dismissal of such developments in the
+realm of games without at least some
+consideration of the potential to
+descend into a similar kind of lism
+gives me pause but see even then we use
+the term Lite as interchangeable with
+technophobe which is not the case lism
+was a labor movement in which automated
+textile Machinery was targeted and
+destroyed not simply for existing but
+because its explicit purpose was to
+replace and discard these skilled
+artisans for the purpose of making the
+owners of the Mills more money and
+leaving the workers to rot the Lites
+weren't anti-progress they were PR labor
+and that is where the difference between
+the backlash against things like music
+technology and the response to AI
+expressly differ in my view advancements
+in music tech still require learning and
+harnessing of that knowledge there's the
+reason certain university courses teach
+digital audio workstations as their own
+instrument now such advancements helped
+bring a notoriously exploitive industry
+to its knees it's difficult to make
+money from music music from art but it
+was always difficult at the very least
+thanks to advancement in tech there is
+more varied music being produced than
+ever before you watching this right now
+could take your mobile phone out of your
+pocket and shoot a movie with it if you
+wanted that's progress as far as I'm
+concerned but AI on the other hand is
+attempting to replace creatives workers
+directly there was all the potential for
+such tools to Aid in creativity to
+handle the mundanities of the
+technological process in a way that let
+people strike more purely at their
+artistic Pursuits and ideas instead
+controlled by billionaires that only see
+dollar signs that very creativity became
+the immediate Target and now we still
+get to do all the mundane work of trying
+to navigate our way through this slop
+the music industry's excess and
+inherently exploitive nature was laid
+bare by technology more music exists
+because of it music free from the
+constraints of having to appeal to
+corporate interests and popular
+sentiment largely manufactured through
+crafty forms of definitely not Peola to
+begin with AI on the other hand has
+already directly resulted in less people
+making less games it is a means for
+billionaires to wrestle back and hoard
+that control from creatives when all
+else fails and in their stead we are
+left with AI Minecraft and this is what
+we keep getting told by said
+billionaires the exciting future of this
+industry of every creative industry it's
+the kind of Outlook that should make you
+Despair and yet weirdly I somehow come
+away from this Oasis experiment with a
+certain uneasy hope well I certainly
+feel awful for those previously
+mentioned employees who have been thrown
+under the bus in pursuit of this
+nonsense and well I do think things will
+probably get worse in that regard before
+they get better there's only so far that
+companies can realistically push this
+sure the tech will improve with time but
+at some point the required investment of
+resources to get the tech to that point
+will be more than shareholders are
+willing to grin and bear more money than
+they were paying the Legion of laid-off
+workers to begin with you know when the
+best that these long gutted companies
+can produce is still Minecraft but
+notably worse when the absolute best the
+machine can muster will still be subject
+to a level of technical instability not
+seen in even the most infamous of
+unoptimized AAA binf Fires at the very
+least I think people players will find
+themselves truly yearning for the
+creativity the humanity that this medium
+was built upon it will be harder to make
+money doing it but people will still
+want the real thing and sure the CEOs
+that got us to this point will have long
+since jumped ship to ruin some other
+industry but theyy if those morons those
+enemies of art can't recognize the
+significance of what they're so
+viciously trying to tear down if that
+very notion doesn't tug at their soul
+with the ferocity that depriving people
+of jobs ridding Society of beauty and
+meaning deserves then they were arguably
+never human to begin with thank you all
+so much for watching be sure to like
+subscribe all that Daft YouTube stuff it
+really helps the channel and it means
+the world a massive thanks as well to my
+patrons who you can see on screen and
+are all getting access to exclusive
+fully produced videos that aren't
+available here your continued support is
+what allows me to keep going with the
+work I do on this channel and I
+seriously cannot express how grateful I
+am for that you are all the best special
+thanks go to Mark B writing Aron vuk
+Michael tritz Alex O Sullivan Rickety
+Cricket Cameron ceros Don McLean Urban
+cheese Charles J Leu alist Dunn votus
+karsus Dolly Bowman young Condor David
+Carston Tom Webster danis soskis Jordan
+Midler Christopher fary Nicholas Vu yoga
+shande Joel anzone Leia chinello Captain
+KB Dylan Robinson Bryce Snyder cpage
+melt limited David Burk n in Palos
+Timothy Jones car Christensen Matthew
+Grover Shard fire Lyn Browning Dallas
+keen and Charlie Yang and with that this
+has been another episode of writing on
+games thank you all so much for watching
+stay safe and I will see you all next
+tap

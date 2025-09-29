@@ -1,0 +1,407 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 16 in the how to make a 2d
+platformer course in today's video we're
+going to take a small break from all of
+the coding and upgrade our project to
+the all new Unity 5 so if you are fully
+confident in your ability to do this on
+your own and uh fix any errors if there
+are some uh please just skip this video
+I just wanted to really show you how to
+to do this because uh some might find it
+uh a bit scary to do themselves so
+that's what we're going to be doing
+today I'm also going to talk a bit about
+what the new features are and how we
+might uh want to use them in our project
+and we're also going to update the AAR
+pathfinding project folder because
+that's a bit outdated so that's what
+we're going to do today and again if if
+this is not interesting to you just skip
+ahead uh on to the next video where I'm
+sure we're going to be doing more enemy
+stuff cool so as always if you have any
+questions throughout this video go over
+to forum. breast.com uh to get your
+questions answered so Unity just
+released Unity 5 um they've been hinting
+at it a lot and uh there's already a lot
+of content on it out there um but uh of
+course we are going to be using it in
+this uh tutorial series and uh I might
+also do a um new series specifically
+covering things in unity 5 if that's
+something you want to see leave a
+comment in um down below because I
+really want to know if if that's
+something you're really interested in or
+if I should put my focus
+elsewhere but without further Ado Let's
+uh first off opened up uh our browser
+head over to unity3d.com uh you can see
+that right now they're showing off Unity
+here so you can simply uh hit the get
+Unity 5 button or hit get Unity up here
+and the unity is now split up into uh
+well two editions uh for normal Indies
+and Studios then you also have for
+interprise education and all that but
+for most people it's going to be split
+up into two editions that's the personal
+Edition and the professional Edition and
+the big change here is that the personal
+Edition will now feed uh now has all
+engine features so stuff that wasn't uh
+usable before such as uh soft
+Shadows um uh different rendering
+techniques image effects uh writing uh
+textures um there what else was there
+that's a lot of stuff streaming asset
+asset bundles all kinds of stuff that
+was before a pro feature is now included
+in the personal Edition so all that the
+unity uh that that really CH changes
+about the unity engine uh from the
+personal and the professional Ed ition
+is stuff like um analytics and that kind
+of external support some some Cloud
+building the team license of course um
+then you have the theme and uh then the
+customizable Splash uh screen so uh but
+for most most people personal Edition is
+going to be just fine so let's hit free
+download there and you can download the
+installer here I've already done that
+and I've already installed Unity so once
+you have done that click double click
+Unity 5 and it will prompt you with the
+new Opening screen here where you can
+either create a new project or open
+another one and uh what I want you to do
+now is just go ahead and make a backup
+of uh your project as is so head over to
+Dropbox or wherever you have it stored
+find the project I have it here simply
+contrl C or and then paste it elsewhere
+uh or if you're using some kind of
+Version Control System such as GID I
+suggest you go ahead and make a commit
+now so once you've done that uh simply
+hit open other then navigate to your
+folder find it here select folder hit
+upgrade and it's going to do some
+calculations now I'm just going to make
+sure that uh my Dropbox syncing is
+paused and uh just tell it that you've
+made a backup so just go ahead and
+update the API because uh inside of
+unity itself uh some API things have
+changed that means that some of the ways
+that we write code has changed in unity
+and uh this is mostly to do with uh the
+get component stuff uh now you don't
+have these easy accessors such as a
+transform or such as a rigid body with a
+small r instead you have to do get
+component rigid body um just to make
+things more
+clear um but it's going to go ahead and
+update that for you and uh in a sec it's
+going to open up our project here so
+this is what it looks like Unity 5 if
+you have uh some text rendering issues
+which I which I had when I tried this
+out before uh simply uh restart uh unity
+and it uh it should work but uh let's
+just dig right into it uh let's try and
+hit play Just maximize some play for now
+and uh see if this works and indeed it
+does we actually have have no compiler
+errors which is uh really awesome that
+means that we can focus on some of the
+cool stuff that uh that has come with
+unity5 one thing I want to go ahead and
+do though is uh just update a the AAR
+pathfinding project uh it might prompt
+you to do this when you open it up it
+might have a big green update button if
+it doesn't which it did not in my case
+um sometimes that for some reason
+doesn't uh really happen all you need to
+do is delete Del the folder we should
+see an error here yeah uh saying that it
+cannot find the name space because we've
+just deleted it then go uh on to the
+internet and search search for AAR
+pathfinding and uh whoops not Wikipedia
+here we're going to go to the official
+website which is this one and uh we're
+going to go and download it and we're
+going to download version
+3.6 it's going to download here open it
+up in this zip file
+navigate through the folder and just
+double click the unity package and it's
+going to import it inside of unity
+simply hit import and it's going to do
+all of the hard stuff for us so let's
+just wait for this to correctly import
+and it's going to be ready about now
+cool and again here an API update is
+required so simply say that you made a
+backup and just go ahead and update it
+and it's going to do that and in just a
+sec a it's going to be done there we
+have it it removes the errors and there
+we go so now the uh project here is uh
+fully updated and uh ready to use and if
+you don't believe me you can of course
+hit play and see that this is indeed
+working so that was pretty much
+everything that we need to do in this
+video what I want to uh to just take a
+moment to show you now is what this has
+actually changed about our project first
+off it's done some
+quite a few actually optimizations
+behind the scene stuff like
+instantiating prefabs is much easier on
+the computer now uh so you can be a lot
+more free about when you instantiate
+things
+also uh it made some uh a few changes to
+the API as I told you which we are uh
+probably going to run into at some point
+uh and a really cool thing it did this
+was before a pro feature but of course
+this is not
+in the personal Edition is that uh when
+we hit play right now what it actually
+does behind the scene is it takes all of
+the different Sprites here all of the
+different Sprites that we have in our
+scene and it combines them into one
+large texture which is called the Sprite
+Atlas as we've talked about and what
+this does it's it is it basically saves
+us a whole bunch of draw calls uh you
+can see our calls um and uh they are
+much much fewer than they were before
+actually I I run ran a test and right
+before upgrading uh I had a draw call uh
+count of about
+34 and now it's uh it's actually under
+10 and um draw calls optimizing draw
+calls will really save out on uh
+computer rendering time uh especially on
+mobile devices so that's a really
+awesome thing to have for free now
+another cool thing that I want to show
+you and I'm really going into the 2D
+stuff here because uh the 3D stuff such
+as Global illumination and uh the whole
+new lighting system physically based
+rendering and all that there spent
+plenty of Courage on that so I just
+wanted to keep it really specific for
+this tutorial another thing that is cool
+that we can now have are image effects
+so uh if we head over to our camera we
+can actually add some image effects onto
+this so let's right click our project
+hit import package and go on
+effects and it's just going to start
+importing here so we'll wait for that
+has quite a lot of importing and and uh
+processing going on in this video that's
+okay and it's going to import all of the
+different uh image effects uh that is
+created by unity um but really you can
+use any third party effects now you can
+find some on the internet and just drag
+them in this was of course before a pro
+uh feature and now we can select our
+camera hit add
+component go under image effects and uh
+you can see we have all kinds of cool
+stuff here uh first off you'll notice
+that if we go on camera and hit hit
+vignet and chromatic operation this is
+an effect I really like on 2D games uh
+we can do uh a cool camera Vic Ned and
+of course
+you can bump this to whatever you want I
+want something like
+0 um six
+maybe just to give it that cool fall off
+um around the edges I think that looks
+pretty good we have some fall off
+already uh in our background but it's
+nice to have it on the other elements as
+well and uh what you can also do if you
+want to is you can blur out the corners
+can see if I really exaggerate the
+effect what it does and I just want to
+do this uh a tiny bit we also have the
+blur
+distance and uh I'm we are not going to
+mess too much with that I think uh 0.75
+is actually quite fine uh but the uh
+amount is going to be bumped down quite
+a bit here so let's see what looks nice
+I will try I think even one is too much
+let's let's try
+0.3 yeah that just gives it a a very
+subtle uh cool smoothing effect make it
+makes it look kind of futuristic which
+is of course what we are going for or at
+least what I'm going for and uh yeah you
+can play around with the rest of the
+image effects uh we are definitely going
+to be using some at least I hope uh for
+example if our uh we're going to
+implement some shooting uh some cooler
+shooting effects uh like if we're going
+to have grenades or something then uh
+the bloom effect would be really awesome
+uh and uh this is is in general a really
+cool effect that you should have a look
+at I mean you can just adjust the
+threshold here and then make some cool
+flashing um so that's a really awesome
+one another really cool looking one is
+the um grayscale effect so if we go
+under color adjustments select gray
+scale you can just gray out the image
+it's it's that simple and uh one that
+you're probably going to be using a lot
+is on your color adjustments and then
+color correction curve CES and uh you
+can see right now it looks really bad
+but if we go in here and change all
+these to the linear
+prefab or a preset it's going to look
+just as it did before that's going to be
+no change and then you can change the
+saturation manually you can change uh
+the red tones and how they fall off
+create some interesting effects here you
+can of course uh edit this just the way
+you wanted
+to just wanted to show you what this
+looks like so um really have a lot of
+fun with this it's it's super awesome
+but for now I'll just leave the vicet on
+there of course if you are rendering
+actually I want to bump down the the
+bluring to something like 0.2 if you are
+uh publishing planning to publish uh to
+a mobile device I would completely leave
+uh effects out of the picture
+um yeah um or at least not overdo it
+cool uh so that was another cool feature
+another thing I just quickly want to
+mention is that we now have an audio
+mixer which you see here and uh we can
+go ahead and create a mixer here later
+and where you can um mix all of the
+different audio channels and that's
+going to be really handle handy once we
+start uh making music for our game and
+really mixing all of the different
+sounds together I'm uh just going to
+close down uh this tab here and delete
+it um delete this folder here that
+something I was messing around with
+earlier it's uh the UPA toolkit the um
+pixel out toolkit that I've made I've
+just try to implement it here I think
+we're going to be using it in a later
+video and uh then at last we have the
+profile here and this is actually really
+really cool because what the profiler
+does is it allows us to have a look at
+what
+um basically a breakdown of our
+application what takes time on this CPU
+the GPU what stores uh what uses a lot
+of storage in memory um is the physics
+uh system doing too much it really
+breaks down our application and allows
+us to find just the places uh in in our
+game that needs our attention when it
+comes to Performance so if we
+click uh here to open up the profiler
+and just talk it here what we're going
+to do is uh we're going to make sure
+that it's set to record then we are just
+going to play through uh a tiny bit of
+our game can maybe just jump around do
+some
+shooting uh and then fall down wait to
+respawn and uh now let's stop this we
+can go through the profiler and you can
+see that it made this timeline and this
+is actually functioning in real time but
+I just wanted to uh play through and
+then show you this but you can of course
+dark it down here and then watch just
+watch it go as you play through you you
+see that it it uh makes this timeline
+where you can see all of the different
+um parts that make up your game and uh
+the spikes in when they are using uh a
+lot of of
+resources and for each frame if we focus
+on let's say this Frame you can see what
+took a lot of time uh and what required
+a lot of computer attention sort to say
+uh so what we can do here is we can turn
+off vsync here that's the yellow part
+that's not really important for us we
+can turn turn off others we can even
+turn off rendering physics and all of
+that to only focus on the scripts and
+this really allows us to see exactly
+where when and how it spends a lot of
+time executing the script that we have
+created so let's see we have a spike
+here and that's in the behavior update
+you can see that AAR is here spending
+quite a bit of time uh it's actually 12
+milliseconds uh on updating uh the route
+that we are that the enemy is taking and
+then we are pretty flatlined until until
+we hit another Spike here where we again
+see AAR spending a lot of time so it's
+it's very clear to us here that the
+thing that is is really spending um the
+Computer Resources script wise is the
+aop pathfinding algorithm and that of
+course shouldn't come as a shock doing
+these calculations uh path calculations
+is pretty taxing but once you start uh
+expanding on your game it's really easy
+to narrow down what exactly is slowing
+your game down using this profile so
+that's something you should really get
+used to using so I'm just going to turn
+back on all of
+this and uh we can see it here I'm just
+going to close down the profiler and uh
+that was basically it uh for this video
+all I wanted to talk about uh was just
+how to set up Unity how to update it um
+and uh or set up Unity 5 how to update
+to Unity 5 and kind of what it allows us
+to do so in the next video we are
+definitely going to be scripting some
+more uh we're going to get back into it
+uh but this was just uh in case um you
+guys hadn't heard about all of this new
+interesting stuff that is now available
+to us so than thanks for watching I hope
+you enjoyed it and let's uh and I'll see
+you in the next video thanks

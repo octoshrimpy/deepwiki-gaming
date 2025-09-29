@@ -1,0 +1,762 @@
+Thanks for tuning in at Brachies.
+Hello everyone and welcome to this video
+on creating a multiplayer affairs in
+Unity. Today we're going to be expanding
+on our user account system. More
+specifically, we're going to be tying
+our login scene with the registration
+and user login together with our lobby
+scene with our actual game. So when the
+user successfully logs in, he will be
+taken over to the lobby scene where he
+can either choose to create or or host
+or join a game or he can log back out in
+which case he will be taken back into
+the login registration scene and uh we
+will also have a look at uh storing the
+username of uh the player and displaying
+that on the screen. So that's what we
+are going to be doing today and without
+further ado let's delve right into it.
+So you can see that I'm here in Unity.
+And what I want to do is just begin by
+going onto canvas background here and
+removing the source image just to get
+rid of those corners there. Uh I didn't
+notice them when first creating the UI.
+So uh if we take a look at our menu
+control object here, um this uh video is
+going to be super script heavy because
+we're going to be editing this and
+creating another uh script at the same
+time. Uh so uh hang in there. So what I
+want to do is I want to kind of rename
+this to something like login u menu
+and I want to uh edit this script quite
+a bit. Actually what I want to do is I
+want to edit it so much that I think it
+would be a good idea for us to make a
+copy of it just to preserve the original
+to use as reference. So let's go down
+here and find the DC demo menu. Control
+C script. And let's uh press control D
+or command D if you're on the Mac. And
+let's rename this one to our login um
+menu. And you should put that in one
+word. Uh let's drag it out from that
+folder. Oh, not the entire not the
+entire data folder here. The login menu.
+There we go.
+And let's just see the data resources
+here. I drag that out as well. Uh that
+needs to be I believe under the database
+control there. I think that will be
+fine. Okay. Uh so uh now we need to
+double click on this login menu to open
+it up in Visual Studio. And we're going
+to be editing this quite a lot. We're
+going to be extracting some of the code
+into another script. And we're also
+going to be removing some code and
+adding a tiny bit of code in here as
+well. So the first thing that we want to
+do is edit the class name to match the
+name that we just uh made for our script
+which is login menu
+like that. And then um basically I want
+to take anything that has to do uh with
+uh the logged in object here and uh
+completely remove that because we are
+not going to have a logged in screen. As
+soon as we're logged in, we're going to
+transition to the lobby menu and we're
+going to show any uh GUI there. Uh, so
+I'm just going to disable that from the
+scene in here and I'm going to keep it
+because we'll be using it uh in a moment
+to copy it over to the lobby uh lobby
+scene. But I want to take anything here
+um related to the uh data object here
+which is when we are logged in and
+simply remove it. Uh so we'll remove
+that. We will remove
+uh our uh those are fine. Uh this is
+fine. we remove uh all of the
+possibilities to send and receive data.
+We we're going to have that in a
+separate script in a whole other way. So
+uh let's remove that input field there.
+Let's remove the send data error uh
+input or text object and let's um also
+uh loged in username and data text.
+Let's remove these as well because they
+are used to um change the UI uh when we
+are logged in. uh the part we'll leave
+in here and the loged in username and
+password we're going to copy into
+another script and I actually want to
+start creating that script right away so
+we can start moving things over to that.
+So my idea is that we have our login
+menu um in the login scene and that
+controls all of the the UI and the
+actual logging in and then we'll have
+some kind of script called uh user
+account manager which will um simply
+have a login and logout feature and that
+will just um keep track of whether or
+not we're logged in, what the uh
+username and password of the user logged
+in is and uh then it will be in charge
+of sending and receiving data for that
+user. Uh so and we'll have uh that be
+part of every scene or at least we will
+have it be part of our login scene and
+then not destroy when we transition to
+other scenes so that they can use it um
+as well. Uh so let's go ahead and create
+that right away. So let's create an
+empty game object. Reset the transform
+and rename this to our uh user account
+manager. and we'll just drag that to the
+top of the screen here. Add a component
+called user account manager and uh hit
+create an add on that. Double click to
+open it up in Visual Studio. And uh
+we'll be using system.colctions. We'll
+also be using um database control.
+Remember to import that namespace
+whenever you want to communicate with
+database control. And um we can go ahead
+and delete these two functions. And
+instead what we will do is we will turn
+this into a singleton. So we'll have
+that kind of single instance of this
+running um and then other um scripts can
+access it access it using that instance.
+Um so let's just go ahead and create
+that pattern right away. So we'll create
+a public static user account manager and
+we'll call this instance and then we'll
+have an awake function where we set
+instance equal to this and we'll also
+make sure to flag this as don't destroy
+onload. So we don't want to destroy this
+uh object here on load. Um and that
+means that when we transition to a new
+scene it will uh be transferred into
+that new scene. Cool. So, uh, now that
+we have that set up, all I want to do is
+just make sure that if we transition
+back to a scene or to another scene that
+also has a user account manager, we
+won't get to we will have this um uh the
+uh first instance transferred over and
+then we will remove uh the uh instance
+that was already in the scene. So, to do
+this, we simply check if instance
+uh is not equal to null. Well, in that
+case, we want to uh destroy this uh
+object. So, we want to call destroyer on
+the game object. And because destroy
+takes a bit of time to um actually
+process, we want to return to make sure
+that none of this code is called before
+the game object is removed. So, now
+we've created uh a kind of very simple
+singleton pattern. And um next up, we
+can add some elements to this. And what
+I wanted to add was the loggedin
+username and the loggedin password. So
+let's go ahead and and uh cut out these
+two fields by hitting Ctrl X and paste
+them in here. Ctrl +V. And uh we'll have
+this be a public static string. And uh
+it will automatically default to an
+empty string. So what we will do instead
+is we will have this be a um get and
+then a protected set. And this means
+that we are able to get this value from
+all other scripts but we are only able
+to set it from within instances of u
+this class. So from within this class or
+um when it comes to protected it means
+that you can um also uh set it from uh
+classes derived from this class. So uh
+that includes inheritance.
+So uh the other one here is going to be
+a public static string as well. Um, and
+I think we can go ahead and rename that
+to uh use a big L just to indicate that
+this is a public static variable.
+And this is of course going to be a get
+protected set as well. There we go.
+Cool. So now that we have those two in
+there, we can uh use them. Uh we want to
+preserve this. Uh instead of setting all
+these, we're just going to call the
+method that is set up for the uh for
+that called blank errors. And we want to
+simply remove this because that is no
+longer an object that exists. Then under
+part two here, what we're going to do is
+simply do nothing. In this case, we are
+logged in. Um, we have already
+transitioned
+and to a new scene
+hopefully.
+And uh yeah, you can of course remove
+the if statement if you want. I just
+like would like it being there for the
+cleanness. And we want to delete all of
+uh the um
+instances where we set data object to um
+uh either active or inactive. And also
+here we are referencing the data
+username text which is no no longer a
+thing. So we can go ahead and delete
+that. Um that is just yeah that's not
+important. And uh here again
+uh if we uh blank the receive data text
+if login or register UI is being uh
+displayed and u this is no longer a
+thing. So we can just remove that entire
+if statement and we can remove the send
+data error text clearing and we are
+slowly getting through this. So uh if we
+call the data logout button um it goes
+back to showing the login UI and it uh
+resets our username and password and I
+think um this is something that we
+should edit uh from uh within our user
+account manager. So what we will do here
+is that we will go into our user account
+manager and we will create a public uh
+void called log out. And what this will
+do is it will say uh set our logged in
+username to be empty. Our loggedin
+password to be empty as well. And we
+will have another variable in here which
+is also of course going to be a public
+static. Um and this is going to be a
+boolean. And I actually
+don't think I want the password to be
+public. I think we don't need to really
+get it anywhere from outside the script.
+So let's just give it a private static
+string and then let's not have this
+accessor here. I changed my mind about
+that. So let's just have it be like
+that. And then the public static bull
+here which is the uh is locked in. Um we
+definitely want that to be an accessor.
+So get and protected set here. So um
+protected set. There we go. And under
+log down or log out we can set is logged
+in to false. So we have uh logged out
+and we are no longer logged in. Cool. Uh
+and then instead of uh doing these two
+lines we can simply call user account
+manager instance.log
+out. And you can of course cache uh this
+should you want to. So I'm just going to
+do it the the quick and easy way which
+is like this. So, uh, cool. Now that we
+have that done, we can scroll further
+down. And here we set the logged in
+username and password to the, um,
+username and password variables. And
+this is under the send login request.
+And, um, basically what we want to do
+here instead, if we reach this point in
+code, we had a successful login. So that
+means that we can go into our user
+account manager and create um a method
+that is very similar to this called log
+in.
+And uh we're going to take in a string
+username and a string password. And
+we're going to set log logged in
+username equal to
+oops equal to username and logged in
+password equal to password. And then we
+can set is logged in equal to true. So
+that will make sure to set all the data
+up for us. And then we no longer need to
+do this. Instead of course we can just
+put uh user
+account manager dot uh log instance.log
+and then we can put our username and our
+password as function arguments. Cool. So
+that will make sure that we keep track
+of that data.
+So we can continue here and look for the
+errors. And if you are quick, you have
+noticed that uh Visual Studio actually
+marks any compiler errors over here. So
+we can just scroll down to that point.
+And here u this is under the send
+register request. It locks in the user
+as soon as the uh register request went
+through. Uh so what we're going to do
+here is simply also call uh user account
+manager.instance.log
+in so that we log automatically log in
+after creating a user. And again we need
+to input our username and password and
+they are um accessible to us um just
+like before. And then down here we have
+uh two um methods. We have data send
+data button and we have data get data
+button. And then we have two private
+method to our enumerators um which is
+co- routines that take care of actually
+doing that on the server. And um we are
+actually going to take all of this these
+uh four functions in total and move them
+into our user account manager. And this
+is because our user account manager will
+persist onto the next scene. And so when
+we need to load our username in the
+lobby or say when we are playing um the
+game and we shoot someone and we need to
+set some user data that we've actually
+actually shot someone. Uh we need that
+to be accessible. So we don't want this
+to be stuck inside the login menu. We
+want that to be part of the user account
+manager. So let's take all of these four
+functions
+all the way down to the bottom. Let's
+cut those out. Control X or command X.
+And let's uh save that. And then move
+over here and paste those in. And we
+just need to edit them a tiny bit. So
+first off, I kind of want to change the
+name here. I want this to be uh send
+data.
+And I don't want to check if the
+database is set up. Instead, I want to
+check if uh is logged in.
+And I don't like the syntax. I'm just
+going to remove that. We don't need to
+set the part number here because that's
+not really a thing. And we don't want to
+put in logged in username. We want to
+put in the same thing but with a large L
+there, capital L. And uh we don't want
+to uh pass it the input data sent data
+text. Instead, we want to have some kind
+of string up here containing the data
+that we want to send. So we'll have that
+be dictated by whatever other script
+decides to call this function. Uh so it
+will look like this. So we can pass in
+some data and it will send that over to
+the I enumerator.
+And uh I think this call is not needed.
+That seems redundant. So let's just
+remove that whole if statement there.
+And let's move this back. By selecting
+all of the code and hitting shift tab,
+we can move it back one tab space. And
+then we can remove
+uh both of these down here. They are not
+needed. and
+everything else looks just fine. Um, we
+could go ahead and add a debug.log
+statement here if you want to show in
+the console that something happened, but
+I don't think that's needed for us uh at
+the moment. We might add that later. We
+also have a public void uh get data
+button here. And we're just going to re
+rename that to get data. And um the way
+that we are going to use this is we're
+going to go up here and add another
+static field. And this is going to be a
+public um static string as well. And
+this is going to be the logged in
+data.
+And uh this is also going to be a get
+protected set. That just makes it very
+easy for us to use. And I'm actually
+going to move it up here. Uh, there we
+go. By the way, if you select the line
+or if you move the cursor to some kind
+of line and you hold down alt and you
+use the uh up and down arrows, you will
+be able to just move that line without
+copying it or rewriting it or anything.
+It's a very handy shortcut. And then if
+we go down here again
+uh we want to check if is logged in
+and just remove that seems unnecessary.
+Let's remove the part part and let's uh
+send over our logged in username and
+password with capital letters.
+Cool. And again we can remove that
+entire thing.
+And that means that we can remove
+believe it's uh this one as well. Let's
+remove the part. And we can select all
+of this code here. And again move it
+back by using shift tab. And I want to
+edit this method just a bit. What I want
+to do is I want to create a temporary
+data string here. And we want to um
+start this off by saying error. And then
+I will remove all of the places where we
+set the data to be error because it's
+it's uh an error from the beginning
+unless we are successful in which case I
+want the data to be equal to the
+received data. And then at the very end
+of the method here after all of the if
+and else statements uh we can then write
+that our locked in data should be equal
+to that data variable. So in case we are
+unsuccessful, it's going to say error
+with capital letters. In case we are
+successful, it's going to uh uh be equal
+to whatever data was received from the
+server. So whatever we have stored uh on
+that user.
+Cool. And it will throw out debug.log
+statements along the way should
+something go wrong. I believe that that
+was all we needed to do uh in order for
+this system to work behind the scenes.
+So uh let's see. And yes, we indeed we
+get no errors whatsoever. You might get
+a warning that one of the variables are
+not being used or something. But we are
+going to use all of it at a later point.
+So that's fine. And uh now we can
+actually remove this variable or um this
+component. But what I would recommend
+you to do is bring in your login menu
+script and then use this to just quickly
+find all of the objects and then move
+them into the slot. Um because as soon
+as you click on one here, it will
+highlight it in the scene. Just make
+sure you don't use the data object. But
+we skip to the loading object here. Drag
+that in. Uh then we have the input login
+username. We definitely want that. The
+input login password.
+put goes there. Register username,
+the register password,
+the confirm password,
+and then we have a login error
+and a register error.
+And that is all we need. And then we of
+course need to hook all of these uh
+buttons here up to this new login menu
+script because the moment that we remove
+this component, that connection is lost.
+So we need to make sure that that is
+preserved by going and finding the
+buttons here. Let's begin by with the
+login button. Now you can see that uh
+the onclick event is now missing an
+object. So we want to find our login
+menu. Drag it in there. Find the
+function under the login menu and that
+is going to be the login login button.
+The register button we'll do the same
+thing. Drag in the login menu. Find the
+function and that is going to be the
+login register button. Then we can go
+under our register object. Find the
+buttons here. We'll begin with the back
+button. Drag in login menu. Go under
+login menu and then choose register back
+button. And finally the register button
+is going to be login menu. Register
+register button. Okay, cool. So we made
+it through that. And I'm going to have a
+sip of water to celebrate.
+And uh I believe that was all of the uh
+buttons that we need to hook up here in
+order for our UI to work. There's
+nothing under loading and everything
+under logged in will not be used in this
+scene.
+Cool. So now that that is working, what
+we will actually be able to do is go in
+under our user account manager and have
+something happen when we log in as well
+as when we log out because this will
+actually be working now. And I can prove
+this to you by uh throwing some
+debug.log statements. We are only going
+to be able to test whether or not the
+login is working yet, but you will see
+the log are working in a second. So uh
+user logged out
+something like that. Um no reason for
+these to be capital letters. And we'll
+have a debug.log statement down uh here
+as well. um user
+um and then we can give it the username
+actually let's just see say logged in as
+and then username
+there we go and that should be called
+now so when we hit play and it brings up
+for us the login menu and I use a test
+user that we created on the database in
+the last video you could of course also
+register a new one and hit login. It
+will load for a moment and then it will
+say logged in as test 1 2 3. And that
+means that now on our if we go to the
+don't destroy and load scene, you can
+see that Unity actually moves it to a
+separate scene that is always loaded on
+top of the other ones on under our user
+account manager. We're not able to
+actually actually inspect this, but um
+th this actually now has our uh username
+and password stored um as well as the
+ability to uh send and receive data from
+that user. So all we really need to do
+now is transition to the new scene. And
+we do this by using
+up here Unity engine
+scene management. And that means that we
+can simply find our log in method here
+and call scene manager dot load scene
+and then giving this e either a build
+index or a string. In my case, I'm going
+to give it a string. And I'm going to
+make this available
+uh for inspection. So let's actually put
+it down here. Let's make this a public
+string. Um, and we're going to call this
+um,
+uh, we're going to call it lobby
+scene name or maybe log logged in scene
+and uh, name and that is going to be
+lobby for now. Just default it to that.
+And let's just uh, duplicate this and
+have it be the logged out
+scene name. And that is going to be our
+log menu.
+Uh believe that is what it's called
+here. And let me just actually call this
+the um
+user
+um
+account menu, the user menu. Let's
+actually just do login menu like that
+just to make it very clear that this is
+not login but login menu as it looked a
+bit weird there. Cool. So, have that be
+login menu. And then down here, this uh
+scene that we want to load is our user
+um or is our what did we call it? I
+forgot. Logged
+in scene. So, our logged in scene name.
+And uh we can duplicate that this and
+reuse it up here to transition to our
+logged out scene name. There we go. And
+if we view our user account manager
+here, we should see two fields pop up
+here. the lobby and login menu. Also,
+make sure if you go to edit or file
+build settings that you have all of your
+three um scenes in here. And you
+definitely want to put the login menu
+first, then have the lobby, and then
+have whatever um level that you have uh
+you're working on on uh if you have
+multiple, have them uh appear after all
+of the other ones.
+Cool. So, now when we hit play, we
+should see this working. So let's do
+test one two three. Test one two three
+and hit log in. And it should transition
+us to our logged or our lobby scene. And
+you can see that our user account
+manager is indeed still here. So now
+let's just very quickly have a look at
+how to display some of this information
+on the lobby. So let's create under our
+canvas here. Let's uh bring in uh some
+of the UI from our login menu. So, let's
+take our logged in object here again.
+Cut that out. So, let's copy it. Delete
+it. Um, save that. Move to the lobby
+scene. Go to canvas. Paste it in there
+or drag it in here if it doesn't paste.
+And let's uh reenable it. Focus in on
+it. Uh, let's delete all of the stuff
+that we have disabled. Uh, let's
+actually make a new empty game object
+and put it down here in the corner. And
+make sure it's anchored to the corner.
+And let's um drag that out a bit. Make
+it a bit larger. And let's take all of
+um make sure it's not parented to the
+locked in uh object. Let's take all of
+these elements, move them under game
+object, and let's delete the old log in
+object. And let's now rename this to
+something like
+uh user. And uh we can take all of these
+now and uh center them uh by going up
+here, hitting alt, and hitting center on
+that user object here. Actually, I might
+want them to be centered to the top
+here. So, let's do that instead. And
+let's go in here and actually uh drag
+down our or find our log out button here
+and drag that down a bit. Let's also
+select our uh username text and change
+the font size here to something like 14.
+Have our logged in text be a font size
+of maybe 12.
+And let's just move these over to
+position them correctly here. So let's
+move that over there and that over
+there. Let's resize them and make sure
+that this um is centered on the hor or
+uh yeah the vertical axis. And now let's
+just create a bit of a gap between the
+two. And that should actually look look
+fairly decent here. So um uh if we check
+pixel perfect here, that will just make
+the uh text look a bit more crisp. Uh
+cool. And in the scene view, actually I
+want to bring up the sign out button
+just a bit. Something like uh that is
+pretty cool. And now we can just take
+this and move it down.
+something like there and just have it be
+well right at the edge of our screen
+here in the corner. And I think that
+looks um pretty cool. And then we will
+have this uh be populated using our um
+user account manager. So let's create a
+script that will manage this uh area
+down here. So this is going to be our
+and we can call this our user account
+and then lobby lobby to make it clear
+that this is what handles our user
+account when we are in the lobby scene.
+And you could actually do the same with
+the login menu here. You could call that
+user account
+login um or whatever you want to do. I I
+like to uh name it this way. Uh just
+make sure you're consistent maybe a bit
+more than I am being here. Uh but change
+that on your own if you feel like it. I
+don't think our login menu is that bad
+especially because it's the entire
+manager of that scene and that is what
+we have called the scene. So that's all
+right. Uh okay. So um we are going to
+not be using system.colctions but we are
+however going to be using um Unity
+engine. UI we are going to be
+referencing a text object and uh let's
+make that reference right away. So this
+is going to be a public text and we're
+going to call it our username text
+and then when we load the scene which
+means in the start method uh right away
+it um we will call the start method and
+we will set username text.ext text equal
+to user account manager dot and then we
+will go use logged in username. However,
+we only want to do this in the case that
+we are actually logged in because you
+can imagine that we go directly in here
+and now we will get an error. Of course,
+we go directly in here and hit play just
+when testing. The user is never going to
+do this but we might do this a bunch of
+times. We don't want this to throw an
+error or be weird or anything. We just
+want nothing to happen. So, let's just
+put in an if statement here saying that
+we only want to do this if our user
+account manager has a logged in variable
+that is true. So, we only want to do
+that if we are logged in. Cool. And in
+this in our case, it wouldn't throw an
+error or anything. it would just have um
+uh the username text display whatever
+the user logged in username defaults to
+which is just nothing. So it would just
+make the text object uh disappear on the
+screen and that is fine. Uh however I
+think this is a lot uh cleaner way of
+doing it. It uh it just makes more sense
+putting in a check like this to only
+display our username if we are logged
+in. Cool. And uh the other thing that we
+want to do is put in a public function
+here that we can call from the button uh
+in order to sign out. So let's have a
+sign out here. And let's um and we
+should maybe call this log out just to
+be um consistent with our terminology.
+And uh what we will do here is we will
+go user account manager.instance.log
+log out. And again, we only want to do
+this if user account manager is logged
+in. And that is super important here. Or
+it might Let's see what we're doing
+here. Actually, it won't throw an error
+at all. But again, it's cleaner. I like
+it. So, let's do that. Cool. And that is
+pretty much it. Now, we can go ahead and
+hit play. And we should see, oh, of
+course, we need to reference this with
+the button. So, of course, we need to uh
+drag in our username text. And we need
+to also go to a logout button, add an on
+click event, drag in our user object,
+and go user account lobby and go log
+out. There we go. So now when we hit
+play here, nothing should happen. You
+can see logged in as username. Sign out
+doesn't work. However, if we were to go
+and begin at our login menu, hit play
+and actually log in here just like the
+user would hit log in. We're transferred
+over to a lobby scene. It says logged in
+as test 123 and we're able to sign back
+out by simply hitting that button and
+we're taken back to the login screen.
+So, that was pretty much all I wanted to
+show you in this video. I hope you think
+it's as exciting as I do. I think we uh
+we've gotten really far in a fairly
+short amount of time. I know that this
+video was probably fairly crazy and and
+things. It's always hard to edit other
+people's scripts, but I think it was a
+bit too much code for us to write on our
+own. And I really like um uh some of the
+things that um he's done with this
+database control. Um um so yeah, that's
+pretty much it. I don't have any more
+thing more uh more to add. So, thanks
+for watching. If you want to see more of
+this stuff, go and find me on my Patreon
+page and donate there. It really helps
+out a lot. Um we are aiming to uh get
+more videos out and maybe some live
+streams. That would be so cool. So,
+without further ado, thanks for watching
+and I'll see you in the next video.
+Thank you so much to all of the awesome
+Patreon supporters who donated in July.
+And a special thanks to Vixen, Femizone,
+Andrew K, and Lux Game TV. These videos
+wouldn't be possible without you.

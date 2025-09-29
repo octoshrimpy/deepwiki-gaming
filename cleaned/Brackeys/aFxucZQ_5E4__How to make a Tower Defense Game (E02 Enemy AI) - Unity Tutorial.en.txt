@@ -1,0 +1,593 @@
+thanks for tuning in at
+braies hello everyone and welcome to the
+second video on creating a tower defense
+game in unity today we're actually going
+to be making an enemy and making him
+move around the scene the graphics for
+this enemy is going to be very simple at
+least for now but we are going to
+program Waypoint behavior and enemy
+movement so that's going to be very fun
+so let's dig right into today's video so
+you can see that I'm here in unity and
+this is where we left off with creating
+a start and ending point and there are
+lots of different ways to do enemy AI in
+our case it's very simple we want to
+move from point A to point B along a
+pre-specified path and when doing it
+this way the easiest way is really to
+set up a set of waypoints in our case
+just empty game objects that the uh
+enemies will use to guide them along the
+path so they will uh move towards one
+wayo find the next one and move towards
+that
+uh and it will do that until it reaches
+the end and uh then in our game we want
+that to destroy the enemy and we want to
+lose some health so uh how can we really
+set this up well I think before we go
+ahead and do anything we should just
+move our camera into some kind of POS
+some position that makes a little more
+sense than this and then maybe create
+some kind of ground plane just so we
+have a game that makes a lot more sense
+to look at so uh if we go ahead and take
+our camera here find our main camera and
+uh at the moment it's moved back a bit
+let's start by moving this up a lot and
+then uh rotating it a bit let's move it
+over here actually so moving it over
+like this moving it back and then Mo
+moving it up some more then rotating it
+on the I think that's the X we need to
+rotate it and we need to rotate it about
+maybe 45° maybe even more something like
+60° and then move it up even further so
+that we have a clear overview of what's
+going on with our map and you can of
+course adjust your camera's uh position
+to change it's going to depend on the
+map that you've created and I actually
+want this to
+be um to be even more at an angle I want
+it to be almost entirely viewed from
+above so um right now this is going to
+be Ah that's a bit too much so let's do
+uh
+65 and and let's bring it back a bit
+bring it down a bit something like this
+is going to work just fine for now at
+least and we can always change stuff
+like this later we might also add the a
+possibility for the player to move the
+camera around on his own so without
+further Ado what we want to do here is
+create some kind of a ground plane so
+let's right click go to 3D object and
+then select Cube let's reset this and
+call this the ground plane not to be
+mistake with mistaken with our path
+objects which we just called our ground
+and uh what we can do with this is move
+it into the environment and have it sit
+at the top here so we can easily find it
+and we want to take this scale here and
+bump that up to something crazy like a
+th000 uh by 1 by a th000 something like
+this and then take some kind of very
+matte material so let's create a new
+material and call this the ground
+plane and drag that on there and then we
+can go in and change the albo here to
+something very dark something like that
+bump the smoothness all the way down and
+then the metallic up a bit something
+like this looks pretty nice and then
+what we need to do is of course uh move
+this ground plane down so if we find our
+ground plane here and then move it down
+by using control we should be able to
+get our platforms to just stand on top
+of this plate
+and what this does instead of just
+changing the Skybox to a solid color is
+it gives us a bit of shadowing from our
+platforms onto the ground and I think
+that's going to look very sweet uh at a
+later state if you don't want this you
+could of course just go into the main
+camera change from Sky boox to solid
+color and then choose a color similar to
+this one and uh what I want to do is I
+want to change the material of the
+ground plane to something a bit bluish
+just to give it kind of a tint
+so that the game looks a tiny bit more
+interesting just from the background
+color so it's not just a baring gray so
+this is a bit uh better and of course we
+will be adding uh more Graphics to the
+game as we proceed so this is fine it's
+G us it gives us an overview of our map
+for sure so now we can go ahead and uh
+collapse that environment there and we
+can go ahead and create an enemy so if
+we right click here and go on the 3D
+object and then select sphere reset the
+trans form and call this our enemy and
+then we can drag this guy up and over
+and put him somewhere along our path
+let's do that so let's move him up here
+and move him over and put him near our
+path just so we can see what it will
+look like when he's walking down it and
+he's going to float about at this height
+and I think that looks fine and then
+what we can do maybe is just move him
+over and then scale him up a bit so
+let's do at least a scale of 2x 2x two I
+think that just made him a bit easier to
+see and let's go ahead and create a
+material that stands out a bit from the
+rest here so let's create a new material
+and call this the enemy material and
+drag that onto our enemy again changing
+the albo and the smoothness all the way
+down on this one the albo to some kind
+of light blue almost cyan uh color and
+uh I think something like this actually
+looks um pretty great we want it to be
+very bright and uh pretty saturated so I
+think that looks pretty nice and you
+will notice right now that the light is
+coming from the same uh angle as our
+camera is so if that's something you
+want to change you can of course rotate
+around the the uh light here until it
+looks more like something that you would
+like so I would like it not to come from
+the right here but maybe maybe uh from
+the left something like uh this and you
+can even play around with the intensity
+of the light uh so that it will suit
+your better right now it's currently
+tinted and we can maybe go ahead and
+untint that uh at least just a bit
+something like that okay so that that
+was basically our scene set up for now
+so we can take this enemy here and we
+can turn him into a preap by uh simply
+dragging him down into the project panel
+and we can now save our scene and now
+it's time to create some way points for
+our enemy to walk along so in order to
+do this let's right click go under
+create empty and let's reset the
+Transformer on this and call this one a
+waypoint and for this we are going to
+just move it over here and move it up to
+uh so it will be right around the path
+here and what we will do with this is we
+will add a icon up here so click this
+button right here and you can select an
+icon and I'm going to select
+this Ruby shape here which I kind of
+like and I'm going to scale up the 3D
+icons here quite a bit so it's easy to
+see in the game and this is of course
+not visible in the game itself but only
+in our uh scene View and the enemies are
+going to be walking about here so that's
+going to be fine and we don't need to
+specify a waypoint right at the
+beginning because this is where we will
+spawn them in and then they will seek
+towards the first Waypoint so our first
+Waypoint will be over here but again
+because we're going to be creating many
+waypoints let's make an empty game
+object called waypoints that and make
+sure that this is at position 0 0 0 and
+then we can take our Waypoint make a
+prefab out of it and drag it under the
+waypoints let's also make a folder in
+the project panel one called um uh not
+waypoints but prefabs and we can take
+our enemy our node and our Waypoint and
+drag them under there and one hold
+materials and take our mini materials
+and drag them under there by the way if
+you want to get the same project old
+project setup that I have here the old
+project viewer instead of the large
+icons what you can do is simply go up
+here and select one column layout
+instead of the two column layout I just
+find this a bit easier because it
+doesn't take up as much space but it's
+completely a preference so now we can
+take this Waypoint here and move him
+over to that location right there I
+believe is that
+correct let's see is he in the center it
+looks like it and then we can uh
+duplicate him and move him
+down something like there duplicate move
+over and we're just going to keep doing
+this every time there is a corner we're
+going to move it over until it
+fits there move it down to there and if
+you want this to be easier to see what
+you can do is you can press on the Y
+here to view it from above and then you
+can press on the center of this up here
+to turn it into isometric View and that
+makes it a bit easier because there's no
+longer perspective involved which makes
+it easier to line up these arrows so if
+I select the other ones you can see
+that's right in the center that's right
+in the center that's perfect so let's
+duplicate this one move it down here
+make sure this arrow is right in the
+center
+and I'm just going to keep doing this uh
+until I filled up the entire
+board and finally we are going to also
+place a way point at the end point and
+that's because we might spawn at the
+start point but the enemies won't know
+to go to the end point unless we
+actually place a waypoint there or add
+some kind of reference to that place so
+this is now our map layout and we can go
+ahead and collapse the way points here
+so what I want want to do is basically
+add a script that has a static reference
+to all of these different waypoints so
+that we can very easily uh reference
+them through an enemy script so if we go
+on our waypoints here and add a script
+and this is going to be called
+waypoints how creative I am and let's
+double click this to open it up in
+visual studio and if what I explained
+doesn't make sense to you it hopefully
+will in a second or you can of course
+just write after me and maybe you will
+get it when we actually implement this
+in the enemy script so you can see that
+I've I'm here in visual studio and I'm
+going to delete this namespace because
+we are not going to be using it and I'm
+going to delete both the start and the
+update method for now and what I want
+here is basically a
+public static and we want to make this
+static so that we don't need a reference
+to the script we can just access this
+field from anywhere whatsoever so a
+public static and then this is going to
+be a transform array and an array is
+basically just a list of items and we
+use transform whenever we want a list of
+Game objects in our scene so uh that's
+perfect and we can call this one um
+maybe points or way points whatever you
+want to call it and then we're going to
+recreate the start method here and then
+inside of this start actually let's do
+this in awake there we go and inside of
+the awake function we basically want to
+find all of the different objects that
+are a child of this object that is
+parented uh to this waypoints object and
+then we want to load them into our
+points
+array so in order to do this we make we
+set points equal to a new transform
+array and the length of this is going to
+be our
+transform. child count and that's the
+number of children that is currently
+under way points and that is in our case
+going to
+be um it starts at zero so that's in our
+case going to be
+13 cool so we are going to make an array
+of 13 points and then we are going to
+say
+four and then we're going to do in I as
+long as I is less than and then points
+length we are going to say transform Dot
+get child with the index of I so here we
+are iterating through every child of the
+waypoints object and then we
+are
+setting or we
+are pushing that into our array uh with
+at the E slot so basically we're saying
+there are uh 13 children on this object
+create 13 spaces in the array then Loop
+through them so that I is equal to 0 1 2
+3 on all the way up to 12 and then set
+points I that means the zeroth place
+then the first place then the second
+place and so on in the array equal to
+that child so now we have a list of all
+of the children that is static and then
+we can easily access so what we can do
+now and why this is smart is because
+when we then spawn in an enemy it
+doesn't need to be aware of any way
+point it don't it doesn't need to find
+them or order them we've already done
+that what we can then do is simply have
+our enemy prefab here and I'm just going
+to drag this into the scene and I'm
+going to have it start at the start
+position here just for now later what we
+can do is we can add some kind of wave
+spawner that will take care of spawning
+these in but I'm going to add it there
+and then I'm going to add a script that
+we call enemy and this is in charge of
+moving the enemy from Run Place to
+another and uh actually we might even
+want to call this the enemy movement and
+maybe split that up in some way because
+we also going to have health and stuff
+like
+that no let's just keep it in one script
+because I don't think it's going to be
+that large but if you are planning on
+adding a lot of functionality you could
+definitely split this up so but for now
+we'll keep it in here we might split it
+up at a later point so what we will do
+is first off add some kind of speed
+variable and that is going to be a
+public float so that we can have decimal
+places and we're going to set that equal
+to maybe 10 uh at the moment that number
+is of course completely arbitrary you
+can adjust it inside of the editor then
+what we want to do is we want to have
+some kind of Target and um I'm going to
+make this private because we're only
+going to be setting this inside of our
+enemy script so we're going to have a p
+private and our Target is going to be a
+transform Target
+and also have a private integer which is
+the
+wave point index and that is going to be
+defaulted to zero and this is going to
+be the current Waypoint index we are
+pursuing so first the zero then the F
+first then the second all the way up to
+12 okay and then inside of our start
+method we are going to set Target equal
+to and then we are going to use this way
+points. points array that we just
+created so now we are referencing the
+points array inside of the wavepoint
+script by simply doing this because it's
+static and then we want the first one
+which is of course the zeroth uh the
+index of zero and uh now we are pursuing
+that Target with the Waypoint index of
+zero so that's perfect and then what we
+want to do is we want to every
+every frame that is called so inside of
+the update method we want to move a
+little closer to that Target and the way
+we do this is we get some kind of
+direction in which we have to move uh in
+order to get there so the this is
+basically the direction we have to point
+in order to get to the Waypoint so uh we
+get a vector which is three numbers that
+represent the X and the Y and the Z
+movement that we need to uh do in order
+to uh Point towards uh the target so um
+in order to do this we make a vector 3
+Direction and set that equal to and the
+way you get a direction Vector from one
+point to another point is that you
+simply subtract them so this in our case
+uh we want to point uh from our current
+position to uh towards the target
+position so that's going to be target.
+position minus transform. position and
+this is going to give us a direction
+Vector what we can then do is um move
+with this direction Vector so we do that
+use using uh whoops
+transform. translate and translate
+basically means moves the transform in
+the direction and distance of
+translation and the translation is given
+by guess what a vector so our Vector
+here is going to be our Direction but we
+also want a speed to move so uh I'm
+going to normalize this so I'm going to
+use direction. normalized to make sure
+that this is always going to have the
+same length the same fixed speed so that
+the only thing controlling our speed
+will be our speed so if you don't know
+about Vector maths this is just
+something that you know that you have to
+do and then um you can go ahead and
+watch some of my other videos maybe
+explaining more about what this means so
+let let's multiply this with our speed
+in order to get the actual speed that we
+want to move at and let's also multiply
+this with time. Delta time and time.
+Delta time is something we multiply with
+uh that will make sure that the speed
+that we move at is not dependent on the
+frame rate because um um it's not all
+computers Who Run the game at the same
+frame rate and one computer might even
+vary depending on what is happening in
+the background or whatever how much
+stuff is on the screen and therefore if
+we moved every frame with the same
+amount no matter how many frames were
+drawn then we would suddenly move very
+fast or very slow so to uh kind of um
+solve this issue we have the time. Delta
+time with is which is the time passed
+since the last frame so if a lot of time
+passes meaning not a lot of frames are
+drawn we move more each frame than if a
+lot of frames are drawn and not so much
+time passes okay so that's what we're
+doing here and then we want to Simply
+say that the space that we want to move
+relative to is the world space uh and
+now we are done with uh this part of the
+code so uh the SEC the last thing that
+we uh kind of need to implement is some
+sort of way for us to switch waypoints
+but I think that before we actually do
+that we want to jump back into the game
+and maybe just try this out so I'm going
+to switch back into perspective mode
+here and let's uh see that this
+wavepoint index is a sign but its value
+is never used that's because we haven't
+implemented this yet so let's try and
+hit play and see if this works so you
+can see that our ball starts moving
+towards the way point and then it stops
+and that's because we don't have any
+Waypoint switching but everything is
+actually happening as we want it to so
+let's switch what right back here and
+then we say if uh we are if we have
+reached the wayo that means means that
+we are within a very small distance to
+the wave point in an Ideal World we
+would be exactly at the wave Point's
+position but because this is a computer
+and it might sometimes do some uh
+smaller U mathematical um
+uncertainties uh we are going to say
+that if we are within maybe 0 2 units uh
+of the Waypoint so if our distance from
+the our current position to the wave
+point is less than two we've reached the
+ray point so that's what we're going to
+say here and we're going to check for
+the Distance by using Vector 3. distance
+and then we give it the first point
+which is our position so transform.
+position and the second one which is the
+target. position if that is less than or
+equal to
+units well then we've reached our uh our
+Waypoint and then we want to get next
+Waypoint
+like this and then we can make that
+method down here get next
+Waypoint and we simply do this by saying
+that we want our um our wave point index
+to increase by one so we just say Plus+
+and then we want our Target to be equal
+to W points.
+points to the wavepoint index
+so uh the first time that whoops the
+first time that this code runs through
+it's going to set the target equal to
+the first wave point it's going to move
+towards it until it reaches the wave
+point then it's going to get the next
+wave point it's going to say that the
+next wave point we are going to get is
+this one plus one so uh the second time
+this is going to say one and the third
+time it's going to say two and so on and
+then it's going to get the wave point at
+that index and turn and set it as the
+Target and then it's going to go back
+move distance check and when that passes
+it's going to do it again and so keep on
+going until there are no more wave
+points and let's just set that in so we
+can just say that
+if uh wavepoint
+index
+um is equal
+to uh or is larger than or equal
+to I should say uh uh the way
+points do points do length so the total
+amount of way
+points minus one I believe yeah well
+then we want to destroy this object so
+we want to destroy uh our game object
+here our enemy is dead so let's try and
+do this and uh just to speed things up
+I'm going to increase the speed of our
+enemy so we can see whether or not it
+works when he gets to the end here so uh
+already there there's an error and that
+was an example of when I need to loosen
+uh the requirements here so let's do 04
+and that's going to depend on on your
+speed here but I'm just going to say 04
+now that's going to work just
+fine and you can see that a little guy
+races through and when he gets to the
+end oh it's going to say index out of
+range so it seems that the reason this
+wasn't working is that the destroy
+operation sometimes take a bit of time
+before it cleans up the entire object
+and that means that the code might run
+further down here before the object is
+uh destroyed and in that case we will of
+course get an error so what we want to
+do is simply hit return on this so that
+we are sure that it won't go down here
+before the object is destroyed so that
+should fix everything and and we hit
+play now and I'm even going to show you
+something really cool about this if we
+add a lot of enemies in here so I'm just
+going to add a bunch of
+enemies here we go just 1 two three and
+I'm just going to distance these just a
+bit it doesn't matter where they start
+that will seek the first point whenever
+that is you can see that it works with
+multiple
+enemies and for some reason now it's not
+doing anything at all that's because I
+forgot to add the uh enemy script and
+apply that as a prefab now it's working
+so if we add these three enemies we can
+see that they are indeed going down the
+path and then if I select one of them
+and change the speed it does this at
+runtime so I can change the speed of
+these individually and have them go
+through the path and you can see that
+when they reach their end destination
+they are indeed destroyed so that is the
+pathf finding system that we are going
+to be using that is the very basis of
+our enemies and I hope that you've
+enjoyed this tutorial as much as I have
+without further Ado thanks for watching
+and I'll see you in the next video
+thanks to all of the awesome patreon
+supporters who have donated ated so far
+and a special thanks to Lux game TV with
+the real name Jeff sren

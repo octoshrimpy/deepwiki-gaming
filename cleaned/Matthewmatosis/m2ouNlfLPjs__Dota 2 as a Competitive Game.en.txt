@@ -1,0 +1,845 @@
+hello ladies and gentlemen in this video
+I'll be talking about some of the
+problems I have with Dota 2 as a
+competitive game but I want to get a
+couple of things out of the way before I
+begin firstly this video should not be
+seen specifically as an attack on Dota 2
+I'm not highly knowledgeable about the
+other DOTA type games and since I
+haven't played them I can't really
+comment on them but from what I've seen
+Dota 2 seems like the best in its genre
+I'm singling it out simply because it's
+the one I've played secondly this is a
+game which is still in a very active
+state of development so there's a good
+chance some of the things in this video
+will become outdated in the near future
+although I've spent a large amount of
+time playing this game one thing which
+has never managed to pull me in is the
+competitive aspect of it I would hardly
+say I'm crazy about Esports but I do
+enjoy them I've watched plenty of
+Starcraft a lot of Quake matches and
+even a few fighting game tournaments
+DOTA on the other hand even though it
+has a huge amount of support from the
+community and from valve themselves has
+never really managed to get me all that
+interested after a lot of reflection
+I've identified many of the things I
+feel caused me to turn away from
+considering DOTA a strong competitive
+game even though the teams themselves
+are obviously very skilled at what they
+do the best thing to do is go through
+all these points one by one so I'll
+start with the random elements first of
+all every basic hero attack has a small
+amount of randomization to it this has
+always seemed to me like a hold over
+from the days of pen and paper RPGs
+since there was no mechanical skill
+involved in those games they needed a
+way to make damage interesting so chance
+was used instead this small modifier on
+each attack makes sense in some games
+like when a player is going to see a
+number come up on screen indicating how
+much damage they've done nobody wants to
+see the exact same number come up over
+and over again I can't understand why
+it's present in Dota though when
+considering how to make DOTA a better
+esport it's important to consider how
+changes to make the game more
+competitive or Fair can impact the fun
+factor of the game I don't believe
+removing this small amount of Randomness
+would be a detriment to the enjoyment
+however and I'd wager if this stuff was
+silently pulled out of the game so that
+Heroes did a specific non-random amount
+of damage on each attack most players
+probably wouldn't even notice if random
+elements can be removed without
+impacting how enjoyable the game is to
+play they should be for the sake of
+making the game more fair in competitive
+matches the next random element is how
+The High Ground Advantage is handled in
+many strategy games the terrain can
+impart bonuses like this which is great
+it definitely improves the amount of
+strategy present in the game and makes
+positioning more important vision is
+restricted up onto The High Ground so
+that the player attacking from the low
+ground is at an inherent disadvantage
+additionally when attacking from the low
+ground attack have a 25% chance to miss
+their target doing no damage where this
+comes into play the most is for the
+characters in the Middle Lane where
+early on in the game they might need to
+attempt some last hits up the ramp it's
+not unreasonable to say that a player
+could potentially miss around four last
+hits early on in the game if they get
+unlucky with this mechanic in other
+words the player could attempt to get a
+last hit at exactly the right time on
+each creep however the attack randomly
+misses so they get no gold now imagine
+an alternate universe where the player
+is a bit more lucky they don't miss any
+of those four last hits even though both
+players did the exact same thing the
+difference between those two scenarios
+is about 150 gold 150 gold that much
+sooner can be the difference between
+having a life-saving item in time or not
+it can be the difference between living
+and dying it can be the difference
+between getting a kill and letting an
+opponent get away even though this 25%
+Miss rate seems like a fairly harmless
+mechanic taken by itself the knock on
+effects it can have on a game can be
+very meaningful the worst case scenario
+with the current low ground disadvantage
+is that a player might miss the final
+attack they need on an enemy hero and
+although this would only happen very
+rarely it can be a totally gamechanging
+outcome it's also disappointing to think
+that two players playing the exact same
+way could have very different outcomes
+based solely on a random number
+generator an alternative to this would
+be a flat percentage based damage
+reduction when attacking up a cliff this
+keeps the low ground at a disadvantage
+but allows the player to account for it
+so instead of crossing their fingers and
+hoping a player can take control of the
+situation and adjust their timing
+accordingly the next and arguably
+largest random element in the game are
+the runes there are five types regen
+illusion haste invisibility and double
+damage runes spawn every 2 minutes at
+one of two locations they can spawn at
+either location randomly and the type of
+Rune is also randomized the Only Rule is
+that the same type can't spawn twice in
+a row this mechanic would make more
+sense to me if runes spawned in a fixed
+pattern that might sound like it would
+make the game stale but when I think
+about this I inevitably think about
+competitive Quake matches power of UPS
+exist in quake as well but the location
+type and respawn time of each power up
+is fixed games often revolve around
+these powerups they act as a way of
+forcing conflict between the players and
+make positioning more important You
+could argue the same could be said of
+DOTA but the runes are much less
+important because players don't know
+what one they'll be getting ahead of
+time or which location it will spawn at
+if the value of a rune isn't known in
+advance then a team can't make a
+reasonable decision about whether they
+should try to get it or not once again
+this random element could have a big
+snowball in effect I'd say most people
+who have played DOTA have experienced
+the moment where they were running
+through the river and hoping that a
+certain Rune would be in their path
+sometimes you desperately want a haste
+run to get away sometimes you need a
+regen Rune to get back into a fight
+sometimes you get it sometimes you don't
+imagine a situation where the player
+needs to escape along the river in one
+scenario they get a regen Rune but they
+have a damage overtime effect on them
+and it's almost immediately canceled
+they're unable to get away from the
+enemy team and they end up dead in
+another scenario they might run cross a
+Hast run and Escape alive 30 seconds
+later a team fight happens now in one
+scenario the player is alive and in
+another they're dead that can be the
+difference between winning and losing a
+team fight which can be the difference
+between winning and losing a game Dota
+has so many various mechanics at play
+that it's easy for KnockOn effects like
+this to be masked but even if you ignore
+the domino effect that things like this
+can start a hero kill is a large enough
+enough thing in and of itself that it
+shouldn't be left to chance certain
+skills in the game also have largely
+random elements Phantom assassin
+provides perhaps the cleanest example
+her ultimate Cuda Grace is a passive
+ability which grants her a 15% chance to
+deal a Critical Strike for 4 and a half
+times her normal damage this is
+something the player has no control over
+all they can do is increase her attack
+speed in the hopes of allowing Cuda
+Grace to happen more often Dota 2 used
+to use flat percentage base values for
+the random elements on skills by which I
+mean Phantom assassin always had a 15%
+chance to trigger Cuda Grace recently
+this was change to be more like DOTA 1
+by using a pseudo random distribution
+what this means is that a player's
+chance to get a Critical Strike starts
+out at less than 15% for each
+consecutive attack which doesn't trigger
+the crit the percentage Rises the
+percentage quickly goes over 15% until a
+crit happens in which case the chance
+resets back to its original value below
+15% the reason it works this way is to
+prevent long lucky or unlucky streaks
+the effective rate of critical strikes
+is still around 15% but it's less likely
+to trigger tce in a row and less likely
+to go a long time without triggering
+this system of changing percentages
+might sound better in theory but it does
+have downsides of its own if a player
+does five attacks on creeps and realizes
+that their Critical Strike hasn't
+occurred they now know that the chance
+to crit on the next attack is much
+higher than 15% this knowledge could be
+used to make sure crits are used more
+often on enemy Heroes where they'll be
+put to best use unlike the small random
+element on each Hero's attack which I
+feel is incredibly pointless I'd have to
+admit that critical strikes are
+inherently fun to get getting a massive
+attack bonus and watching the enemy
+Health vanish while blood splatters
+everywhere is very satisfying You could
+argue the enemy suffers an equal and
+opposite amount of frustration as a
+result but removing these skills would
+definitely impact the enjoyment of some
+Heroes an alternative to both the random
+and pseudo random percentages already
+exists in the game Bounty Hunter janata
+is one example of an entirely separate
+mechanic after leveling up chanata
+bounty hunter gets a passive periodic
+Critical Strike which goes back on cool
+down for a few seconds after it's used
+this synergizes well with his
+invisibility as it means breaking
+invisibility usually results in a janata
+strike but the real benefit this has is
+that it takes the Critical Strike and
+puts it in the player hands rather than
+the random number generator players can
+plan their jadas ahead of time and even
+though the randomness is removed the
+satisfaction of getting a Critical
+Strike is left intact there's a lot of
+percentage chance Bas skills in Dota and
+even many of the items function in a
+similar fashion I don't think it would
+make sense to use a janat like mechanic
+for them but it is an option which could
+probably be considered more often and
+shows that there may be other ways to
+implement critical damage which don't
+rely on luck creep camps are another
+area of DOTA left to look mostly this
+isn't much of an issue especially if
+each team has a jungler killing a large
+amount of jungle creeps will pretty much
+even out any Randomness over the course
+of the game the Ancients are a bit less
+forgiving though the difference between
+an ancient Golem camp and an ancient
+dragon Camp works out to be about 70
+gold on average if the camps are being
+stacked up this opens up more room for
+to play a role getting a few Dragon
+camps in the stack can increase the gold
+earned by a couple hundred compared to
+someone lucky spawns it's not that this
+is a particularly bad mechanic by the
+time heroes will be taken down ancient
+creeps 70 gold isn't a very notable
+figure that said there's no reason the
+camps couldn't just spawn in sequence
+instead the weakest ancients could spawn
+first and eventually lead up to the
+dragons and then reset or vice versa
+again this would give teams a chance to
+plan ahead of time and make decisions
+based on fact rather than guess work
+it's worth noting as as well that the
+amount of gold given for every creep
+kill in the game is also slightly
+randomized which I find to be totally
+unnecessary that covers most if not all
+the random elements in Dota as I've said
+some of these issues are bigger than
+others the randomized gold on the creeps
+would generally not be that big a deal
+as it would average out over the game
+Landing a 4sec stun instead of a 2-c
+stun as chaos night is a big deal though
+I definitely feel most of these could be
+removed or changed without impacting the
+enjoyment most people would have when
+playing giving the runes and creep s
+fixed spawning patterns would also help
+the game expand Beyond one map as these
+elements could be changed in the next
+map adding a little more variety The Fog
+of war is the next major issue I have
+with Dota 2 as a competitive game this
+is a hold over from other strategy games
+after all DOTA was born from the
+warcraft tree map editor so it's not
+surprising it features plenty of
+similarities the map is split into three
+lanes and each team's creeps provide
+vision on that lane this makes a lot of
+sense to me if the lane is pushed
+forward the team gains an advantage by
+being able to see further for forward
+the problem here is that even with these
+creeps and five Heroes there will still
+be massive gaps in the vision this
+results in pro teams having dedicated
+support players who are mainly supposed
+to buy The Courier Place Wards stack and
+pull creep camps and otherwise support
+the team whatever way they can they
+essentially take a hit for the team
+right from the GetGo in a sense even in
+other strategy games the fog of War
+introduces an element of Chance by
+itself but I find it far more
+problematic in this game than I do in
+RTS games the massive gaps in Vision I
+mentioned earlier are usually in the
+jungles and the river the river is often
+warded in the clearest example of teams
+using Wards to mitigate Randomness since
+this covers the Rune spot and also warns
+of incoming ganks on the lanes Vision on
+the river is pretty essential early on
+it gets more messy later in the game
+however when the teams start roaming
+more and the lanes begin to push back
+and forth one of the main reasons I
+think the fog of war is so punishing in
+Dota is because every hero is valuable
+and even player controlled units often
+have a large amount of value associated
+with them Illusions can be a cheap way
+of scouting but have an inherent time
+limit this runs in opposition to the
+majority of strategy games in general
+take Starcraft 2 as an example say a
+player feels trapped in their base and
+lacks map control one option they have
+would be to send out a single probe to a
+nearby Watchtower to get a better idea
+of what's going on the very Act of
+sending the probe out of the base is a
+guess the player has no idea what the
+probe is about to run into but since
+they're constantly manufacturing them
+and they only cost 50 minerals it's an
+acceptable risk acceptable risks are
+hard to come by in Dota apart from the
+wards but Wards themselves have some
+issues both Ward types are invisible
+with one granting vision and one
+granting true sight which for those who
+have never played is the ability to see
+invisible things the true sight Wards
+can be used to spot invisible Heroes but
+they're also used for dewarding which is
+the act of destroying the enemy's Wards
+let's say you're playing a game and you
+get the feeling that the river is warded
+because the enemy team pulled back
+before a gank was about to happen you
+might ask the support to deward that
+location going there to drop a Tre sight
+Ward is essentially a gamble maybe they
+don't have that location warded at all
+or maybe they have a ward in a nearby
+place but just Out Of Reach of your true
+site Ward if you drop it in the wrong
+place you've essentially lost money for
+nothing the very fact that all W types
+are invisible makes them a gamble one of
+the things I love about strategy games
+is the fact that players can change
+their play based on what they know the
+enemy knows or even better than that
+play mind games with the enemy's
+knowledge say for example sending an
+illusion to one lane and then
+immediately ganking in another DotA
+makes this much harder to do because
+neither team is ever really sure what
+areas are wed and how much the enemy
+team knows at any given time to use
+Starcraft as an example again neither
+player can ever see the other without
+giving at least some indication that
+they have Vision there in the case of
+burrowed units it's extremely subtle but
+it is there and detection is a more
+prominent element of that game in
+general this is an important part of
+Mind Games and without it everything is
+guesswork as to the enemy's knowledge
+smoke of the seed is an item which adds
+another layer of complexity in guesswork
+to the whole warding setup if there's
+any item in Dota which shows how the
+game has evolved more by bolting things
+on than by refining them it's smoke of
+the sea which is sort of a counter to ws
+and again invisible I'm going to explain
+this one for anyone who hasn't played
+this is a consumable item which turns
+the user and any Allied Heroes nearby
+invisible as soon as they come within
+range of an enemy hero they become
+visible again if you've never played
+DOTA this might sound useless but really
+the point isn't to deny enemy Heroes
+Vision it's to deny enemy wards Vision
+since the heroes only become visible
+when they get near an enemy they can
+move by Wards undetected but here's
+where things get messy again true sight
+Wards will actually reveal the smoked
+units so if you walk past the normal
+Ward you're undetected but if you walk
+past the true sight one your cover is
+blown keep in mind both Ward types are
+invisible and if the players actually
+knew where the enemy Wards were they
+wouldn't need smoke of Deceit in the
+first place I really feel like the fog
+of War and the relationship it has with
+the support players could do with some
+closer examination and Improvement Wards
+were recently made cheaper but this
+feels like a Band-Aid solution to me I
+feel that supports at best need a better
+and more skill intensive way to scout
+the map and deny the enemy's Vision
+perhaps by providing them with some kind
+of vulnerable pet which can scout on
+their behalf even something as simple as
+making regular Wards visible but making
+it so they can only be removed by a
+support player somehow might go a long
+way towards improving this situation the
+layout of the map itself is also a
+source of some concern for me it's a
+strange mix of symmetry and asymmetry
+usually in RTS games the multiplayer
+maps are mirrored to ensure that neither
+player has any sort of Advantage when
+the game starts the map in Dota has
+largely the same layout for both sides
+but with a myriad of small differences
+I'll go through a few of them now the
+easy camp for radiant is much closer to
+the mid lane than it is for the dyer the
+dyer jungle in general is smaller so
+it's easy to farm more quickly than the
+radiant the radiant jungle also has a
+ward location which can block two camps
+at once there's no equivalent for the
+dire jungle even though the dire jungle
+is smaller than the radiant one The High
+Ground Ward spot near each base is also
+very different on the dire side this is
+very easy to access and gives vision of
+the lane and the main entrances to the
+jungle on the radiant side this is
+largely closed off by trees and doesn't
+give vision of either of the nearby
+Lanes also if you're playing Nature's
+profit you can teleport onto the radiant
+High ground and kill creeps without the
+risk of taking damage whereas the dire
+side lacks the ability to do this the
+ancient creep camps are also in much
+different locations from mid lane the
+radiant need to wander around and up
+onto The High Ground whereas the dire
+need to go through the river the
+positioning also seems slightly
+different for creep waves on top and
+bottom blocking the radiance safe flame
+will result in enemy creeps wandering
+into your Tower which causes the lane to
+rebound blocking creeps on the dire side
+won't bring the enemy Creeps in range
+unless you do a very good job in other
+words the creep wave on the radiant safe
+Lane starts off closer to the tower than
+it does for the dire all these minor
+differences pale in comparison to the
+biggest asymmetrical aspect of the map
+map Roshan since th's map uses roughly
+rotational symmetry where the dire safe
+Lane is on top and the radiant safe Lane
+is on the bottom there is only one place
+where Roshan could sit in order to be
+completely balanced the center instead
+Roshan sits near the center on the dire
+side of the river I believe it's fairly
+obvious this makes Roshan favorable for
+the D especially in the early game if we
+look at the map it becomes much clearer
+the nearest tower for dire are these
+three they're all fairly close by the
+nearest towers for radiant are these
+three much further away now imagine two
+teams get into a fight over oan and one
+team decides to retreat if that team is
+dire they don't have far to run before
+the towers provide them with some backup
+if they're radiant they'll have much
+further to go before they'll start to
+feel comfortable this is even worse when
+you consider another scenario say one
+team heads into dur Roan and the other
+team wants to try and stop it they need
+to teleport to the closest Tower and
+walk the rest of the way the nearest
+towers for dire make this much much
+easier if the radiant need to get to ro
+in a hurry they have a lot of walking to
+do it's also obviously much easier for
+the dire to Scout rashan and some Heroes
+like Keeper of the light or vengeful
+Spirit can use their abilities from the
+relative safety of the secret shop to
+tell if any enemy team members are in
+the rosan pit sometimes teams will
+hesitate for a long time to fight each
+other either at the Tower or outside
+Roshan if this happens for the dire they
+can occupy themselves by killing the
+nearby ancient creeps to give their
+carry more firm the radiant don't have
+any such option even the normal jungle
+creeps are further away if this
+situation lasts a couple of minutes the
+dire carry can gain hundreds of gold
+compared to the radiant carry as I've
+said earlier with the current map layout
+the only way to make Roshan balanced
+would be to place him in the center
+since that would Place him in the middle
+of a lane that's not really an option
+one alternative which would require
+alterations to the map is to divide
+Roshan in two and place him in two
+separate opposite locations I'm not a
+big fan of this idea either I like
+Roshan as a concept the reward he
+provides a team is a good way to ensure
+that any team with enough map control
+has a fairly Surefire way of cementing
+their lead without this massive bonus
+games would be more likely to drag
+themselves out I can't help but feel
+that dividing Roshan and two would
+dilute this benefit a lot I'm not really
+sure what else can be done but small
+changes to the layout of rashan's pit in
+the hopes of making it more fair won't
+satisfy me a lot of my complaints about
+the map could be seen as Petty and maybe
+some of them are but the problem is when
+I watch strategy games like Starcraft I
+never need to worry about this stuff in
+the slightest apart from the rashan
+issue which is pretty big I don't think
+anyone is genu Ely all that worried
+about tiny differences on each side of
+the map but it's a possibility which
+still nags at the brain look at
+something like this and compare it to
+DOTA each player starts out with exactly
+the same state not kind of sort of
+similar exactly the same this is a
+pattern you can see all the way back to
+ancient board games like go or chess and
+even in physical Sports the playing
+field really needs to be the same to
+convince us beyond the shadow of a doubt
+that the match is fair one thing also
+true for most if not all of those old
+board games is that the players are
+given the exact same pieces this doesn't
+hold true for Dota 2 now I'd be remiss
+if I didn't mention this as a common
+thing for strategy games one of the main
+draws for the original Starcraft which
+helped to gain so much momentum was the
+asymmetrical gameplay the three races
+weren't just superficially different
+from each other they had entirely
+different units methods of building
+their structures and ways of
+regenerating their health at any given
+time it's impossible to tell for certain
+whether Teran protos or Zerg are the
+best race in the game that can be said
+of DotA too even though it may appear
+one hero or combination of Heroes is
+imbalanced at a certain time there's
+nothing to say a better combination
+doesn't exist in theory the truth is it
+would be close to impossible to keep all
+100 or so heroes in Dota perfectly
+balanced with each other so the
+competitive scene is always going to
+work more like a fighting game where
+some characters are picked constantly
+and some are picked rarely invoker is an
+example of a hero picked or banned very
+regularly in the Dota 2 scen so far and
+while I can't definitively prove he's
+imbalanced I can at least say his design
+is somewhat problem atic invoker has 10
+spells as opposed to the usual maximum
+of four and casting those spells
+requires the use of three reagents as a
+result invoker is commonly agreed to be
+one of the most difficult Heroes to play
+therein lies the problem if invoker is
+significantly more difficult to play
+than the average hero then he needs to
+provide more than the average hero to
+compensate for that if invoker was
+perfectly balanced with all the other
+Heroes then there wouldn't be much
+reason to pick him keep in mind I'm
+talking purely from a competitive
+standpoint here I actually find invoker
+a lot of fun to play and probably would
+play him from time to time even if he
+was made less useful than he is
+currently if I was the captain of a pro
+team though an invoker was just as
+powerful as any other hero what
+incentive would I have to pick him
+picking him just leaves the person
+playing him with a larger burden than
+the rest of the team for no reward that
+player is more likely to make mistakes
+and drag the team down invoker has more
+utility and more ways that he can be
+played than any other hero this would be
+fine if the game wasn't played
+competitively since most average players
+wouldn't be able to get get the most out
+of them anyway but when you're talking
+about people who dedicate their life to
+this stuff of course they're going to be
+able to play invoker competently and so
+they'll be able to reap the benefits of
+that I don't think there's been any
+point since invoker was released in Dota
+2 where he's been considered the
+absolute most powerful hero but he is
+consistently up there it's exactly
+invoker's difficulty which makes him
+hard if not impossible to balance when
+compared to the other Heroes most Heroes
+won't have these kind of problems when
+it comes to balance but the balance is
+always ongoing and considering how long
+do has had to perfect this kind of stuff
+the number of Heroes which are viable at
+a pro level isn't exactly astounding it
+could be a lot worse but it could be a
+lot better as well the last thing I'd
+like to talk about are the Cosmetic
+items before I start on that though I
+want to say that valve have absolutely
+done the right thing and not allowing
+any competitive advantages to be
+purchased from the shop and making it so
+every hero was unlocked for all players
+that said I still worry about the future
+of the Dota 2 store and yes this relates
+to the competitive aspect of the game
+Dota 2 can require some surprisingly
+fast reaction times in order to stay
+alive players already need to know a 100
+Heroes and what they're capable of and
+they need to be able to read those
+Heroes instantly at the moment the
+cosmetics in Dota 2 are pretty good some
+are better than others but on the whole
+they adhere to the basic visuals of the
+game much better than the items in Team
+Fortress 2 I think what some people
+forget though is that Team Fortress 2
+started out with pretty good items as
+well and it went slowly downhill over
+time it was a gradual erosion some class
+got a silly hat so the next silly hat
+was okay because hey we done that before
+then eventually a promotional tie in is
+okay and another and another until
+eventually the wonderful and extremely
+refined art style which began Team
+Fortress 2 which endeared many of the
+people to the game in the first place
+has been covered in Virtual graffiti
+anyway my point here is that there's
+nothing in place to stop the same thing
+from happening to Dota 2 over time I
+think at some point valve realized TF2
+was a lost cause when it came to
+restricting items but they seem to want
+to stop the same thing from happening
+with Dota 2 they say they'll take
+community feedback on these issues and
+try to only allow items which fit the
+aesthetic this doesn't make any sense
+though since players will still vote for
+poorly fitting items anyway they don't
+have a clue how to manage the art in the
+game that's a professional's job if this
+kind of gradual slide starts to occur in
+Dota it will make it harder and harder
+for people to make those kind of snap
+decisions they need to make when they
+see an enemy hero milliseconds count and
+every piece of ill-fitting Cosmetics
+that a character wears makes them that
+much less readable even worse some items
+have custom particle effects or
+animations
+even if all the animations sounds and
+particle effects are equally as good as
+each other the sheer number could easily
+become overwhelming imagine a day when
+San King's epicenter has eight different
+channeling animations and you'll see the
+problem if there ever comes a day when
+you can for even half a second mistake
+one character or ability for another
+then DOTA is starting to break and it's
+damn near impossible to reverse that
+process since people will have invested
+money in all their items the simplest
+solution here is to allow custom games
+to turn off the Cosmetic items and
+rather put this option in the hands of
+tournament organizers I would give the
+decision to the teams themselves by
+leaving a veto button for both teams in
+the captain's pick mode if one team
+presses the veto button then the game
+starts without Cosmetics at least that
+way the teams have a backup plan if they
+ever feel the Cosmetics have gotten out
+of control to the point where it might
+detriment their play before I close out
+I think it's only fair I at least
+briefly mentioned some of the Fantastic
+ways that Dota 2 supports its
+competitive scene the team penants are a
+nice way for players to show support for
+their favorite team and it's great that
+the team actually sees some margin on
+that there's also some nice in-game
+space for the teams to promote
+themselves and their sponsors it's a
+shame that so many of these end up
+looking ugly but at least it's a great
+idea the replay system is also
+incredibly robust I was particularly
+impressed by how easy it is to skip
+halfway into a match and a directed view
+is well polished rarely missing anything
+of importance viewers can also buy
+tickets to tournaments and watch live
+games with commentary right inside the
+game client which severely reduces the
+dependence of the DOTA scene on external
+streaming sites apparently there's also
+plan plans to support land Play Down the
+Line provided that gets implemented the
+only missing feature I can think of
+which teams would benefit from would be
+the ability to load up replays and go
+through them as a group considering how
+polished the replay system is I imagine
+this is something valve probably have
+planned for the future as far as I'm
+concerned all these features eclips any
+other game I've played when it comes to
+supporting the competitive scene the
+only problems I have are actually within
+the game itself so those are some of my
+thoughts on Dota 2 as a competitive game
+from what I've seen I think it's the
+most polished Arts game on the map
+market and in that sense I hope it
+succeeds Dota 2 is largely a clone of
+DOTA 1 and in a lot of ways that's a
+decision which makes sense for valve
+Counter-Strike 1.6 is still to this day
+the most popular version of that game so
+you can imagine they would be hesitant
+to make any changes to DOTA at all since
+they want that player base to transfer
+over it's also understandable since DOTA
+has never gotten its chance until now to
+be anything other than a mod it's nice
+that something so successful finally
+gets to stand as its own entity the
+downside to all this is valve have
+ignored the chance to take the original
+DotA and improve on the core gameplay
+there certainly is room for improvement
+especially when considering the map
+differences on random Elements which
+have no need to exist so far valve have
+clearly spent more time and resources
+pushing the game as an ort than they
+have improving the game as an ort that
+may be the best thing for the success of
+Dota 2 as a competitive game just don't
+expect me to take it seriously

@@ -1,0 +1,431 @@
+hi guys welcome to part six um today
+what we're going to be doing is
+implementing a or at least the basis of
+a leveling up system for our player so
+let's open up the player class that we
+created in the last video and we'll
+create a private int for our players at
+level let me actually just remember
+to zoom this in a bit private float
+maybe I can get away with zooming out a
+tiny bit actually private float for
+our current level
+experience so in the current level how
+much experience have we earned and a
+private float
+for um maybe we can call
+it
+experience to level so that's the amount
+of experience that we need to reach
+um so basically when our current level
+experience is equal to experience to
+level then we'll level
+up and now we can create a public
+void add
+experience and this will take in a
+float how much experience we must add
+and we can say current
+experience plus
+equals
+experience and uh now we want to check
+if we can level up so if the current
+level experience is greater than or
+equal
+to
+experience to
+level
+then we want to first of all level up so
+we'll call the level up method that
+we'll make in a
+moment well actually before that what we
+want to do is um we want to reset our
+current level experience but we don't
+necessarily want to reset it to zero
+just because if the player is for
+example five experience away from
+getting their next level and they
+achieve some big task and get rewarded
+with like a thousand experience we don't
+want all that extra experience to go to
+waste so we'll set the current level
+experience um basically we'll just
+subtract the experience to level from it
+so that if um if it's greater than
+experience to level then uh we'll still
+get the rest of that experience carried
+over and now we can create a private
+void level up and in here we basically
+just want to increase our level so level
+Plus+ and we want to set the experience
+to level so experience to level
+equals and we can come up with some
+mathy thing here
+um I don't really know what works so
+just say level *
+50 plus maybe math
+f.p so we'll have um level * 2 to the^ 2
+something like that I mean we'll have to
+do testing to see what works
+best and now of course it is possible to
+get enough experience in one go to level
+up multiple times so after this we want
+to add experience and we'll just add
+zero experience so that it will run this
+check
+again and now what we'll do is we'll
+debug.log in this ad experience we'll we
+want to log what
+the so let's
+say
+ump colon
+plus current level experience plus we
+give it some space level
+plus
+level so we just not quality level
+level there we go so we can just test if
+this is working so let's save that and
+in our entity script let's just remove
+these debug. logs from here because we
+already know that this is all
+working and uh now we need something
+that will give us experience so let's
+create an enemy script
+and this of course will extend
+entity so already just by extending
+entity it has the ability to take damage
+and
+die um but now what we want is when the
+when it dies we want it to give the
+player some experience so let's create a
+public float XP on death and we'll get a
+reference to the player by saying
+private player
+player and in its start
+method we can say player equals game
+object. finded with
+tag um and the player should have the
+player tag attached to it and we'll just
+get the player component from
+this and now if you remember from last
+video
+we made this die method a virtual void
+which means that we can add custom
+functionality to it from this enemy
+script by saying public override die and
+uh before base. die before we run the
+code in there which will destroy this
+game object we'll say player do add
+experience exp on death just like
+so um
+now the one thing that we do have to do
+is in our player
+class uh we want to create a start
+method and right at the beginning we'll
+call level up so this just means that Me
+by default this level will be set to
+zero so when the game starts we want our
+level to be one and it will nicely set
+our uh experience to our next level for
+us
+so let's save and go into unity and I'm
+going to create a little enemy
+prefab so I'll just remove the entity
+script and add instead the enemy
+script I'll set its Health to five and
+maybe give us 45 experience on
+death and let's create a material
+especially for the
+enemies make it a nice scary Red
+and just apply
+it and now let's create a Prett Fab out
+of
+that well let's first name it
+enemy turn it into a preab and I'm just
+going to copy it a bunch of
+times okay so let's test if things are
+working
+now so it's logging here exp Z level
+one XP 45 still level
+one and we've reached level two and
+we've got some experience carried over
+so things seem to be working um what we
+just need now is some sort of visual
+indicator on screen some sort of heads
+up display um so the player can see that
+it is that he's gaining
+levels so we are going to create a very
+simple little experience bar so I've got
+this model that I'm going to drag into
+my models
+folder and uh you can download it if you
+want I'll show you how it's set
+up
+um basically it's just two
+planes the background plane and the
+actual bar and I've just scaled this out
+and put its origin Point um on the left
+side of it so that um if I scale it on
+the x axis if it's scaled to zero then
+will have no progress and if it's scaled
+to one then the B will be full so we
+just need to sort of set this to a
+percentage from 0 to 1
+um so we can just set the scale
+basically in unity and it
+will work quite nicely um so let's first
+of all create a new
+camera so this camera will render our
+user interface within the game as well
+as the heads up display and uh things
+like that so I'm just going to call this
+the GUI or gooey camera for want of a
+better
+name um and let's just add a tag to this
+GUI and
+um now we want this to be orthographic
+with a size of
+five and uh
+for its coloring
+mask well first of all we're going to
+create a new
+layer for all gooey objects and um we
+only want this camera to
+render those objects and our other
+camera our main camera we want we want
+it to render everything except for
+those interface objects um so now I'll
+on this camera here let's
+um change the clear Flags to depth
+only and uh now let's drag in our
+experience bar we can just drag it in
+under the camera so everything is nicely
+organized and we want to change its
+layer to gooey yes change
+children and um
+let's see which direction is this camera
+facing okay so this in the right place
+we just need to rotate it 180° on the Y
+AIS and we can just position it where we
+want it I'm going to have mine in the
+bottom left corner I think something
+like
+that and uh in my materials I'm going to
+create a new folder
+for gooey
+materials and uh I'll create a a
+material exp
+bar BG for
+background and this can be a transparent
+diffuse
+and I will make this a sort of
+dark dark gray semi-transparent
+color and for the bar itself
+um so just call it the XP
+bar I'm just going to make this a maybe
+a self-illuminating
+diffuse and just apply
+it something like that
+perhaps um this might turn out to just
+be placeholder graphics and and uh might
+replace it with something more stylish
+later on but uh for now this will do
+just fine so let's create a
+script which I'm going to call my
+game GUI I'm going to attach it to this
+camera and opening it
+up I'm going to have
+a public
+uh
+transform which is going to be the
+experience
+bar and I'm also going to have a public
+text
+mesh level
+text okay so let's create that text mesh
+um game object create other 3D text
+just give it a moment I'm not sure why
+it's taking so long we'll set that layer
+to GUI as well and parent it to the
+camera
+and move this back so now we want
+to get a better font for this so I'm
+going to go into my fonts and find
+something that I like and and uh you can
+do the same I'm going to use a font
+called Kel vertica I'm going to drag
+that into my GUI
+materials and I'm just going to change
+it over
+here and now you can see it's pretty low
+resolution so you set this with the font
+size you can just drag this up until
+it's the sort of resolution that you
+like and then we can just decrease the
+character
+size uh so that it's the right size and
+I'm going to move it move over
+here maybe make it a little bit smaller
+like1 and I want this to just display my
+level so it will say level
+colon one just like
+that okay so let's apply these things
+into the cameras so this I'll name My
+Level
+text I'll apply it there and we just
+want to apply the bar here so just to
+demonstrate how this works again
+um if we go into scale mode you can see
+as we scale it it will work like that so
+at zero scale on the x axis it's there
+0.575 and one it's scaled
+fully so let's drag that in
+and back in
+the interface script we can just have a
+public
+void
+set
+player
+experience and this can take an a float
+um
+maybe percent to level and that will be
+a value from 0 to one and uh another
+float or actually an INT um player
+level and here we can just say level
+text. text is equal
+to
+level plus player
+level and we want to set the experience
+bar do local scale equal to a new Vector
+3 and for the xaxis remember that's just
+our percentage percent to
+level and one and
+one okay so in the player class we need
+to get a reference to that camera we
+just created so we'll have a private
+game GUI you can just call GUI
+and in the start method we
+will before this level up we'll say GUI
+equals game object find game object with
+tag
+uh did we do this
+already we need to add this tag to the
+camera and we'll find it with that
+tag. get component
+game
+GUI and now instead of logging this
+experience at the bottom here we will
+just call our GUI do set player
+experience and the percent to level well
+that's just the current level experience
+divided
+by
+experience to
+level um and for the level of course
+just
+level so let's test if this is
+working hold on um one thing that you
+must make sure of when you add a new
+camera in is just remove the audio
+listener from it it doesn't like if
+there's another camera with an audio
+listener okay let's try this now okay
+and you can see the bar is filling up
+nicely so something with we will want to
+do later on as a refinement is make the
+bar fill up smoothly um but that'll
+they'll do for now and uh the last thing
+that I want to do before ending part six
+is just to add in a new weapon um so
+I've got a pistol model here again very
+very simple model um embarrassingly
+simple actually but from this top down
+perspective you've really don't need
+anything fancy for your models I
+find um so
+now we can create this weapon quite
+quickly with our handy weapon template
+we'll just drag in the pistol
+model and
+uh as usual
+we'll
+um set this shell ejection point
+we'll set the spawn
+point and uh just change
+the variables here so it's it collides
+with
+characters and uh make it semi we still
+have to add in the burst functionality
+that's something I must remember to do
+um I've got no idea what sort of RPM to
+give but I guess 400 basically as fast
+as you can click I suppose is good um
+damage we're not worrying about damage
+for now uh we'll do that when we're
+balancing the game and for the gun ID
+well I don't want this to be held in the
+same way that you hold the assault rifle
+in shotgun so I'll give this a gun ID of
+two and uh that means we're actually
+going to have to create a new animation
+for it let's just apply the weapon
+material I'm getting this terrifying
+warning again let's just clear that and
+um
+now I'm going to name this pistol I'm
+going to import
+my pistol shooting
+sound sounds good um I'll just apply
+that over
+here did that apply
+no there we go and now I will drag this
+pistol into my prefabs folder and delete
+it okay so since this ID is set to two
+if you remember how we've got things set
+up that means that in our arms layer of
+our
+animator in this weapon hold blend tree
+it will be trying to access
+the um the next motion field which we
+don't have set up we'll have to create a
+new motion field with a threshold of two
+and into this motion field we want our
+hold under underscore pistol so let's go
+into the models into the player open it
+up and we'll have to create this
+animation so I'm going to close that
+create a new animation hold
+underscore pistol I'll press
+F and we can just rotate this up and
+this
+up and I'll just have something very
+simple just I'm sort of sticking out
+straightforwards
+and I want the blue line to be forwards
+and I want to have the green line facing
+to his left and I'll just insert key
+frames I think that's how it's meant to
+be um I'll save we'll soon find
+out and we just want to import this
+animation so on the player model we just
+click Plus in the animations
+Tab and choose hold pistol remember we
+need to set its mask to be only the
+arms and we can apply
+that and now in this blend tree we will
+just drag in that
+animation and on our
+player in the player controller we've
+got a list of all the guns that we have
+um let's add the pistol to that the
+prefer though not the
+model okay let's try this out so we
+should be able to switch to it by
+pressing three so two takes me to my
+shotgun and three I am on my pistol
+indeed let me just make sure that it's
+rotated correctly can be a bit difficult
+to see from Top View yeah that is
+correct
+okay that's working very nicely so
+um that is everything for this episode
+and uh I'll see you in part seven cheers

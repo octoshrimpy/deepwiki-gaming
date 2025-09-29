@@ -1,0 +1,313 @@
+it's basically the best thing ever it's
+the best engine ever met okay see what
+we're talking before this about how if
+we were to compare engines people get
+religious about their own engine
+you know it's yeah yeah yeah can be
+dangerous which is we'll leave that for
+the comments section to kill each other
+in don't promote everyone my name is art
+Indy and this is something see I've
+already fumbled right off the bat yeah
+I'm here with metabolise say hello you
+he's also a game dev youtuber I'm gonna
+put a link to his channel down below but
+we're here to talk about a couple things
+that we have different between us
+specifically our accents no just kidding
+yeah just drop them just start this game
+def you'll know there's a there's
+actually a really big difference between
+us and that is that I use Godot the game
+engine and he uses unity so I thought
+it'd be cool to have two devs who use
+these two game engines talk about their
+differences a little bit as subjective
+as possible which means probably not
+very much at all
+I'm gonna I'm gonna definitely be
+editing a lot of this so anything that
+my tabulous has said I'll probably just
+know that I don't remember it anyway
+yeah I'll just remove some things that
+oh I just just just have good uh I'll
+just I'll just cut his voice out for
+anything I didn't like should we do pros
+first or cons first uh let's stop with a
+positive way I think start with the
+positives okay let's do some pretty
+biggest Pro of Godot I think is that
+it's open source it's very available to
+everybody and that also means that if
+you don't like something about about the
+game engine if you're smart enough you
+can go in and and change it and
+customize it you know I mean that's
+something that unity doesn't actually do
+you can't go into the engine and a key
+change features of it so yeah and that's
+the beauty of Godot is its most of it is
+made by user input so it's a very
+right now is it and that way it's easy
+to pick up because so many people have
+contributed to making it good unity it
+can be used for both 2d and 3d
+development and like obviously that's
+for a lot of engines right but they keep
+all of the users informed on how to do
+both
+they don't really specialize in one
+really they help out both for example 2d
+has their own like I guess Indian TV
+cooling packages they're like tools
+right tools to help you out and like for
+example it's like a sprite editor that
+you can use for 2d and then 3d you might
+have like I don't really I can't even
+think of it but because I'm really
+worked with 3d enough but um they have
+they have a lot of stuff on both right
+so no use various like left out I
+suppose biggest con for Godot
+there's a small user base compared to
+unity you know it and it's growing it's
+definitely getting bigger but because of
+that there's less resources there's like
+you in fact when I first started Godot
+they hadn't even completed the official
+documentation yet so there's there's a
+little bit less there it's a look and
+that way it might be a little harder to
+pick up because there's less tutorials
+out there compared to unity but like I
+said it is growing so eventually that
+won't be a gun there's quite a bad ethos
+around unity many consumers I associated
+with like you know asset flips or bad
+games I mean this isn't as much of a
+thing now but I know when I started 2 to
+3 years ago it was quite a big thing
+back then a Unity game was quite frowned
+upon I suppose but if you use unity
+people like oh you're not putting as
+much work in when in fact you're
+probably putting in more you have to
+really work a lot harder with the unity
+if you work with the unity I suppose
+because you have to make your game stand
+out from everyone else's super intuitive
+like I I tried unity for like an hour
+and then someone recommended Godot so I
+thought well I'll give that a try while
+I'm still deciding and because of how
+easy it was to pick up my ended up going
+with Godot and so so that's a that's a
+thing it's just really it's really
+clear-cut very simple in my opinion I
+don't know maybe other people might
+nothing so but again this is all very
+very subjective it's super easy to port
+to other platforms I'd probably go as
+far as to say it's easier than any other
+engine very subjective but you know like
+you literally can just press a button
+and then you can port it over
+obviously you need to like make the
+systems for the control support and
+maybe like if you're making a mobile
+game you need to make it tailored to
+mobile but obviously but you know with
+the power of like version control and
+stuff like that you can easily make
+different branches for different
+platforms and work on those and then you
+can just literally can just press a
+button you click it and then you press
+switch platform and then you click build
+and then that's what you need to do ok
+yeah boom
+ghetto uses a unique coding language so
+it doesn't use seizure it uses something
+called you to script and this this is a
+kind of a good good thing because it's
+very integrated into the engine itself
+but kind of app engine because you're
+never going to use it in any other
+program at all it's very similar to
+Python though so it's easy to pick up
+and eventually if they haven't already
+eventually they're gonna make it
+possible to just use c-sharp as well
+currently you'd have to use you learn a
+different language than you might know
+right now now this is gonna scare off a
+lot of people if you want every single
+feature like I mean everything like you
+can change the colors of unity and stuff
+which is littering not even that cool
+and it costs $1500 you wouldn't really
+need to use this but if you want to get
+rid of literally a watermark then you
+have to pay around $1500 I think next
+Pro for me would be it's a Godot is a
+really small program I I didn't I should
+have looked it up beforehand but it's
+it's extremely small which makes it boot
+up very very quickly it makes it run
+very smoothly it's free and now I know
+this goes against what I said just a
+minute ago but it is free and gets good
+I already does that bit you know that's
+a huge positive
+gadot currently is not good at 3d
+eventually it will be I think in the
+next big update which who knows when
+that's going to come out it's going to
+be integrating a whole bunch of new
+stuff and streamline a bunch of things
+make it a lot better but right now it's
+way better at 2d than it is at 3d the
+unity takes a while to load like
+sometimes you can be sing that for about
+you know four minutes or so a little bit
+happier mode
+I guess it depends on the size of the
+project that Reds so like millions and
+millions for example which is my main
+project for those wondering it probably
+takes around four and a half minutes
+well maybe a bit less actually to be
+fair it's got a lot of stuff in there I
+think the games 200 almost 200 megabytes
+now so I guess it kind of XS
+so I picked five categories that we're
+gonna very subjectively or non
+subjectively or whatever it is we we
+took a poll from thousands of people to
+get these numbers billion built me to go
+from 7 billion people 7 on the planet
+because that's how many people use Godot
+and unity yes 14 billion use people and
+on the planet yeah this is these are our
+subjective numbers just from what we
+feel so they might not match up
+necessarily but this is kind of just we
+can kind of give our reasoning behind it
+I suppose and that that can be your your
+real number ok so the first one is
+overall for just overall ease of use I
+suppose for Godot I gave it a 6 just
+because I feel like game engines are
+overall more difficult to use than most
+programs but then at the same time Godot
+in my opinion is one of the one of the
+easier engines to pick up just based on
+my experience I say a fee unity for when
+you do get into it like when you're
+fully into it then it's it's super easy
+to navigate and stuff like like getting
+into it's a lot harder than other
+engines but once you actually in it let
+it
+basically fantastic I suppose okay the
+next is overall in 2d I give it mine an
+Godot engine is the third good though I
+should say right the Godot engine is
+really good at at 2d I said 9 CNC now
+I'm not sure if that's just because I've
+just primarily focused on 2d that I
+think that way but I do think that it is
+really good for 2d I give a Godot a 4
+for 3d I feel like that's gonna yeah
+that's bad
+and then again that's based on just
+things I've read because I haven't done
+that much in 3d III said it about it's
+hard for me I said a 7/8 because sort of
+in between but at the same time it's not
+see I think that I don't think I've
+worked with 3d enough to really give my
+input on yeah yeah I beg I bet if we
+were to devs that did mostly 3d and have
+dabbled in 2d these numbers might be
+swapped but who knows yeah yeah most
+definitely I think I think it's just
+more towards like what your yeasty for
+available of resources I gave Godot a 5
+just because it is kind of lacking in
+that department just because I've gone
+to try to figure out something in Godot
+and there's no videos on it all there is
+is some documentation on and that's
+that's really hard to read sometimes I
+much prefer a nice tutorial from someone
+who's figured it out and so there's a
+little bit less resource on it but
+that's constantly becoming a thing of
+the past cuz more and more people are
+making tutorials and there's more people
+working on that then than ever before 8
+for unity because obviously it's been
+around for so long and there are like
+tons and tons and tons of like Stack
+Overflow and unity forums and I think
+the variability of Learning Resource is
+definitely very high up there for unity
+because it's just been around for so
+long and then last one is the images
+introductive 50 yeah whatever
+the ability friendliness to someone
+brand-new
+yeah that's the is that how I phrased it
+originally I guess yeah I guess we could
+call it accessibility right
+accessibility and this is this means to
+someone who has never even coded before
+for Godot I gave it a I give it a 7 just
+because I don't know yeah yeah it's
+quite easy to drop in right yeah just
+throw a number down I gave mine a 4 I
+would have given it higher but I have to
+take into account that unity wasn't the
+first thing I programmed in so I was
+like a cow just take one point off of
+what I already said if you have
+programmed to pray like five or six so
+you know obviously if someone brand-new
+comes on to either engine and they never
+read or watch anything they're gonna
+have a hard time yeah yeah you have to
+give a lot of effort so like dedicating
+yourself to learning new things about
+the engine I see any way to improve
+takes time takes a lot of time based on
+the information that we've given you in
+this video hopefully you'll be able to
+take a look at both and decide my
+recommendation is to download both of
+them and try them both out for a little
+while give them time to you know cuz
+some of them might be hard right off the
+bat but I'd say give a week for both but
+also don't be scared to like change
+engines well I don't feel guilty that
+you're changing engines because you
+don't like a certain one changing
+engines just not as life changing is
+like changing a religion so don't feel
+that yeah make sure you subscribe to our
+kid be you know thank you
+I invited Matai booths over for this
+video and go check him out to he's a
+really great developer even if you
+decide or work in Godot he's still got
+some really great stuff to watch and and
+and check yeah so maybe I'll do a video
+on me trying to do good day that could
+be quite funny that could be failing at
+Godot
+alright so thank you so much for
+watching hopefully you enjoyed that
+hopefully it was informative go check
+out my tab of this like I said and have
+a beautiful day yeah bye guys

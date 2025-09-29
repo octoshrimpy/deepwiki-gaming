@@ -1,0 +1,402 @@
+Hi guys, welcome to part four. Today
+we're going to add in a character model
+with animations. But first I want to
+make some well one adjustment to the
+player controller which is to add in
+some
+acceleration. Um so first of all let me
+know what you think of the new zoomedin
+text. Is this a good size now? And uh
+I'm going to create a private float
+called
+acceleration which I'm going to set to
+five. And I'm also going to create a
+private
+oops needs a P a private vector 3 called
+current
+velocity
+modifier. Um and as you can see in both
+control schemes we've got a vector 3
+motion being set to input and input is a
+vector 3 containing values from -1 to 1.
+So for our velocity modifier, all we
+want to do is we want to just sort of
+accelerate well rather move towards
+those those values. So we're going to
+say current velocity mod is equal
+to vector 3 dot move
+towards. We'll be moving well the
+current value is the current velocity
+modifier. The target value is input.
+That's what we're moving towards. And
+the max distance delta is our
+acceleration. And of course we mis
+multiply by time do delta time. And now
+we can just say vector 3
+motion is equal to current velocity
+mode. And we can do the same thing in
+the other control scheme. Just replace
+this line of text with these
+two. Okay. And now we've got some basic
+acceleration. Let's just make sure that
+there are no bugs.
+That seems to be working
+fine. Okay.
+So, let's add in our player model. So,
+I've created a very simple model which
+you can download from the description or
+you can use your own. Um, and I've also
+created a very simple weapon model. So,
+just to show these both off quickly. Um
+the player here has got some basic
+animations just an idle, a run and a
+walk. And uh the most important thing
+about the character is just this uh this
+hold bone here or hand bone. Um
+and in our cube player, we had a empty
+in uh in Unity setup to perform the same
+function as uh as this bone will.
+And just to show you how to set up the
+the animations for actually holding the
+weapon, what we're going to do is
+um well, we've got
+this simple gun
+model. And now if we go into our player,
+open it up. I'm going to import that
+model just like this. And uh I'm going
+to basically move
+it to the handbone and then parent it
+like so. Parenting it to the bone. And
+I'm going to create a new animation
+called
+hold underscore and then the name of the
+weapon. So I'm just going to call that
+AR for now.
+Um, and then if I just reset all my
+bones and just create
+a simple holding
+animation. Um,
+something just like this
+perhaps. Yeah, I think that looks
+fine. Now I'll press I to insert that
+key frame. I want it on frame
+one. And I can delete this now. And I
+just want to make sure that the uh the
+handbone is positioned correctly. So you
+want the blue axis pointing
+forwards and uh you want the green
+axis to point uh to
+the to the
+right. So just rotate it like that.
+and press
+I. And now all that we have to do is
+play this animation when that weapon is
+equipped and make sure that it's
+parented to this bone
+um in the same position and rotation as
+this bone. And then everything should
+work fine. So I'll just save
+that. Um and I'm going to go into my
+materials and I'm going to create a new
+folder called textures.
+I've also created a very simple texture
+to go along with this character. So,
+I'll import that,
+too. Let's drag the player into the
+scene. Apply the player
+material. Doesn't need to be red
+anymore. We'll just make it white cuz
+the texture is coming from the color
+now. I mean, well, the other way around.
+The color is coming from the
+texture.
+Um, and this is our simple player model
+we're going to be working with.
+Um, and
+now let's copy this player player
+controller script from from the test
+cube. And we can just paste it in
+here. And we'll just disable this for
+now. We're not quite finished with it,
+but uh, we don't want to see it
+anymore. Um, now let's put this at 0 0
+0. And for the collider, we want to just
+move that up to encapsulate the
+player. And now that we're using
+animations, we need to create a animator
+controller. And we can just call this
+player
+animator. And let's apply it to the
+player animator slot. and turn off apply
+root motion. And now let's set up our
+animations. All of these basically we
+just want them to loop. Um the hold AR
+doesn't necessarily have to loop, but
+what it does need is a mask because we
+only want it to affect the arms of the
+character. We still want to be able to
+have like a walking animation while
+we're holding the weapon. So that's why
+we use a mask. So, we can just turn off
+everything and apply only the
+arms. Let's hit
+apply. And now we're just going to make
+sure that all the other animations
+loop just like so. And when you're done,
+hit
+apply. Okay. Now, in the
+animator, let us create a new blend
+tree. And we can call this locomotion.
+And uh this is going to blend through
+our idle, walk and run animations based
+on the speed of the
+player. So we can create a float
+parameter called speed. And let's create
+three motion
+fields. And into each drag their
+respective animations. So, the
+idle, the walk, and finally the
+run. And let's turn off automate
+thresholds. Um, so at a speed of zero,
+of course, we want to be idle. At a
+speed of five, we want to walk. And a
+speed of eight, we would like to be
+running. Um, so just whatever you assign
+your walk and run speeds should be the
+same thing for the threshold values in
+your animation.
+And now we actually need to set this
+speed parameter from the code. So in
+both of these control schemes, well
+first we need to get a reference to the
+animator. So that's private
+animator. And we can just call it the
+animator. And in the start method, we'll
+get a reference to it by saying animator
+equals get comp. struggling to type
+because my dog's uh motioning by uh
+bumping my arm that wants to go outside.
+So, just hold on a
+moment. Okay, I'm back. So, we're
+getting the animator
+component and uh now we'll say animator
+dot set float and the name of the float
+was speed and we want to pass in the
+speed. So we'll just get the square root
+math f square&lt;unk&gt;
+of motion.x^ 2. So it can just times it
+manually. motion.x* motion.x plus
+motion.z time
+motion.z. And uh later on
+we'll we'll be a little bit more uh
+precise in that.
+Um, for example, when uh when we're
+walking into these blocks, our actual
+speed is zero. So, we'll stop playing
+the walking animation then. But,
+uh, for now, this will do. So, I'm just
+going to put it in the control WSD as
+well, just so that's up to
+date. And, uh, that's everything for the
+player controller. Now,
+um, let's just make sure that to our
+player, we assign both the player
+tag and the character layer. And we can
+just assign it to this
+object. And now, um, we want to set up
+the weapon holding. So, let me just take
+a moment to explain how this is going to
+work. Uh each each weapon is going to
+have a number assigned to it which we're
+going to call its ID. And
+um and some of them will have the same
+ID. But uh all of them every every
+weapon that's got the same ID will have
+the same hold animation and the same
+reload animation because I'm sure we'll
+have a bunch of assault rifles that all
+pretty much get held and reloaded in in
+the same way. So we don't want a a
+unique animation for each of those. So,
+um, we'll have a a float here called
+weapon
+ID. And, uh, we're going to create a new
+layer, which we can call the arms layer.
+And make sure you set its weight to one.
+And it should be on override by default.
+And we create a new
+blendry. And we can call this
+um,
+weapon
+hold. And this is going to take in the
+weapon ID. And let's add in two motion
+fields. So if the weapon ID is zero,
+then it mustn't play any motion. Um, and
+if it is one, then we wanted to play the
+hold assault rifle
+animation.
+Now
+on we haven't made the weapon prefab
+yet. Let's get into that.
+So I mentioned earlier that we still had
+some use for this. Well, we just need to
+take this weapon
+out. And now we no longer have any use
+for it. So, let's delete it. Um, this
+weapon is basically going to act as the
+starting point for all our future
+weapons that we create. So, let's set
+its scale to
+111. Um, same story with both of
+these just to avoid any issues later on.
+And we're going to remove the
+mesh both mesh um components. And now
+we're just left with this sort of bunch
+of empty game objects that uh that have
+got everything nicely set up for us
+already. So we've got a starting point.
+So when we want to create a new gun,
+we'll take our model. We'll drag it into
+the weapon. Make sure that it's
+positioned 00
+0. And uh then we can just adjust these
+that they are where we want
+them. This uh needs to
+be maybe somewhere over
+here. Like that looks good.
+Um, and now we just need
+to adjust uh like rate of fire and what
+type of gun it is. But basically, it's
+all set up. Um, so that is why we're
+going to keep this weapon prefab. So,
+I'm just going
+to drag the model out. I'm just going to
+um set this as a prefab. And we can call
+this something like weapon
+template. And just save it. And now
+let's drag the assault rifle back in.
+And this is our first gun. We can call
+it
+AR
+N. I don't know whatever name you want.
+Um,
+and we just need to
+assign a material to it. So, let's go
+here and we'll assign the weapon
+material to
+it. That looks
+good. Okay, we can
+apply. Now, let's go into the gun class.
+And, as I mentioned, we want
+to have an ID. So, public
+float gun
+ID. And now from our player controller,
+we're going to set up a way to equip
+weapons. So, basically, we're going to
+have a list or rather an array of guns.
+So, public gun, that's an array
+indicated by the brackets. Public
+guns. Okay. So, that'll be a list of all
+our possible guns. And I still have to
+decide on how we're going to get guns,
+whether you pick them up or buy them
+from a shop or whatever. But um what
+that will do is it will call this method
+here a void equip gun which will take in
+an integer index and
+uh then we'll just equip the gun with
+that index from the list.
+So what we first want to do actually
+let's call this gun current gun so we
+don't get
+confused and we want to check if we have
+a gun equipped. So if current gun then
+we want to destroy the current gun.
+Destroy current
+gun. Oops.
+Um, I should probably say game
+object. And then we want to set the
+current gun to the new weapon. So let's
+instantiate from the list of
+guns, the ether
+element. And the position of course will
+be our hand position. So let's create
+a public
+transform hand. I'll call it handhold to
+be more
+specific. So want to instantiate it at
+handhold.position and
+handheld I mean
+handhold.tation and we want to
+instantiate it as a gun.
+Now we want to set the current
+guns. Well, we want to set it um we want
+to parent it to the handhold. So we can
+just say current
+gun.transform.parent equals
+handhold. Simple as that. And now we
+want to say
+animator set
+float. And what did we call it? Did we
+call it gun ID? Let's check weapon ID.
+Okay. So, we want to set the weapon ID
+float to current gun
+dot gun
+ID.
+Okay. So, let's set the ID to one. Apply
+it. And now we can delete
+this. And in the
+player, let's first see um what it's
+complaining
+about. So, we change the name to current
+gun. And also, we only want to be able
+to shoot our gun if we actually have a
+gun equipped. So, we can just say if
+current
+gun, then worry about all this
+input. And I'm just going to name this
+rather label it
+as gun input.
+Okay, that should be all the
+errors. Now we need to go deep into our
+skeleton and find the hold
+bone and apply it
+there. Oops. Current gun is actually
+meant to be private.
+Um, let me change that.
+And from the start method, we might as
+well equip our first gun automatically.
+So, equip gun
+zero. And now, let's go to our
+prefabs to the new gun we just set up
+and add it to the list of guns. So, at
+the moment, we just have the one. And
+now if we
+play, let me turn off
+gizmos.
+And now you can see we're holding our
+gun
+nicely. And uh we can walk
+around. But hold on.
+Uh the walk animations are well all the
+movement animations are being
+overrided. I wonder why that is. Let's
+double
+check our animations. The hold assault
+rifle.
+Oh, well, the mask is only meant to be
+applied to the
+arms. I'm sure I've done
+this. Let me just check that I didn't
+accidentally do it to the wrong
+animation.
+Well, either I dreamt that I did it or I
+hit revert. I don't know. Interesting.
+I'll see you when I play back the video.
+Um, now everything should be working.
+We're coping our gun. We can run. We can
+walk. And we can shoot.
+Well, that's looking quite good, I
+think. Um, so let me wrap that up for
+the fourth episode, and I'll see you in
+part five. Cheers.

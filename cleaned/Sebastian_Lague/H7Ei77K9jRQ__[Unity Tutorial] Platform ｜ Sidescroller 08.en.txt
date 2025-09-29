@@ -1,0 +1,374 @@
+hi guys welcome to part eight uh first
+thing today we're going to be
+implementing a basic checkpoint system
+so we'll create an empty game object and
+how this checkpoint is going to work is
+that when you um enter the Box collider
+it'll be attached to this game object
+then uh it will set the position of this
+game object as the last
+checkpoint um but now first thing that I
+want to do is create a gizmo for this um
+for this game object so what a gizmo is
+is um basically like all these things
+that you see here the lights and the
+camera they've got these little icons um
+which don't appear of course in the
+actual game View and you've actually got
+a gizmos tab here and you can change the
+size of these icons um so that's what a
+gizmo is and uh we could to create one
+for our spawn points so we'll just
+create a uh a c script I'm going to call
+it box giz
+M
+um and I'm calling it that because all
+of these will take a box collider so
+we'll say require
+component type of box collider so
+anything you attach the script to will
+be forced to have a box collider
+component and we'll have
+a public color we can call this Gizmo
+color and now in one of unity's methods
+called void on draw
+gizmos and this gets called
+automatically we can say first of all
+gizmos do
+color equals
+um Gizmo
+color and then we can say gizmos do draw
+Cube and for our Center we'll say
+transform.
+position plus
+cide uh hold on we've got to get the
+components we'll say get
+component and we're getting the Box
+collider
+component Dot
+Center and we'll do the same thing for
+size over
+here oh Center do size just
+size just like that okay and now back in
+unity
+will attach the script to
+here uh where is
+it
+okay so
+now if we uh change the color of this
+you can see that
+um Al Gizmo is being drawn here and
+uh if we were to adjust the size of the
+box
+collider then the Gizmo uh adjusts along
+with
+it okay so just something like that will
+be fine for our checkpoint area
+um so just to rather make it clear the
+the Gizmo is just for us is a visual aid
+in the editor it won't affect the actual
+game at
+all um so now we'll turn this box
+collider into a trigger and by the way
+if you want to disable the gizmos um you
+can just close up this component or in
+the gizmos bar here you've got uh
+scripts box gizmos and you can just
+disable it like that and we can even
+give the script a special icon something
+like that maybe and now it's
+differentiated from the other
+scripts okay
+so we're going to create a new tag
+and this can to be called
+checkpoint and while we're at it I'm
+just going to create another one called
+spawn which will be used a little bit
+later on in the
+video um
+and I'll go into monod develop into the
+player
+controller
+and we'll create a new method
+um void on trigger enter it's another
+one of unity's methods that are called
+automatically it takes a collider and we
+can just call it C and we can say if c.
+tag is equal
+to uh
+checkpoint so other words if we enter
+that
+checkpoint
+then we want to set um the checkpoint if
+you remember from part
+seven in our game manager
+we've got
+um a uh a spawn position being passed
+into spawn
+player and we can just create now
+a private Vector 3 called
+checkpoint and we'll create a public
+void set
+checkpoint which of course takes in a
+vector three
+and here we can just set
+checkpoint to the vector three that's
+passed
+in and now when we spawn the player
+we'll spawn the player at the
+checkpoint and we can actually do the
+same
+thing over
+here so back to the player controller we
+need to get a reference to this game
+manager so in our little components
+place over here private game manager
+manager and at the start we can just say
+manager is equal to camera
+main. getet
+component game
+manager and I can do that because
+the um the game manager script is
+attached to the main camera so if you
+attached it to an empty then you'll have
+to find that empty using Game object of
+find or
+whatever
+um now in here we can say manager do set
+checko C that's the collider transform.
+position so what remains is to test if
+that works let's put this checkpoint
+over
+here and we'll bring in our s blade
+which is currently the only way to
+die and we can put that over
+there so you get spawned in over here
+and if we run into this it'll be spawned
+back here and if we run into the
+checkpoint first and then into this and
+respawn it's not working so we have to
+see why I think I've got a good idea why
+though we didn't apply the tag so apply
+checkpoint now let's try it run into the
+checkpoint run back into here and now we
+respawn over here so that's perfect
+um we can just call this game object
+checkpoint
+oops and we can make a prefab out of it
+just like that and we can delete this
+checkpoint and whenever we need a
+checkpoint we can just drag one into our
+scene
+okay um so what we're going to do next
+is a similar sort of thing we're going
+to actually drag this right back into
+the S and uh I'm going to call this
+spawn and um I'm going to change the
+color to maybe green or something I
+don't know maybe a blue yeah
+um and this is going to take the spawn
+tag and basically
+the the game manager right at the
+beginning is going to look for this
+spawn um game object and if it can find
+it it's going to spawn the player at
+that
+position um so it's spawning at
+checkpoint so we'll actually treat that
+spawn position as a checkpoint so we'll
+say if game object
+do find game object with
+tag and the tag was
+spawn
+then
+checkpoint is equal to the spawns
+transform do
+position okay and otherwise if it can't
+find it then um checkpoint is
+initialized to zero Anyway by
+default so wherever we put this say we
+put it over
+here that is now where the uh the player
+spawns and of course I put it way out
+there cuz I'm silly um if we were to put
+this at zero like it should
+be then uh I'll play this now
+here
+so let me just see the C
+is sort of moving over to where the
+player spawns which is a little bit
+irritating um so we'll just go over to
+the game camera script and here where we
+set the target we can just say um
+transform. position is equal to well a
+new Vector
+three t. position dox t. position doy
+and trans form. position do Z hopefully
+that makes sense just setting it at the
+target's
+position so it doesn't sort of slide
+across to it um the camera is just
+already centered on the player when it
+spawns
+in okay now one last
+thing that we're going to be doing
+is creating a um end of level point so
+um we can call
+this uh level
+finish and we can just give this the
+default finish tag and uh maybe I'll
+give this a reddish
+color
+and now in the player
+controller we can say if c. tag is equal
+to
+finish then we can call the man again
+manager. end
+level which we haven't created yet but
+we will
+now uh what's my manager get
+manager public void and
+level so now we need to know first of
+all how many levels there are in the
+game and secondly what level we're
+currently on so we'll make a
+public
+static int called level
+count and a public static int called
+current
+level now I'm not going to go into too
+much what static is but basically
+um it won't reset this value between
+scenes
+and uh that's what you need to know for
+now
+so uh on the end level we can say if the
+current level is less than the level
+count so in other words we still have
+some levels remaining to be played then
+current level plus plus or plus equals
+1 and application do load
+level and we can call it level
+plus current
+level okay so I'll explain that in a
+moment um if you're not familiar with
+changing scenes so I'm going to create a
+new folder in my
+assets and call it
+scenes and this current scene which I've
+rather Ambiguously named Scene is going
+to be changed to testing so this this
+scene won't actually be included in the
+final build of our game it will just be
+our sort of testing grounds for new
+features
+um and we can create a new scene and
+save it to the scenes folder and this
+will be called level
+one
+um and in level one well let's go back
+to testing and
+actually create an
+M2 and I'm going to call this
+um some thing
+like level
+Main and this is going to contain all
+the fundamental stuff for a level so for
+example we've got our lighting we need
+our Lighting in a level and we need a
+spawn point and we need the
+finish level um and there won't RAR
+be any um any level that or any scene
+that doesn't have this level Main in it
+except for our menus and stuff
+um I want to actually have this at 0000
+0 and I'll put the lighting in it and
+the level finish and
+spawn and now I'll make a preab out of
+this level
+Main and go back to level one and just
+save my
+changes oh gosh what should actually be
+in there as well is the main camera we
+won't have any any level without the
+main camera so we can just put that in
+there as
+well and now we can apply the changes to
+this
+prefab and go to level
+one and we'll delete this main camera
+and drag in our level main
+prefab put it 0 0
+0 so now just like that we have all the
+vital elements um of a level in our
+scene already and we can create a cube
+which will be our
+ground
+um and we can scale it out a
+bit and bring these in
+some and save
+this and now just to demonstrate
+changing between scenes duplicate the
+scene so already named level two for us
+and just to make it look a bit different
+to the last one I'll duplicate the floor
+drag it in a bit and move that over
+there okay so now we're going to go into
+our build settings and uh here we have
+scenes in build so at the moment if we
+built the game there'd be no scenes at
+all to play through but instead we'll
+start with scene one well level one and
+level two and we won't put the testing
+in because like I said that's our
+testing ground won't actually be in the
+game
+um and and now hopefully this makes a
+little bit more sense here we're saying
+application. load
+level and we're we're going to call you
+can call it either with its index or
+with its name so its index is um what
+you can see here not one and subsequent
+levels be 2 3 4 and so on um or you can
+call it with its name as a as a string
+so that's what we're doing here we're
+having level space
+one and here we've got level space plus
+the current
+level
+um and we can say
+else debug.log so this else will be
+called when
+um when the current level is actually
+equal to the level count in other words
+you finished all the levels available to
+be played in the game and we'll add you
+know an end of game thing here later but
+for now we can just say game
+over just so we know that the players
+reached the end of the
+game and
+now if we hit
+play oh right of course don't forget
+fundamental this has to have the
+collisions layer applied and same story
+with the other scene
+collisions save and go back to level one
+so now if we spawn in here we can walk
+across to end
+level and it's already saying game over
+that's because
+um we haven't set these variables so
+level count well we've got two levels
+and the current level well you start on
+level
+one so back to
+Unity
+play get spawned here we walk to the end
+of the level and we get spawned into the
+next one and we walk along here and it's
+printing game
+over so that's everything for this
+tutorial and uh hopefully I'll see you
+in part nine cheers

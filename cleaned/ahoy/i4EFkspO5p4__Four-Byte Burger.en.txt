@@ -1,0 +1,743 @@
+can I show you my favorite piece of
+pixel art I don't know why I'm asking
+cuz I'm going to show you anyway here it
+is it's called four bite burger and it
+was done by a guy named Jack Hager back
+in
+1985 it's brilliant it's whimsical and
+it appeals both to my love of 80s
+Aesthetics and of hamburger
+it's also among the first artwork ever
+produced on an Amiga Jack Hager was the
+art director at Commodore and he
+produced a series of images very early
+on in the machine's life to demonstrate
+its artistic
+capabilities some of these images have
+been preserved but some for by Burger
+included have been
+lost you see the software Jack was using
+was in such an early stage of
+development that it lacked a save
+feature entirely there was no way of
+storing the images you created to
+dis the only reproduction we have of 4
+by Burger is a photograph of the screen
+taken while the image was still in
+memory a literal
+screenshot the photograph was printed in
+the premere issue of Amiga World
+magazine and in the manual for graphic
+craft the software Jack was
+using so we have these prints at least
+it's a nice enough capture but it's not
+the Pixel Perfect original that's gone
+on but can we bring it
+back could we make a perfect
+reproduction a digital
+restoration it would be counterfeit sure
+but it's a part of
+history and more to the point it's my
+favorite so where do we start well it
+might be an idea to get an idea of some
+of the more basic parameters first
+resolution color depth that sort of
+thing
+we know the image was created on an igga
+almost certainly an ntsc model if we
+look at the image the pixels themselves
+appear approximately square and it
+doesn't seem to be an interlaced image
+it is highly likely that we are looking
+at the standard low resolution of the
+Amiga 1000 which on an ntsc machine is
+320 pixels by
+200 however there's something unusual
+about the image it's taller than and it
+is wide and the scan lines are
+vertical every single CRT monitor I've
+encountered scans
+horizontally which seems to imply that
+either the camera or the monitor itself
+has been rotated by
+90° it seems likely that the image was
+created using a monitor that was placed
+on its side an impressively lowtech
+solution to attaining a portrait
+orientation I do wonder if held the
+mouse at a right angle to correct for
+this when drawing or perhaps there was a
+more sophisticated solution I don't
+suppose it matters much as we've likely
+arrived at a conclusion for the image's
+size the standard Omega resolution
+rotated by 90° gives us 200 pixels by
+320 another thing to consider is that
+the photograph might not have captured
+the entire screen some of the Border may
+have been cropped in order to size the
+image properly and to get close pixel
+alignment with the original it would be
+helpful to know how much of the screen
+we're
+missing we can get a reasonably good
+estimate of this by counting the scan
+lines while the pixels might not line up
+exactly it seems the pixel boundaries
+are relatively well
+aligned by measuring the distance
+between a group of scan lines Peak to
+Peak and dividing by the number of scan
+lines we counted we can extrapolate a
+pixel density and get a rough width of
+the visible screen
+area each scan line is 8.95 pixels
+across and the visible area is, 1682
+pixels which means we have 187 scan
+lines across the width of the
+photograph this is 93.5% of the 200
+pixel width we assumed which seems like
+a reasonable
+crop for the height we can do the same
+2,251 pixels of the photograph
+corresponds to 250 51 pixels in the
+final
+image but this seems wrong that would
+only account for 78% of the 320
+pixels but fear not there is a reason
+for this discrepancy pixels on an ntsc
+display like this aren exactly
+square a 4 to3 aspect ratio would need
+to have 240 lines to have square pixels
+and so 200 lines means the pixels are
+stretched vertically by a factor of 1.2
+as the monitor is rotated this means
+that the pixels in our photograph are
+squashed vertically so we can multiply
+the original estimate of 251 by 1.2 to
+get 301 pixels which is 94% of our
+assumed original vertical resolution of
+320 so the cropped version we see is
+approximately 301 pixels x 187 a 94%
+crop of the original resolution of 320
+X2
+200 so that's our Target size now it
+might be helpful to work out how many
+colors Jack used so we can start to pin
+down a
+pallet in theory the Amiga could display
+4,096 colors at once in the ham display
+mode but I don't think that many colors
+were necessary for this image and as far
+as I know graphic graph didn't offer
+support for
+ham the conventional Amiga Graphics
+modes offered 1 to 5bit color depth for
+2 4 8 16 or 32
+colors there was a six bit Mode called
+extra half bright which offered an
+additional 32 colors of half
+brightness but the earliest Amigas
+didn't support
+this if we look at Jack hager's other
+work the surviving digital files we can
+see that the majority use 5bit color
+depth for a pallette of 32
+colors I think it's reasonable to assume
+that 4 bite Burger is the same
+we can't sample the exact original
+colors from the photograph as the pixels
+are blurred and the color balance is
+likely to be off anyway but we can start
+to build our palette by sampling
+discrete
+Shades if we start to pick out the
+various colors used on each of the
+elements we find that we've got around
+50 different colors which is too
+many luckily though many of these colors
+are very similar and we can effectively
+merge them and reuse them and so with a
+bit of consolidation we're left with a
+palette of 30 colors just within
+budget these colors are not the exact
+Originals however they've been filtered
+through phosphor lens film and print
+reproduction it's a nice palette but
+we're looking for
+authenticity to get closer to the
+originals we could look at some of the
+other palettes Jack has used and see if
+we can emulate the tones he might have
+picked in fact there is another
+surviving image image that has a
+startling similarity to four bite burger
+and here it
+is it's called jumbo dog and it's
+possibly my second favorite piece of
+pixel art I mean look at it it's
+whimsical it's
+animated anyway the bun mustard ketchup
+pickle combo covers a lot of the same
+colors as its Burger based contemporary
+so I'm wondering if the palette used
+might share some
+similarities one thing we can do is
+adjust the color balance of our initial
+30 color palette to better match the one
+found in jumbo
+dog the original colors are much more
+saturated than they appear in the
+photograph the delicate Cerulean
+background might be closer to a pure
+spectral blue
+instead anyway once we've tuned our
+palette to match jumbo dogs we can start
+to look for colors that might be
+identical and it seems a few of the
+colors have been
+reused with a little color juggling we
+arrive at a palette that should be close
+to the original and we've got room for a
+couple more shades should the need
+arise one thing to consider is that the
+IGA only had four bits per color Channel
+instead of the usual 8 Bits this means
+that instead of 256 levels of red green
+and blue there's only 16 so we can
+adjust our pallet to the nearest 4 bit
+value for each channel to give us a
+pallette that fits the original Hardware
+limitations so now we have a resolution
+a crop factor and a color palette it's
+time to start the
+reproduction I'll be using Photoshop for
+this as it's what I'm familiar with and
+it's more than capable but viewers are
+reminded that other art packages are
+available setting up the document is
+easy a new document with the required
+resolution and ensuring that we set the
+correct pixel aspect ratio of
+1.2 if the image were oriented normally
+we'd use 83 instead but the vertical
+stretch of the ntsc monitor is rotated
+so we want slightly wider pixels
+instead next I'll import our pallet from
+illustrator on a new layer and paint the
+background layer in a fetching shade of
+blue next a new layer with a rectangle
+of 301 pixels by 187 so I can line up
+the photograph as a reference and I
+import the photograph and resize it to
+fit the expected pixel
+dimensions we ought to be close to the
+original pixel size but I don't expect
+it to be exact so I'll have to make
+reference to the full sizee photo to get
+closer to a Pixel Perfect
+rendition next I'll outline the elements
+in a contrasting color pure magenta is a
+good choice here and I start to
+construct the outlines of each of the
+elements I start with the top bun as
+it's completely visible and I consider
+drawing the hidden parts of the lower
+overlapped elements as this will allow
+me to do more
+later next the mustard tomato onion
+pickle ketchup floppy disc lettuce
+cheese and the lower bun finally we add
+all of the burger related detritus and
+we've completed the outlines of all the
+elements next I'll flood fill all the
+opaque areas of the burger elements and
+these will serve as a mask for painting
+each
+part by creating a new layer and
+applying a clipping mask by Alt clicking
+we can paint freely on this layer
+without fear of changing the outlines
+we've defined we can start by coloring
+each element appropriately and then the
+work on shading and adding detail can
+begin it's at this point that it's worth
+looking at Jack's other work again to
+better understand the techniques he used
+we can see a lot of dithering on jumbo
+dog particularly On the
+Bun so I start with the darkest color of
+the top bun and start to work on the
+brown pixels trying to match the
+dithering pattern I can see in the
+photograph but I'm not too worried about
+it being perfect as I think that's a
+root to Insanity as long as the final
+product replicates the technique I think
+the likeness should be
+good there's also some orange pixels
+sprinkled into the mix so I add those in
+before ascending in lightness to the
+next bun
+color eventually impatience gets the
+better of me and I start to take a
+slightly more freehand approach to the
+dithering
+rather than slavishly adhere to the
+pixels I can see some of the shades are
+difficult to differentiate and I think
+the end result will be better if I rely
+on my intuition rather than attempting
+to make this a pain by numbers
+air in any case I'll be on my own when
+it comes to shading the hidden
+parts once the initial shading is
+complete I'm reasonably happy with the
+progress although I think I need to
+re-emphasize the detail on the sesame
+seeds so I add a new detail layer and
+paint those as a separate element this
+allows us a little more definition and I
+mirror the pixel shapes I can
+see it is at this point I'm realizing
+how forgiving the phosphor blur and scan
+lines can be on the
+original anyway I can always retouch as
+necessary so once I've arrived at a
+result that's passible I move on to the
+mustard thankfully the shading here is a
+little simpler with fewer colors and
+it's easy to extend it into the hidden
+section before we move on on to the
+slightly more complex
+tomato I'm not sure about some of the
+colors the brown could stand to be a
+little darker perhaps a little more
+desaturated and I'm not sure if I've
+chosen the right
+orange so I swap in some alternates
+using one of the spare pallet slots for
+a darker red anyway with a little
+creative license I finished the Tomato
+slice and move on to the onion It's
+relatively simple with just a little
+shading ketchup is next which is similar
+in construction to the mustard then the
+floppy disc much of the floppy disc is a
+flat color with highlights and low
+lights along the edges I try and make it
+as geometric as possible following a
+stair step pattern whenever possible but
+the reference image deviates from this a
+little and the photograph seems to
+reflect those
+irregularities it's not how I would have
+done it I might have kept it perfectly
+aligned to the pixel grid but I do my
+best to balance a consistent line with
+the original there's some shadow from
+the ketchup above and I add some darker
+shades with a random dither to replicate
+this next the lettuce this is quite a
+complex layer with quite a few colors
+and a lot of shading to do we start with
+the darkest areas establishing the leafy
+form and staying as true to the
+reference as
+possible next we build up Shades from
+the darkest to the mid tones then we add
+the areas of brightest highlight and WRA
+down to the midtones
+after a little cleanup and refining any
+obvious lines into a more natural
+appearance we start to blend the
+different greens with the addition of
+some random
+dithering the end result is pleasantly
+lettuce like and seems to match the
+original reasonably well the obscured
+areas aren't quite as natural but well
+they'll be
+obscured next is the cheese which is a
+relatively simple shaded area three main
+shades of yellow and I pick out the
+highlight per the reference and work
+down to the principal cheese Hue I add a
+fourth darker shade towards the back of
+the burger which is normally hidden
+under the
+lettuce the final major component is the
+lower bun for which I take a similar
+approach to the top bun I make use of
+these same selection of colors and again
+start with the darkest areas and build
+up the shading with new layers for each
+color the main difference between the
+bottom and top parts of the bun is the
+visible bready area here are use some
+new colors including some beige tones
+from the floppy disc to impart a paler
+bread-like
+texture again much of the bun is hidden
+but I fill in these details as best as I
+can for a more flexible image that we
+can
+recompose once the burger is completed
+from bun to bun the only part left to do
+is the flying detritus that surrounds
+the burger and gives four bite Burger
+its sense of chaotic
+energy these particles are generally
+quite small and consist of what appear
+to be Sesame SE and onion fragment so I
+pluck the colors from the respective
+part of the larger Burger hole and give
+the particles a sense of lighting that
+complet it all the elements are in place
+and we have our completed Burger
+composition it is at this moment I am
+humbled at a
+thought this is as close as anyone has
+got to gazing upon the raw pixels that
+comprise the image since its Creation in
+1985 for nearly 40 years all that
+remained of this image was a filtered
+faximile in the form of a
+photograph and now I was gazing at the
+naked Glory of four bite
+Burger it was a fake sure but the
+product of a painstaking restoration
+that had taken a day and a half of
+careful
+work I wondered how long Jack had spent
+on it I suspect his time was more
+expressive less time spend concerned
+about accuracy and more time simply
+committing pixels to
+Canvas he must have KN that his work was
+destined to be ephemeral that at some
+point he would have to flick a switch
+and condemn his effort to a digital
+grave never to
+return it was clear that I was afflicted
+with a burger Madness so it was at this
+point I decided to take a
+break with the image finished the next
+step is to save it out and finalize the
+pallet I'd been working in RGB color in
+order to retain the ability to have
+layers but it was time to flatten
+everything down and convert to indexed
+colors I changed the image mode in
+Photoshop and the final color count is
+28 well within our 32 color budget and a
+number that sounds reasonably feasible
+as a match for the
+original while Jack had 32 colors to
+play with it's entirely possible he
+didn't use them
+all next it's time to upscale the image
+and correct correct the aspect ratio so
+it displays correctly on Square pixel
+displays I restore the default pixel
+aspect ratio then scale up the image by
+600% horizontally and 500% vertically to
+preserve its original
+appearance this gives us a final image
+of 1 1200 x600 pixels a 4 to3 aspect
+ratio where the original drawn pixels
+are 6x5
+each this is the smallest size that
+preserves the original pixel Integrity
+any smaller and we'd have to down sample
+losing the hard pixel
+boundary and so the image is complete a
+relatively faithful Recreation of a long
+lost piece of pixel art I'm glad to have
+it
+back one thing I want to do with this
+image is present it in the way it was
+originally on an Amiga on an authentic
+CRT rotated onto its side
+this requires some setup ideally I'll
+use graphic craft the original software
+to display it so I'll need to find a
+copy of it and save out 4 by Burger in a
+format it can
+read luckily Photoshop still supports
+the amiga's main format iff or
+interchange file
+format so it's a simple case of rotating
+the image to the desired orientation and
+selecting save as then choosing if as
+our output format
+I'm not 100% certain that graphic craft
+will read an if file exported from
+Photoshop so I test it first in
+emulation I find an ADF containing an
+early version of graphic craft from 1985
+version
+1.1 then I create a blank ADF disc image
+and copy my burger rendition onto it at
+just 22 Koby there's plenty of
+room next I fire up win UAE an Amiga
+emulator and attempt to boot only to
+find the graphic craft disc isn't
+bootable not a problem I replace it with
+a copy of workbench reboot then wait for
+it to load once ready I insert graphic
+craft into the virtual second drive and
+attempt to load that without drama it
+starts up and then I swap the workbench
+disc for the one I created and attempt
+to load my
+image the file requester is primitive
+and doesn't seem to let me select which
+disc drive I want to read
+from I attempt to type the dis Drive
+name into the text field realize I've
+loaded a German version of workbench
+with a different key map struggle to
+locate the colon necessary to indicate a
+drive name and eventually type in the
+full path of 4 by
+Burger it doesn't
+work undeterred I boot into an English
+version of workbench this time and open
+a CLI window I first copy 4 by burger.
+to the ram dis then copy from there
+directly onto the graph craft disc I'm
+Mar at my Ingenuity for a second as I
+considered that I could have done the
+same thing in Windows on ADF Opus
+instead of going to the trouble of
+making a new disc image and flexing my
+memory of Amiga shell commands
+nevertheless I was ready to try graphic
+craft
+again I bring up the file requestor but
+see no mention of my
+file I type in the file name and it
+loads promisingly but nothing more than
+a blank screen appears I'm wondering if
+graphic craft supports iff files at all
+I try a later version of graphic craft
+but still no joy dismayed but undeterred
+I revert to a familiar favorite Deluxe
+paint 3 and I'm able to negotiate to my
+burger volume and attempt to load the
+ifff deluxe paint informs me that it's a
+mangled if file so much for photoshop's
+compatibility I try Earth and view which
+can read the file but lacks iff export
+so after a little Googling I use an
+online tool to re export the iff file
+and success it now loads into daint 3
+with no
+issues well almost no issues I'm
+emulating a pal system so there are 256
+lines instead of 200 which means the
+aspect ratio won't be
+correct back in the day this wouldn't
+have been seen as much of an issue you'd
+cope with the blank space at the bottom
+of the screen rather than tweak your
+monitor settings every time you wanted
+to display an image intended for an ntsc
+display
+but we're going for authenticity so I'll
+need to find a way to get my Amiga 2000
+to display ntsc modes there are two ways
+as I understand it one is in Hardware by
+changing a jumper setting on the
+motherboard the other is in
+software if you're running the later 3.0
+ROMs you can do it directly in the boot
+menu this is by far the easiest way but
+I'm unsure a graphic craft will work
+with these ROMs older software doesn't
+play nice with newer ROMs
+so I tested in emulation a 3.1 system
+with 10 Megs of RAM and I boot into
+workbench
+3.1 I then attempt to load graphic craft
+and it
+works for good measure I load in the
+burger pick and I see it load in
+slowly so the good news is I don't have
+to start messing with jumper settings I
+can use the boot menu to switch into
+ndsc and graphic craft should work
+without
+complaint it's time to take Theory into
+practice and start lugging old Hardware
+into
+position I gingerly ease down the Aging
+monitor aware that it is nearly as old
+as I am and hope everything still
+works with components connected I flick
+the power switch and things Lurch into
+life a dim workbench screen appears as
+the phosphors slowly warm to confirm
+that my igga 2000 is in fact
+operational the monitor I'm using is a
+Commodore 1084 a fine display although
+the example I have isn't the greatest
+the image is a little blurry the color
+not great it will have to do my other
+1084 died during the production of
+trackers so I press
+on I boot the Amiga into an ntsc screen
+mode to be greeted with a pal workbench
+display so I install the ntsc monitor
+type into my devs directory then reboot
+and select the correct mode luckily the
+1084 monitor will happily display either
+a pal or antise
+signal starting daint 4 as it's
+installed on my hard disk already I
+select the low reses ntsc screen mode
+and it is correctly presented as filling
+the
+screen so now I need to get the
+necessary data onto the original machine
+itself this should be simple enough I
+have a go Tech floppy emulator hooked up
+to an external drive cable so I can plug
+into the rear of the machine and deliver
+data from virtual
+discs I'll need both the graphic craft
+disc and my burger image so I load those
+up on a USB drive connect the goe and
+reboot the
+Amiga I copy the files from my discs to
+my hard drive then load up graphic craft
+and attempt to load 4X
+Burger there's a bit of a problem as it
+seems graphic craft doesn't run
+perfectly under Kickstart 3 my mouse
+cursor is missing and there's some
+graphical corruption in the menus which
+seems to be a consequence of using a
+later
+ROM I can work around it though
+selecting the text field blind which
+takes a few attempts and then typing the
+file name before pressing return the
+file requester then closes and the
+screen goes a promising shade of blue
+and a few seconds later our Burger
+appears selecting the hide title bar
+option in the drop- down menu presents
+the image in its full Glory but of
+course it's the wrong way round the
+monitor would have been placed on its
+side
+originally so for maximum authenticity I
+very carefully rotate the Monitor and
+place it on its
+side immediately I spot a problem the
+corner of the image has been discolored
+what should be blue is red
+instead it looks as though a magnetic
+field is deflecting the electrons inside
+the tube slightly causing the Hue shift
+this could be from the speakers inside
+the monitor case or another magnetized
+component moving as I rotate the monitor
+but it's clear that the 1084 is not
+designed to be used on its
+side I restore it to its proper
+orientation and thankfully the
+discoloration is no longer present but
+how can I recreate the original
+presentation it turns out there is a way
+someone in my Discord server has
+experienced a similar issue and the
+solution is to leave the monitor in the
+portrait orientation for a period of
+time before powering
+on so that's what what I do I leave it
+overnight and in the morning I power on
+the monitor to see the discoloration has
+completely
+gone how does it know what sort of
+Arcane magic is this I don't suppose it
+matters but when it comes to ancient
+Hardware sometimes it's best not to
+question things the fact is it
+works so this way I am able to capture
+four bite Burger in almost the same way
+Jack did in 19
+85 the image is a fake a digital
+reconstruction done in modern software
+the hardware not quite authentic Jack
+would have used an Amiga 1000 probably
+with a Commodore 1080 Monitor and I'm
+using a digital camera rather than
+shooting on
+film but short of sourcing the exact
+rare vintage hardware and probing Jack
+for information on what type of camera
+and lens he might have used I think
+we're pretty close
+we have a good fact simile of the
+original presented on a display with a
+very similar picture tube vertical scan
+lines visible with soft phosphor
+glow our image is a little more blue but
+if we convert to cmy K as one word for
+printing we see a shade closer to the
+original
+Cerulean I think we have arrived four by
+Burger has come full circle
+we have conducted digital necromancy and
+brought a lost image back from the dead
+only this time we don't have to flick
+the
+switch we can keep
+it in fact we needn't stop there we can
+even animate it as we not only recreated
+the visible portions of the burger but
+extrapolated the hidden areas in a
+layered artwork we can save out those
+layers and recompose the image to our
+liking we can make the burger
+bounce seeing the once lost image
+merrily dance up and down in my screen
+fills me with a certain joy and as much
+as I'm tempted to further refine the
+animation it could use a little squash
+and squeeze to really sell the bounce I
+feel as though the journey has come to
+an
+end after all it's just a picture of a
+burger from
+1985 in the grand scheme of things it's
+not that significant reproducing it
+doesn't change much so what's the
+point I think it's pretty easy to
+dismiss work like this certainly at the
+time computer art wasn't really regarded
+as true
+art but things have changed now a great
+deal of art is digital and for by Burger
+is really part of that
+transition it was the dawn of a new
+medium and 16-bit machines like the
+Amiga brought new possibilities to the
+world of computer art
+and I think the techniques and
+limitations that formed this expression
+are worth studying as part of a broader
+history of computer
+Graphics there's definitely no harm in
+their preservation and if we can
+reproduce an image that was lost then we
+can fill in a gap and perhaps learn some
+things along the
+way so was it a waste of time yes but a
+worthwhile waste of time and that's good
+enough for me
+thank you very much for watching and
+until next time farewell

@@ -1,0 +1,480 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+this video on creating a wave spawner
+inside of unity using C so this video is
+not part of any particular series
+because I thought I could describe the
+process of making a wave Spawner in
+pretty general terms so uh the script
+that we're going to be making today uh
+should be fairly generic and therefore
+very easy for you to modify to suit your
+project and um
+well before I get started I quickly want
+to show you just what we are going to be
+creating and how you can easily download
+it if you don't want to be creating it
+uh with me today so if you simply want
+to use this in your own project uh then
+you can go to bra.com and you can
+navigate under the 2D platformer course
+it's also under projects click on that
+and uh I know this is in the 2D uh uh
+assets um pack but it will also work
+just fine for uh 3D games uh you don't
+actually need to change any code in
+order to make it work for a 3D game uh
+but anyway just go ahead and download
+that and uh I will make sure to put the
+finished product inside of the 2D assets
+pack once downloaded and then scripts
+and I'll make a folder here for uh the
+uh wave
+spawner cool so now that that's all said
+and done I I quickly want to jump into
+Unity here and show show you what it is
+we're going to be making so you can see
+here I have uh currently three spawn
+points set up uh in my level and you can
+see that I've uh just make sure that
+they have this icon so we can easily see
+uh them in our scene View and then on
+the uh game master object I've been
+using for uh the game here we have a
+script called wave spawner and this is
+the central component of course and this
+uh has a wave class which is then stored
+in array called waves and we can uh
+easily add more Waves by simply changing
+the size of this to four to add another
+one and uh each wave currently has a set
+of properties and these are a name the
+uh enemy prefab that we want to spawn
+the number of enemies we want to spawn
+and the raid that we want them to spawn
+in and uh it's very easy for uh you to
+add more stuff to this if you want to
+more uh kind of uh
+possibilities uh for each wave so and
+you can see I've just quickly made uh
+three waves here and they are all using
+the same prefab which is the alien
+spaceship one and uh all of this other
+stuff that I've set up here is part of
+the 2D platformer course this entire
+project has been uh made uh in a series
+of videos which you can of course uh
+check out so check out the 2D platformer
+course
+so um uh we have these waves we have a
+list of or an array of spawn points
+which are simply Dragged In then we have
+a uh time between waves uh which we can
+tweak while the game is running too then
+we have a uh next wave spawn time or a
+countdown timer if you will and uh this
+shouldn't be touched uh it's simply
+there so we can see when the next wave
+will spawn and this is something you
+would typically put in the UI uh some
+kind of big countdown timer uh when uh
+there is there are no more enemies left
+and then we have this state and uh this
+is simply an enim which shows us whether
+or not we are currently counting down
+whether we are sponding the level or
+whether we're waiting for the player to
+kill off the
+enemies cool uh and that again shouldn't
+be touched it's just there for uh
+display purposes so when I go ahead and
+hit play now you can see that this goes
+to five starts counting down and when
+once it reaches zero uh it spawns to
+enemies and you can see they uh spawned
+at the same point and then it starts uh
+counting down again once I've killed
+them and you can also follow what is
+going on on behind the scene down here
+and you can see that the system keeps
+going even though I get responded and
+all that so you can see wave completed
+it counts down again and here comes the
+final wave
+and this is a tough one I'll see if I
+can do this I could and uh you can see
+it says wave completely no more waves
+and it starts looping so it will simply
+spawn the next or the first wave and
+simply keep going that way and one thing
+you could do here is simply have a game
+uh game completed screen uh if you want
+to make all the waves yourself uh or you
+could also have kind of a stat
+multiplier that would make the waves
+harder
+uh each time it looped through so that's
+all something you can add onto this
+system but this should provide a nice
+base cool so let's actually uh take a
+look at creating this script so let's
+remove the comp component here and
+whoops it looks like I have some malware
+it's currently being deleted um it's a
+weird thing Windows 10 is doing and I'll
+quickly remove the uh wave spawner
+script here and uh also uh we'll remove
+the spawn points that I've created and
+so we should be uh starting from scratch
+here so right now when we hit play
+there's nothing on the GM object and
+nothing is going on in console and we
+actually have nothing set
+up cool so to start this off let's go
+ahead and create a wave spawner script
+and go on new script and SE select C hit
+create an ad and let let's double click
+this to open it up and I'm actually not
+using mono develop here instead I'm
+using uh visual studio and I also have a
+video on setting that up if uh you wish
+to use the same mono develop should do
+just fine the namespaces we're going to
+be using here are unity engine and
+system. collections because we are going
+to be using I
+enumerators and uh well we can go ahead
+and kill off these methods for now but
+we are going to be adding them again in
+a second but first off I simply want to
+focus on the very first part of creating
+this wave spawner which is defining what
+a wave in our game should be so so in
+order to do that that we need to create
+a custom class and I'll just put this
+inside the wave spawner you could also
+put it outside um that's actually
+completely up to you and I'm simply
+going to call this wave and then we are
+going to open up some curly brackets and
+inside of this we're going to have a a
+couple of variables the first one is
+going to be the name of the wave this is
+cool to have if you want to announce
+What wave is currently coming um as as
+you saw I did that uh I didn't display
+it in the UI yet but I had it uh
+displaying in the console then we want a
+reference to the prefab that we want to
+instantiate um at our spawn point so
+that the actual enemy um game object
+itself and and for that we could simply
+do a transform
+reference and uh we'll simply call this
+enemy then we want a
+public and this is going to be an
+integer and that's going to store the
+count uh simply and the amount we could
+also call it I'm simply going to call
+the count here and uh
+actually no let let's do count I like
+better and uh then finally we'll have a
+public float which is going to be our
+raid our spawn raid and uh we could also
+do a delay here uh but um I find it a
+bit more logical to have a spawn raate
+and then simply do one divided by the
+rate it's basically the same thing okay
+so one thing that we will uh have to
+make sure that we do with this class I
+mean you can put all the stuff in here
+that you one two uh the stuff that we
+are definitely going to be needing in
+this tutorial is enemy count and rate uh
+other than that you can uh configure
+this just the way you want to but one
+thing we will have to do is Mark this as
+serializable so we're going to say
+system. serializable up here in square
+brackets and what this does is simply uh
+allows us well um basically what it
+means for us it at least this it allows
+us to change uh the uh values of this uh
+of instances of this class inside of the
+unity inspector so when we now go on to
+making a public uh wave array and call
+this waves then while we are including
+when when including this tag up here uh
+we are actually going to be able to edit
+it inside of unity so you can see here
+that we now have this waves array and we
+can start adding waves and we have all
+of these uh properties to edit if we
+went ahead and deleted
+this uh well you can
+see that uh that list uh or array assly
+disappears so we need this in order to
+edit it inside of
+unity um
+cool
+so that's all fine and dandy uh next up
+we are going to create a private uh
+integer and this is going to store the
+index of the wave that we want to be
+creating next so this is simply going to
+be called next wave and it's going to be
+def is simply going to default to
+zero cool then we want to have a uh
+public
+float that stores our um
+spawn uh our time between
+waves and we're going to default that to
+uh 5
+seconds and uh yeah all all of these uh
+time measurements are in
+seconds and uh next up we want to have a
+private actually let's just make this
+public so we can see it in the inspector
+just to see if everything is working but
+we will mark this at private uh when
+once we're done and this is going to be
+the uh wave
+countdown and that's simply going to
+default to uh zero or you could just uh
+close it off which I'm going to
+do cool so now in the start
+method void
+start wow cool
+whoops all right um my microphone
+sometimes gets in the way which makes it
+kind of hard to type uh cool so inside
+of our start method we want to set the
+wave countdown
+equal to the time between waves so
+that's going to start off at 5 seconds
+then we are also going to have an uh
+enumerator or an enum I should say uh
+that uh stores the current state of our
+uh spawner but we'll make that in a
+second first off I want to declare an
+update
+method Jesus Christ okay an update
+method and inside of this uh we are
+simply going to write that if wave
+countdown is less than or equal to zero
+so if it's time to start spawning
+waves uh then we want to uh check if uh
+we've already started spawning waves so
+this is where we kind of need that state
+so uh because we could do a method here
+called uh spawn wave and uh give it the
+wave that we want it to
+spawn uh but then would be spawn start
+or then we would be uh starting to spawn
+a wave every every time uh the computer
+drew a frame so we have to make sure
+that we only start spawning a wave one
+time and in order to do this uh let's
+declare an enum up here and that's going
+to be a public enum and we are going to
+call this spawn
+State and it's going to store uh the
+values uh spawn
+rning waiting and
+Counting and these do not need to be
+capitalized then down here we can check
+that if State oh we also need to store
+this in a variable of course so up here
+we're simply uh defining the data
+structure uh now we also need
+to actually make that a variable so
+we'll make a public spawn State uh
+called State and default it to spawn on
+state do uh
+County
+awesome and I'll change that to private
+I don't think we need to be viewing that
+in uh the inspector so if it's time to
+start spawning a wave and if state is
+equal to
+um and if state is not equal to spawn
+state do
+spawning well then we want to start
+spawning a wave so here we want to start
+spawning
+wave then uh if we haven't reached zero
+yet then we simply want to say that wave
+countdown minus equals time do Delta
+time so this will simply make sure that
+we uh go down the appropriate amount of
+time uh for each frame and this will
+make sure that our actual countdown
+timer will uh be um kind of relevant to
+time and not to the amount of frames
+that we draw per
+second
+cool so now we could actually go ahead
+and set up the method for spawning a
+wave so this is going to be using an i
+in numerator and the reason for this is
+that we want to uh be able to wait a
+certain amount of seconds inside of the
+method and in order to do this instead
+of writing
+void we write I
+enumerator and uh I'm not going to go
+into exactly
+what I enumerators actually do and um
+kind of how they work behind the scenes
+I'm simply going to say that this is the
+method uh this is the way of creating uh
+methods that will be able to wait a
+certain amount of seconds before
+continuing and uh in order to use this
+you have to also include System Duck
+collections so we're going to make an in
+numerator method and we are going to
+call it uh spawn wave and it's going to
+take in as an argument a wave which
+we're going to call underscore
+wave and uh I numerators basically need
+to return a value so down here we'll
+simply do yield break and that will
+return nothing and uh that will make
+sure that we don't get this arrow that
+popped up here you can see that not all
+code paths return a value will simply
+make sure to end your method with yield
+break and uh that should go
+away cool so basically what do we want
+to be doing here well first off we want
+to set our state equal to spawn state do
+spawning so now we are actually spawning
+and uh when we are done spawning then we
+want to spawn a bunch of things and once
+we are done spawning we want to set
+State equal to spawn state. waiting
+because now we are waiting for our
+player to kill off all of the
+enemies then here we want to do a
+spawning logic but let's first make sure
+to call this so up here we want to start
+spawning a wave well instead of just
+doing spawn wave and then putting in the
+wave uh that we are going currently
+going to spawn uh because this is an i
+numerator we simply need to say start Co
+routine and then in here we call the
+method so in here we say spawn wave and
+uh we give it the wave that we want to
+spawn which is
+currently uh waves with an index of next
+wave like that okay so in instead of
+Simply calling this and using a
+semicolon because this is an i numerator
+we need to call the start cortin method
+and that uh is going to do all of that
+for
+us awesome so now in here what we are
+able to do is we are able to Loop
+through uh the
+uh we are able to uh create a for Loop
+uh that uh will run the number of uh
+enemies that we want to spawn so it will
+uh make sure to Loop through uh count
+number of times and count is of course
+equal to the number of enemies that we
+want to spawn so uh 4 and I equal z i is
+less than wave. count then we want to
+increment I uh and in here we can then
+uh say that we want to spawn an enemy
+so uh we are going to create a method
+for that also and we could all do all of
+this inside of this method but I think
+it's it's much easier to read if we have
+methods for spawning waves for spawning
+enemies and uh for searching if checking
+if enemies are still alive and doing all
+of that in separate methods just makes
+the code much easier to read so here
+we're going to have a spawn enemy and
+that's going to take in as an argument
+uh an enemy of some sorts uh I actually
+have an enemy class but uh we declared
+our our as a transform and uh we're
+going to call it underscore
+enemy and uh in here we want to
+spawn enemy and for now we simply going
+to debug that log
+spawning enemy and we're going to print
+out the name of that enemy so that's
+going to be fine for now uh later will
+add the spawn points and make sure that
+they are actually instantiating so in
+here we'll simply call this spawn enemy
+uh method and the enemy that we want to
+be spawning is wave.
+enemy and uh then we want to wait a
+certain number of seconds so right now
+if I just go through this we'll uh begin
+at the start method it's going to set
+our wave countown equal to the time
+between waves which is defaulting to 5
+seconds then it's going to go down here
+and uh it's going to say well we are not
+at zero yet so it's simply going to
+subtract the number of times uh or the
+the amount of time that um has uh passed
+since the last time we drew a frame
+meaning that it will uh simply subtract
+uh one uh one uh measurement each second
+from this wave countdown so it's simply
+going to count down from five and if it
+hits zero then we want to check if we've
+we are already spawning and the first
+time we of course not going to be
+spawning so therefore it's going to
+start spawning which takes us down here
+and it's going to say well now we are
+actually spawning then it's going to
+Loop through the amount of enemies that
+we uh want to spawn and for each enemy
+that we want to spawn we are going to
+call the spawn enemy method which uh
+which takes us down here and it's going
+to instantiate an enemy which we haven't
+done yet for now it's simply going to
+write down the in the console that we
+are spawning an enemy and then we go up
+here and then we want to wait a certain
+amount of seconds before uh looping
+through again so before continuing to
+the next iteration of the loop we want
+to put in a wait 4 seconds and this is
+why we put our numerator here because
+this allows us to do this yield return
+new wait 4 seconds
+and in here we can simply
+put 1
+/ wave.
+rate
+so I know this looks very
+weird and uh I know this does to Simply
+ignore it simply know that whenever
+using an iron numerator we should end
+with yield break and whenever we want to
+uh wait a certain amount of seconds we
+put in yield return new wait 4 seconds
+and then the amount of seconds that we
+want to wait and in this case that's
+going to be equal to 1 / by our rate or
+if we' put in a delay we would simply
+put in wave. delay but that's completely
+up to you so it's going to wait uh this
+a certain amount of time and then spawn
+another enemy and then wait again and
+spawn another enemy until we've reached
+the point where we have as many enemies
+alive as uh we want it to spawn and then
+it's going to set our state equal to
+spawn state. waiting

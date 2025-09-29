@@ -1,0 +1,640 @@
+hey guys so some of you may be familiar
+with this old game that I was working on
+a while back and may continue working on
+sometime in the future but uh for now I
+just wanted to create a little tutorial
+series to teach you guys how to um
+create the sort of setup for your own
+game so let's get
+started okay so in this first part of
+the tutorial series we're just going to
+be setting up our character controller
+so there will just be this little Cube
+um and he's going to be able to jump
+around and detect collisions above and
+above and below him with um Ray casting
+like this and uh then after we finish
+setting this guy up um probably at the
+end of part two then we are going to
+move on to the uh the fun stuff all the
+graphics and um cool effects and whatnot
+so yeah let's get started with this okay
+so starting off in a new project here um
+let's just set up a basic scene so I'm
+going to change this color to a light
+gray just cuz I prefer it and let's
+change this to an orthographic camera um
+it's going to be two dimensional with a
+size of five so now uh we can just add
+in a
+cube and let's just put this at 0 0 and
+zero and for the time being this is
+going to be our
+player and if we just duplicate this and
+we can call this the
+ground we'll just move this down and
+scale it out like
+this okay let's also create a new folder
+and we can call this
+materials and just command D to
+duplicate that and this will be our
+scripts
+folder so in the materials let's just
+make
+um let's make two materials one for the
+player and another for the ground
+and we'll just give this a greenish
+color and the
+player H we can make the player
+blue okay and we just need a basic
+lighting setup and then we're done so
+let's make a directional
+light and uh we can give this a
+yellowish tint just something like that
+and we'll duplicate this and give this
+one a bluish
+tint and uh just change this rotation a
+bit
+so um let's put this one like
+that and let's just create an empty game
+object and I'm just going to call this
+uh
+lighting and put these two lights in
+there okay so now we can just see what's
+going on a little bit better so now with
+that set up let's go into our scripts
+and we're going to create two scripts
+the first one is is going to be called
+something like uh player controller or
+player input um so that's obviously just
+going to manage all the input and stuff
+for the player and then the other one is
+going to be player physics so this
+script will handle all the
+collisions um you can just go ahead and
+open this up okay now in the player
+controller we're just going to set up a
+couple of um variables which are going
+to control the way the player handle so
+just add in a comment that pay
+handling and uh these will be things
+like
+speed and uh
+acceleration okay we'll add in a couple
+more later but that's it for now and um
+for the movement we're also going to
+want to have a uh a private float which
+is going to be the players's current
+speed we want to be able to keep track
+of that and and also the target
+speed okay so we'll always be
+incrementing towards the target speed
+and uh okay that should be everything we
+need for the
+moment um let's start setting this up so
+in the update method we're just going to
+say that uh the target speed is equal to
+input do get access raw and by the way I
+just want to um because there's quite a
+lot to cover here so I can't explain
+every single thing if there's something
+that I don't explain um you can just
+select the uh the thing that you don't
+understand and press command and
+apostrophe just like this and it will
+open up the
+API and uh it will tell you all about it
+and what it does
+so um that can be quite helpful it's
+just over here API
+reference um so
+yeah and this is going to be on the
+horizontal
+axis and we're going to multiply this by
+the player
+speed and uh now we're going to want to
+increment the current speed of the
+player towards this target speed okay so
+we're actually going to create our own
+method to do this and uh I'm just going
+to copy it over from another filez is
+quite a lot to type
+out um just like this and I'm going to
+go through and explain this quickly so
+the method is called increment towards
+and it's going to take in a float n
+which is going to be your current speed
+the Target that the which will be this
+variable over here and the speed which
+is um actually that's a little bit
+misleading let me
+rather rename this to something like a
+okay for acceleration
+um so this is how fast it's going to be
+incrementing so um here basically what
+it's saying is if the current speed is
+already equal to the Target then we can
+just return the current speed because
+that's all good um otherwise we first
+want to see in which direction must the
+current speed be incremented to get to
+the Target so must it be in the negative
+or positive direction that's what this
+math f. sign is
+doing um and then we're
+incrementing the current speed um by the
+acceleration Times by the
+direction and then we have this
+confusing statement which is basically
+just saying this is um when if you see
+this question mark and then this colon
+it's basically a Shand if statement so
+this is the if well this is the
+condition here this question mark is
+inside of the if and after the colon is
+the else so we're returning if um the
+direction is still the
+same um so in other words the current
+speed hasn't passed the target once we
+incremented it then return the current
+speed otherwise if it has passed the
+target so we've incremented too far then
+just return the target so that's what
+this is doing so
+um hopefully that makes sense so now we
+can just say current speed
+is equal
+to increment towards and now we just
+going to pass uh everything that's
+needed into here which is the current
+speed the target speed and
+acceleration okay so we can say it's
+just equal to that because as you can
+see this is returning a floating Point
+number um a float so that's what these
+return statements are doing um so
+current speed is being equal to whatever
+is being returned here so now
+what we're going to do is we're going to
+make a vector 3 actually we're going to
+make a vector two because we don't need
+the Z Direction since it's 2D so we have
+a private Vector 2 and this is just
+going to be called amount to
+move and uh let's actually give these
+some values let's say the speed is eight
+and the acceleration is 12 can mess
+around with those a
+bit um and now we're also going to want
+a reference to this player physics
+script so we can say a uh private player
+physics and we can just call it player
+physics and now in the start method
+we're just going to set that equal to um
+get component player
+physics and now uh because this script
+is always going to be need be needing
+this other script this player physics
+script to work we're just going to um
+have a require component state statement
+here and we just need to say that it's
+of the type of um player
+physics and uh you'll see exactly what
+this does in a moment is if I go into
+Unity now and I go into our player and
+just drag in this player
+controller because it requires this
+player physics it just it uh added it
+automatically and if I tried to remove
+this component it would say it can't
+because the player controller script
+depends on it so that's just a a nice
+thing to have let me just save my scene
+I'll call it scene
+um
+and now what we're going to do is we're
+going to go into the player physics and
+we are going to make a new method um a
+public void called move and it's going
+to take in a vector to move
+amount so basically what this method is
+going to do is it's going to um it's
+going to take in the move amount with
+all the the current speed and stuff that
+we pass in from from this player
+controller and it's going to constrain
+it to collisions and stuff so we got to
+worry about the collisions at a later
+stage for now let's just say transform.
+translate by move
+amount and let's just get this working
+here we can say um move
+amount uh oh sorry I said amount to move
+okay just getting mixed up with my names
+amount to move is equal to a new Vector
+2 um and on the sideways Direction the
+x-axis we want to pass in the current
+speed and we'll worry about the Y
+later okay and now we can just say
+player physics do move and pass in
+amount to
+move and we actually want to multiply
+this by time.
+time okay let's see if this is
+working uh if we just press
+play okay we can move left and right
+great so the next step is to stop it
+from floating and uh get some gravity
+and ground detection going so we're
+going to go into the player
+controller and let's just create a float
+here for our amount of gravity and we
+can just say something
+20 um and here let's say that the amount
+to move do
+y um is having gravity applied to it
+every frame so we're subtracting
+gravity and we want to multiply this by
+time the Delta
+time and uh we don't actually want it to
+be reset to zero each time we want it to
+be
+cumulative so let's rather say amount to
+move
+dox is equal to current speed okay so
+that won't reset the
+Y all right
+um let's just make sure that that's
+working as
+expected we just press play you can see
+it's dropping down nicely there okay so
+now we need to do some detection to um
+stop it from falling through the ground
+so this is going to be handled by our
+player
+physics so what we want to do here is
+first off let's create a float and call
+this Delta y um and we can just set this
+to move amount.
+y all right and we are going to want to
+know uh where the collider of the player
+is at all times so let's just
+um let's create a private box collider
+and we can just call this
+collider and we want some variables for
+this as well say a private Vector 3 for
+its
+size and another one for its Center or
+it's
+position um and now in the start
+function which I
+deleted so we could have to create that
+again we'll just say that the Collider
+is equal to get
+component box
+collider
+um and then the size will now be equal
+to the collider do size and same story
+with the center is equal to collider do
+Center and uh we're actually going doing
+a lot of calculations with these two
+variables so let's just rename these
+to S and C respectively just to make it
+a little um easier to type
+out and that should be good um let's
+also create a vector three here actually
+let's just make it a vector two um for
+the Player's position at all times so we
+can just call that P is equal to
+transform do
+position okay and it would actually be
+good practice um in this player physics
+class just to have this required
+component thing for the Box collider
+since here we've got a thing that
+depends on the box
+collider um yeah that's looking good so
+now we're going to do some raycasting
+downwards to check if uh if there's any
+ground below us and then we must not
+move um downwards
+anymore so um the way that I want to do
+this is uh I want to cast three Rays
+down um so from the bottom of this
+collider I want to have one from the
+leftmost side one from the center and
+one from the rightmost side going down
+so
+um we're going to have a for
+Loop um that goes three times so want I
+equal 0 I less than three and I
+incrementing each time
+uh and in here we want to um have two
+floats for a x and a y position of the
+raycast and the x is going to um it's
+going to look something like this we're
+going to have actually let me just copy
+this all from uh from the file that I've
+already set up so I don't have to type
+it again so let me just walk you through
+this so we start at the player's current
+X position and we add
+center.tx so
+um in this case center.tx is zero but
+say we wanted the collider slightly
+offset from the player for whatever
+reason so if the animation for Rolling
+was slightly forwards then uh we might
+want to offset this when the rolling
+animation occurs so that's why that's
+happening um and we're minusing sign x/
+2 okay so that's just going all the way
+to the leftmost side and now on each
+iteration we're adding onto it size dox
+over 2 multiplied by I so that will take
+it from first I is equal to Zer so this
+won't do anything so it'll be on the
+leftmost side and then it'll be equal to
+one so we'll be adding half so it'll be
+in the center and then at the end we'll
+be multiplying by two and will be on the
+right and then for y these calculations
+um pretty simple just putting it at the
+bottom of the
+collider and here I'm multiplying by
+Direction um so I'm going to have to put
+that in as well because I just copied
+this from the other code uh direction is
+just equal to the sign of um of Delta y
+so this is going to double as both um
+looking below the character and and
+above the character so that's why we
+want to know in which direction it's
+traveling because obviously if it's
+traveling upwards we don't need to check
+if he's going to crash into the ground
+we just need to be looking above him so
+um
+now we're going to set our Ray which we
+haven't actually defined yet so let's do
+that we'll say Ray Ray um that's enough
+Ray cast hit hit just set those up there
+and here we'll say Ray is equal to to a
+new array um and the origin is going to
+be a new Vector 2 and we've just set up
+the origin so X and
+Y and the direction is going to be
+Vector 3 do
+down um and we're going to multiply this
+by
+Direction so that it will uh go up if
+the direction is negative I believe
+that's how it's going to
+work um
+actually let's do it like this rather
+um let's create a new Vector
+2 x and for the Y we'll just have
+Direction okay then I don't have to
+think about whether that's going to work
+or not all right and now here we can say
+if physics.
+raycast and we're going to pass out the
+Ray and we're say out hit which um hit
+is just going to bring back all the
+information about uh whichever collider
+the ray
+hit and then we're also going to want a
+distance which is just going to be Delta
+Y and uh we'll set up a layer mask in a
+moment so we'll just call this Collision
+mask okay and this um actually has to be
+the absolute value of Delta Y which just
+means it's always positive because um
+the direction is defined
+by uh this direction we've set up here
+not by the length of the ray so let's
+set up this Collision mask so we'll say
+public layer mask Collision
+mask and this way we can just Define
+what we want the character to collide
+with and what not quite
+easily okay and here we're going to want
+to get a
+distance and again let me just copy this
+in um this is the distance between the
+player position and the
+ground and uh now what we're going to do
+is we're going to set up a another
+variable and we can just call this skin
+um which seems like a bit bit of a weird
+name but uh kind of makes sense um call
+it 0.005
+value like that should be good basically
+what this is um this needs to be a float
+and that's good so we always want there
+to be a tiny bit of space between the
+ground and the player's collider
+otherwise if it's sitting flush on the
+ground then um the ray car could
+potentially go through the ground um and
+it wouldn't even detect the ground at
+all so we always need a tiny bit of
+space between it um so that it will
+actually pick it
+up
+so I'm just going to copy a whole bunch
+of stuff
+here just like that so here we're saying
+if
+um if the distance between the player in
+the ground is greater than the skin
+variable we've set
+up then its change in position is going
+to be the distance or rather the
+negative distance because it's going
+downwards
+um plus the skin so that's just making
+sure that there's this little bit of
+space between them otherwise if it's
+already within a Skins width skins width
+of the ground then we don't want it to
+move at all and in that case we want to
+be able to say that uh it's grounded so
+we're going to create a public boo
+called
+grounded um and let's just hide this in
+the inspector because we don't want to
+see that and it needs to be public
+because this player controller here is
+going to want to know when when the
+player is actually on the ground because
+for example you might want um certain
+actions to only be available when
+they're on the ground so here we can
+just say
+grounded equals
+true okay and we can also break which
+just means that
+um if if the Rayas did hit the ground
+then we don't need to test anymore
+because uh we already know that it's
+hitting the ground so it would be
+useless doing it another time or another
+two
+times
+okay so um now we just need
+to instead of translating by move amount
+we want to take our alterations into
+consideration so we're going to create a
+new Vector two
+and uh for the X we're going to just uh
+because we haven't done the X Collision
+yet so we'll just
+say let's just put this in quickly we'll
+say Delta x equals move amount
+dox and here we can just have Delta X
+and Delta
+y okay so you can see this Delta y
+variable is what we've been modifying so
+that will be the modified thing and V 2
+we can just call this final
+transform equal to new Vector
+2 and you're going to be translating by
+this final
+transform okay now what are the chances
+that that is all gone flawlessly um
+let's go to Unity and see do I have an
+error no I
+don't um now of course this is not going
+to be working just yet is it Collision
+mask we want to um
+we want to set up a new layer which is
+going to be called collisions so I
+spelled that wrong
+collisions typ typing's a bit off today
+um we want everything that the player is
+going to collide with to have this
+collisions layer applied to it and now
+on the player we're just going to select
+this layer mask and we're going to
+choose
+collisions okay let's see if this
+works yep it's thems too so we were just
+to take this and uh put it up here
+actually let's make it even higher see
+would it fall down and yep it hits the
+ground that's perfect and uh just to
+test that things are really working how
+we want them to let's have a debug do
+draw
+Ray okay and the ray we're going to be
+drawing is the one we've created so
+we'll say Ray direction oh wait first
+want its origin ray. origin and then
+ray.
+Direction okay and now we should have
+this Ray being drawn
+in okay it looked like it might have
+been a little far apart
+there
+yeah um what is the reason for
+this did I say less than or equal to
+three yes I did that was silly just less
+than
+three okay now there should only be
+three low lines yep that is
+perfect okay so the last thing we want
+to do before I wrap up this first part
+is allow for some jumping to happen so
+um let's open up the player control
+and in here let's see how do we want to
+do this let's
+say if
+uh if um player physics do grounded so
+for the for the time being we're only
+going to make the player able to jump
+once they're touching the ground We'll
+add in double jumping later if we want
+that um so if the player's on the ground
+then what do we want to do we want to
+jump
+so we'll say if
+input do get button
+down
+jump and that's automatically set to the
+space bar so we don't have to set that
+up and then we can say amount to move
+doy is equal to jump height and jump
+height is another player handling
+variable we're going to set up public
+float jump
+jump
+height and just set that to 12 I don't
+really know um I noticed the uh the
+controls were a little bit slidy so I'm
+going to change the acceleration all the
+way up to
+30 and
+uh also when the player is on the ground
+we don't actually want the gravity to
+keep building up because then um when we
+try jump all this gravity will have
+built up and we won't jump very high so
+we want the gravity to
+actually reset when you're touching the
+ground so we'll say amount to move do y
+equals not and this is whenever you're
+on the ground so now let's see if this
+is
+working okay so we got to fall down
+we okay um it's working but very very
+weirdly so let's see what I've done
+wrong okay it just took a little bit of
+rooting around to find out what I'd done
+wrong and it was just that we set
+grounded to True here so it was on the
+ground and then after it had been on the
+ground uh we were never saying that it
+actually ever left left the ground we're
+never setting this uh to false so um
+over here the the
+gravity was always being reset so it
+just froze in the air like you saw um
+so what we want is just at the beginning
+here we can just always say grounded is
+false okay so we can always just assume
+that the play is not on the ground
+because every frame we're checking if
+they are on the ground they'll be set
+back to true if they indeed are so now I
+believe this should
+work and it does that works
+perfectly okay so um
+let's make this slightly more
+interesting
+let's duplicate this and just give the
+player something to jump around
+on and you can see it's also doing the
+collisions above it because of that
+direction thing we added
+in um yeah so you can see how it's
+working there with the Rays and what I
+mentioned before about the slidy
+controls um I forgot of course that
+because these are public then if you
+change them in the code they're not
+actually going to change because they're
+being controlled over here so uh that's
+the one disadvantage to public variables
+I guess so now well that resets of
+course 30 okay now it should feel a
+little bit
+better which it does so that's it for
+part one um in part two we're going to
+be looking at support for moving
+platforms and a bunch of other things
+that I'm not entirely sure of yet um if
+you have any questions please feel free
+to leave a comment and I'll help you out
+as soon as I can and uh yeah that's
+everything cheers

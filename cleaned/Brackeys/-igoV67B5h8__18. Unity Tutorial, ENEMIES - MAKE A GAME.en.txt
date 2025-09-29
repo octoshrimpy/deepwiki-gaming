@@ -1,0 +1,510 @@
+Thanks for tuning in At
+brack Hello welcome to video number 18
+in make a game a cool series on making a video game
+in Unity in today's video We
+are gna expand on our game by making our
+first enemy This Means that wel be able
+to collect points whenever we kill this
+enemy not only from collecting the coins
+that are scattered Around the level and
+will also be able to die not only from
+falling down but also IF enemies
+actually Get Us so we might not be able to do
+everything in this one video but
+we definitely get started and do the
+most important stuff
+so Just before we get started here I
+want to Quickly mention that I've made a
+new Asset on the Unity Asset store it's
+now freely available and it's called
+Unity Pixel r toolkit or upa toolkit for
+short what it does is it allows you to
+create pixel art inside of
+phh any advan software can download for
+free and a very quick and Small download
+and you can just Start painting and it's
+very seamlessly integrated with Unity
+and the new 2D features so if you want
+to make a game This is definitely the
+place to Start now that I've Done Enough
+self promotion I just quick also Quickly
+to mention that on the fors
+for.com where Find answers that is where
+you have the highest chance of Getting
+an answer actually Pretty Much anyone
+does cool So without further ado Let's
+open up Unity and let's brows into level
+one main level here and this is looks
+like a pretty good place to place our
+enemy and he going to be wondering just
+like in Mario from one Checkpoint to
+another and then Back Again but For The
+Movement We are going to be using the
+animation system Which means that you
+can very easily get more creative than
+that and maybe make him go in circles or
+Follow a path or or something So he's
+not going to be actually tracking our
+movement if that's something you're
+interested in i suggest you check out
+the 2D platformer tutorial Where I just
+did a thre part a
+anding advan I thought I would keep
+simple here and pretty funan Mario is
+one of the Pop
+Games
+techque cool Let's Get Started Let's go
+to game object 3D Cube
+onic
+pressol shift n command shift if a to
+create an empty object can also find it
+under create Empty here and then we are
+going to reset the transform on that
+Reset the transform On The Cube c on it
+by hitting f then we can rename the game
+object here to Enemy Center
+then we rename cuic
+then we can Create another object
+Again Reset the transform It's very
+important that all of These are at
+Z then we rename this to Enemy We drag
+the enemy under enemy Center drag
+graphics under enemy and Now we have
+this hier Key that you see here and you
+might be thinking now all kind Let's take
+the enemy Cent here and you
+want to be very careful that Every Time
+You Move this object the enemy Center
+that you move not the enemy or the
+graphics then we can move this over here
+DR it over here
+somewhere
+that and we DR
+Down
+value iser because wex Okay
+The Reason for doing this is
+that we are going to have him Again move
+from one point to
+another but when using animation
+Unity
+Ke here then make him go over here and
+then move the object over here Maybe
+because you would rather see H here
+because you would have another enemy
+over here
+for some
+reason just you want to move This Guy
+then what happens is the second that you
+press play it just jumps back and that's
+not really something We are interested
+in we want The Movement to be Relative to to do
+this We don't animate the enemy
+Cent but we use this as the starting
+point of position and then the enemy
+inside of this all The Movement here
+will be Relative to the enemy Center you
+can see if we Select our enemy that it
+currently has a position of
+Z and that's because that's Relative to
+our enemy Cent which you see is
+currently right pr
+piv on that currently Right Here you
+can see That's Relative position
+cool so that's really awesome and to
+further illustrate this what I want to do
+is I want to create a Label just like
+this one up here for the enemy Center so
+I'm Simply gna press down on this one
+and maybe Select a red one because this
+is Of course A Dangerous enemy so now
+you can see that When We Move our enemy
+out the enemy Center Stay also under the enemy Center
+I have one for graphics We gna
+delete the box Collider on this one this
+is Simply going to be our 3D model Once
+we get it imported that has all of the
+animations inside of it all of the
+actual c animations that are going to be
+here
+hopefully and then right beside this We
+are going to have objects for the colliders
+this way of splitting it up
+makes it very easy to adjust colliders
+and all that on its own and graphics on on
+their own and keeping those two
+things
+separate is a really good idea because what
+we can then do is say if we want to make
+the enemy passive we can just Turn
+off the colliders if we want to Maybe make
+him disappear we can just Turn Off
+The graphics and we don't have to delete
+the entire game object every time we
+want to manipulate something or Find
+components or anything like that so that
+was quite aot of Ring get on to
+animating This Guy so Select the enemy Center
+It's very important that it's the
+enemy Center you have selected Go to
+window animation or press control 6 and
+Let's Just do this down here then we
+can go ahead and record a new animation
+so press this record button here and
+quite a few things will happen as soon
+as we do this first off we get this
+dialogue where we can save our animation I
+'m gna drag It Into the animations
+folder in a sec first off just want to save it
+here I can show you what happens
+I want to Save this as
+Maybe enemy Move one because you can
+have multiple enemy Move or Maybe just enemy
+Move side to side I don't know I'm
+just gna call this one how descriptive
+you want to be up to you so Now let's
+hit save and quite a few things happened
+here first off you notice that play pause
+and Frame By Frame button up here
+turned Red there also appeared a new
+component over here this button here the record
+button is now red and if we go into
+our Project panel you can see that
+two new files are here so first off
+Let's Just disable the recording here so
+all of this doesn't get read and this
+turns back on and all that and Let's
+Just Have A Look At what these two files
+actually are
+so this one is maybe the most
+Central one It's part of the amazing
+animation system that is inside of Unity
+and this is called an animator
+controller What an animator controller Does Is
+it basically controls um the
+relationship between different
+animations It's Basically The brains of
+any kind of animator you have in the
+Scene so let's say you had a character
+That could both shoot walk and jump you
+want to have animations for all that
+Well this is is what handles the
+relationship between those how it blends
+between them when it can transition from
+one to another and all that it sounds
+really Complicated but it's laid out in
+a really cool way so if we double Click
+this it will open it up in the animator
+and inside of this animator notice that
+it's not called animation that's where
+you do your animation the animator is
+where you build relationships between
+animations but inside of the animator
+you will note that we have two nodes as
+the These Are called they are called animation
+Noes and one is any State
+That's just a default one that we can
+Ignore and the other one is this orange
+one called enemy Move One The reason why
+it's Orange is because this is the
+default animation This is what will play
+whenever We hit the play Button and you
+can see that it's currently selected as
+the motion The Animation that we just
+created which is this one so that is the
+difference between these two This Is the
+brain that says that we want to play this
+it's a very Complicated thing for
+what the kind of animation that we gna be having
+here because the enemy will
+mostly just play the enemy Move animation
+But if we had Again something
+like a player This is very very awesome
+because then we can drag multiple
+and can transs them and all that But for
+now I'm Simply gna delete those and
+Stick with
+this if you then say wanted to make
+different versions of this enemy Move
+let's say we want to make one that goes
+up and down and one that goes left to right
+what we want to do is create the
+different animations inside of Here you
+can make a new animation by going Create
+new clip here and then create
+another enemy or Another brain
+basically so we can just duplicate this
+brain go in here and then drag in
+another animation here and then on the
+object that you want to have this other
+animation all you need to do is GO under
+the enemy Center and Select the animator
+here and then Simply drag in the new
+brain So this is where you Select the
+controller
+hav I just TR to keep this kind
+of elaborate so that you could get an
+understanding of how this actually works
+but Now let's do the animation let
+actually turn back on the
+animation
+Weel enem enemy Center and drag this over
+and you can see that we made some
+keyframes so I think we are just gna
+Start somewhere around there and then we
+can go further in in Time so you can
+scroll zoom out by using the scroll
+wheel and we can zoom out to Maybe two
+seconds and then we can drag it over
+here and you can see that it
+automatically creates a new keyframe
+whenever We Move
+y
+z
+zs
+time and what we can then do Maybe I
+Want to Do The exa Movement to the Right
+as I do on the left actually let if this
+is
+NE
+45 make posi
+forward to the second Mark ande them and
+this way H play
+Now we have an enemy that moves from r
+frame to another you will noce that the
+looping currently looks weird if this to
+very smooth simp Select all of the
+Keyes cck and hit FL
+all smooth curve here H
+play can see that smoo out the start and
+stop or if you want to do full Mario
+Style you can Select all of the
+keyframes right cck them Do both tang
+and Select Line and you can see that
+very Line motion
+Stop
+this if ween Select all of the keyframes
+do that here right cck Go to freeth go
+the curves and then you can animate this
+yourself I would to very Sil Mario Style
+game
+and line For Now at least then we can turn
+off the recording and we can now make
+this into a prefab and scatter it around
+scene so let's drag the enemy Center
+into our prefabs folder Let's also drag
+the two the animation and the controller
+inside of animations folder and we can
+now duplicate this enemy Cent Maybe move
+it over here
+so and you can see that when I hit play
+they both Move just like that so
+that's super cool but what we can also
+do is you can mess around with this
+animation anyway you want to so if we
+want to say make it A Bit More fancy if
+you wanted to move up also can just do
+this or Maybe make
+you can play around with
+it just to make it SU your
+preference I'm simp g Check my time
+Here we are running Out Of Time here so
+what i will do now I will very Quickly
+show you how to kill player when We
+actually Let's do the killing of the
+enemy first So I'll show you how to kill
+our enemy when we jump on him so go into
+the enemy here and will go under the
+enemy object Again create an empty game
+object drag it under the enemy Zero the
+transform It's very important hit add
+component then do a Box
+Collider here make sure it's a Box
+Collider n a 2D Box Collider then we can
+scale this or drag this down a bit scale
+it outwards Maybe tiny bit something
+like this and maybe scale it a bit down
+on the y drag It Down Again here That
+looks pretty nice the the the
+thing that we are going to be
+doing with this Collider is whenever our
+Ball hits This It's a ball that's gna
+die and then we gna Create another
+Collider up here that whenever We Hit That
+our enemy will Die
+we are going to call this is
+May kill
+b and then we can duplicate this and
+call this one
+hitbox we can then make this a lot
+smaller a bit Taller and drag it
+up so whenever We jump on this thing up
+here is where is when
+our enemy will
+die That looks pretty nice It doesn't
+have to be too big make you don't make
+it too big so that it's only when we
+actually hit it on the top that it's
+going to
+die Something Like That looks pretty
+good
+and what you want to do is you want to
+Select both of these object hit is
+Trigger That's
+very because else we are going to be
+actually colliding with it and we can do
+the functionality that we want to then
+under the
+hitb we can add a new Script so let's hit new scrip
+and we can call
+this die on hit
+like that then on the enemy Center
+we do add
+component new Script and then we are going to
+call this enemy
+we have Central compon for enemy and
+we on hit on the Collider then later we
+can have a KILL on hit for the kill but
+we are not doing that today and then what we
+want to do is we want to Select both of
+these colliders and we want to make that
+the only thing that they are going registeringer add
+new layer player have layer
+for that
+need
+player cck on that layer that ler to of
+Select the ball here go on the layer hit add
+layer We g Make This The Player
+layer we can Select the ball again and
+assign the layer to him player layer and
+hit apply and now We can go on the edit
+Project settings physics and here is the
+layer collision Matrix and this allows
+us to control What layer
+can
+water
+ui or player
+colion but player does c with player
+simp keep that on there You can see that
+player
+that
+what we can do is we can now go and Open
+our scripts Let's double cck on the die
+on head and on the enemy and it will
+Open them up in mono
+develop There is the enemy
+scripts made instances of mon devel not
+what I
+between the
+instan inside of our enemy here what we
+to do is create a function for We enemy to
+die function die
+The curet here and for now we going to
+destroy
+and put in the game object here so
+whenever we call this function We are
+Simply going to destroy the game object
+later We are going to add a particle
+system to this Maybe some sound effects
+Maybe a death animation there plenty of
+things we can put inside of here and
+then Of course make sure that
+we add to our score but For Now Let's
+Just Destroy the game object hit save on
+that and then on the inside of the die
+on head We are gna have a
+function called and this is
+very It's very necessary that you make that
+you call it exactly this it's
+going to be called on Trigger enter It's
+very important that that's your exact
+naming because it's Else It's not gna
+work and this is because it's a function that
+Unity will call whenever something
+enters a trigger
+enemy component we make a new
+variable enemy
+small equ to
+transform
+Find
+component enemy
+like
+this We Save this let's see if we have
+any
+err we
+do component component not found enem Oh
+ye Of
+course transform get component Parent
+enemy is this game object component
+no some reason get component is not work
+with
+string then we can Simply input our
+enemy We simp g type enemy like this and
+it should
+work cool
+So what we are actually doing here is
+when something collides with our object
+We create a new variable and call it enemy
+We then set it to the enemy
+component that we attached to our enemy Center
+It's gna look through all of its
+parents first It's gna look on itself
+There is no enemy then It's gna look on
+the enemy no enemy and then on the enemy
+Cent which is where our enemy component
+is then on that component we call the
+function die so inside of this Script
+over here we call the function die Which will
+then Destroy our game object That's
+a very nice example of how
+SC We Col and call function will then be
+called over
+here if we try this out hit play You can
+see that whenever We jump on our Cube
+here I'm gna Try hitting
+this nope g try that
+again is embarrassing Okay There you see
+it I didn't actually hit it from the top
+But The Reason Why is that we currently
+can't Collide with the sides but you can see
+that when I hit it from the top It
+works to a way to get rid of this
+annoying bug where you can hit it from
+the sides to us could go and actually
+bring back the Collider on the graphics
+here or make a separate object for that
+again if if you want to just to make
+sure that we can Roll In from the side
+and Collide with it
+work up
+hit
+like Down
+spes We Fall
+Down the jumping is actually really
+really hard here so I do suggest making
+him go a bit slower or whatever you want to
+do to balance it you can see that
+we H him on the top but He didn't quite die
+so maybe a bit bigger Again Again
+This is Simply balancing you get the
+technique It's there I'm g Go The
+Animation a bit
+slower drag this out to the second Mark
+make this go back to
+eight It's Twice slow
+you can see just how easy it is to tweak using
+this system It's much slower
+and actually
+looks much more like something that
+would be inside a slow game like
+this and you can see that if we hit on
+Top the dies enemy
+so that was basically it make sure you
+apply Changes on the prefab you can
+experiment with this and then in the
+next video actually make the
+player make the enemies kill our player
+b and we can May also make more Advanced
+effects Thanks for watching this video I
+enjoyed it and see in the
+next
+NE

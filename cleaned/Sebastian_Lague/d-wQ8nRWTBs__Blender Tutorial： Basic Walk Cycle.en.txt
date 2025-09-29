@@ -1,0 +1,173 @@
+hello and welcome to this tutorial on
+how to create a very rudimentary walk
+cycle in blender this is a very simple
+character with a simple rig that I've
+set up let me just quickly show you how
+to use it um you can find the download
+link for it in the
+description uh so this is the control
+bone you just move the entire character
+with this um each of these bones here
+controls the left and right leg
+respectively and rotation it will move
+the foot these two
+um these two spheres will allow you to
+rotate the
+knee and over here you can move the
+arm and these two spheres will oops
+selected the wrong thing this will
+control the elbow and obviously this is
+the head and hips
+Etc so let me just press alt G and ALT R
+to clear everything I did and uh let's
+get started so first off you want to
+split your screen view and we'll go over
+here into the dope
+sheet and uh just down here we will set
+our active keying set to location and
+rotation so when we press I that will
+insert a key frame that uh that
+basically records the location and the
+rotation for each of the bones we have
+selected
+okay so we're going to start off by just
+uh creating a a very basic position
+we'll bring the character down a bit and
+uh we'll just set our starting position
+like this and we'll bring his arms
+down uh this arm will obviously go
+forwards and this one
+backwards and because he's got his so
+his left leg forward we'll just rotate
+his hips a little bit like
+that and
+yeah that should be good now we'll just
+select everything and press I to insert
+that key frame let's just zoom in a
+little bit on the on the dope
+sheet and we'll go to about key frame
+let's go to key frame
+15 and we
+will just mirror this position
+and swap these arms
+around select everything and press I
+again uh let's rotate the hips the other
+way okay and select
+I now if we play this we can see he's
+just he's just moving like that so now
+we want to add in a middle step on about
+frame 7
+or8 and
+we want to make sure this foot obviously
+is firmly on the ground and this leg
+will be up with this foot down like
+that and the whole the whole body will
+be a little bit higher off the ground
+maybe can lift his head just a fraction
+as
+well and that should be good just insert
+that key for him and let's see how this
+is
+looking okay good now we want this to be
+a cycle so we will select this
+entire sort of um column of key frames
+by pressing alt and right clicking and
+then shift d to duplicate it and we'll
+just move it over to frame
+30 now uh we'll do the same thing with
+this um middle key frame just put it
+roughly in the middle here and of course
+we want
+to just swap everything around again
+just like
+that okay I to insert the key
+frame and this is 30 frames long but um
+we want to set the length of the
+animation to
+29 because both the 30th key frame and
+the first key frame are the same so
+obviously we don't want it to play twice
+now let's see what this looks like so
+yeah it's it's a very simple walk cycle
+but
+um it's a it's a good foundation but as
+you can see he's just walking on the
+spot so if we want him to move a little
+bit let us firstly go into the action
+editor over here and we'll just call
+this walk
+cycle and we'll press F just to ensure
+that it never gets
+deleted and we'll just close it
+and now let's make a new action and we
+can just call this say
+movement and we will select this control
+bone and on the first frame press I go
+to frame say
+150 move it forwards a little bit and
+press I again and we'll set the length
+of our animation to
+150 so here you can see he just sliding
+forwards now we need to get it so that
+the walk animation plays at the same
+time so um the first thing I want to
+change is that you can see it's starting
+off very slowly speeding up and then
+slowing down
+again now uh to make to make it just go
+at the same speed throughout we'll go
+into our graph editor and you can see
+how this is a
+curve um we'll just press a to select
+everything press V to change the handle
+type we'll just set that to Vector to
+make it just a straight line so you can
+see it starts off and uh continues at
+the same speed throughout the entire
+animation okay I just want to move this
+forward a little bit
+more all right now we will go into our
+nla
+editor and we'll just press this
+snowflake looking um icon
+here okay now we want to add in a new
+track for the walk so we'll say add add
+track and um we'll press n to bring up
+this panel here and under animation data
+we'll find find our walk cycle so we'll
+select that and once more we'll press
+the snowflake icon to um bring up all
+its
+options so we want to set its end frame
+to 29 so that um as I explained
+uh that key frame isn't played twice and
+we want to set the repeat just so that
+it it covers this entire thing now if we
+play this you can see that it's not
+actually moving now the reason for that
+is um that in our in our walk cycle
+animation we actually set a key frame
+for this control bone here so if we just
+select that um we can see that that is
+this bone you can see there's a sort of
+faint green highlight so we just press a
+to deselect everything and B for box
+select you can just select all the key
+frames pertaining to that control bone
+press X and delete
+them now um you can see here that this
+is working very
+nicely except of course for the fact
+that uh this is now stopping halfway
+through so um let's just delete that
+truck and just do that again set the End
+Key frame to 29 and the repeat all the
+way up there there we go now
+everything's working
+nicely
+um you can see the it's a it's a very
+simple walk animation but hopefully it's
+a it's enough to get you started
+so um yeah I hope I hope that helped
+hope you learned something and uh yeah
+cheers

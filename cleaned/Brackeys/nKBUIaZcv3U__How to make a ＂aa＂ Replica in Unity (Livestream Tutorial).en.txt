@@ -1,0 +1,1894 @@
+hello everyone uh here's a video on
+making a AA replica if you don't know
+that that's a mobile game where you have
+to shoot out these pins uh in order to
+hit a circle and you can't hit your own
+pins because then you will die and it
+the game will kind of start over this is
+a live stream recording and uh so I
+might pay attention to the chat once in
+a while but it's just a super fun little
+game and a lot of cool stuff to show so
+let me just show you how the game works
+here this is what we'll be making if I
+hit play here we can see that we have
+this rotating Circle and I can go ahead
+and shoot it to uh put these pins in it
+and uh it's basically just about putting
+as as many pins in here as possible and
+if you hit one of your own uh you can
+see what happens there so um some some
+pretty fun effects and we might have a
+bit of collision error one uh once in a
+while but it's not the biggest thing we
+can talk about how to improve that later
+on in the Stream So let's go ahead and
+create a new project here to get started
+and uh I'm just going to go ahead and
+Mark this as a 2d project
+put it in my projects folder where I
+have all my stuff uh it's very dear to
+me that folder and uh we can go ahead
+and and name this something like uh AA
+replica and uh yeah I think that's going
+to be fine actually let's just put a
+space in there why not so a replica and
+we can go ahead and hit create project
+and it's just going to open up a totally
+empty Unity project you're going to need
+basically nothing uh in order to follow
+this tutorial all you're going to need
+is a circle Sprite if you want it to
+look a bit better than using the
+standard knob which is very low
+resolution but I mean you can either
+make that yourself in Photoshop or
+or even paint actually because it's just
+a circle um or go ahead and download one
+off the internet um I also have a link
+in the description to the full project
+on GitHub so now that we have our new
+project here let's go ahead and kind of
+sketch out what we want to happen in our
+scene first of all all we of course need
+a circle that is going to rotate all the
+time so let's go ahead and create a new
+2D object and make this a Sprite let's
+reset the transform on that and this is
+where I'm going to be importing my
+circle so I'm just going to take my
+circle PSD here um and that's just a
+simple Photoshop file you can use any
+kind of PNG just as long as it has
+transparency you can see it's just a
+256x 256 white circle and that's all
+there is to it so I'm going to go in
+here and as the Sprite I'm going to then
+select that Circle if you don't have a
+circle you can just use the knob but you
+will notice that it's very small and if
+you scale it up it's not going to look
+as good but I'm just going to select a
+circle here and this is 2 uh 56 so let's
+do
+75 on the X and Y just to scale it down
+a little bit um we can also uh kind of
+move this up and let's change the
+background here to kind of
+a ah white a tiny bit of yellow actually
+just to make it feel a bit cuter than if
+we made it totally white that feels very
+cold uh so this is a bit better we can
+maybe even do a tiny bit more something
+like that uh looks pretty good then we
+can take our Sprite here and make that
+totally black then we can rename this to
+something like
+Rotator and uh by the way the shortcut
+for renaming things and a lot of people
+don't know this on Windows is F2 so I
+simply hit F2 there and I can go ahead
+and rename it it's a lot easier than
+right clicking going rename or trying to
+double click on it or whatever and going
+over here just F2 use it all the time it
+works in the Windows Explorer as well
+and for Mac that's just space space is
+rename on
+Mac uh did I say space I meant enter
+enter space is not going to rename a
+thing uh cool so this is our Rotator and
+of course our Rotator needs to rotate so
+in order to do that let's create a new
+component and let's go ahead and make
+this the Rotator component we're going
+to program in C here and let's just
+double click this to open it up in
+Visual Studio that's just a weird
+warning that I'm getting these days uh
+nothing to worry about it something with
+my uh settings that are being kind of
+weird I actually just got done recording
+a uh video on my different settings my
+setup with visual studio and unity so
+look out for that it's going to be out
+in in like a couple of weeks I have some
+other videos that I want to show first
+or like a single week uh is it yeah it's
+going to take a few weeks I'm sorry I
+have a full schedule ahead um cool so
+what we can go ahead and do here now is
+um we'll just delete delete everything
+we'll create a public float and this is
+going to be our um rotation speed we can
+just go ahead and call it speed and uh
+this is going to be degrees per second
+and we're just going to default that to
+something like 100 that means
+like pretty much a third of a rotation
+somewhere between a third and a fourth
+of a rotation per second um and I think
+that's going to be fine then we can make
+the update method one more time here and
+in here we'll do something like trans
+transform do rotate and we don't need to
+rotate around because the center of a
+circle is the center of a circle so it's
+just going to Pivot around that and
+that's going to look fine and uh in here
+you can see there's a bunch of
+overwrites for this we're just going to
+be using the one that allows us to
+specify uh three different um or an
+angle on the three different axes so
+we'll do an X angle a y angle and a z
+angle so we'll go zero on the X zero on
+the Y and and then around the Z we'll do
+speed and then multiply with time. Delta
+time because we're doing this in the
+update method and we have to make sure
+that it's not frame rate dependent uh so
+that should actually already work just
+fine so if we go ahead and hit play here
+now we should see that our model we
+can't really see it here because it's
+totally circular but if we select it we
+can see that it's indeed spinning and we
+can control the speed through this
+variable here so we can bump that up or
+slow it
+down cool so that is on the basis of our
+game that's kind of the pivot for
+everything so now we can go ahead and
+add a new component and this is going to
+be a circle collider 2D and just make
+sure it's the same size as your graphic
+here which is going to be U by default
+for me here I can
+see and uh I believe that's pretty much
+all we need to do for a rotator we could
+also just go ahead and tag it as Rotator
+uh right away so uh that we can easily
+check if that's what we hit at a later
+point so let's just go ahead and add a
+new tag here create a new tag called
+Rotator and uh let's select it and tag
+it as that Rotator tag there we go and
+um I'm just going to save it here say it
+save it as level one or main level I'm
+just going to do main level here whoops
+yeah this is not where I want to save it
+there we go main level and it's save on
+that and you can see it appear down
+there again you can of course make um
+multi um multiple levels just have some
+way of keeping track of how many pins
+you want to have in each level and once
+all of them are in the Rotator uh once
+all of them have uh hit the circle you
+can go ahead and transition to the next
+one we're just going to do it more high
+score based on this one uh so yeah cool
+so now we can go ahead and create our
+pin and in order to do that we'll right
+click on the Hier key go to the object
+and then Sprite and uh again we need to
+select some kind of source Sprite here
+I'm just going to go for the circle and
+I'm going to make this quite a bit uh
+smaller so let's just take it here drag
+it down a little bit make sure it's zero
+on the X here and uh let's definitely
+scale this down quite a bit something
+like uh that actually looks pretty good
+uh then we can go ahead and create
+another Sprite beneath this so let's go
+again right click to the object Sprite
+and uh for this one we're just going to
+select the UI Sprite and this is just a
+square Sprite but it actually looks just
+fine if we go ahead and kind of drag it
+up here
+in order to create whoops in order to
+create kind of a small spear out of it I
+don't know the terminology that we
+should be using here but I think spear
+is just fine and we can go ahead and
+make this totally black as well so you
+can see what that does and we might need
+to just make it a tiny bit wider I think
+that looks a bit better just to kind of
+equal it to one or two pixels uh
+something fairly simple I'm going to go
+ahead and drag this out as well uh
+something like
+that looks pretty good and we can always
+adjust the length of this and the size
+of the head and stuff like that at a
+later point for now we'll just have it
+um somewhere around this so we'll call
+this one the spear and we'll call the
+circle itself the pin and make sure that
+they are parented so that they will
+follow each other around so that when we
+spawn up in our spear is going to move
+with it cool so now we can add some
+colliders so to our spear here we of
+course want to add some kind of of box
+collider 2D and we don't want this to
+collide with our um with our circle on
+the pin our our our spear head here so
+what we want to do is go edit collider
+and then simply drag this down a bit so
+that it doesn't Collide and also drag
+this in so that it's right at the uh tip
+of our of our pin here cool so stop
+editing that collider and that looks
+good we can then take our pin here and
+add a circle collider to this one as
+well there we go and uh I think that's
+pretty much all we need to adjust here
+we could go ahead and Mark some of this
+as on triggers and the question is
+whether or not we want to do that I
+think actually we might want to go ahead
+and do that um but I'm just going to
+think about that a little bit we
+definitely want to add a rigid body here
+so rigid body 2D and we want to make
+this
+kinematic uh so that it won't move on
+its own um yeah I think that's it for
+our pin actually let's go ahead and Mark
+this one as a trigger and um let's
+actually do the same thing for our
+sphere here I think that's going to be
+best so Mark both colliders as uh
+triggers but we only want to tag our pin
+as a pin but we'll have a look at that
+in a second so now let's go ahead and
+create the uh functionality for kind of
+shooting this uh forward into uh our
+Center Circle and I'll just have a look
+in the chat here just to see if you guys
+are still out there um yep everything's
+looking good
+awesome
+cool um so let's go to a pin here let's
+create a new component and let's call it
+something like well we can just call it
+pin and hit create an ad make sure you
+selected C again double click it and
+it's going to open up in visual
+studio so now we can go ahead and uh
+move our two functions and again we'll
+have some public float with the speed
+here and I'm just going to set this to
+something like ah it's actually hard um
+20 probably something around that and uh
+we also want a reference to our rigid
+body so we'll go ahead and create a
+rigid body 2D and call it RB so these
+two things are configured in the
+inspector so we don't need to do any get
+component or anything like that then we
+can inside of our update method we can
+move our pin forward so we'll go ahead
+and say rb. move position and this
+allows us to move the uh rigid body to a
+new position while still checking for
+physics so have we collided with
+something is there any kind of physics
+calculations that we need to do and um
+if all that is uh is cool it's going to
+go ahead and move the rigid body so it's
+it's a lot better to use than transform.
+translate because that's not going to
+work well with collisions and uh of
+course it just shoots the object to the
+desired position so we need to move it a
+little bit at a time and that means that
+we'll have to take our current position
+which we can get by using RB do position
+and um then we want to add some Vector
+onto that and the reason why I'm using
+rb. position here is that this will
+actually return us a two-dimensional
+Vector you can see here a vector two
+storing our current position where the Z
+is just zero however if we use
+transform. position this is going to
+give us a vector three that's not what
+we want we want to only work with Vector
+twos here because we're in a 2d
+coordinate system so we can go ahead and
+hit plus here and we can say something
+like vector 2. up that's the direction
+we want to move in then we can multiply
+that with our speed how far do we want
+to move each frame is going to be
+determined how um at by how big our
+speed is and then we can multiply with
+time. Delta time again to make sure that
+we even out differences in frame rate so
+we can go ahead and save this now and
+then we should see and uh the way to
+test this is actually by um okay so we
+need to drag in the rigid body forgot
+about that um we need to go ahead and
+hit play but if we just do that it's
+just going to um kind of disappear and
+go right past a rotator and the reason
+for uh that is if we pause it and hit
+play it's going to have time to kind of
+load everything in and then it's not
+going to lag right in the beginning here
+so you can see now a much more the
+movement and that actually looks pretty
+good speed wise you can of course mess
+around with that so now we need to add
+um an ont trigger method that will kind
+of see if we've collided something check
+for Collis and if we have we're going to
+go ahead and uh we stop the pin right
+there because um then we've hit our
+Rotator and we want to parent it to a
+rotator so that it will well follow the
+Rotator rotation so now if we go into
+Visual Studio we'll create a void on
+trigger enter
+2D and uh we of course want to gather a
+bit of information about what we hit um
+so we'll go up here and say we want to
+have some information about our 2D
+collider that we hit we'll call this
+information coal and we'll say that if
+coal. tag is equal to Rotator so if
+whatever we hit has a tag of Rotator
+then we can um of course know that we
+should be pinned so we we've hit the uh
+Circle and we want to stop our forward
+Movement we want to parent it and
+everything is good um so yeah so let's
+go up here and create some kind of
+private Bolan and we'll call this
+something like is pinned and we'll
+default that to false and we only want
+to move forward if we are pinned so
+we'll go in here and say if we are not
+pinned so if is not pinned we will move
+our position this way to stop us from
+moving forward forward all we have to do
+is say is pinned equals true there we go
+so now we should actually stop moving
+and we should be able to see the effect
+of this immediately um of course we need
+to pause it here and you can see that
+once we hit the circle it just stops so
+that's awesome uh the next thing that we
+need to do uh is also parented to a
+rotator and uh we don't need a reference
+to a rotator because if the tag or if
+the collider's tag is equal to Rotator
+that means that our collider is indeed
+the Rotator and so we can just go and
+say um transform transform do set parent
+and the parent that we want to set it to
+is the call do
+transform there we go and it's actually
+that easy it's it's pretty impressive so
+now we can just hit play again I'm just
+going to pause it right off the bat here
+to make sure there's no lag then we can
+stop and you can see we already have the
+basic game mechanic in place it's going
+to hit the thing and rotate around with
+it so yeah really fun and easy thing to
+do
+cool so um I'll just have a look in the
+chat here to see if everything's good
+hello everyone just joining that's
+awesome I think we are breaking like
+viewer records or something right now
+that's so much fun I'm really happy to
+see all of you guys in here um we're
+going to have a lot of fun we're only
+just just getting started no really this
+is this is like most of it but don't I
+didn't say that ignore that part stay
+tuned for the most awesome part which is
+probably the end screen actually that's
+that's really fun anyways I'm getting
+sidetracked here so so now we are kind
+of able to control um our pin moving
+forward and we're able to kind of pin it
+to our Circle but we still need to be
+able to spawn these at will so to do
+that we'll go back into unity and we'll
+kind of create a prefab out of this pin
+but at let's actually also have a small
+graphic here displaying from where we're
+going to shoot these pins so let's just
+duplicate it and let's remove the sphere
+and let's also just make uh kind of
+disable this previous pin just for a
+second here let's rename this to
+something like pin spawn point and we
+can U maybe bump down the alpha tiny bit
+something like that looks a bit better
+we can remove the collider the rid body
+the script this is just going to be an
+empty object just a tiny bit of Graphics
+so let us know that this is where our
+pin will shoot from so now we can take
+our pin from before we can drag it down
+into the project and boom we have a
+prefab out of it so we can delete it
+from our scene now and we can go ahead
+and add some kind of
+spawner excuse me so the way we'll do
+this is select the pin spawn point we'll
+hit add component and we'll create a
+spawner uh so let's double click that to
+open it up in visual studio and bang
+bang bang is it g to open reload all
+it's not going to open come on there we
+go
+so um in here we of course now need a
+reference to our prefab so we'll create
+some public game object we're going to
+call this one our pin prefab we'll also
+create like um let's see what else are
+we going to need I think that's
+basically all we're going to need
+actually so let's just go ahead and
+create a void update method and in here
+we'll check if the user has pressed
+whatever fire button you want so we'll
+just go if input do get button down and
+the button that we want to look for if
+you want it to be space you'll type in
+jump like this that defaults to space in
+unity if you want uh to use the mouse
+you can use fire one I'm going to do
+that so that's a left click and it's
+going to fire and in here we'll do
+something like spawn pin and then we'll
+go ahead and create that method of
+course so that means in here we'll say
+void spawn pin and to spawn it all we'll
+do is say inan shate what we want want
+to instantiate is the PIN prefab where
+do we want to instantiate it well our
+current position so that's transform.
+position and with our current rotation
+so
+transform.
+rotation and that's not transform it's
+transform there we go so save that and
+uh it should actually be that symbol
+it's almost too good to be true but yeah
+it should should be fine so uh let's go
+ahead and now take our pin prefab drag
+it into the slot hit play and now we
+should be able to spawn these in yay
+it's looking like a game look that's
+awesome of course we have no way of
+dying yet and we have no scores so it's
+a very boring game but it is a game I
+can see that everything looks to be a
+bit too far up so we'll just take our
+Rotator and spawn point here and move
+both of them down a little bit something
+like that is probably going to be better
+we want this to be pretty close to the
+center in order to create the best
+effect I think and was of making this
+harder is of course um making this more
+narrow the larger you make it the more
+room there is uh you can also move this
+point here further away from the circle
+or make them shoot at a lower speed so
+there lots of stuff that you can adjust
+in order to vary the different levels or
+you can simply make it rotate faster
+which is always going to be more
+difficult so lots of fun variables that
+you can tweak here I mean we could just
+go ahead and move our spawn point here
+all the way down here and it's going to
+be much harder to time
+I say that and then I'm a God oh I hit
+that one yeah I was going to get cocky
+someone knew I was going to do that why
+k um all right so that's kind of the um
+the base mechanics and then it's just
+about checking for Collision doing an
+end screen and uh of course we also kind
+of want to vary the rotation a bit
+because right now it's just moving at a
+constant
+thing so um yeah let's have a SI of
+order
+have a look at the uh chat and
+um for those of you um asking general
+questions I will go ahead and have a Q&amp;A
+at the end of the stream so just hold on
+to those for just a moment and uh
+yeah
+um every time you stick a pin in it uh
+it speeds up that's super easy to do
+every time you shoot it spins the
+opposite way that's just as easy to do
+all you really need to do for this is
+just uh one inside of our pin script
+here we can now go ahead and access the
+Rotator script so we can just go call.
+getet component and then get the Rotator
+component here and then we can modify
+the speed variable directly so we could
+like uh say
+add um 50 onto that and now it's going
+to move um 50
+degrees faster per second per pin so you
+can see here whoa that's going to speed
+up quickly it's probably a bit too hard
+and if we wanted to like um if we wanted
+to um make it move in the opposite
+direction we would simply do a time
+equals -1 so now we should be able to
+just flip it I believe if my math and
+programming is correct here yeah there
+you go hey that's actually really fun
+it's a good
+one ah it confuses my brain so there's
+just so many ways to really really
+easily configure this I'm just going to
+go ahead and remove that because I have
+some other things planned um with the
+speed that I'm going to show you in a
+sec which is really
+cool um but first let's uh let's go
+ahead and create kind of the end screen
+uh thinging um also someone asks what's
+the meaning of the f after the number so
+putting an F after a number simply
+indicates that this number is a float
+and in most contexts uh this is not
+really going to matter
+um for example here public float speed
+equals 20 we could just go ahead and
+remove the the F there and we've already
+written float so it it knows that it's a
+float but some methods might need it um
+if you're saying 20 divided by uh this
+is a bad example um 3 divided two now
+right now this is actually an integer
+Division and that means that this is
+going to come up with a whole number
+it's going to force it into a whole
+number but if we go and put an F here on
+these two numbers it's going to come up
+with a decimal place number so it's just
+a good habit of always putting an F
+whenever you want to deal with decimals
+just always do it and it's always going
+to work if you only do it sometimes you
+are eventually going to run into
+problems so that's why I just instantly
+put an F
+there uh cool
+yeah so um yeah let's create the end
+screen so in order to do that we need to
+register if we hit another pin and to do
+that we can simply Mark our different
+pins with a tag and then inside of our
+ont trigger enter method check for that
+tag so first we check if the on tag is
+equal to Rotator and then we can say
+else if so if it's if it's not equal to
+Rotator we want to check if code. tag is
+equal to pin for
+example and then if it is well then we
+want to go ahead and end the game so we
+can create some kind of in game mechanic
+here uh for now we'll just go ahead and
+throw debug.log saying something like
+end game just to see if this is working
+then what we can do is go into Unity
+here take our pin go to tag hit add tag
+add a new tag called pin and uh we're
+just going to add that here you don't
+want to change the spear there's really
+no reason to do that just a pin so now
+we can go ahead and hit play and we
+should see that if we hit two pins on
+top of each other boom it's going to say
+end game and it actually did that three
+times which I'm not sure why that's kind
+of
+weird um so I see why it's doing it two
+times because both objects are going to
+be uh checking for it but three times is
+a little weird um might be just some
+coincidences for the way that uh it
+might be because these colliders are
+actually checking for it as well if we
+go ahead and
+and Mark our our spear here as a
+non-trigger ah well then it's not really
+going
+to yeah it's not going to work so um but
+this is actually not too important
+whether it does it one time or three
+times uh because we'll just Implement
+some way of checking if the game has
+already ended and if it has um we won't
+end it again sort to say so we'll just
+add a small mechanic there it's super
+simple uh so we won't worry about that
+but instead of ending the game in here
+it's better to separated it out in a
+game manager uh and to do that let's
+just go in here and let's put it on the
+main camera we could also put it on the
+separate object and we'll rename or name
+this script game manager and we'll
+double click it and this is going to be
+a very simple script really all it's
+going to do is the actual game ending um
+so this is also where you would probably
+transition to a new level uh but in our
+case we'll just have some public void
+called
+endgame and uh for now we'll just again
+throw a debug.log statements in here
+saying end game and we can call this
+through the pin script but of course we
+only want to do that once so in here
+we'll just create a private poow saying
+something like uh game has ended set
+that to default uh to false by default
+then in here we check if game has ended
+if it has we're just going to return out
+of that method and not do anything else
+and if it had not has not we'll say well
+now the game has indeed ended so that
+will make sure that will only call this
+once then inside of our pin in order to
+access that method we could create a
+reference by using some kind of single
+Singleton pattern and I do recommend you
+do that I should actually make a video
+on Singleton now that I'm thinking about
+it but until then bear with me that's
+plenty of resources for creating
+Singleton um but a much easier way is
+just using fine object of type we want
+to find the game manager and then going
+dot in game there we go super fast not
+performant but really we're only going
+to be doing this once per or for a
+single frame and then the game is going
+to restart so it's totally all right so
+we'll just go in here and hit play and
+we should see now that we can end the
+game but only once so let's try this ah
+there we go so you see only one in game
+call and no matter how many times I do
+it now it's not going to work cool so
+that's exactly what we wanted to do so
+the next thing is uh disabling our
+Rotator and spawner so that our Circle
+stops rotating and so that we can't put
+in any more pins after the game has
+ended and the way to do that is well we
+just need a reference to those objects
+and we can disable them super easily so
+let's create a public
+Rotator and call this one Rotator let's
+also create a public spawner and call
+this one spawner and all we need to do
+when we end the game instead of writing
+a debug. log statement we'll say Rotator
+do enabled equals false
+and spawner do enabled equals false cool
+so that should pretty much be it and uh
+now we of course need to reference these
+so let's put in our Rotator put in our
+pin spawn point and hit play and now we
+should see that if we go ahead and loose
+at the game here boom everything stops
+and I can't click anymore the game isn't
+pused it's still playing at the same
+time so that's awesome so we can still
+do cool animations uh or whatever we
+want to do gooey or whatever um but
+there's no more real gameplay going on
+because our two gameplay controlling
+scripts are both well
+disabled uh awesome so the next thing
+that I wanted to show you is how you can
+uh display a cool animation that makes
+this feel a lot better because just
+stopping the game and then restarting it
+it's not too rewarding you want Even
+though losing the game sucks you want to
+leave have have it suck in a cool way
+something that maybe Zooms in on the
+action lets you know what you did wrong
+maybe emphasizes the motion and um then
+restarts it so um always make sure to
+give your player really clear feedback
+on what's happening in the game
+especially on things that he could
+improve on so let's go ahead and create
+a
+public animator and this is because
+whenever we want to play an animation we
+need a reference to the animator and
+then uh down here we'll go ahead and
+play something on that animator so we'll
+go animator do set trigger and we
+haven't created this trigger yet but
+basically we'll create a trigger called
+something like end game there we go so
+let's go ahead and actually create this
+so you can see now of course on our main
+camera we now need a reference to the
+animator in order to do that let's
+create an animator and in order to
+create an anim Ator we can just create
+an animation and the animator will be
+created for us so let's select the main
+camera and let's hit create a new
+animation if you don't have the
+animation window open you can always go
+window and then uh
+animation there control 6 and hit create
+and let's actually make a new folder for
+this just to stay a tiny bit organized
+let's call this one
+animation and uh
+let's call the anim itself something
+like idle or default or start or
+whatever and this is just going to have
+our default settings uh in our case
+that's going to be a kind of white Sky
+Box and let's create a pref or a um a
+key frame with that in order to do that
+I simply move forward my timeline a tiny
+bit I change it to a different color and
+I remove that key frame and you can see
+it's created a key frame down here with
+our beginning with our start settings so
+that's awesome we can also just move the
+size a bit here and we'll set it back to
+five and now those two things are now
+key framed with a default of five and
+this whitish color then we can create
+another animation clip and this one will
+called in game and in here we can go
+ahead and change the color so we'll do
+kind of a purplish red uh make it a bit
+more red than that something like that
+is uh is kind of the color that they use
+in the game and we'll also zoom in on it
+so we'll have a size of something like
+2.4 something like that just to cut off
+the spawn point here and really focus on
+what's going on with the
+circle and uh that looks a lot better I
+think and then what we can do is we can
+kind of scrub through the animation and
+then add say the uh 030 Point here uh we
+can go ahead and move out the size so
+we'll just have it kind of zoom out
+again and I think that's going to look
+cool so we'll have something like that
+yeah that looks pretty neat um and
+we can just go ahead and um stop
+recording and of course right now we
+haven't created a transition between the
+two animations but the really cool thing
+about unity's mechany is that once
+you're adjusting parameters like this
+it'll just go ahead and blend them
+nicely on its own so it will actually go
+ahead and create a nice transition from
+our Idol which looks like this to our
+endgame which is like this without us
+touching anything so that's super cool
+so all uh all we need to do in order to
+enable that is select our main camera go
+to the animator window and the animator
+is again found on our window and then
+animator and uh you need to make sure
+that your default um uh animation here
+is Idle if the animations aren't in here
+you can just go ahead and drag them in
+like that I'm just going to delete that
+and if it's not set to default you can
+always right click and hit set layer as
+default State and you can see it turning
+orange so let's do that to our idle
+let's right click hit make transition
+and um of course we don't want this to
+transition immediately we only want to
+this to transition whenever a condition
+is met that condition being whenever the
+trigger end game is set remember in our
+code we we called set trigger and then
+we specified end game so all we need to
+do now is go under our parameters here
+add a new trigger and call that one end
+game and make sure that you spell it the
+exact same way also with capital letters
+and stuff like that or it's not going to
+work then for our transition here we go
+ahead and add a new condition
+and make sure that you select the end
+game condition so now whenever this is
+triggered it's going to transition to
+the end game however right now it's
+going to wait for idle to finish its
+animation so let's just go ahead and
+click this and then disable has exit
+time let's also take our endgame
+animation and disable Loop time because
+we don't want that to Loop we only want
+it to play once now we should actually
+already be able to hit play uh go select
+our main camera and now in our animator
+just trigger it and you can see the
+animation playing and just how cool that
+looks however we of course also trigger
+this through script so let's just go
+ahead and hit play through the script
+here and now once we uh hit two of these
+together uh of course we need to also
+assign the animator so we'll just drag
+in the animator right there it's all we
+needed to do that's why we got a all
+reference exception so let's try that
+one more time let's go ahead and die
+here and you can see how cool that looks
+I actually wanted to zoom it out a bit
+more I think so that's going to our in
+game end game here have it kind of
+transition for a bit longer and let's
+also set the size actually maybe just
+back to five I think is going to look
+pretty cool let's see what that looks
+like and you can see just how easy it is
+to adjust the settings on this I think
+that looks really cool actually but I do
+want it to be faster I think uh 030 was
+better so uh we'll just stick to that
+and as always spend more time on this
+stuff than I do so I'll take a sip of
+water
+now before I kill my voice completely
+let's have a look in the chat so how are
+you guys doing
+um let's see why not stream on YouTube
+instead of twitch well I've considered
+streaming on YouTube because well I have
+a lot more followers there um and uh the
+thing is I really like twitch I think
+twitch is just really nice I really like
+the community here like a lot of the
+features I'm not a big fan of YouTube
+streaming features um but if enough of
+you guys want me to I I'll definitely
+just go ahead and stream on YouTube it's
+it's not me who should decide it really
+so it's it's up to the people I guess
+and uh of course I always upload the U
+video to YouTube as well so kind of
+doesn't make a difference because you'll
+get the video anyways um but yeah it's
+just my reasoning on
+that uh yeah everything else is uh
+looking good
+awesome so um now that we have these
+gameplay elements in place it's really
+just about uh kind of fine-tuning it uh
+one thing that you would definitely want
+to do is as soon as we end our game and
+the animation stops playing we want to
+transition to either a new
+scene uh or the same scene in our case
+we just want to restart the level the
+player has failed and we want him to
+know that you could also goe and display
+the score here you could make him I
+don't know retry different level um
+display high scores something like that
+we'll just go ahead and restart the
+scene in order to do that let's go into
+our game manager and let's create
+another public method so public void and
+we'll call this something like restart
+level and all we need to do remember to
+restart a level is make sure that we
+have Unity engine. scene management
+included and then we we need to go scene
+manager. load scene and the scene we
+want to load is our currently active
+scene and we get that by saying scene
+manager do get active scene and then do
+build
+index whoops there we go so that should
+actually restart our level however we
+still need to call that function at the
+appropriate time one way would be to go
+in here and create a co-routine that
+Waits x amount of settings before
+restarting the level so that we give the
+animator time to play but a better way
+is using uh Unity animations uh events
+so Unity animation events basically
+allows us to specify any time during an
+animation whether it's created in unity
+or imported from some 3D modeling
+software um where we want to um call a
+function and in our case that's going to
+be right at the end where our animation
+has stopped playing to add an event
+simply set your timeline or your marker
+here to wherever you want to add it and
+then click the add event and then you
+can select the event here and change
+settings on it in our case we want to
+select the restart level function and
+you can see that this is accessible
+because it sits on the same object that
+our animator does make sure that it does
+that so now that we've selected this
+function Unity should actually take care
+of everything for us so we can just go
+ahead and you know put a few pins in
+this and boom it's going to restart the
+level and you could create some kind of
+cool fading uh whatever you want to do
+with that is totally up to you you can
+maybe have all of the pins like fly out
+and then uh back in but it's um yeah we
+we have that finished
+now cool so um yeah um let me see here
+I'm sorry I got distracted some motion
+going on over here my cats are
+crazy um so yeah the next thing is
+probably just the rotation here because
+right now it's constant and that allows
+us to basically just play the game and
+then just sit here and just click away
+and we have a perfect stack of pins
+that's that's actually kind of beautiful
+did you guys see that I'm really proud
+of this one I think I'm going to go
+ahead and take a screenshot look it's
+perfect it's a perfect circle like the
+distance between these are what's the
+odds let's go ahead and save
+that this is like a math teacher's dream
+right here um and I'm going to go ahead
+and mess it up there we go um so this is
+of course way too easy so what we'll do
+instead is go onto our Rotator and of
+course we can control our speed here in
+different ways we could either have it
+as I showed earlier on the stream uh
+increase every time you put a pin in
+something you could have it h kind of
+switch Direction You could also control
+it using a Unity curve or using some
+kind of co-routine where you suddenly
+switch um or some kind of time variable
+where um at in certain intervals you're
+going to switch the speed whatever ever
+there's plenty of opportunity for this
+but I found the easiest
+one and it's actually pretty fun the
+easiest one is to use the animator to to
+edit our speed variable because one
+thing that a lot of people don't realize
+or easily forget is that the unity
+animation system can actually edit
+variables that you've created yourself
+and the cool thing about this is that we
+can now go here hit uh create animation
+go into our animation window and we can
+call this one say uh Road
+but you could also make this easily into
+different levels this is the way that
+you would be able to very easily create
+different levels simp we have this
+called level one have that play a
+certain animation then in level two
+You'll Play Another animation and you
+can just keep going so but this is going
+to be our Rotator because we only have a
+single level and all we need to do is uh
+in the beginning here we'll set the uh
+speed to something like
+00 then we can move forward say I don't
+know how long maybe a second or so we
+can we need to copy those key frames
+over here something like that and we can
+actually have it speed up a little bit
+so let's do that and in here we'll set
+the speed to something like 200 we can
+then copy these key frames again and
+right before the 2C Mark we're going to
+make them go back here so we'll take
+this key frame move over there this key
+frame move back and move this one over
+to the 2 second Mark and then we'll um I
+don't think we need any e easing in or
+easing out on this one let's see um what
+it looks like in the inspector oh of
+course we can't really see this on this
+way in the game so let's just go ahead
+and and and preview this actually let's
+play put a pin in it and yeah that works
+and it works works really well you can
+see the reason why this went a bit
+further is again because we're using
+Unity ordinary Collision system and that
+might have a bit of error uh the only
+reason why it went that far is because
+again I shot it right after playing and
+unity always does weird stuff right when
+playing the game just make sure to pause
+it and then play and they will all be uh
+on at the same place here so that's
+basically it I mean uh that allows you
+to just so easily go in here and edit
+the speed over time you can even go in
+and change the curves uh in order to uh
+adjust it if we wanted one that just
+increases a whole lot and then suddenly
+decreases that could also be really fun
+to do so really really easy to control
+this sort of stuff using the
+animator uh so final thing is is
+displaying the score so let's go ahead
+and and do that Let's uh right click go
+UI and then text and we can just focus
+on this text here uh right now this
+canvas here is just an overlay canvas
+and it's huge and we could just position
+our text to kind of line up with our
+Circle but I think a much better way is
+making this into a world canvas so let's
+select the canvas change the random mode
+to World space and we can now scale it
+down because it's well gigantic so let's
+do something like 01
+011 let's also reset the position on the
+X and the Y hit F to focus on that and
+you can see it's a lot better already
+and then we can kind of maybe scale it
+down here because we don't need it to be
+that detailed and in kind of Center it
+on our uh on our Circle here just moving
+it up on the Y then we can take our text
+object uh hit the Anor presets here hold
+down alt and click in the bottom right
+corner in order to snap it to the entire
+um to fit the entire canvas
+and we can then Center it on the X and
+on the Y we can change the text to
+something like one uh we can bump up the
+font size to something like 100 change
+the color to white and I don't like this
+font I have to say I don't like the
+aerial font I don't know why it's the
+default one in unity it's probably
+because well like all operating systems
+has has it and uses it um but I don't
+like it I would prefer something like
+the lad fun something like titium text
+um put robot would be pretty cool here
+um just anything but Arial
+really alvetica would actually do fine
+here um or you could do with some
+something more classic
+anyways we can nerd out with the fonts
+forever um but I yeah just put anything
+else
+really and uh yeah but now we have the
+score and I just color picked it to fit
+the background instead of being
+completely white just so things feel a
+little better uh people of course
+spawning uh spamming comic sense in the
+chat here I'm not going to do that I
+refuse um and uh yeah so that looks good
+so we're going to rename this uh text
+here to score we can go ahead and uh
+create a new component and we'll just
+name this our score component then
+inside of that we'll or we'll double
+click it to open it up first of all and
+in here we can create a static variable
+so we'll create a public static integer
+and this means that it's shared by all
+instances and so it's really easy to uh
+edit without needing an a reference to
+this particular object so we'll create
+public static int and we'll name it
+something like um pin count and we'll
+set it to Zero by default we'll also go
+down and create a start method in which
+we set the pin count to zero and that
+means that you don't have to default it
+up here but it's really important that
+you do this in the start method because
+when we restart the scene static
+variables are not reset and so you would
+just keep on Counting and adding up on
+the score so make sure to always reset
+that in the start method or when a level
+was loaded or whatever then we'll go
+into the update here and this is where
+we'll update our text so in order to do
+that we need to include Unity
+engine. UI then we can create a
+reference to our text so we'll create a
+public text object name that text then
+down here we can set
+text. text in order to change the text
+of our text object equal to um pin
+count. 2 string boom there we go that
+was quick coding and then we can go into
+our um pin whoops I pinned the pin uh so
+we'll select the pin here and in here we
+can say other than is pinned equals true
+and all that if we hit the Rotator we
+can go ahead and set score whoops score.
+pin count
+uh to one to be one bigger so we'll just
+increase that by one and we do that by
+writing plus plus so everything else
+should work and if I haven't messed this
+up and we remember to input our text
+here if we now hit play and I'm
+confident enough to do this in full
+screen guys that means that it's getting
+good we have a counting score and if we
+die it resets it's almost too good to be
+true I think that was it so um at this
+point point I think I'm just going to go
+ahead and invite my lovely girlfriend
+you guys know her as Sophie bab you've
+probably seen her as a moderator in the
+Stream onto the stage uh which is pretty
+much just a part of our living room uh
+and uh she can try it out so come here
+say hi we also have a cat look
+oh just sleeping say hi this is Charlie
+guys oh he's really tired right now
+how's it going yeah welcome so thanks
+stream so I should just try yeah go
+ahead okay it's already playing but you
+can go ahead and play again what's the
+reason for the red screen
+yep I suck so much at these games I it's
+just going to be an embarrassment I just
+you can do it I can really mess you up
+by just hitting control actually I think
+that's an alternate yeah that's an
+alternate key
+that's I'm really amazed at how fast you
+made this actually thanks yeah about an
+hour I guess yeah yeah that's awesome I
+mean it's really smooth yeah as long as
+it's over 10 minutes we get enough ad
+Revenue I'm just
+kidding so how much do you think is like
+the average uh number of pins I don't
+know uh I think more than you are doing
+right now probably
+cool you like it it's really fun it has
+a great feel to it I think yeah thanks
+it's it's quite similar to the original
+yeah so I guess that's a good thing yeah
+that was kind of what we were aiming for
+yeah what is originality guys
+originality is dead we just doing the
+same things over and over anyway I like
+it yeah awesome go sit over
+there yep so
+um um they're asking if you're
+interested in making games or coding you
+can go ahead and take the microphone
+here and answer um yes I actually am but
+I also do quite a bit of editor work for
+espon yeah
+um about editing the videos and just
+helping out on the back end of the
+YouTube channel yeah so yeah sopia's
+been really awesome lately uh she's had
+a lot more time to help me out with the
+videos and um I don't know if you guys
+have noticed but we have it we edit the
+videos a lot more heavily than we used
+to now and uh it's just so great because
+I can just throw her like the raw files
+and she actually does a lot of it so
+yeah props to her um so but yeah um
+we've we've been doing some programming
+together it's it's really really fun
+it's a it's a it's a great thing to do
+together um but yeah let's transition to
+the Q and
+A um so let's let's go here and I'll do
+this and everything looks broken and
+there we go
+all right guys ask away let's I think uh
+we can be pretty happy about that um
+thanks for all the compliments guys you
+guys rock we are yeah we've broken like
+the uh record twitch viewer amount by
+far that's that's awesome thank you guys
+so much I'm glad you you like this video
+um how long since we met each other um
+well we've been together
+for I'm going to get this wrong AR um
+for over 5 and a half years I think
+something like that we we met like in in
+E 8th grade or something like that long
+time
+ago uh so yeah let's see um how did I
+start learning Unity um I wanted to make
+a game I guess um probably how most most
+people start had some good ideas uh I
+thought the uh the IOS app market was
+really interesting at the time I really
+don't
+anymore and I I I wanted to create kind
+of a um a small game maker app actually
+and that's that's kind of how I picked
+up Unity because uh creating small
+sandboxes that are easy to tweak
+variables in and stuff is really easy
+within Unity so yeah and I just kind of
+got in obsessed with
+it
+um is my cat a developer also not not
+yet getting there teaching him some
+tricks uh he thinks he is sometimes uh
+you would you would think so at least
+considering the amount of times he walks
+over my keyboard and writes something uh
+but most of the time it's pretty
+nonsensical uh you didn't miss the
+stream this is the best part of the
+stream this is where we hang out man uh
+but of course it will be up on uh on
+YouTube as well so so don't worry about
+it and you can watch it immediately
+after on the twitch
+archive um let's
+see are you going to upload another
+episode of how to make a video game in
+unity soon um yeah I man don't worry
+about it I mean this video is going to
+come out later today and the Han mea
+video game is probably going to come out
+this witness day remember I upload
+Wednesdays and Sundays like every time
+um and I try and make a how to make a
+video game video like every other week
+and then the other um uh days I will
+kind of fill in with with a standalone
+video something that I I feel or some of
+you guys have suggested most of the time
+and something that I feel would be
+interesting to
+do um
+um how did you get the visual studio
+solarized color scheme um it's actually
+called monokai and I just made a video
+actually on my visual studio settings my
+Unity settings some cool tips and stuff
+a lot of you guys asked about that after
+the top 10 Unity tips video and uh it's
+going to air in a few weeks so there
+you'll basically get my entire setup um
+but uh I can throw you a link probably
+wait if you just bear with me I'm going
+to throw you a link in this uh twitch
+chat here to my visual studio settings
+because I've already I've already
+uploaded them uh so I think I should be
+able to do that pretty easily so bear
+with me while I try and figure this out
+so there we go something like this
+Brees settings. zip I think yeah so if
+you guys just want to get all of my
+visual studio settings it's on the link
+right there you can just download that
+open it up you're good to
+go um so let's see could you do a video
+about the unity animator it is confusing
+you a lot and I don't quite get
+everything in it uh yeah I I understand
+that um the animator is pretty confusing
+um that's actually a really good idea I
+would love to do like a Unity animator
+Standalone video um I'm I'm going to
+have to write all these video ideas down
+at some point I do but I can't really
+sit here and write them down during the
+stream actually it's my live stream
+I can do what I want I'm going to write
+it down right away because I think it's
+a it's a really good idea so I'm just
+going to do um animator
+video um but yeah the unity animator can
+be super confusing once you first start
+out I I remember when Unity first
+launched mechanim I was so confused and
+some of the naming is just weird uh but
+once you get into it it's just it's
+crazy good I mean the ability to
+retarget animation as long as it's a
+human uh model that somewhat fits
+uh their kind of ricking scheme uh is
+just so powerful I mean you can have
+multiple different characters with uh
+using the same animations and you can
+just swap things in and out and it's so
+easy to preview all that it's just it's
+amazing and it's Al also a really
+powerful State
+machine uh can you please teach us how
+to save and load your unity game I
+already have a few videos on
+serialization um where we use player
+prefs um but saving like an entire game
+state is totally going to depend on your
+game and I can see my webcam is kind of
+screwing around with the col colors
+there you'll have to bear with that um
+but uh yeah you can check some of those
+out just search for Unity Player prefs
+is probably the best um place to
+start um is my income mostly YouTube or
+twitch or uh do you make games um my
+income is definitely mostly YouTube not
+at all twit I twitch I don't get
+anything from this whatsoever if you you
+want to support me in these live streams
+you should go to patreon.com breis
+that's
+patreon.com Brees it allows you to
+donate a monthly amount of your choosing
+and basically all of it guys goes into
+making these videos making live streams
+like this I spend a ridiculous amount of
+time uh considering my monthly payment I
+mean if I just had a fairly low hourly
+rate I would be a millionaire
+considering how much time I spend on
+this stuff um but yeah if you want to
+support it uh that's the way to go um I
+don't make a lot of um money elsewhere
+so um yeah we're getting some patreon
+hype in the chat that's awesome uh I'm
+just going to throw you guys a link to
+that as well so patreon.com breis there
+you go if you goe and click that um the
+amount is totally optional it's a
+monthly thing you can cancel it at any
+time I do have a few rewards um and uh
+mostly it's just socializing it's so fun
+uh talking with the patrons and uh and
+getting to know you guys a bit better
+it's it's it's just awesome also if you
+have some problems it allows me to help
+out a lot better because I just get way
+too many questions to answer all of them
+so I look at at patreon first I don't
+have a twitch partnership uh turns out
+in order to get a p twitch partnership
+ship you have to like stream at least
+two times a week and I don't do that and
+they really want you to stream daily
+almost um so yeah I simply don't um do
+you know programming in C++ I know a bit
+C++ I don't feel very much at home also
+because C++ is just such an immense
+language and there's so many things you
+can screw up um but I feel like I can
+understand most of it and uh and write
+some of it so that's fun uh I have had a
+go at making a few Graphics rendering
+engines in C++ that is always fun to
+do um where am I from
+Denmark and uh why are you programing C
+instead of JavaScript in unity that's a
+super good question I mean um before I
+think the answer was a lot harder and
+came down to more of personal preference
+but I think as of late C is really
+starting to look like just the best
+option without much arguing uh the thing
+about JavaScript is that it's really
+easy to read and if you don't have any
+prior programming knowledge whatsoever a
+lot of the words used in JavaScript in
+their syntax come from English and not
+another programming language instead of
+void you write function and things can
+have a function in real life instead of
+writing float pool uh in whatever
+instead of writing the data type
+explicitly you simply write VAR for
+variable and it's good to learn what a
+variable
+is and stuff like that so it's it's not
+as explicit and there simply also just
+less syntax you start without a class
+you start without a name space um and uh
+stuff like that so it's it's just
+cleaner in terms of reading it but I
+think C just
+is Superior in unity at this point and
+it's because you want that explicitness
+if you're making a a logic game and also
+if you go on the forums if you go on to
+the unity scripting reference or the
+API whatever on the manual all the
+examples pretty much you're going to be
+seeing are from C and it just helps you
+so much also if you're going to be
+programming in a more professional
+setting they're probably like 99.9% of
+the time going to be using C to do that
+so that's why it's good to learn and
+that's why I also use it also I love C
+it's just I I love that language
+something about it I don't know
+um let's see Unity 4 versus Unreal
+Engine 4 in your opinion totally depends
+how big is your team what game is you
+are are you making if you're less than
+four or five people always Unity if um
+you're making something other than a big
+shooter with really Advanced Graphics
+I'm pretty much always going to turn uh
+to choose Unity if those two
+requirements are in place then I really
+start to think about it that's just my
+personal thing but uh really both
+awesome engines really and you can
+create amazing games of all types using
+both uh you some of you guys asking kind
+of what programming languages are better
+JavaScript C C++ just with the game
+engines it totally depends on what you
+want to do guys uh it's way too general
+of your question of a question you can
+say which one is better performance-
+wise at this particular task and then we
+can start to talk about it but just
+comparing to programming languages
+that's it's it's just too General it's
+just like tools you I mean what's best a
+screwdriver or a hammer well it kind of
+depends on if you want to knock
+something into the wall or screw it
+in um so let's see when did you start
+programming um it's probably about I'm
+going to M it up six years ago
+something like that yeah feel old
+now um do I know any AI stuff um yeah I
+do um I uh I've written a bit of custom
+artificial intelligence plugins just for
+my own using nothing pretty um I've used
+AAR pathf finding for a lot of projects
+it's really good um I've also used a bit
+of rain from rain Indie from rival
+Theory so yeah a bit here and there
+that's another video that I should
+probably go ahead and do soon is some
+kind of AAR pathfinding SL AI
+video and it's now on the list as well
+um will I make a video explaining nav
+mesh navigation mesh um basically a
+navigation mesh is a mesh that you
+generate uh for your game where um it's
+basically an overview of where your
+artificial intelligence object is able
+to walk so you just create a mesh that
+avoids obstacles you have certain paths
+uh there might be links between jumps
+and stuff like that and that allows your
+um um it allows your artificial
+intelligence agent whatever you want to
+navigate around to not have to think
+about all this stuff he knows where he
+can walk and where he can't that's what
+nav measures are but that is something
+that I would cover further in an AI
+video
+probably
+um uh let's see what else we have
+here uh
+uh I keep struggling working on a game
+because I think my scope is too big ah
+it went off the screen here wait let me
+just find the chat
+here wait no the the here we go the chat
+is going way too quick guys um I started
+um yeah I keep struggling uh working on
+a game it keeps disappearing I can't do
+it I'm sorry whatever the question I
+it's just it's going too fast I couldn't
+find it I'm so sorry um did you use
+Roblox in your childhood or ever
+actually did not which computer language
+should I
+learn and I don't know what the last oh
+hi yeah awesome I was going yeah um the
+programming language that it completely
+depends on your uh on your background if
+you're just starting out uh and you want
+to use Unity C or JavaScript if you feel
+that c is too scary do JavaScript if you
+want to jump right into the hardcore
+stuff C and uh yeah it pretty much
+depends on what you want to do if you
+want to learn something about the web
+there's so many languages probably start
+with HTML and a um bit of
+CSS and then uh from there you can go to
+JavaScript to make your code interactive
+and then you can have a look at if you
+want to go to front uh face developers
+or backend developers um but yeah um
+really depends on what you want to
+do
+um let's see could I make a tutorial on
+how to make GTA in unity I love Grand
+Theft Auto but I don't want to be making
+it uh that would take me alone and
+Eternity uh and even in a team that's
+way too hard so no I won't be doing that
+simply too
+complicated what's my favorite game/
+games that's a good question actually I
+feel like I've played a lot of different
+games uh when it comes to like smaller
+indie games um I think th Thomas Was
+Alone is really really good
+um I played so many it's hard some of
+the big Tria games I've already always
+been a huge fan of reg and Clank mostly
+because of their humor the cuts scen
+some of the character work the art is
+amazing the gameplay is fine but I mean
+the uh level design is just amazing
+really really uh good work um I also
+like the Casual shooter I played a lot
+of Call of Duty back in the day Modern
+Warfare 2 I have like 6 600 hours in
+that and I've played a lot of
+Counterstrike I love CS CS goo and all
+that it's really fun to do with uh
+friends I've played a huge amount of
+worldall of Warcraft U the old Warcraft
+games were super fun uh yeah i' I've
+really played a lot of different games
+uh but I consider myself mostly a social
+gamer so most of what I've played is
+something that I've played with uh
+friends and then uh once in a while and
+Indie experience um probably the only
+really big game other than R and Clank
+that was single player on the PC is uh
+Skyrim I played the heck out of Skyrim
+uh just amazing world building really
+really well put together engine and
+game um have I ever played League of
+Legends or World of Warcraft I played
+League of Legends like few times I
+sucked so bad at it I rage quit I
+actually prefer Smite if you're going to
+go in in kind of the mobile Direction um
+I I both Sucka DOTA and League of
+Legends um but yeah I've played a lot of
+World of Warcraft definitely way too
+much
+um um can you do more mobile tutorials
+um well I actually try and aim most of
+my tutorials on games that can easily be
+exported to either mobile or desktop I
+don't want to narrow it down too much
+Unity makes it so easy uh to export
+stuff for both platforms and that's why
+I've tried keep it really general of
+course you have to car worry about
+performance and of course you need to
+have different controls but that's just
+such a tiny part of your game uh that I
+try not do that too much I might make a
+mobile um series at some point but I
+think most people are requesting other
+Standalone stuff uh but I'll definitely
+keep it in
+mind
+uh can I do another multiplayer FPS
+tutorial well this is something that I
+wanted to address um both the
+multiplayer FPS series and the Tower
+Defense series are currently on hold the
+reason why is that I've again
+transitioned to a whole new way of
+making videos for me at least and um I
+know this is a pretty drastic change and
+I'm sorry if if you guys are
+disappointed to not see more videos in
+it right now the reason why is I saw a
+lot of you guys saying in the comments
+that you felt like um the series was
+getting too long and you wanted to see
+other the topics and it was getting kind
+of boring also you were missing videos
+because you you got lost at video number
+15 and never got to number 30 and I felt
+like I was covering the same things over
+and over but in a slightly modified way
+to fit that particular series and I
+thought that could be done just so much
+better um what what I do instead now is
+um try and make more Standalone videos
+that cover a certain subject that you
+can easily apply to whatever game you're
+working on so if you're making a
+multiplayer FPS or a tower defense you
+can hopefully apply a shattering effect
+or a um whatever volumetric gliding
+something like that something Standalone
+that you can easily just take and
+Implement in your game I feel that's a
+lot better I've def definitely seen a
+lot more views on those videos a lot
+more likes you guys seem a lot more
+engaged with those videos and uh of
+course that means that we can't go ahead
+and create these huge game br projects
+but I mean in the end only like four or
+five 5,000 people were watching those
+videos where in the beginning um some of
+those Ser uh videos have hundreds of
+thousands of views so it really showed
+me that I'm doing something wrong here
+I'm not really captivating and and
+keeping people uh watching these videos
+so yeah that's kind of why I've I've
+transitioned to this more Standalone
+feel um does that mean that I never will
+make another multiplayer FPS video not
+necessar necessarily and the same thing
+with to defense but I have to do
+something that I really feel is is
+needed and necessary and I don't just
+want to sit there and grind out the same
+boring video again and again I want to
+make smaller videos and Standalone
+videos so I hope you guys AR bored with
+that uh so far the feedback I think has
+been really positive and I'm just so
+thankful for that because this is also
+so much more fun for
+me why am I underrated thank you so much
+um
+has anyone ever hired you in the game
+industry yeah I've been hired to do
+client work um many times I haven't
+actually ever been in a full-time game
+developer uh position for a game studio
+and um the reason for that is is in very
+much not that I've been that I haven't
+been offered it um especially since the
+YouTube channel has gotten big bigger
+I've I've gotten a lot of offers um
+because people recognize me and and know
+that I kind of what I can do and so
+um but I just really like this a lot
+more I I don't like the idea of having a
+9o5 job and also I wouldn't be able to
+keep score with the YouTube channel and
+you guys and patreon and Dev assets and
+all these things so I would really hate
+having to do that at this point uh I
+enjoy this so much
+more uh can I do a FPS tutorial series I
+already have one the multiplay FPS
+tutorial series you can go check that
+out we'll be doing some more shooter
+oriented Standalone videos want to do
+one on shooting definitely some weapon
+switching at some point I'm sorry for
+just delaying it and delaying it but I
+have something that I want to get in
+place before showing you um yeah so uh
+would you make a Unity Photon game uh
+photon is awesome maybe at some
+point
+um where did I Le learn AAR pathf
+finding my enemies get stuck in
+platforms just using that documentation
+actually but that can be kind of tricky
+uh to figure out if you don't have too
+much experience just um learning new uh
+AIS and stuff or new apis and stuff like
+that so yeah but there there are some
+really good tutorials on YouTube
+actually just SE for search for Unity
+AAR pathf finding tutorial and lots of
+great stuff especially Sebastian Le has
+done a lot with um artificial
+intelligence all right I think we're
+going to do final questions here guys
+because my voice is slowly disappearing
+and I can't speak much more so um yeah
+just shoot shoot in the twitch chat and
+we'll do some final ones and we'll wrap
+up this was just so much
+fun
+um will you do an advanced tutorial
+depends on if there's a subject that I
+really want to cover so yeah sure if I
+find a good uh good uh subject
+um would you suggest a guy that can do
+good programming and art to go India or
+try to get uh work in a company for an
+entry level position totally depends on
+your situation uh if you go Indie and
+try that out that can be really
+financially unstable whereas working in
+a bigger Studio you have
+benefits so uh depends on what you want
+to do uh personally I would always
+prefer to do Indie development with
+smaller teams if you have friends or can
+get to know someone who who want to make
+a game similar to what you want uh but
+of course that's always risky and you
+can never be guaranteed that people will
+actually buy it in the end you you need
+to have a good strategy before
+considering doing that because yeah
+financially that can be hard but uh that
+that's always what I would aim for but
+when these sort of always take my my
+advice with a grain of sold with these
+sort of things because it totally
+depends and I don't want to just
+encourage you to go out and make an
+indie game and then after two years just
+go broke don't do
+that how old am I I am 19 years old
+uh soon to be 20 fairly soon like a
+month or so little over a
+month
+uh
+uh please stop spamming questions I'll
+just go ahead and and answer it now so
+you can stop spamming but please stop
+anyways have you considered making and
+selling a game for extra income uh sure
+that could be a lot of fun but uh right
+now I simply have too much to do with
+the YouTube channel I also launched Dev
+assets of course if you guys want some
+cool uh 3D models for free it's pay what
+you want go to Dev assets.com it's a
+site I made together with some awesome
+artists uh and uh that's kind of the
+development project that I've been
+working on alongside the YouTube channel
+so I haven't really had time to to think
+of it but at some point that would be
+that would be really fun but making a
+game and and selling it does require a
+lot of a lot of
+work
+um when is my uh birthday
+uh 25th of
+March it's my birthday birthday um how
+often do you live stream these live
+streams are monthly thanks to Patron um
+because we reach the monthly live
+streams call U but yeah sometimes I go a
+few days
+overboard um how do you expand coding
+knowledge fast practice just write um
+and when I say practice I don't mean
+keep writing on the same big project
+lots of smaller projects like this one
+create something that you know you're
+going to be able to finish in a day an
+hour or a week not more than that um and
+create that and then move on to the next
+thing the more smaller projects that you
+create the more you get to know and uh
+yeah it's really just about coding
+yourself into a wall then hitting that
+brick and just realizing that's
+something I have to learn here in order
+to keep going and then learning it I
+think that's pretty much the best way if
+you're already familiar with coding
+um like the basics and are able to code
+on your own um yeah how am I I'm good
+thank you how are you and uh yeah the
+live stream is going to get up go up on
+YouTube and
+um uh how unlikely is it to make money
+off your first game your very first game
+that's very unlikely uh the the thing
+that most Indie developers do is they
+build up a bank of games uh and they get
+more and more recognition each time and
+and and more and more revenue for each
+game in the bank and then of course you
+have to support the older games but it's
+very rare to be able to live off of a
+single release uh most people have at
+least three four five six games uh
+released that they then live off of
+that's at least what I see is Comon in
+the industry for for Standalone
+developers working in smaller
+teams um so
+yeah all right guys I think that is
+pretty much it so thank you so much for
+all of the questions you guys rock I had
+so much fun as always if you want to
+support these um live streams and these
+videos go to patreon.com Braes and uh if
+you want to download some cool looking
+models go to De assets.com and of course
+go to youtube.com/ Brees if you want to
+see more videos uh lots of them more
+much more heavily edited than this one
+thankfully because I say a lot of crap
+and we have to bleed that out and um
+yeah so thanks so much guys I had a
+blast you guys rock and uh yeah I'll see
+you in the next video so bye guys thank
+you so much bye thanks to all the
+awesome people who donated in January
+and a special thanks to Derek Heir faal
+marifi James Kell Hound Robert bonam
+Peter lock and Jason dto if you want to
+become a patreon yourself you can do so
+at patreon.com Brees thanks a lot guys

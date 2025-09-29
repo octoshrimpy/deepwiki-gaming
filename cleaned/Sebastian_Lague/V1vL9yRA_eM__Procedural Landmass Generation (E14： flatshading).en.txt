@@ -1,0 +1,201 @@
+hi everyone for those of you interested
+in this flat-shaded style we're going to
+be taking a quick look at implementing
+an option for that today so as you
+likely know the lighting of a mesh is
+calculated based on the normals of the
+vertices in that mesh so in order for a
+triangle to have the same lighting
+everywhere on its surface in other words
+for it to be flat shaded all three of
+its vertices must have normals that
+point in the same direction this isn't
+possible though if a Vertex is shared by
+multiple triangles since that vertices
+normal is going to be a blend between
+the direction that those triangles face
+so what we need to do is make sure that
+each triangle has three unique vertices
+not shared with any other
+triangle so instead of having just four
+vertices making up these two triangles 0
+1 2 and 3 which remember would be stored
+in our triangles array as something like
+0 1 2 2 1 3 we'd now have six vertices
+making up these two triangles 0 1 2 3 4
+5 and these would be stored in our
+triangles array simply as 0 1
+2 3 4
+five to do this let's head over to the
+mesh generator script and come down to
+the mesh data class and somewhere near
+the bottom here going to create a void
+method called Flat shading
+in here we'll then have a vector 3 array
+which we'll call our flat shaded
+vertices and we can set this equal to a
+new Vector 3 array with a length of
+triangles do length we're then going to
+iterate through all of those so 4 into I
+starting at Zer I less than triangles.
+length we can say flat shaded vertices I
+is equal to the vertex from the vertices
+array with the index referred to by our
+current triangle so triangles
+I now we obviously want the triangles
+array to be updated to refer to the
+index of the flat shaded vertex so we
+just say triangle I is equal to I since
+that's the index of the new flat-shaded
+vertex and then we're just going to want
+to do the same thing for the UVS so a
+vector to array
+flat shaded
+UVS is equal to a new Vector 2 array
+once again with a length of triangles.
+length and we're just going to want to
+do the same thing that we did with our
+vertices here so we say flat shaded
+UVS I is equal to UVS with an index of
+triangles I make sure you do that of
+course before we assign a new value to
+the triangles
+array once we've done that we'll want
+the flat shaded vertices and the flat
+shaded UVS to actually become the uh
+vertices and triangles that we use in
+our mesh so we can say vertices is equal
+to the flat-shaded
+vertices and likewise UVS is equal to
+the flat shaded
+UVS now we're obviously going to need to
+know if we want to use the flat shading
+for this mesh so I propose that
+uh when we create a new mesh data uh
+object we have to pass in a Bool saying
+use flat
+shading and then we can have a Bool over
+here use flat
+shading and we can just assign that in
+the Constructor here this do use flat
+shading is equal to the use flat shading
+value that's been passed in and then
+what I'm going to do is instead of
+having this bake normal be public it's
+going to be made private and we're
+instead going to have a public method
+called something like
+finalize and in here we'll say if use
+flat
+shading then we are going to call the
+flat shading
+method otherwise we're going to bake the
+normals and the reason we're not baking
+the normals if we're using flat shading
+is that the entire en purpose of the
+bake normals thing if you recall was to
+uh get the normals to be consistent when
+sharing across the edges of mesh chunks
+but when we're using flat shading that's
+no longer an issue so we can just use
+the less expensive builtin recalculate
+normals when we're using flat shading so
+when we get to actually creating the
+mesh we'll
+say if use flat shading then we can
+simply say mesh. recalculate normals
+otherwise we're going to use our baked
+normals all right then let just remember
+to come up here and instead of calling
+bake normals we are going to finalize
+the mesh
+data and we're also going to want to
+take a buol use flat
+shading in this generator rain mesh
+method and we will pass that value into
+to the mesh data Constructor
+here just like so and now we can save
+that and let's head over to the map
+generator
+class so one thing we have to worry
+about here is our map chunk size so if
+we're using flat shading then we're
+going to be generating a lot of extra
+vertices and remember Unity has got
+about a 65,000 vertex cap on a single
+mesh so we can't use such a high value
+otherwise we are going to exceed that
+cap so we need to pick something lower
+and uh if you remember all those
+episodes ago when we chose this number
+239 it was because the number
+240 is divisible by all the even numbers
+up to 12 which helps out a great deal
+with our level of detail system now the
+best substitute I could find that isn't
+going to generate too many vertices is
+96 so that's not divisible by 10 but it
+is divisible by all the other even
+numbers up to 12 so let's use that
+remember we want one less than that
+value here so
+95 and then let's just create a public
+Bool as well can call this use flat
+shading and then we'll want to pass the
+value of that uh into the generate
+terrain mesh method so we've got one
+reference to that over here and then
+down in the mesh data thread uh we've
+got another one let's just pass the
+value in there as
+well so let's go into unity and let's
+turn on use flat
+shading as you can see we've got this
+smaller Map size and it is nice and flat
+shaded let's
+also uh quickly press play see what this
+looks like with a whole bunch of chunks
+generated can see it all still lines up
+correctly and looks pretty
+nice uh the one thing is with our level
+of detail as I mentioned it isn't
+divisible by 10 which means that we can
+use all of these except for a value of
+five we'll get errors for that uh
+remember we are multiplying this value
+by two so a level of detail of five
+means that it's skipping 10 vertices at
+a
+time now we maybe want to set this up so
+that if we're not using flat shading uh
+we use the full 239 sized uh map chunk
+so let's just go into the map generator
+and instead of having this constant int
+uh we can maybe make a little
+accessor just a public static
+int called map chunk
+size which is going to have a
+get and then if we are using flat
+shading then we will
+return what is it
+95 otherwise we will
+return
+239 now of course this is static which
+means we can't access this instance
+variable without saying exactly which
+instance of the map generator we're
+referring to so let's go ahead and make
+a uh
+static map generator reference here
+called
+instance and all we'll do is say if the
+instance is equal to
+null then we can say instance equals
+find objective type uh in the scene map
+generator and then we just say instance
+do use flat shading all right um so now
+if we go into the map generator use flat
+shading if we turn that off then it will
+use 239 as the
+value all right that's everything for
+now so until next time cheers

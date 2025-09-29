@@ -1,0 +1,444 @@
+hello music and sound design in games
+is important because for a game to be
+engaging
+you need clear coherent communication
+between the player
+and the game itself which is why this
+inside gameplay feels a bit off
+this pairing might also come off as a
+bit strange
+it feels completely wrong doesn't it
+these are extreme examples of course but
+great games do a good job of
+communicating a message to the player
+whether that be the tone of a relaxing
+beat setting or the feedback for
+correctly approaching the solution in a
+puzzle
+games will often use dynamic or adaptive
+music to fit the tune to the activity on
+screen
+like how in celeste the soundtrack will
+become bloated underwater
+and in the link between worlds the music
+feels warped when you merge with the
+wall
+and there is a ton of content covering
+this it's a brilliant way to draw the
+player closer to the experience and it's
+something unique to video games
+but i'd like to talk about why these
+things draw us closer to the experience
+why do soundtracks seem to fit a setting
+why do certain sound effects feel so
+tailor-made for a given action
+and is there more to be tapped into here
+than just feel
+can a soundtrack influence how a player
+might approach a puzzle or a level
+well i'm daryl this is psychoplay and
+today
+we're going to take a look at frequency
+and some recent research that might give
+us a new utility for adaptive
+soundtracks
+to begin we need to establish what
+exactly frequency is
+and what it's not in a nutshell
+frequency is the objective measure
+of wavelength in any sound the more
+vibration the shorter the wavelength the
+higher the frequency now the human ear
+understands different frequencies in the
+form of pitch
+which is our mind's subjective
+perception of frequency
+it's important to know that subtle
+difference it's also important to note
+that frequency
+is not volume which is the height of
+those wavelengths
+higher volumes are of course louder
+although
+higher frequencies may seem louder than
+lower ones
+low frequencies are very bassy and deep
+whereas higher frequencies
+sound higher with more treble and
+sometimes even come off as a little
+shrill
+for example the low hum of the usg
+ishimira from dead space 2
+gives off a lower more subdued pitch
+whereas the playful bantering of
+instruments in super mario world is
+filled with several higher frequencies
+and it's not just sound tracks but also
+in sound effects
+most alerts or item pickups come with a
+slight jingle to signal you just did a
+thing
+and typically these register a higher
+pitch than the background music
+so now that we've established what
+frequency is we can talk about why it's
+such an important factor in game sound
+design
+tsutomu tsunaga from the kwansai gakuin
+university in japan compiled research
+from several psychological studies on
+the effects of frequency
+in the background music of
+advertisements there is a
+ton of information in this thing so i'll
+post a link to the full article in the
+description
+but here are the takeaways
+since this is a marketing article the
+motivation behind the research was
+likely
+how do we sell more stuff which in this
+case they attacked from the perspective
+of
+how do you create a clear coherent
+message using frequency
+it has long been established that if
+your product and what it provides
+for the consumer is congruent with the
+music in the background the
+advertisement will be much more
+effective and the
+willingness to pay will go up if you
+don't believe me
+see if this commercial would seriously
+make you consider paying for this
+insurance
+okay how about now
+that coherence between audio and visuals
+is so important
+not only for marketing but for any
+message that we hope to communicate
+effectively
+you may have cracked up at our example
+from earlier but seriously try to
+imagine playing inside for the first
+time with this soundtrack the entire
+time
+that incoherence is confusing and
+off-putting you'd spend more time trying
+to figure out why there's a mismatch
+than you would becoming engaged in the
+game
+it would completely derail your
+processing fluency or how easily your
+mind can make sense of something
+the easier something is to understand
+the more it will stick
+and the more you'll be invested now then
+that might all be pretty obvious
+of course the music should match so
+let's apply that logic to frequency
+what pitch should match any given ad or
+in our case
+any given game well it starts with
+associations between
+sight and sound
+we as humans love to pair sensory inputs
+when they occur
+at the same time because it allows us to
+build mental connections or associations
+that help us think
+quicker and easier if we hear this
+we might think that rain is on the way
+if we smell smoke
+there may be something burning nearby if
+we hear this
+we might assume something small and
+metal was clanked
+research shows that people often draw
+unconscious associations with pitches
+in specific situations according to one
+2014 study in the article
+people tend to associate higher pitches
+with smaller objects like you just heard
+and lower pitches with larger objects
+so if i am a developer and i want to
+draw your attention to something small
+on screen
+i might pair it with a high frequency
+sound effect like the puzzle beacon in
+the witness or the item pickup and hyper
+light drifter
+conversely if i want to drive home the
+size of the sprawling caves on talon 4 i
+might pair it with a low frequency
+soundtrack
+to complement the scale inside's actual
+soundtrack is another really great
+example of this
+the camera is pulled away from the kit
+so that you can truly appreciate the
+size of the world you were exploring
+so the low pitch atmospheric soundtrack
+really doubles down on that feeling of
+being alone in a massive world
+this actually plays into another
+association found in the article
+distance lower frequencies are almost
+always associated with a longer distance
+and higher frequencies pair with shorter
+distances
+and that follows typically if something
+is loud we assume the source of the
+noise is closer
+and again higher frequencies come off as
+louder so inside's
+soundtrack works so well not only
+because it's rather dreary but
+also because the general frequency
+matches the size and distance
+on screen if the camera was much closer
+in a platformer
+a higher frequency would match and
+that's exactly what we get in the fun
+colorful music
+of cuphead
+cuphead's bosses and levels are much
+more claustrophobic
+and immediate as you constantly work to
+find a safe place to stand and shoot
+it's a game that brings you into a more
+cramped frenzy setting and the pitch of
+the soundtrack is coherent with that
+cuphead is also really colorful just
+like mario odyssey and snake pass
+which both have higher frequency
+soundtracks and their music fits nicely
+again
+because of these associations and others
+a 2016 study from the article found a
+strong association that matched brighter
+colors with higher frequency
+and darker colors with lower frequencies
+so in regards to
+sound effects this is another
+association that can help pin the eyes
+to a smaller more brighter spot on
+screen like a notification or an item
+pickup
+so developers can use this knowledge
+when selecting soundtracks for their
+games
+if you want the player to feel cramped
+or closer to danger a higher frequency
+soundtrack is going to support that
+if you want to double down on the size
+or dreariness of a level
+a lower pitch is the way to go but great
+games typically incorporate
+adaptive soundtracks which means the
+music and sound effects will be changing
+a lot as the game goes on
+depending on the situation for example a
+soundtrack might quickly change to let
+you know you're in danger
+but what happens when you shift the
+frequency of the music subject to the
+situation at hand
+well it turns out there is a bit of an
+interesting interaction with the size
+association i mentioned earlier
+when they are static and constant higher
+pitches pair with smaller objects
+and vice versa but interestingly when we
+hear frequencies change from
+low to high we will typically associate
+it with something growing in size
+so in this part in hyper light drifter
+the rising frequency only helps
+sell the monster growing larger
+we also see this in peggle and zelda
+where building a combo stacks
+notes that rise in pitch to really
+emphasize your skill
+another utility for changing pitch is
+with the distance association
+a rising pitch usually pairs with
+something getting closer which might be
+why the rising pitch illusion in mario
+64's endless stairway works so nicely
+no matter how long you run it just feels
+like you're getting closer
+up to this point we've only talked about
+ways to keep the communication between
+the game and the player clear
+and coherent we can use frequency to
+polish the cosmetics make a game
+sound and feel the way humans naturally
+expect it to
+but the last association i want to talk
+about could change the way a player
+might approach
+a level or a puzzle it might shape the
+way they think and
+prime their decision making there is a
+strong link
+with high frequencies and concrete
+thinking and low frequencies with
+abstract thinking
+just briefly concrete thinking is
+pondering only the immediate or surface
+level of something
+what is the simple utility of something
+what is it good for
+in marketing high frequency in an ad
+might match the utility of a drink
+quenching your thirst or a tool
+fixing a leak conversely abstract
+thinking goes beyond
+the surface level what are the
+intangibles the long-term implications
+what does this really mean you might
+think of abstract thinking as a more
+emotionally driven thought process
+in marketing a low frequency might be
+best for an insurance ad that is playing
+towards the safety of you
+and your loved ones so concrete is
+immediate and practical
+whereas abstract is deeper and more
+interpretive
+in a game if we want to have the player
+think more abstractly at low frequency
+is going to be best
+hyper light drifter's soundtrack is
+electric and bassy
+the low pitches invite you to reflect on
+what the wordless story
+is all about is it a statement on
+society on the human condition
+or simply a sad tale it's up to you to
+decide but the soundtrack will only
+encourage you to think abstractly about
+it
+on the other hand braids higher pitch
+violin might simply prime you to think
+concretely about its mechanics and focus
+solely on their utility so if we want
+our game to be a deeper more
+contemplative experience a lower
+frequency soundtrack might prime the
+player to think in that manner
+and the same rules apply if we want the
+player to think about a problem
+concretely and focus simply on the
+mechanics and what they're good for
+the witness is a fantastic example of
+how you might use this
+adaptively the world itself has some
+lower frequency atmospheric sounds to
+encourage you to contemplate the island
+but when you approach a panel to do a
+puzzle and begin drawing a line
+you can hear a high-pitched tone being
+filtered in
+this may draw your attention and prime
+you to think concretely about the task
+at hand
+another great example is this bit in
+portal 2 where each time you get a laser
+to hit one of these sensors a new tone
+is filtered in
+this was probably done as a way to give
+auditory feedback for getting closer to
+the solution but the higher frequencies
+being
+added might also help shape the player's
+thinking monument valley does something
+similar with its feedback
+when you rotate the blocks to clear a
+path for ida you hear playful
+high-pitched guitar chords that prime
+you to think of the block's utility
+when you reach the end of the level you
+hear a rich bassy tone that makes you
+think a little deeper
+why is ida climbing what does she need
+forgiveness for
+i could go on but these are just a few
+examples of how you could
+use frequency to prime the player to
+think on different construal levels
+a ton of games give feedback with their
+audio but i think this new understanding
+of frequency and its associations can
+bring a new utility to adaptive music
+and games
+it's vital to make a message coherent at
+all times
+but i think it's fascinating to consider
+that developers could intentionally
+prime the player to think about a game
+in a particular way
+subject to what frequency is playing but
+i think it's obvious that there are
+exceptions sometimes good music is just
+good music and pitch is almost
+irrelevant
+and i should be clear these things are
+not foundational to making a good game
+in my opinion fun mechanics sound level
+design and balance are what makes games
+great
+regardless of the soundtrack everything
+i've talked about here is secondary to
+solid game design
+but i think music and using the
+associations with pitch will go a long
+way in making a game feel polished
+and engaging the little things do add up
+and the pitch associations
+are real one thing that i didn't bring
+up earlier is the link between frequency
+and taste when people had bitter wine
+while listening to lower frequency music
+they tended to enjoy it much more than
+when listening to higher frequency music
+and the opposite is true of sweet wines
+this
+blew my mind and though no tasting games
+exist
+yet i thought it was important to
+mention because it illustrates that the
+human mind
+is weird and easily influenced by the
+slightest details
+so yes music does need to fit with the
+gameplay
+but real world associations help define
+what that
+fit is using pitch as a benchmark for
+selecting a soundtrack may help create a
+smooth transparent flow of communication
+between the game
+and the player and if developers are
+calculated with its use
+dynamic frequency can not only mold the
+feel of a game but can also bend
+and sway our thoughts
+hey thank you for watching it has been a
+while and i apologize for the wait
+the last few weeks have been incredibly
+busy for my family and i
+so i haven't had as much time to spare
+but hopefully i will be back on a better
+upload schedule from here on out
+so can you think of any interesting
+in-game uses for dynamic frequency
+let me know in the comments below and
+you might make it into the end of the
+next video
+and if you haven't already be sure to
+subscribe thanks again for being a part
+of this community and i will see you
+next time

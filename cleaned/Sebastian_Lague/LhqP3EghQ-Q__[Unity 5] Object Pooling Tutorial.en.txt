@@ -1,0 +1,443 @@
+hi everyone welcome to this video on
+object pooling so as you may know object
+pooling is an optimization technique
+where instead of instantiating and later
+destroying an object every time we need
+one uh we just instantiate a whole bunch
+at the beginning called the pool and we
+recycle those so here for example I have
+a pool of three missiles and if I want
+to now instantiate a fourth one then
+we'll just reset the oldest missile in
+the pool and that will become the new
+newest one in the pool so I wrote a
+quick performance test uh my computer
+could handle regular instantiation and
+destruction of 100,000 game objects in
+about 2 and a half seconds so clearly a
+pooling system isn't strictly necessary
+for desktop games switching over to pool
+mode however the same operation takes
+only about 40 milliseconds so you can
+imagine that it can be a really great
+Ally When developing mobile games all
+right so to get started let's create a
+new cop script I'm we call this the pool
+manager I'm going to create a new empty
+game object can just call let uh pool
+manager as well perhaps and just assign
+the pool manager script to that let's
+open the script up so we're going to
+want a method for creating a new pool so
+we can say public void create pool so we
+want to take in a game object for the
+prefab that we're loading into our pool
+and also an integer for the pool size so
+for example if you have an object like a
+bullet you might want to load in a lot
+of them CU there could be a lot uh on
+screen at once but if it's something
+like an explosion effect you could maybe
+get away with far
+fewer so we're going to want to store
+each of our pools as a queue so that uh
+when we're reusing an object we can
+simply take the first one out of the
+queue that being the oldest object and
+then just add it back onto the end of
+the queue so it probably makes most
+sense to store all of our pool cues in a
+dictionary so that we can easily find
+the pool that we're looking for when we
+get asked to reuse a specific object so
+let's say using system. collections.
+generic so we get access to all good
+stuff like dictionaries and cues and uh
+we can say over here dictionary and for
+the key we'll use an integer which is
+just going to be the instance ID of the
+prefab and then we'll say CU of game
+objects uh for our actual pool so we can
+call this our pool
+dictionary just set set that equal to a
+new dictionary of integers and game
+object cues so at the start of this
+method let's say int pool key is equal
+to the instance
+ID of the prefab we've been given so
+that's a unique integer for every game
+object and what we want to do then is
+just make sure that this uh this Pool
+Key isn't already in our dictionary
+otherwise that will throw errors so we
+can say say if not pool dictionary do
+contains key pass in the pool
+key then we can go ahead with uh
+creating the pool so we want to start by
+actually adding it to the dictionary so
+we can say pool dictionary. add we want
+to add the pool key as well as a new
+queue of game objects so New Q game
+object all right next we're going to
+want to inst differentiate a number of
+these prefabs as dictated by the pool
+size so we'll want to do a little Loop
+four in I equal z i less
+than pool size I
+++ so we can say game object uh new
+object and we'll set this equal to
+instantiate we want to instantiate the
+prefab we've been given and uh we want
+to just make sure that that that's
+instantiated as a game
+object and then we don't want that to be
+visible in the scene yet so we can just
+say new object do set active
+false all right finally we'll want to
+add it to our pool so we can say pool
+dictionary and then we can get the
+correct pull by just passing in the pool
+key and then we want to add it to our Q
+so we just say Q do
+NQ and uh we say new object
+all
+right so next we'll want a method for uh
+actually reusing the object in our pool
+so we can call this reuse object so take
+in a game object for the prefab that
+we're dealing with and then uh as if
+we're instantiating it it will also take
+in a vector three for the position and a
+quan for the
+rotation okay so we can start off just
+by getting our pool key once again so we
+can say int pool key is equal to prefab
+do get instance
+ID and then we can do a quick check to
+make sure that our pool dictionary
+contains such a pool key so
+if pool dictionary do contains key Pool
+Key then we're going to want to get the
+next object in that pool so we can just
+say game object
+and call it the object to
+reuse is equal to pool dictionary with
+an index of pool key do DQ to get the
+first one out of the que then we'll want
+to add the object back onto the end of
+the queue so it can be reused again
+later so we'll say pool
+dictionary Pool
+Key do NQ and pass in the object that
+we're
+reusing now of course course when we
+talk about destroying a pulled item
+we're only actually disabling it so that
+it becomes invisible in the scene uh so
+what we'll want to do when we reuse an
+object uh in case it's already been
+destroyed we'll want to say object to
+reuse do set active
+true and then we just want to set its
+position in rotation to the supplied
+values
+so object to reuse. transform. position
+is equal to position and likewise object
+to reuse. transform. rotation is equal
+to
+rotation okay so now we'll just want a
+uh a easy way to access these methods
+from other classes without having to get
+a reference to the pool manager so we
+can do that using the Singleton pattern
+we can just say static pool manager we
+can call this our underscore
+instance and then we'll have a little
+accessor
+public static pool manager and just call
+this instance without the
+underscore so we'll say get so first
+we'll want to check if the instance is
+null so we can say if underscore
+instance is equal to null then we'll
+want to find the instance of the pool
+manager script in the currently active
+scene which we can do by saying
+underscore instance equals find object
+of
+type of type pool manager
+all right and then finally we'll just
+return the
+instance okay so I'd like to take a
+moment to set up a little test scene so
+that we can look at how to use the pool
+manager and also what remains to be done
+so let's go into unity and just create a
+folder call this test can put all the
+test stuff in there so we can delete it
+easily once we're done so want a c
+script for the test
+manager and then also another
+one for the uh for the test
+object so let's make a little 3D cube
+I'll apply the test object script to
+that and we can just make a prefab out
+of it and delete it from the
+scene so all I really want the test
+object to do is just move forwards so uh
+let's say
+transform.
+translate uh Vector 3.
+forward multiplied by time. Delta time
+uh and then multiplied by some speed say
+25 all right and then we'll want uh to
+bring our test manager into the scene so
+I'll just make a little test game object
+here just add
+that so we'll want a public game object
+for our prefab and then in the start
+method we can just create a pool for
+that prefab by saying pool manager.
+instance. create pool so we pass in
+prefab and let's it's got a size of
+three then in the update method let's
+say we uh instantiate or reuse an object
+from our pool whenever we press spacebar
+so if input do uh get key down key code.
+space we'll say pool manager. instance.
+reuse
+object prefab and we can just reset it
+to a position of vector 3.0 and no
+rotation so konia do
+identity so now just add the cube to the
+prefab slot and uh when we press play we
+get uh these three deactivated cubes and
+each time we press space bar we should
+get one zooting out and uh since we've
+only got a pool size of three if we now
+try to create a fourth one we'll see the
+oldest one disappears uh
+as we expected so that that works fine
+um of course if the object has got
+properties that are sort of changing
+then those aren't going to be reset uh
+for example say in our in our test
+object we say transform. local scale
+plus equal Factor 3.1 * time. Delta
+time uh let's just make that a little
+bit faster say times three okay so now
+our objects are growing in size over
+time but if we reuse one of them the
+size doesn't get reset so sadly there's
+no sort of magic way to just reset the
+prefab back to how it was at the
+beginning so the best we can do is just
+uh notify each object that it's uh that
+it's being reused so that it can
+manually reset everything that it needs
+to um you can imagine a more practical
+example maybe it's like bullet Trails or
+particle effects needing to be
+reset so what we'll want to do is create
+a uh a new script this is another a test
+script and this is our pool object
+script and this will have a
+method
+public virtual
+void on reset or maybe best is on object
+reuse
+so our test object uh for example should
+now extend pool object and it should
+override that uh on reuse method so we
+can say public
+override uh on object reuse and we can
+just say transform do local scale is
+equal to Vector
+3.1 now our pool manager of course needs
+to detect if the object that we're
+reusing uh extends pool object and if it
+does then we'll want to uh we'll want to
+call the on object reuse method so let's
+go into the pool manager script and uh
+just going to make a little class called
+object instance which is just going to
+store some information about each of our
+pool objects so it should have a
+reference to the actual game object so
+we can call that game object
+simply and can have a reference to its
+transform
+and then we'll want to also have a
+reference to the pool object script
+attached to it so pool object pull
+object script but um since we're not
+enforcing that every object uh has a
+pool object script attached to it let's
+also make a little bull called has
+pool
+object
+component okay so this will have a con
+structure
+public object instance we'll simply take
+in a game object called object
+instance and we can say Okay game object
+is equal to the object instance that's
+been given to us the transform is equal
+to game object. transform and then if
+and only if the game
+object has the uh has the pool object
+script
+attached then we'll
+say has pool object component is
+true and we can set the pool object
+script equal to game object. getet
+component pool
+object okay
+so instead of our dictionary storing
+cues of game objects we're actually
+going to be storing cues of object
+instances so that's just replace that
+there and also over
+here then down here where we're creating
+our new object instead of creating a new
+game object we'll create a new object
+instance so object instance new object
+is equal to a
+new object instance and we'll pass in
+the game object that we've just
+instantiated and uh we can leave this
+set active false out um we're going to
+actually do that in the object instance
+Constructor so we'll just say game
+object. set active
+false and then this class is also going
+to have
+a public void
+reuse which takes in a vector 3 position
+and a
+querian
+rotation and what it'll first do is it
+will say if it has the pool object
+component then it's going to notify the
+pull object script so pull object script
+dot on object
+reuse and then uh it's going to do all
+of this stuff over here we're just going
+to copy that or rather cut it into here
+so uh this will just be game object. set
+active true and then transform position
+equals position and trans. rotation
+equals rotation so over here where we
+cut that from we'll want to say um
+object to reuse and of course this
+should now be
+a object instance instead of a game
+object we want to say object
+to reuse dot reuse and just pass in
+position and
+rotation okay so now pool object on
+object reuse is being called so our test
+object should be notified and it should
+reset it scale let's give that a
+go got a little error so it seems that I
+accidentally undid my object instance
+over there so just paste that in again
+and uh same thing over here really when
+we're creating the new queue uh it
+shouldn't be a queue of game objects now
+it should be a queue of object instances
+so just change that all right and uh now
+if we press play and create three
+objects when we reuse the last one you
+can see that it size is getting
+reset okay so our work is basically done
+um I just want to do a little bit of
+organization you can imagine that uh if
+say our test manager instead of creating
+a pool of size three was creating a pool
+of say 30 and we had other other pools
+being created elsewhere as well um the
+scene is going to become quite a mess so
+what I'd like to do in the pool manager
+when we're creating the pool is just to
+create a little sort of holder object to
+store all of the uh all of the game
+objects under so let's say game object
+um pool holder equal to a new game
+object give it a name just based on the
+prefab name I guess so prefab do name
+plus
+pool
+okay and then we can say pool holder do
+transform. parent is equal to this
+transform and then we want to set the
+parent of any objects that we create to
+that pool holder so um we'll have to
+create a method in the uh in the object
+instance uh class so let's say public
+void set parent takes in a transform
+parent and then we can just say
+transform dot oops that should be a
+small T transform
+do parent is equal to the parent we've
+been
+given um so over here we'll say new
+object do set parent and pass in pool
+holder.
+transform okay
+so now
+the 30 of those should be stored in a
+little Cube pool over here
+fantastic so our pool manager script is
+now complete um tiny thing I'd like to
+do maybe with our pool object script is
+just to create a uh a protected void
+destroy so uh if we wanted to destroy
+the object um we could call this method
+instead and instead of actually
+destroying the object we just say game
+object. set active
+false okay so that's everything that I
+had planned for this tutorial uh before
+I finish though I'd like to quickly show
+you how to reset the trail render
+component because it hasn't been made
+very
+intuitive so uh I'm just going to add a
+trail render effect to the cube turn the
+time down to
+say5 and uh I'm going to set the pool
+size of the prefab to just
+one so you can see that when we reuse
+the object uh the trail will get redrawn
+all the way back to the start so we need
+to reset it but there's no sort of reset
+method on the trail render component
+which there really should be of course
+um but there is a little
+workaround uh say we have a reference to
+our Trail renderer so let's say trail
+renderer trail we'll want to store its
+time as well so float Trail
+time then in the awake method we can
+say Trail is equal to get component
+Trail
+renderer and the Trail time is equal
+to trail.
+time so what we need to do in the on
+object reuse method is we need to set
+the trail time to a negative number so
+say negative 1 and then on the next
+frame we need to reset that time back to
+its original Trail time so we can have a
+method called say reset
+Trail and we can say trail. time is
+equal to Trail time and then over here
+we can just invoke that method so
+invoke reset Trail and we'll want to
+invoke it after a small amount of of
+time so say like
+0.1 and now uh that should
+work all right so that's everything for
+this tutorial I hope you found it useful
+goodbye

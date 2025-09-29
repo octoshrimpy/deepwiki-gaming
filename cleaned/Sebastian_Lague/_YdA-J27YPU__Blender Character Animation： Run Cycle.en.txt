@@ -1,0 +1,321 @@
+hey guys so following on from the
+previous walk cycle tutorial we're going
+to today be looking at creating a nice
+little Run Cycle so in blender I'm going
+to select my amateure and just go into
+pose mode with control Tab and I'm going
+to split my window just by dragging from
+the top right here and go into a dope
+sheet window I'm just going to select
+the action editor over here and uh over
+here we can see we've got our little
+walk
+animation and I'm just going to close
+that create a new action and call this
+the run I'll just press this little F
+over here to uh save the
+animation I'm just going to shrink this
+window a bit I'm also going to create
+another window actually um just so that
+I can view my character from front and
+side at the same time so just select R
+the bones and press Al R Al G to uh set
+it back to its default
+position and uh like I did in the walk
+site I'm just going to hide the arms and
+the hat as well I'll just select those
+bones and press h and in edit mode on
+the on the mesh um I'll press Zed to go
+into wireframe mode C to bring up this
+nice selection tool and just select the
+arms and I'll select the Hat as well
+just press P to separate by selection
+and H to hide that object all right so
+now we've got a nice simplified view of
+our character and um just make sure that
+the key frame mode is still set to
+location and
+rotation and uh with all of that done we
+can begin so let's start creating our
+first pose this will be where the uh
+character's foot is just striking the
+ground can uh bring the other foot back
+it will sort of be trailing behind
+somewhere over here can bring the whole
+body down a little bit um something like
+that and let's rotate rotate it just so
+there sort of Leaning into the
+Run um rotate the head up a little
+bit and from the front view I want to
+select the foot and just rotate it 10°
+on the Z AIS and this one now we can
+rotate this
+-1° I'm also going to just bring the
+feet slightly closer
+together and I just want to shift the
+whole sort of weight of the character
+over onto the
+foot that it's stand well the leg that
+it's standing on in this case it's left
+leg and um we also just want to rotate
+the
+hips uh on the Zed AIS just sort of
+towards the uh the trailing leg not too
+much just that that probably is too much
+just something like that um that should
+be
+good can uh just rotate the whole body a
+bit so it's sort of leaning over the leg
+that it's standing on and the head can
+just be doing some sort of subtle
+counter
+rotation just sort of in the other
+direction
+um that looks okay for our first pose
+let select everything press I to insert
+the key frame and I'm going to zoom in
+on this uh action editor over here and
+go to frame 9 if we just press crl C and
+shift contrl V we can flip that pose and
+press
+I and now we've got our two sort of
+extremes and I'm going to press t uh to
+set the key frame interpolation mode to
+constant I just make sure that your
+mouse is over the action editor when you
+press T otherwise that won't work so
+let's go and make our middle pose which
+is on frame five and this will be when
+our character is sort of just about to
+launch off the ground so uh this foot
+will be down can move it back
+here just give it some
+rotation after you clear the rotation
+don't forget to um rotate it again uh
+10° on the Zed
+axis and this leg will have sort of
+passed and be around here I guess and we
+can just bring the whole body slightly
+up
+um okay the rotation of this foot is
+really weird I'm just going to clear it
+and rotate at -10 on the Zed AIS and
+then just rotate it down a bit from side
+from side view and that looks much
+better um we want the weight to be even
+more over this leg now and uh the hips
+can sort of be swinging past with the
+with the legs can sort of be about
+straight
+now and
+uh this can maybe be starting to rotate
+back and the head as
+well and the whole body can sort of be
+leaning forwards a little bit
+more all right let's insert that key
+frame and just see what that looks
+like all right it's a little bit
+difficult to judge with so few key
+frames so we'll just uh keep going and
+hope for the best I'm going to go to key
+frame three now and uh over here we want
+to just have the foot flat on the ground
+remember rotate 10° on the Zed axis just
+bring it back a little bit
+um let's
+see this leg can sort of be coming
+forwards the whole body will go down a
+little bit as it impacts on the ground
+just give it a nice sense of
+weight
+we can have this starting to come over a
+tiny
+bit it's starting to
+rotate all right let's insert that key
+frame and see what that looks
+like all right that's looking
+good so let's go to frame
+7 and uh this will be our one frame
+where
+the character is completely off the
+ground so this leg will be far out over
+here this leg will
+be also in the air trailing behind
+something like that and this will also
+be the highest point for the character
+so you can just move it all up a
+bit
+I just rotate it even more forwards
+perhaps and I can start to come back
+now I think I might have rotated it too
+far
+forwards all right let's try that
+um yeah looks good insert key
+frame okay so now let us uh just select
+all these key frames and press T to go
+back into basy interpolation mode and I
+want to go ahead and copy the uh the
+rest of
+the uh the other half of the animation
+basically so it will end on frame 17 so
+we just alt right click to select this
+First Column of vertices and press shift
+d to duplicate it over we now have the
+end point of our animation and now we
+just need to go through each of these
+and press crl C and uh shift contrl V to
+paste the flipped pose just quickly go
+through them like
+so and that should be all of them that
+looks right so our animation is ending
+on frame 17 and since frame 17 is the
+same as frame 1 we want
+to set our end frame as frame
+16 and let's go ahead and play
+that all right uh it's looking a bit
+weird what have I done wrong um okay
+I've I've duplicated the wrong frame
+here um let me select here contrl C
+shift control+ V there we
+go and it's now looking much
+better okay that looks pretty cool I
+think we can go ahead and uh put the
+arms back in So alt a to stop the
+animation playing alt H to unhide
+everything and I'll select the arms
+object and then shift right click to
+select the main body just press contrl J
+to join it back on and
+uh over here I'll press alt H in pose
+mode to uh bring the arms back and um I
+actually just want to work on one arm uh
+to start with so let me just hide all of
+these other
+bones and uh in fact I'm going
+to hide this arm as well and I'll hide
+the Hat again it's terribly
+distracting all right so now we are
+simply working with the left arm let's
+go to frame one and uh let's start off
+by
+making this hand into a
+fist just like so double tap r for track
+ball
+rotation and uh let's insert a key frame
+on that and we can now just hide these
+uh finger bones we won't be working with
+those
+anymore and um from the front we can
+just bring the arm just a little bit
+closer to the
+side and we can just swing it
+back something like that looks good
+insert the key frame let's go ahead to
+frame 9 which is where we want our arm
+to
+be uh at its most
+forward and swing it like this swing it
+up from the front maybe just uh rotated
+like
+that
+something like that looks good insert
+the key frame and uh for our frame 17 of
+course we can just duplicate the first
+frame and uh that's already looking
+pretty good um we're just having
+some uh problems with the hand
+intersecting with the legs over here so
+uh let's go through and uh say frame
+three this can start for ating a
+bit frame five a little bit more just so
+that it uh swings nicely past the
+legs all right that's looking better um
+as it's coming
+back hold on let's just see um
+over
+here I'd like the the hand to still be
+sort of swinging
+back and over here still swinging back
+and then only on this last frame does it
+actually swing
+forwards
+all right we just start moving it away
+from the
+side let's see how that
+looks not bad is it inter acting with
+the legs
+anymore it is a tiny bit
+um just going to have to try fix
+that let's see on its forward swing it
+seems to be completely fine it's just
+over here as it's coming back we maybe
+need to rotate this a bit
+more
+all right let's have a look
+there that seems to have fixed the
+problem all right so we need to copy
+this over onto the other
+arm so uh let's pause the animation and
+press uh alt H to bring our bones back
+and in object mode alt H to bring uh the
+mesh back and just contrl J again to
+join it back
+on um I'm going press alt RL G to clear
+the
+rotation and uh I'm just going to select
+all of these and hide them we just want
+to work with the arm bones for the
+moment so we're just going to go through
+every key frame that we've set and we'll
+select the side that we've animated
+press crl C then shift contrl V to copy
+it over onto the other side and then
+select all the bones with a and press I
+to insert the key frame so uh I'm just
+going to try get through this as quickly
+as
+possible and uh once we've got this the
+the arms will sort of be swinging
+simultaneously but um then we can just
+simply offset
+them uh so that the one starts halfway
+through and then uh we'll save having to
+animate the other side
+separately I'm not sure if that made any
+sense um we'll see what I mean in a
+moment I've just about finished here all
+right that's the last one so they should
+be swinging in tandem now and they are
+so it looks quite funny actually um but
+all right let us hide the uh the left
+side um his left side and um we want to
+offset this now so if we go to the
+center frame which is nine and just
+select all these key frames and just
+drag it so that the last frame becomes
+the center frame so you can see it's now
+uh offset correctly so now
+um at frame one we need to drag the rest
+of these over onto the other side and
+you can see this Frame uh these two
+frames are the same so we can overlap
+those and now we're just missing our
+last frame frame 17 so we'll just alt
+right click this First Column of key
+frames shift d and duplicate it over
+there
+and there we
+go let's uh unhide the rest of the bones
+and I'm just going to hide them all
+together so we can have a look at our
+lovely Run
+Cycle I'd say that looks pretty
+cool all right so I hope you've managed
+to follow along and uh learn something
+about animating Run cycles um if you
+have any questions or any suggestions
+for future videos just uh leave a
+comment and I will see what I can do um
+yeah hope you enjoyed thanks for
+watching see you next time
+cheers

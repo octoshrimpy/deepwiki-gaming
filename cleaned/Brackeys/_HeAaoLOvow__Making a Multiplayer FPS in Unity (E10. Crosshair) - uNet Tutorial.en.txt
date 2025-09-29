@@ -1,0 +1,615 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 10 on making a multiplayer
+FPS in unity in today's video we're
+going to have a look at creating three
+different things so first up we'll be uh
+disabling the graphics for our Lo local
+player so that they won't uh go in front
+of the uh camera and be annoying so
+that's kind of an an important fix to
+make second uh we are going to be adding
+our first player goey element which is
+going to be a Crosshair and third we are
+going to be removing the war warnings
+that has been displaying in the console
+since we last updated Unity so the
+version of unity that I'm going to be
+using today is
+5.3.1 and at the end of this tutorial we
+should be Warning free so that's awesome
+another thing that's awesome is that
+this is already video number 10 I'm
+really enjoying making this series I
+hope you're enjoying watching it too if
+you are you know what to do so let's
+jump right into today's video cool so
+you can see here that I've already
+opened up unity
+5.3.1 and uh pretty much everything is
+as uh we lefted last and you can see
+that we have these annoying console
+warnings so uh just don't bother look to
+look at them right now uh what we are
+going to uh bring our attention to at
+first is the disabling of uh this
+annoying graphic here so when we go and
+Host this uh you can see that our player
+Graphics are in the game which is great
+but we can also see them for a local
+player which is kind of not so great so
+we want to kind of disable these and the
+method that I want to be using in order
+to do this is uh by using the build-in
+coling mask functionality of the unity
+camera so if we go under our player here
+and go to the camera object you can see
+that there's a property here called
+calling mask and it's currently set to
+everything what this allows us to do is
+we can uh add a layer and add certain
+game objects to that layer and then
+uncheck that layer from this list and
+then it won't be drawn simply none of
+the shadows will be drawn none none of
+the graphics or particles anything on
+that layer won't be drawn so that's
+really really easy to do and it's going
+to function quite well so let's start by
+adding a new layer so simply go to add
+layer here and the layer that we want to
+add we're simply going to call it don't
+draw it's very easy make sure you spell
+this correctly throughout the tutorial
+that's very important of course then we
+can go to the camera go under the
+calling mask and simply disable don't
+draw and now everything is going to draw
+except what is on the don't draw layer
+you can of course also disable other
+stuff here
+too uh great so what we then need to do
+is you might think well let's go under
+the graphics and change the layer here
+to don't draw no because then when we
+spawn in the player for all of the
+different uh uh uh clients that are
+connected um none of the graphics are
+going to draw because it's going to
+spawn with the don't draw layer
+Associated to it so what we're going to
+do instead is we're going to set this
+through script only if we are the local
+player and a pretty relevant uh uh place
+to do that would be in the player setup
+script so let's double click that to
+open it up in visual studio and we'll
+just add a few lines of codes uh to this
+I'll show show you a pretty nifty way to
+do it uh then we add a serialized field
+here and this is going to be a string
+and that's of course going to store the
+uh name of our layer you could just
+hardcode this in but I'm going to stick
+the to the convention that we've made
+here uh where we have the uh layer names
+available in the inspector so this is
+going to be the don't draw layer name
+and that's simply going to default to
+don't
+draw there we go and uh next up I simply
+want a slot here serialized field uh
+which is going to be a game object and
+this is going to be a reference to our
+player Graphics so player
+Graphics there we go then in the start
+method you can see that we check if we
+are not the local player well then we
+want to disable some components that we
+only want to uh the local player to have
+enabled such as movement but this is
+quite the opposite so we go down into
+the L statement here where we disa our
+scene camera and just Bel so that we can
+um
+disable uh player
+graphics for local
+player and uh the way that we do this is
+by making a method ourselves which is
+going to be the um set layer recursively
+so we're going to add this in uh
+recursively I think that's how you spell
+it uh and it's going to uh oh we're
+going to pass pass in our player
+graphics and the
+layer uh but we're going to pass in the
+layer as an integer so to convert it we
+go to layer
+mask. uh name to layer that will take in
+the string and find it and return the
+index as an integer uh so we simply pass
+in here the uh don't draw layer name and
+close that off and a semicolon so we
+haven't actually created this method yet
+but it's very very easy and handy so
+this is the first recursive function
+that we've made
+and uh what is a recursive method I
+don't want to uh go into too much
+technicality with this but basically
+we're making a method that is calling it
+self so we are making a self referring
+uh method and uh that sounds very scary
+and you definitely have to be careful
+because if you uh you can very easily
+get into an infinite Loop and if you do
+that inside let's say the update method
+well then the next frame is never going
+to be reached and therefore your game is
+going to crash so recursive methods are
+definitely dangerous uh but just think
+about them very hard uh before you
+actually Implement them in a game or at
+least test them out so we're going to
+make a a void method here and uh it's
+simply going to be called set layer
+recursively there we go and it's going
+to take in the game object objects uh
+and then the
+uh layer which is going to be an integer
+and that's going to be the new layer
+here so what this method will do is it
+will of course change the layer of the
+object that we've set here um but it
+will also change the uh layer of all of
+the child objects because Unity doesn't
+actually have a good way of doing this
+uh and that's why we are making this
+method so what we first want to do is
+change the object layer here so simply
+say obda layer equals new layer then we
+want to Loop through all of the
+different child objects uh and do the
+same for those so we're going to say
+four each and then we're going to say
+transform we're going to call it child
+in uh obj transform so that's going to
+go through all of our different child
+objects and refer to them as
+child and uh you might be thinking well
+then we simply say
+child. game object. layer equals new
+layer and that's fine if you only want
+to Loop through all of the different uh
+child uh children and uh set them equal
+to a new layer this is not a recursive
+method and the problem with this is that
+it won't affect children of children or
+or uh children further down the
+hierarchy so this will only go through
+uh the first children that it finds and
+that's a problem because we wanted to
+change all of the stuff under our
+Graphics object so what we do instead
+and some of you might have figured this
+out is we call the set layer recursively
+function so we call the method inside
+the method and we pass in child. game
+object and again just a new layer so the
+first time that uh we go through this it
+takes the player Graphics calls it an
+object sets it equal to the layer that
+we've passed in here then it goes
+through all of the CH Children of the uh
+player Graphics
+object and it calls the same method here
+so for the first children child it's
+going to set the layer and it's going to
+look at all of those children and do the
+same and you can see it very quickly
+branches out through the hierarchy so if
+you have a lot of different nested
+objects this is going to require a lot
+of processing so it's it might not not
+be the cheapest method but it's going to
+work just fine for our purposes because
+we only doing this in the start method
+and frankly we don't have that many game
+objects so that's going to be just fine
+and uh that's basically all we needed to
+do I think so let's jump back into Unity
+here and you can see that I'm getting
+some weird errors here and I think you
+can just ignore those um and those are
+errors from Unity uh so now uh if we
+simply hit play I think we should be
+able to try this out so let's go and do
+uh land host and no of course we uh
+forgot to reference uh the player
+Graphics here so expand that prefab go
+on new camera and drag that in there
+excuse me I'm just going to have a sip
+of water
+here and we can keep going good so make
+uh sure you reference the camera and
+that this uh layer name is correct and
+let's try this again so hit play land
+host and
+something is not working let's uh go
+through here and see okay so these
+aren't actually being set for some
+reason Unity is throwing a bunch of
+errors here and I'm kind of afraid that
+that's the reason that this is not
+working uh so you know what I'm going to
+do I'm just going to quickly uh restart
+Unity here and I will be uh right back
+with you so just give me one second uh
+and I'll be back okay so I've looked a
+bit around here and also done some
+searching on the the internet and I
+actually found out what was U wrong with
+our game uh so the reason for these
+errors is something that uh has been
+wrong with the unity editor for a little
+while now uh concerning certain particle
+systems that are set up and uh the
+behavior is really weird and only
+happens on some systems and I'm
+definitely going to write out a buck
+report uh but it's not something that
+actually breaks the game so I think
+we're just going to be continuing here
+uh the reason why the other stuff wasn't
+working uh is because I forgot that it's
+not the camera that we need to drag in
+here it's the graphics object there we
+go so now it works uh the last thing
+that I decided to do here was that I was
+messing around with ways to get these uh
+warnings to disappear and I found out
+that uh it of course was the particle
+systems under the thrusters uh that were
+causing the uh problem and then I had a
+look at this this model once again and I
+actually decided that I like it better
+without the thrusters um I kind of like
+the way it looks here uh just as this
+round ball thing so that's what I'm
+going to be going for for now at least
+until Unity fixes this uh error if you
+want me to look into this more I can of
+course do so and then I suggest you
+leave a a comment or go to the forums
+and they'll definitely help you out uh
+but it's not something that we have time
+for um uh to look more into in this
+video and frankly not something that I
+might be able to solve if it's a deep uh
+problem within Unity so so I'm just
+going to be disabling those now and you
+can disable the particle systems or try
+and mess around with them there's plenty
+of information on this on the Forum if
+you're getting the same warnings um or
+errors cool so I'm just going to hit
+apply on this guy now and delete him and
+we should uh be seeing this working so
+if we go under land host you can see and
+then of course it doesn't so wait I uh
+must have screwed something up if we go
+into the camera here yeah of course uh
+uncheck the don't draw there I believe I
+checked that back on when experimenting
+so now you can see that uh everything is
+drawing in the scene and this is how it
+will appear to other players uh but
+inside of the local view here uh you see
+nothing uh nothing is obstructing the
+camera and you can see that the shadow
+is also gone now which I kind of like so
+um that was actually fairly easy at some
+point we might make a separate method
+for drawing the gun if say you don't
+want the shadow down here or uh to in
+order to fix a clip issues like these uh
+it's not too bad with this gun but it
+might get worse with others and we'll
+maybe have a look at that at at some
+other point but that's going to be fine
+for now so uh on to point two of this
+video which was uh making the cross here
+uh so let's start by actually making the
+asset uh I'm going to be using Photoshop
+for this uh I'm going to of course
+include it in both the GitHub project
+which you can download and in the assets
+pack which you will uh find on on the
+brece website um under this project of
+course and um you can also find your own
+on the Internet it's very easy to make
+this kind of stuff or find it and
+there's lot of uh lots of royalty-free
+um crosshairs on the internet so I'm
+just going to call this Crosshair and
+there are a bunch of ways to design a
+Crosshair uh first off double click on
+the background rename this um BG and uh
+let's fill that up with a gray
+color uh
+and yeah let's just quickly add
+something in here so let's go and do
+the ellipse tool here and uh let's set
+the radius here to something like 10
+pixels um the color is going to be white
+and let's try and drag something out
+here um I'm also going to whoops I want
+that to still be there but uh drag down
+some guidelines so we can find the
+center of our
+canvas and that looks actually kind of
+decent I might need to move that in a
+bit or uh simply scale that in here so
+that we have room for a stroke around it
+later um it's actually too much scaling
+there we go uh I'm simply going to
+duplicate this and move it over here
+also select these two uh duplicate them
+again I'm using contrl J to duplicate
+them and uh simply rotate them around
+here uh and in order to rotate them I
+using shift uh or first off I press
+control T to bring up the transform
+controls and then shift and rotate um so
+that's kind of how I was doing that and
+uh this looks very decent except that we
+have uh a off by one pixel here uh so I
+think that we are going to give this
+canvas one more pixel to work with I
+know that this is kind of forbidden um
+but it's going to be good don't don't
+worry so there we
+go and that kind of introduced some
+artifacting so let's do that uh let's
+find the different pieces here that's
+that one we're going to move that one
+over uh these are of course not correct
+anymore so that's the centry there and
+that's the centry there and uh this is
+already looking better uh so now we can
+take the bottom one
+and move that down and uh for some we
+reason this is still looking kind of
+wrong can't quite put a finger on what
+it is something is still off here so it
+might be the bottom Crosshair that we
+need to move up actually yeah that was
+was uh that was what was wrong uh and uh
+we can take yeah yeah so this whole
+thing is not going to be exactly
+centered on the image but that's all
+right because now we're going to be
+adding a stroke so uh let's just add a
+group for these just call this
+Crosshair add all of these to the
+Crosshair group and double click on that
+go under stroke and uh I'm just going to
+add a simple black stroke here that's
+going to be fine and this already looks
+kind of decent so that's cool uh and we
+can of course just crop this
+image to fit there we go so hide the
+guidelines pressing CR H hide the
+background and uh let's save this so I'm
+just going to save mine under um
+projects multiplyer FPS multiplyer FPS
+assets and then make a folder called
+GUI and let's save it just as a
+Crosshair here remember you can save
+Photoshop files directly into unity and
+it's going to work just fine uh so we
+have the Crosshair here let's change the
+texture type to Sprite and uh UI and um
+let's hit true color bilinear apply cool
+so now we can go inside of the hierarchy
+right click go under UI then select
+image go under the canvas make sure you
+select Pixel Perfect uh go back to the
+image U reset that we can focus in on
+this change to 2D mode
+mode uh so we've reset that you can also
+Center it by holding down alt and
+clicking
+here and then we want to set the native
+size uh after we've uh dragged in the
+Crosshair there so drag in the Crosshair
+hit select native size and you might be
+thinking that this is a bit too big uh
+so what we can do is simply scale this
+down so we can go and do the image
+size and we can uh bump this down to
+whatever you would like to so um I'm
+trying
+24 something like that hit set native
+size and I actually think this looks
+pretty damn good uh so let's try and hit
+play here go to land host and you can
+see just how that looks uh this might
+actually be a bit too large for me uh so
+what we can do instead is we can take
+some of these simply scale them down a
+bit so there we
+go there we go and I'm not going to be
+spending Forever on this um you might
+want to correct it so that this is
+actually uh uh a complete
+Square
+uh with equal sides and all that uh it's
+not something that I'm too worri worried
+about right now at least I think this is
+going to be fine and you can see this
+this one for some reason looks a bit off
+compared to the others um so this is the
+kind of stuff that you should definitely
+sit down and uh get
+working when you make this so okay so
+I'm actually kind of satisfied with this
+we could try just point
+filtering it doesn't make a huge
+difference so I'm just going to stick
+with uh bilinear for now good so let's
+rename this to
+Crosshair and uh the canvas here to
+player
+UI and uh what we can do is we can add a
+uh a small few or a few lines to the
+setup script that will spawn this in uh
+once the player spawns and again remove
+it once he disconnects uh so let's go
+under our player setup script double
+click that open it up in Visual Studio
+once again and uh this is very
+easy uh so what we're going to do here
+is add a new field serialized field and
+this is going to be a game object and
+it's going to store the player UI prefab
+then we're going to have a private game
+object which is going to be the player
+UI
+instance there we go then in the uh
+start method uh if we are the local
+player down here after we disable the
+player Graphics well then we want to uh
+create
+uh player UI uh we do that by simply
+instantiating it so
+instantiate uh and uh we want to
+instantiate the player UI
+prefab there we go and it's just going
+to be 0 0 0 position and scale and all
+that or scaled is going to be Vector 3.1
+of course uh and then we can set the
+player UI instance equal to that
+instantiation so that's going to work
+just fine and uh if we want we can also
+say that uh player ui.
+instance. name should be equal to player
+UI uh prefab do name that way we get rid
+of the Clone part uh that's not
+something that looks very pretty in the
+hierarchy and then down here on disable
+when we are cleaning up re-enabling the
+scene camera and unregistering the
+player we can also of course um uh
+destroy the player UI again so uh we
+simp going to say player or
+destroy player UI
+instance bam and that's all we need to
+do so let's try and hit play here uh we
+are not going to be seeing
+oops uh we are not going to be seeing
+any cross here when we begin because we
+need to remove this I always skip a few
+steps apparently so I'm just going to
+remove the clear on play there uh so
+let's make a prefab out of this do we
+have a prefabs folder we do not yet uh
+and uh delete it then we're going to go
+into the player and that's going to be a
+new field under the player setup where
+we can drag in our player UI now we hit
+play and there's no Crosshair We join a
+game and there it is it's that easy and
+when we hit stop
+again the Crosshair disappears so uh
+that's kind of dynamic and nice uh and
+we're just going to stick with that uh
+we can drag this player UI under the DUI
+uh folder for now we might have it in a
+prefabs folder actually I want to create
+a prefabs folder I think that's a better
+idea so that uh let's just do that right
+there going to goe get that back in
+there and that into the prefabs folder
+that's much much nicer stay organized
+cool so now that we have all this
+functionality working all we need to do
+is clear up the console well now right
+now the console isn't exactly appearing
+so let's just just quickly and this is a
+bit of a hacky way of doing things
+create an error
+here remove that error let Unity
+recompile things and there we go the
+console warnings are back so uh the
+first ones that you can see here uh are
+the ones that we have actually uh uh
+costed uh and that's onto the player
+controller and that's because uh it used
+to use this kind
+of
+stupid uh thing called The Joint drive
+mode well this can actually just be
+deleted now so we are just going to
+completely remove that and also down
+here remove that mode hit save and boom
+all of those warnings
+disappear uh next up uh we actually have
+some uh warnings for uh the standard
+assets uh which for some reason aren't
+appearing right now I can go ahead and
+just quickly uh restart the project here
+if some of you uh know a nicer way to
+get the warnings to appear I know you
+can repport everything but that takes a
+while uh I I just like restarting the
+project if that actually would cost them
+okay for some reason they aren't uh
+displaying at the moment that might be
+because uh be because of some recent
+update uh but anyways some of these are
+actually also cting causing errors and I
+remember or Warnings I remember which
+one of them uh it is so the event system
+uh Checker uh that's something that I
+want to get rid of let's just reload
+that and close that there we go oh here
+they are okay so uh here we can see all
+of them so we have the uh touch input
+okay so this is under the scripts mobile
+that's cross platform we have a bunch on
+the utility here so we have the forced
+reset uh let's just find that for reset
+there I'm just going to delete them I'm
+simply deleting the these files because
+we aren't actually using them uh then we
+have the
+time object activator that's this one
+not the destructor um we also
+have we go under the console uh we also
+have the particle system Destroyer um
+there we go of course if you're using
+these you should go in there and clean
+up the code but since we aren't uh or I
+am not using these I'm simply going to
+delete them because they're just using
+space anyways um you can always always
+repport these and therefore I just want
+them out of my uh project it was
+annoying enough to have them there when
+they weren't causing errors and then we
+can go under our standard assets
+particle systems scripts and we should
+find the water host particle script
+let's delete that and finally uh if we
+go under crossplatform scripts and then
+find the um mobile control rig and let's
+delete that too so now we have a working
+project we have a project where uh we
+can see our own player model which is
+great uh we don't get any warnings and
+we have introduced the first player UI
+element so that was basically all I had
+to show for this tutorial I hope you
+liked it and I'll see you in the next
+one

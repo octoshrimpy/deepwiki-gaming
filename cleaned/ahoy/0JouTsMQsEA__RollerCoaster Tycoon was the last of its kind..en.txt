@@ -1,0 +1,386 @@
+the early 1980s was the age of bedroom
+coders all he needed was a crap computer
+and a dream a flood of cheap 8 bit
+machines had arrived and there was no
+better way to occupy a dark winter
+evening after school you could play
+games on them sure they were of
+questionable quality but this was
+the'80s the Alternatives were
+Bleak besides if you became dissatisfied
+with the games on offer you could always
+make your own the 8bit micros were
+relatively simple and the bar for
+Quality
+non-existent so the hobbyists stepped up
+and as the market grew so did the
+earning potential you'd hear stories of
+teenage programmers striking it rich
+with hit games everyone wanted to make
+the next manic
+Miner of course most games made peanuts
+couple hundred pound maybe but to a
+young programmer that was a fortune and
+besides it beats getting a paper
+round one such hopeful teen was Chris
+Sawyer in 1983 at the age of 15 he'd
+saved enough of his pocket money to buy
+his own
+computer it was a camputer links an
+obscure 8bit micro that lasted about a
+year with only 30,000 sold not the best
+place to launch a commercial games
+career but a chance to scratch a
+programming itch a little while later he
+acquired another obscure your a bit
+machine the memotech MTX notable for its
+inclusion of a Z8
+assembler this made writing machine code
+much easier instead of using an
+interpreted language like basic directly
+instructing the Z8 CPU meant that
+programs could run much faster and this
+was the key to making fast-paced arcade
+style games on these primitive
+machines and that's exactly what Chris
+did he spent most of 1984 to 1985 making
+vers of arcade games for his
+MTX Missile Command a misspelled clone
+of the more famous Atari
+original quogo based on
+cubt a space invader style shoot them up
+called
+arason and a scramble clone Target
+Zone he also made games Loosely inspired
+by popular Spectrum
+titles escape from zaros is a manic
+minor inspired
+platformer ultimate play the game seem
+to have been a major source of influence
+chambero is reminiscent of attic attack
+and its sequel revenge of the chamber
+oids along with subul cry celer arti
+have an isometric view in the vein of
+night
+law Chris's games may not have been
+particularly original but they were well
+programmed he had nearly a dozen Games
+published on the memotech MTX making him
+one of the more prolific contributors to
+the
+platform the revenue was however
+unspectacular earning him enough for a
+new printer and disc
+drive by 1986 Chris was 18 and his
+output slowed a little as he attended
+University appropriately enough he
+studied computer science and
+microprocessor
+systems during this time he bought an
+amstrad CP scene a more mainstream 8bit
+platform he developed a couple of games
+for him sepul cry and zigurat both
+isometric action Adventures
+it was at University where Chris was
+also introduced to the world of IBM
+PCS he designed and programmed a PC game
+as part of his work experience and
+eventually bought his own IBM compatible
+machine While most of his programming
+had been for z80 CPUs he quickly
+familiarized himself with the PC's x86
+architecture and by the time he
+graduated he was adapt enough to start
+developing for the
+PC IBM compatibles were rocketing in
+popularity at the time but not for their
+gaming prowess they were Office Machines
+suited to spreadsheets and word
+processing fast arcade Graphics were a
+big ask of early PCS but as the market
+expanded and Hardware improved the
+demand for IBM compatible games was
+rising to meet this demand games from
+platforms more suited to Arcade gameplay
+were ported to the PC but this needed a
+programmer capable of extracting every
+ounce of performance
+Chris Sawyer was perfect for the task he
+had a low-level understanding of the x86
+architecture and plenty of experience
+cloning
+games his first PC Port was virus in
+1988 originally known as zark on its
+native Archimedes it was a 3D shoo M by
+David Bron of elite Fame on a fast 286
+with an EG card the 3D Graphics were
+smooth and the gameplay as good as rival
+platforms not bad for a business machine
+Chris's next Port was 1989 Star Ray also
+known as revenge of Defender a classic
+arcade shoot him up with some pretty
+nice Parallax
+scrolling in 1990 xenomorph and
+conqueror followed sci-fi roleplaying
+and virus with tanks
+respectively in 1991 flight Sim Birds of
+Prey and an upgraded version of the
+classic Elite for PC players in Elite
+Plus
+Chris had a good working relationship
+with David Bron having done the PC Port
+of both virus and Elite so when it came
+to Elite sequel
+Frontier Chris was once again the
+Natural
+Choice as it turns out he was well
+suited to porting he had the necessary
+technical skill and was modest enough to
+deliver faithful Renditions of other
+people's
+games it's fair to say that thus far
+Sawyer was not a huge creative for
+Force his 8bit games were largely arcade
+clones and his work for the PC extended
+only to
+conversions the man was not devoid of
+ideas however in between his conversion
+projects He had started work on his own
+original
+game it was a transport simulation
+sandbox known in development as
+interactive transport
+simulation micros expressed an interest
+in publishing Chris's game although they
+did have some input over what he should
+call it so in
+1994 Transport Tycoon was
+released it was heavily inspired by
+games like railroad Tycoon and Sim City
+but Chris's fascination with isometric
+graphics and adroit programming elevated
+his
+game it was a simple concept lay tracks
+and set trains upon them but the game
+had unprecedented scale and detail that
+served as the perfect
+sandbox it was Railroad Tycoon but
+better a true evolution of the business
+Sim
+genre along with Sim City 2000 Transport
+Tycoon raised the bar for the
+genre it was a great time for PC gaming
+Doom had just released many were buying
+new PCS or upgrading to 486 with VGA
+cards and sandbox games were in
+Vogue even so Chris was prepared to go
+back to doing conversions if transport t
+didn't work out but luckily it did
+it wasn't a runaway success but it
+performed quite well particularly in the
+UK and Europe sales were brisk enough
+for micros to release a world editor
+expansion pack and an expanded version
+with extra features in Transport Tycoon
+Deluxe Transport Tycoon is a fondly
+remembered Gem of the emergence of
+popular PC gaming it was polished
+open-ended and A step above the sandbox
+games that came before perhaps that's
+why people still play it today that and
+the effort behind open TTD an open
+source enhancement of the original that
+runs on Modern
+machines so anyway what do you do after
+you release a successful
+game naturally you start work on a
+sequel Chris had a few ideas that didn't
+make it into the original principally
+better handling of 3D terrain so that
+road and rail could intertwine
+effortlessly but at some point he became
+disillusioned with the project he'd
+spent the last few years working on
+Transport Tycoon and his motivation had
+started to wne so he bought himself out
+of the sequel's contract and went
+traveling for a while and it was at this
+point he discovered a love of roller
+coasters as it turns out simulating
+roller coasters isn't so different from
+trains there's tracks carriages and
+stations all the
+same so Chris's next game would be a
+roller coaster Sim under the working
+title of White Knuckle he had some
+concerns that it might end up as a niche
+game that only catered to coaster fans
+but that didn't matter his interest had
+been captured work on what would be
+Roller Coaster Tycoon had
+begun like Chris's previous games roller
+coaster tycoon was almost entirely
+developed in assembly there's nothing
+fundamentally wrong with this ultimately
+code is code and Chris was just working
+with what he knew but over the last
+decade the advantages of working in
+assembly had largely
+evaporated CPUs were not only faster but
+more complex pentiums had pipelining and
+super scaler execution this meant that
+instructions could be executed in
+parallel out of order so it was
+increasingly difficult for a human
+programmer to extract Optimum
+performance by directly instructing the
+CPU mod compilers on the other hand were
+becoming increasingly efficient so
+assembly was more difficult less
+portable and had lost its speed
+Advantage by now most games were written
+in C++ and assembly was reserved for
+short inline sections of
+code Roller Coaster Tycoon might be the
+last major commercial game written in
+assembly it's more than a hugely
+impressive technical feat though it also
+happens to be a wonderful game there are
+dozens of types of roller coasters to
+build and the construction of your Park
+is intuitive The Coasters Twist and Turn
+as you put them together piece by piece
+and everything is linked by Pathways and
+cues some strategically placed shops and
+Facilities the little patrons will Mill
+around and have the time of their
+life the isometric Graphics have plenty
+of charm and the entire experience is
+frustration-free and
+rewarding as long as you don't
+scrutinize the game systems too closely
+there are some quirks it's a wonderfully
+complex game that allows for True
+sandbox
+creativity Chris's worry about its Niche
+appeal was misplaced as it turns out
+building roller coasters is fun and no
+game had ever done it
+better this was a game with Mass Appeal
+and the PC market was broader than
+ever Roller Coaster Tycoon hit the
+charts and it stayed there for months it
+ended up being the bestselling PC game
+of 1999 selling over 700,000 copies in
+the us
+alone and it was Evergreen it kept on
+selling by July 2002 it had sold over 4
+million copies and Chris had made around
+$30 million in
+royalties so anyway what do you do after
+you release a successful game you do a
+sequel
+naturally Roller Coaster Tycoon 2
+followed in 2002
+and on the face of it appears to be a
+very similar game it uses the same
+engine the graphics are consistent it's
+difficult to tell them AP part at first
+glance there are a host of improvements
+however new scenarios new rides and
+attractions and a more flexible building
+system it was generally received well
+although there were complaints that the
+graphics were starting to look dated and
+that it might be time to make the leak
+to 3D
+instead nevertheless it sold well not
+quite as well as the first game but
+significantly enough to end up as the
+10th best-selling computer game of
+2002 it was clear that isometric
+Graphics were falling out of favor
+however and that 3D Graphics should
+replace
+them this was not a challenge that
+interested Chris however so for Roller
+Coaster Tycoon 3 he took on a consultant
+role
+instead Frontier developments handled
+the project David Bron's Studio they
+took the roller coaster tycoon formula
+into the third dimension
+it was successful although I do feel
+some of the charm of the isometric games
+was lost at the very least the game had
+been modernized and the firstperson
+perspective that was now possible
+allowed you to ride your own coaster
+Creations reviews were generally
+positive and sales were strong but under
+atari's watch the series would never hit
+the same highs as the
+original meanwhile Chris was working on
+what would be his final game Locomotion
+a spiritual successor to Transport
+Tycoon presented in the same way as
+Roller Coaster Tycoon it wasn't received
+particularly well it had been a decade
+since the original Transport Tycoon and
+the same isometric presentation was
+written off as
+dated it's a shame because I'm quite
+fond of it it's one of my favorite games
+but the world had moved
+on Chris had already made it big with
+roller coaster tycoon he'd made his
+money and was set for life isometric
+games had fallen out of favor the
+advantages in developing an assembly
+were long gone and Chris had never been
+the most creative mind when it came to
+developing original
+games coupled with a royalty dispute
+with Atari Sawyer's appetite for further
+development had dwindled to
+nothing and so Chris decided to take a
+break maybe it was for the best the
+games in industry had radically changed
+since the days of the bedroom Coda there
+was no hope of striking it rich left for
+a solo
+developer if you look at the top selling
+PC games of 1999 you can see how the
+scale had shifted Sim City 3000 Age of
+Empires 2 system Shop 2 were made by
+teams 100 strong with 10 or more
+programmers on
+board Roller Coaster Tycoon was
+essentially made by three people Chris
+Sawyer did the design design and
+programming Simon Foster did the
+graphics alist brimble did the
+music and despite this roller coaster
+tycoon was the best-selling PC game in
+1999 really it was the last of its
+kind For Better or For Worse commercial
+video games had reached a level of
+complexity that surpassed the abilities
+of a single
+person but thankfully things have
+changed the internet is widespread
+digital marketplaces like steam have
+become widely accepted independent
+developers no longer need a publisher to
+reach the mass
+Market once again with enough hard work
+and passion a loan developer can make a
+successful
+game it's not easy most Indie developers
+make next to nothing and the Breakaway
+hit that sells Millions is
+rare but it is
+possible and besides it beats getting a
+paper round
+thank you very much for watching and
+until next time farewell

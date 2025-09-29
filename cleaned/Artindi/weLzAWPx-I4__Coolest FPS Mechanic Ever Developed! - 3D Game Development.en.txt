@@ -1,0 +1,249 @@
+hey everyone my name is art Indy and I
+haven't been working in 3d for very long
+in fact the first time I ever did
+anything in 3d was in this last video
+that I made why I made this I felt
+pretty good about it because I learned
+quite a few things I just watched one or
+two tutorials on fps movement and one
+tutorial on how to import these kind of
+things and textures and stuff and so
+with that I went and made something a
+little bit more impressive I would say
+is dramatically more impressive and I
+also made my own mechanic and this is an
+FPS mechanic that I've wanted to make
+for a very long time like I came up with
+this idea like forever ago before I even
+started anything a game dev related and
+I'm gonna show you what that is in just
+a second I've obviously gotten a lot
+better at making scenes I did a little
+bit of lighting as well it's not the
+best ever and I'm gonna make a separate
+video on how I how I created these
+textures now I created this environment
+it's actually super easy so watch for
+that if you're if you're into that kind
+of thing and you want to learn how to do
+that and this little teeny skinny
+minecraft arm is actually supposed to be
+a gun barrel but I don't know how to
+model in 3d so the mechanic is basically
+this I can walk on walls I can shift the
+direction which gravity effects me it
+took me quite a while I think I was
+working at it for about 4 weeks before I
+finally came up with a good solution
+which I bet you there's people out there
+that could do it and way less time than
+that
+and so this obstacle here becomes hardly
+an obstacle at all because you can just
+walk on the lawn in fact you can come
+down and say hello to the spikes hello
+spikes and then you know walk back up
+and then you're at the other side just
+like that I think this is an amazing
+mechanic because it would it would
+provide such cool things especially if
+it was an FPS game you got enemies that
+are you know on the floor and you're
+like well I need to get away so you just
+well I need some fine tuning by being
+able to walk on the walls you can change
+the the layout so those pillars all the
+sudden become obstacles that you can
+jump across here's like an elevator
+shaft that I made right this would be an
+impassable obstacle because how can you
+get up there
+well now you can you just walk up the
+wall and get up there looked for
+videogames that do this and there's a
+couple that you know they do while
+running and they do some things where
+you can shift the direction of gravity
+but not to this extent and not with this
+easy now let's get into how I actually
+how I actually made this there's a lot
+of 2d games that allow you to walk on
+walls and that's actually super super
+easy because you're only working on two
+axis X I X 2 X &amp; Y that's or X and Z I
+don't know just two of them right but
+then when you go to 3d all of a sudden
+there's three and it's very different I
+named it area very creative so here's
+this box that I made I'm still getting
+used to the way you maneuver around and
+see are we in the box now they're in the
+box I made this little box room with
+different colored walls so that I'd be
+able to tell which direction was you
+know north south west east up and down
+and that way I'd be able to work out how
+to make this mechanic however I ran into
+a lot of issues because when you rotate
+like let's say we rotate on the I think
+this is the z axis if we rotate on the z
+axis to change gravity to whatever
+direction that green wall is the x y&amp;z
+axis still stay exactly the same they
+stay right where they are Y is still
+here so U is still here and X is still
+here it doesn't change anything
+I would rotate and then beat run if you
+if you try to look to the right the
+camera is going to look down at the
+floor instead of this way so you have to
+you have to also change the controls for
+the camera and then it becomes even more
+difficult because then when you you have
+to change the direction which you jump
+you now jump up and down on the x axis
+it's just a whole bunch of messed up
+stuff and it's even more difficult when
+you are looking in a corner like this if
+you're looking up in a direction like
+this and then you try to rotate and you
+try to change the the controls for the
+camera to whatever the new directions
+are you end up having your camera get
+messed up so in the actual Godot doksan
+3d rotation
+I was trying to find solutions to this
+and and I read a whole bunch and tried
+to learn a whole bunch I can't I can't
+find where it is but basically they're
+just like yeah don't try to rotate
+yourself I'm using those those
+parameters because it just isn't gonna
+work and I found that that was
+definitely true cuz as you can see as
+different things rotate everything else
+gets rotated and it just becomes a whole
+wonky mess and and I still tried
+nonetheless even though the Google Docs
+told me not to I still tried to do it
+and failed hearts and so I had to come
+up with an out-of-the-box solution
+instead of rotating the player I rotate
+the entire world around the player so
+here I'm gonna I'm gonna try to show you
+how how that works
+so if I click on this button then it's
+gonna show the view from there we go so
+now if I I can still control its it are
+there you can see my can that's my gun
+that's that's the player there but when
+I when I change directions the entire
+world will change directions instead of
+instead of see you can see me walking on
+the wall there the entire world changes
+directions instead of I can't I can't
+move and talk at the same time I have
+the player and then I have the rotation
+point the rotation point and they play
+are completely separate from each other
+I'd move I'd set the world to top level
+so it wouldn't it wouldn't move when the
+rotation point moved okay so then I
+would move the rotation point to the
+location of the player and then set the
+world to receive the coordinates of the
+rotation point and then I would rotate
+on the rotation point which would also
+rotate in the world okay and so then in
+that way I could rotate the world
+exactly at the location of the player
+and have it make it feel like the player
+is the one rotating and then the way
+that I implemented the actual controls
+for rotating this is me clicking the
+right mouse button so you'd still be
+able to shoot with the left mouse button
+just fine but then you can use the right
+mouse mouse button to change direction
+like I was thinking of a bunch of
+different ways like maybe if you're
+close to a wall
+shakin if you're close to wall and then
+change directions then it will just help
+me make you hop on on that wall I
+thought that would be the easiest way to
+do it but I wanted to have more Liberty
+than that that seems very confined and
+not very you know you can't do a whole
+lot so I wanted to be able to do things
+like that to switch directions or even
+from across the room and be able to to
+fall in that direction well I guess I
+was inspired by a chat wheel if you've
+ever used a chat wheel and you know I'm
+talking about you just hold a button to
+chat and you move your mouse towards the
+thing that you want to say and then when
+you let go of the chat button then
+that's what you say if you don't move
+your mouse in any direction and click
+the right mouse button then you'll fall
+forward right gravity will change to
+that direction if you if you look up
+while holding the right mouse button
+then you'll flip upside down okay and
+then the exact same things look right to
+fall to the right look left to follow
+the left and then look down to fall
+backwards so it's super simple and can
+you imagine how cool this would be if it
+was like a multiplayer FPS game right
+you'd be in these cool environments
+where anybody could be walking on any
+surface and like maybe there's a doorway
+and you could just stand here to wait
+for them to pop out and you shoot up or
+or you know like this right and then
+there's so many different ways that you
+can take cover normally you'd have to
+you know hide behind a corner like this
+right but now now like this door down
+here you could use the doorframe to hide
+behind right which that's just never
+been done before it totally changed the
+mentality of FPS players because they'd
+have to be watching for enemies in
+different directions they'd be able to
+hide in totally different new places I'm
+not going to make a full game on this
+yet I'm gonna wait for the next big
+update for Godot where they're gonna be
+using Vulcan and all that stuff it'll
+make 3d working in 3d a lot easier and a
+lot more streamlined I hear so I'm going
+to wait for that before I actually do
+any more work on this but the logic is
+done I figured out how to get it to work
+and
+it was a lot of work but I don't like
+this wall here so in a future video I'm
+gonna be taking out this wall and I'm
+gonna show step-by-step exactly how I
+how I make these different surfaces and
+walls so that people who want to do
+something like that can be game
+everybody wants to make an FPS game
+because yeah it's awesome right it's
+really cool anyway I don't know what
+else there is to show I think this is
+awesome let me know what you guys think
+if there's any cool things that you
+think I could do with something like
+this let me know and I'll you know I'll
+write it down so hope you guys
+appreciate it I hope you guys think it's
+cool because you know that make me feel
+validated no I'm just kidding
+but thanks for watching let me know what
+you think again I hope you enjoyed and
+you have a beautiful day

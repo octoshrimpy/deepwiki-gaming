@@ -1,0 +1,646 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+this video on creating a multiplayer FPS
+in unity today we're going to be
+creating a user account system with a
+login menu that means when our player
+opens up the game he will be able to
+register an account or use an already
+existing account to log in and each
+account will then have some kind of data
+Associated to it so we'll be able to
+store stuff like uh kill count how many
+deaths the player has um a level um
+maybe even some weapon unlocks depending
+on what you want to do with your game
+now when it comes to doing uh these kind
+of databases um especially when they're
+hosted uh there are a bunch of different
+ways of doing it some very complicated
+and some are fairly easy and we're going
+to be focusing on the fairly easy today
+so um we this is by no means a tutorial
+on how to set up um a huge database with
+lots of control that is super secure uh
+but I will get into uh your options in
+just a second I also want to mention
+that if you haven't seen the last video
+we set up a super cool looking Arena so
+uh if you want to have that part of your
+game uh you should click the screen now
+uh to check that out in case you had uh
+in case you missed it so without further
+Ado let's delve right into today's video
+so you can see that I'm in fact not here
+in unity I'm here in Chrome and I'm
+looking at the web version of the asset
+store on an asset called database
+control control and this is the free
+version so the free version of this has
+been out for quite a while and uh let me
+first explain the very classic way uh of
+uh of of doing this sort of stuff and
+that is creating your own database using
+some uh software such as
+MySQL or my SQL uh depending on how you
+want to pronounce that and then hooking
+that up to some kind of web programming
+language such as PHP is very commonly
+used and uh that has uh some programming
+aspects that uh does require some
+knowledge there and that's not the um uh
+thing that we are going to uh be going
+with here and then you need to then host
+that uh database on your own or using
+some kind of hosting service that you uh
+you simply buy some server space uh you
+can of course build your own server that
+is also a whole other field and when it
+comes to these databases uh it's a lot
+about managing them um how how large
+they are do we need serice space how
+quick is this um and also a lot of
+worries about security and um it's
+really a whole world and uh you can of
+course get into that stuff and if you
+want to uh build the next World of
+Warcraft you definitely have to um but I
+find that this asset for what we are
+going to be doing actually is really
+really cool so what this basically does
+if you we import this into Unity is that
+they create a database for you they host
+it on their own servers and they allow
+you to create a bunch of users actually
+they uh they state that you can create
+an unlimited amount of uses but that is
+of course only a theoretical limit um
+and you can uh for each user you can
+associate a username a password and then
+you have a text variable which is
+basically just well a string and that
+then you might think well I want to have
+all kinds of stuff registered to user I
+want to have kill counts death counts I
+want to have weapon unlocks all that and
+you might be able uh you might limit
+yourself a little bit uh but you are
+actually uh able to save quite a few
+things in the text variable because when
+you think about it a lot of this data
+can be converted to text and you can
+have a bunch of different things in this
+uh string that you then uh pull out of
+it using your own syntax you can
+separate different
+pieces of of data with your own symbol
+and then simply find them in the string
+so um there are ways of using this to
+store on more data now I will put a
+disclaimer here this is by no means a
+safe way of doing it and they even State
+this in the readme um it has absolutely
+no security so if uh security and
+stability is U very important and if you
+want to uh get your game out to a lot of
+users and not just just use this as a
+fun project but then actually you're in
+luck because uh uh the same uh guy just
+released database Control Pro and I mean
+really just released it's like an hour
+ago when recording this video and that
+means I haven't used this but I followed
+him on the Forum and uh basically this
+delivers some more security uh some uh
+more editability in the database you can
+have more data fields in there uh you
+can see it says here reliable again I
+don't I haven't tested this myself
+because it's so new but I wanted to
+mention this as an option so that is
+what we are going to be going with the
+database control free here uh explore
+your options uh or just get into the uh
+to the fun part with me uh right away so
+uh let's get started with that so you
+can see in unity here we have our scene
+and we will just be leaving this now
+we're not going to be uh using it right
+away let's go into our lobby instead and
+shift into to 2D mode here and focus in
+on our canvas and uh cool I think we are
+ready for import here so let's go back
+on the browser let's hit open in unity
+launch application and of course I will
+have a download um link available to
+you uh in the description and then we
+can hit uh download and I've already
+done that so I'm just going to hit
+import here and it will store everything
+in one single folder so you don't need
+to click off anything and hit import and
+basically it will import rep super
+quickly because it's pretty much only um
+a few text files and a dll or something
+so it's a very small file and we can
+clear the console here and you can see
+that we now have a new folder called
+database control and this comes with a
+read me that is uh very useful um and
+actually quite easy to read so I
+definitely uh recommend that you scroll
+through this if you have any questions
+uh there's also a a way to contact the
+guy and uh there's also a setup um guide
+here so if anything changes from my
+video consult the read me cool so
+basically what he recommends you to do
+is to begin by going to window and then
+selecting database control free and uh
+you can see here that mine is currently
+loading and you can see that I've
+already set up my database if it says
+you haven't created a database yet
+simply hit create database and it should
+do that on its own I'm going to select
+that I want want to use database one you
+get the possibility to have two
+databases using the free version uh one
+for each project so you can only have
+one in one project uh so I'm just going
+to be using database 1 here and you can
+see it says database set up and ready to
+go and now we can H continue and you get
+a database ID which I will blur out and
+uh you have the possibility to empty the
+database so you can click this button at
+any point and it will remove all current
+users uh from that database and all that
+data it will completely empty it out so
+be careful with this option so I'll just
+empty mine right now in case I have
+something on that and you might get a an
+argument exception but it did empty it
+out I have gotten those don't know why
+it's happening uh but it is working so
+uh let's just close this down here so I
+don't have to blur for the entire video
+and uh what we can do now is we can go
+and find the demo scene under this C
+sharp demo and this is uh frankly not a
+pretty scene if we double click to open
+it up uh but it does have some really
+cool things in here mainly under the
+menu control object it has this uh DC
+demo menu control C script and this is
+basically just an example of how to use
+the API provided by uh the asset
+provided by the
+DLS uh that allows you to register users
+log in uh get and send data to the
+database uh and uh it actually does work
+right off the bat so if we were to use
+this UI right here right now and see hit
+play here and it tells you that you need
+to do the window thing first which we
+have done um then we are able to try and
+log in so if I uh do something like test
+one 2 3 and I do the same for the
+password here and hit login it should
+say that there's no user at the moment
+username not found then we can register
+so I'll register again test 1 2 3 I'll
+do the same down here with the password
+and the confirm password and I'll
+register it'll take a moment to register
+the user and you can see that I'm now
+logged in and I'm able to send some data
+and get some data and the sending and
+getting data will not be looking at uh
+today we'll be focusing on the login
+menu itself so I'm now able to log out
+and then I'm able to log back in here so
+test 1 2 3 log in and I'm now a
+registered user so I get back in here
+cool so what we'll be doing is we'll
+start by just using this uh demo script
+and we'll maybe edit it we'll definitely
+edit it at a later point maybe even
+create our own uh if you want to create
+your own again the read me it's awesome
+everything is in there uh but I thought
+that we would just spy spice up this
+interface um to make it fit our game a
+bit better so what we'll do is we'll use
+this as a base so let's just duplicate
+this to keep the original and we'll call
+this one our um actually let's just call
+this one
+login there and um we'll put this down
+with our other scenes and close database
+control uh folder here collapse that and
+then double click on that to make sure
+that you have that open you can see that
+up here and now we need to do a bunch of
+UI editing good so uh let's take a look
+at what we have under our canvas the
+first thing is our back backround and I
+thought we would just for consistency
+sake find the same background color as
+on our lobby here so let's find the
+background uh go to image copy the hex
+color go to login again go into canvas
+background and then copy the hex color
+in there so we'll get the same uh thing
+and the first thing that we are looking
+at here is the uh login menu and I just
+want to delete the important uh object
+here just the notice up here it's not
+important for us and then uh let's open
+up the login here and uh see what we
+have in here so we have a title we have
+uh some input Fields with a few uh
+description uh texts as well uh we have
+this text error which is basically just
+uh space for an uh error message if it
+uh if there are any errors uh that could
+be uh usually not found or uh blank
+fields or stuff like that and then we
+have two buttons a lockin and a register
+so let's just go ahead and actually uh
+disable uh this entire object uh for now
+and let's create our own so let's go uh
+right click create empty and uh let's
+scale this empty up so let's uh click
+and drag in one of the corners and hit
+down all or hold down alt uh to scale in
+both axes at once and we'll have it sit
+somewhere like there and let's make this
+a um and it's going to be a vertical
+layer layout group uh so that will
+position uh things for us and we'll also
+call this login here so that's the new
+login and uh we don't want to uh Force
+expand on the height and then we want to
+add a new element here which is going to
+be an input field and we want to drag
+that out and back in to have it snap
+correctly let's add component and then
+we're going to go layout element and
+let's select a preferred height of uh
+let's say 30 uh that works and
+everything else looks pretty good let's
+just rename this to uh username and you
+can go input field or something I'm just
+going to call it username and have the
+uh placeholder be username and then a
+dot dot dot because that looks super
+cool and uh then what we will do is we
+will go to login and have this uh align
+by the middle
+Center and I actually already like that
+a lot we'll also have the spacing be
+something like 10 pixels so that when we
+make another element now there's a bit
+of distance between them so just
+duplicate that by hitting control D or
+command D if you want a Mac and this is
+going to be the password and we're going
+to change uh the placeholder text as
+well to a password dot dot dot and then
+we need two buttons we need one for
+register and one for login so let's uh
+right click on here go um and let's
+actually make another m your object for
+this and I'll show you why this is uh
+cool in a second and let's U make this a
+horizontal uh layout group so we can
+have the two buttons side by side down
+here and let's create another UI button
+undo that and let's drag it out and drag
+it back in something like that and let's
+add a component to this which is also
+going to be a layout element with a
+preferred height of
+35 and let's go here and disable child
+Force expand on the height and you can
+see now that this is 35 tall and we can
+make this the um let's make this the
+login button so login um actually let's
+just add a button here so we are very
+clear about what's going on and this is
+going to say
+login call and then we can duplicate
+that and call this the
+register
+register button
+and we'll edit the text on this as well
+so
+register like that and we can add a bit
+of spacing between them something like
+five pixels should be fine and you can
+see that see that we now have two input
+fields and two buttons and the last
+thing that we need to create is um the
+uh text object that will display any
+error messages if there is some so um
+let's just rename this one to buttons
+and let's go right click on our login go
+UI text and let's uh find this text
+object it's up here again move it out
+move it back in it's kind of annoying
+you have to do that but you do um and
+let's uh change the color here to some
+kind of red and I want don't want this
+to be too crazy but I do want it to be
+visible and clear that this is an error
+and uh let's make this italic just to
+make that super clear and let's uh just
+fill this in as um eror
+text and uh let's name it the same so
+error text and I think that is pretty
+much all we need to do for the login
+screen so now we need to uh we can just
+delete the previous login uh screen
+again you can go Nots by deleting
+everything as long as we have a copy
+here to use as reference and then we can
+select our menu control and I want to
+drag this to the very top and you can
+see we now have some missing Fields so
+the first one is our login object itself
+that is the parent object there we go
+then we have a login input login
+username that is our input field
+username and our input field U password
+and then we have the login error there
+which is just going to be the error text
+actually let me just H rename that to
+login error text that's fine and that
+should uh be it and now we are actually
+already able to play that and we won't
+get any errors however our buttons won't
+work so we need to go in to our buttons
+find our login button add an onclick
+event drag in our menu control and then
+if we go on the function and find the
+script here and the naming on that
+script is a bit crazy but you will be
+able to find it we can go on login and
+you want this to be prefixed with login
+because it's under the login menu and
+then login again so under the login we
+want to find the login button and uh
+that will make sure to call the uh
+appropriate file function for when we
+want to log in and then we'll do the
+same with the register button so add an
+on click event drag in the uh game
+object and then go to login register
+button and that should actually be it so
+now we are able to use this U are here
+if we hit play and you won't get any
+errors and if I just hit log in we'll
+get a field blank notice here and if I
+use test 1 2 3 and then uh test 1 2 3
+and hit log in uh it should actually
+work and you can see transitions onto
+the next scene so that is completely um
+that is actually
+perfect so the next thing that we want
+to create is the loading screen as we
+just saw it so the loading screen here
+is currently very yellow and we don't
+want it to be yellow at all so let's go
+in and find the different elements here
+first off we have a text object I just
+want to bump down the size on this I
+think it's way too much let's go uh 24
+and let's Center this on the uh um
+vertical axis and let's also uh change
+the image here I definitely want to have
+the the image here U but I want to
+change it and make sure the scale is 111
+so we only scale using uh the pixels and
+let's actually uh drag it out from the
+circle object and you can see this has a
+demol loading rotate script which
+basically just rotates um the image over
+time and let's take uh let's actually
+copy this component remove the circle
+object and then uh paste it onto the
+image instead here so that's paste
+component as new and that's going to be
+fine let's uh change this to positive uh
+360 so we'll do a full rotation uh in 1
+second I believe and let's change the
+source image uh to use and if we just uh
+control control scroll you'll be able to
+see all of it the button reset that we
+get from our standard asset cross form
+cross platform input I think this works
+great as a loading icon uh so we'll just
+use that and set native size and then we
+can just resize it here so we'll also
+set the loading text to use a white
+color um something like that and we can
+position it here in the center of the
+screen I think we're getting there
+actually I want that to be a lot
+smaller and of course you should play
+around with this more than I do uh
+however that looks fine to me for now at
+least uh that is totally usable uh so
+we'll just have those be in there and
+the references should still be set up
+just fine so that should now be our
+loading screen and we can just hit play
+here and it doesn't matter which one of
+these that you have enabled at the
+beginning uh it will go ahead and uh uh
+configured properly and hit log in here
+and you can see that the login uh or
+loading screen is now working properly
+so that's perfect uh I just noticed
+under our login here that we want to
+find our password input field and we
+want to go down here and change the cond
+content type uh to password so that
+whatever we type in is invisible um so
+that it will just be showing these stars
+there instead so that's
+perfect and we can disable the lockin
+screen and work on the register screen
+so you can see that this is all also
+kind of a UI mess uh but that's fine
+it's very easy for us to edit so let's
+use our current login screen as a base
+to work off so let's duplicate that
+let's call this one register as well
+let's enable it and uh basically we just
+need to add another field so let's
+duplicate the password field here and
+let's rename this to the um confirm conf
+irm
+password and we'll change the
+placeholder here as well to confirm um
+password dot dot dot cool and the
+buttons now uh should be register and
+back to know navigate back to the uh
+login screen so we'll have a register
+element over here and then we'll have
+this be the back button so back button
+and we'll change the text on this to
+back and that should actually be it we
+also need a register error
+text and that is pretty much all we need
+to change however of course we need to
+set up the correct references so let's
+now delete the register um pre or object
+that comes with um the scene and let's
+uh set up our own here so first we need
+to set up the uh button on click events
+here so we now uh this shouldn't call
+login login button now this should call
+register back button and the register
+button should call register register
+button uh cool and that should be it and
+then we can choose our uh menu control
+we need to drag in the register parent
+object we need to drag in the register
+username we need to uh drag in the
+register password and the uh register
+confirm password password and then
+finally the register error so here the
+register error
+text and that should all be working now
+so if we hit play it will go to the
+login screen we can hit register we can
+go back so that's working hit register
+again and let's make a new user here
+let's call this uh the uh test user uh
+and uh let's just do test user actually
+test user and test user uh and let's hit
+register it's going to load a little bit
+and it's going to log Us in as test user
+so that is indeed working as well so the
+last uh uh thing that we need to change
+here is the actual logged in screen what
+gets displayed when we logged in and of
+course we don't want a loged in screen
+we want to transition onto a Lobby where
+we can join games and all that stuff but
+for now because we are just uh kind of
+looking at our login system and our user
+system
+um as an isolated entity and then we'll
+plug it into the game uh later let's
+just have the login system in here and
+just have it display the most um
+necessary information such as our
+username and a logout button so we'll
+just keep those two things so that's
+actually uh for this one just go in and
+edit it directly and what I want to do
+is I want to delete these two panels
+they are uh not needed for what we are
+doing so just delete those two let's on
+and and let's delete the send data
+button let's delete the um let's see
+here so let's go through let's delete
+the title let's delete the info uh let's
+keep that logged in as and the username
+so text info one and two let's keep
+those let's delete text info 3 and text
+info 5 however we do want to keep uh
+text info for or else it will throw an
+error because this is referenced in menu
+control you can see it says text info 4
+here so let's just go and go ahead and
+disable this for the moment to avoid
+errors but to not have it clutter up the
+screen let's also find our input data
+here we can no that is also used so
+let's just disable that as well the text
+error that's the same thing let's delete
+or disable it and then we can remove the
+get data button so now we only have
+logged in as and then the username and a
+log out button and we'll delete the log
+out button and create that on our own so
+let's go UI button and let's call this
+the uh log out
+button and uh we'll just ch change the
+text on this to actually I'll write sign
+out here that is the New Black and uh we
+can change the uh height of this button
+to select the button to 35 uh to be
+consistent with our height and just drag
+it down a bit something like there that
+looks fine and then let's change of
+course the color of a l Mar in as let's
+also make this a lot smaller let's do
+something like maybe
+20 uh centry that on the vertical axis
+let's make it snap to the right here and
+let's just uh move that over scale that
+over so it snaps to the uh about the
+center of a button there and uh then
+let's find our username here which is
+text info 2 and let's uh make that
+completely wide as well actually let's
+make this a bit more of
+gray to really make our username stand
+out and we can maybe even make this bold
+so it's very clear that this is an
+important piece of information and we
+can move this over just a tad as well
+and actually take both both of these and
+and move them over just a tiny bit
+something like that so it's kind of
+centered and uh that is all we need to
+do so now we can just rename this to
+logged in as
+text and this is the username text and
+that is pretty much all so now we can go
+to menu control and uh everything should
+still be set up right there so uh let's
+now hit save and let's hit play and see
+if our system works so um we know that
+we can register and all of that but now
+we can log in as either test 1 2 3 or
+test users which are the two different
+users that we have registered and I'm
+just going to log in as test one two
+three uh so I'm going to write that both
+in the username and the password you can
+of course have a password that is
+different from the username which is
+definitely preferred and we can hit log
+in here it's going to use our cool
+loading screen and it's going to say
+logged in as test 123 and then in some
+of the next videos what I will uh show
+we will do there is we will create some
+data that will be able to persist
+between game sessions so between the
+scenes uh when you can log off you can
+sign back in at a later time and you
+will still have your progress in the
+game saved on the uh database um guys
+servers so uh that is uh super cool I
+think this pluging is uh in is awesome
+uh for people who just want to get that
+game working and try some of this stuff
+out but maybe aren't PHP or my SQL
+experts so um yeah that's pretty much
+all I wanted to show in this video I
+hope you thought that this was exciting
+I definitely did and without further Ado
+thanks for watching and I'll see you in
+the next video thank you so much to all
+of the awesome patreon supporters who
+donated in July and a special thanks to
+vixi and Fone Andrew K and Lux game TV
+these videos wouldn't be possible
+without you

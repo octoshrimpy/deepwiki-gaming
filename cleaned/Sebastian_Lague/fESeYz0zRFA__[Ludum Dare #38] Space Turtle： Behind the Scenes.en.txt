@@ -1,0 +1,143 @@
+hi everyone for ludar 38 I made a game
+called space turtle in which you Tred to
+guide a small world through a storm of
+comets this video was a sort of behind
+the scenes and postmortem of that
+experience so I got off to quite a late
+start but eagerly began working on my
+first game concept of rescuing the
+inhabitants of a small world about to be
+sucked into a black hole as it turned
+out unfortunately the only thing sucked
+into that black hole was my time and
+sort of good mood because everything
+went wrong I was basically drowning in
+physics and rotation problems so after
+gallantly suffering on for a little
+while I rather wisely I think opted to
+throw in the towel some hours later
+however I decided that I was going to
+try at least make something so with
+almost the entire day gone I settled to
+some rather unambitious Rock dodging
+gameplay so here I am beavering away at
+the pooling system which I used to spawn
+in spheres and send them hurtling
+towards the player I then wanted to
+attach a tiny world to the player with a
+rope so that the world would sort of
+sway behind you as you moved I first
+tried to do this using various physics
+components but I evidently still have a
+way to go in that
+department I then thought I would just
+animate the Rope along with the turtle
+model so I set about creating a little
+turtle and blender and gave it some
+simple coloring and an Armature and I
+made three animations one for idle
+flying and the others for turning left
+and right but the Rope part of this
+endeavor proved to be another failure I
+simply didn't have the sort of technical
+knoow to make a rig for the rope that
+wouldn't end up with all these weird
+kinks in it so I gave up on fancy rope
+physics or animations and instead
+created a simple system where each point
+in the Rope maintains a certain distance
+from the next Point joining up the
+points with a line renderer I had
+something that could sort of do the
+job not wasting any more time I stuck it
+onto the player and tried it out I think
+in the end it served its purpose fairly
+well even if it wasn't quite as sort of
+dynamic as I had hoped
+I then brought in the turtle model and
+with a simple blend tree to transition
+between animations based on the
+horizontal input he was soon zooming
+about add some colors to the world make
+a few amazing rocks stick the whole
+thing inside a cylinder and I thought it
+was starting to look quite
+interesting taking a break from the
+gameplay side of things I began working
+on the menu scene where I wanted to have
+the turtle flying around in circles so I
+made a script to follow a path and set
+the turtle flying along a beer curve I
+had some small difficulties at first
+ensuring that the world maintained the
+proper orientation but what I did in the
+end was calculate the direction between
+two points near the end of either rope
+as well as the direction from the
+world's position to the center of these
+two points I could then take the cross
+product to find the up Vector and use
+the look at method to look at the Target
+point with Target up as the world up
+Direction
+I then finished up the rest of the menu
+with a simple options menu and a high
+score list uh for the high scores by the
+way I used the free dream low server
+which is nice and easy to get working
+with
+unity next on the agenda was the game
+over condition which is of course if you
+slam into a comet I wanted a nice
+explosion effect so I drew some highly
+realistic flames and smoke and use these
+as spr sheets for my particle
+effects I then split the world model
+into multiple Parts attaching rigid
+bodies to each part and then applying a
+force away from the world center to make
+them explode outwards and likewise for
+the comet I couldn't quite bring myself
+to rip apart the chel though so he just
+disappears around this point I also made
+the decision to add little glowing
+pieces of maybe Stardust or whatever you
+want to call them which serve as Point
+multipliers if you can catch them the
+idea of course being to encourage
+players to take some
+risks I was now at the dreaded point of
+having to do something about sound
+effects and music I only really needed
+two sound effects though one for the
+explosion and one for getting a point
+multiplier for the explosion I simply
+went sort of into the mic and then
+layered some Pitch down piano chords on
+top to get
+this the music didn't go so well though
+I spent almost 3 hours sort of mashing
+away at the keyboard but just with
+horrific results uh so in the end I
+decided to use an online music generator
+called Juke deck just to create some
+sort of inoffensive atmospheric stuff
+the last thing of interest that I did
+was paint a nice shiny shell texture for
+the Majestic
+protagonist so in conclusion I'd say
+that I'm fairly happy with how the game
+turned out it's obviously very generic
+and simplistic but it's got some charm
+to it I think and it's fun to play
+around with at least for a few minutes
+for the next ludum I hope to have
+significantly upped my music skills and
+I also hope that I'm able to come up
+with a more interesting gameplay
+mechanic time will tell as a final note
+if you'd like to play the game there is
+a link in the description and if you
+participated yourself please do leave a
+link in the comments I would very much
+like to play your games all right cheers

@@ -1,0 +1,409 @@
+hello I'd like to start this video by
+quickly fixing a mistake that I made in
+the last episode which is that if at any
+point in the path the guard needs to
+make an anticlockwise turn you'll see
+that this won't actually work so once we
+get to this point the guard just simply
+won't rotate now that is because in the
+guard script in the turn to face C
+routine the while loop only runs if this
+Delta angle is greater than some small
+value but what I forgot is that if the
+turn is anticlock wise then the Delta
+angle is actually going to be negative
+so what we want to do is take the
+absolute value of the Delta angle in
+other words just make it always be
+positive so we just surround this in a
+call to math f. abs for
+absolute like so and now that should
+work fine so if I just run this to make
+sure we should see that it now rotates
+anticlockwise great so with that done we
+can move on to the challenge that I set
+at the end of the last video video which
+was getting the player controller
+working since we're not going to be
+dealing with the guard for a little
+while I'm just going to go ahead and
+hide the guard and the path object and
+just go ahead and create a cube object
+called player and I'll reset the
+transform on that and just bring it up
+to 0.5 on the Y AIS so it's resting on
+the ground then I'll create a cop script
+called player and attach that to the
+player object and then open up the
+player script
+so in here I want a public float to
+control the move speed and I'll set that
+to about say 7 and then in the update
+method I'm going to create a vector 3
+called input
+Direction and set this equal to a new
+Vector 3 with input. get AIS raw
+horizontal for the
+x-axis zero for the y- AIS and then
+input. get AIS raw vertical for the Z
+AIS and then also normalize this since
+it's a
+Direction all right so let's now try
+using this to calculate our
+rotation we've seen how to do this
+before using the A and 2 function so I
+can say float Target angle is equal to
+math f. a tan 2 of input Direction dox
+comma input direction do Z and then
+multiplying this by that conversion
+factor of r Ians to degrees all right so
+if we just say transform. Oiler angles
+is equal to Vector 3. up multiplied by
+the Target
+angle then we should be rotating around
+the y- axis based on the keyboard input
+so if I try this out that seems to be
+the case let me just select the player
+so we can see the actual arrows and that
+does seem to be working fine so let's
+now try moving the player with
+transform. translate along the object's
+own forward Direction multiplied by the
+move speed multiplied by time do Delta
+time and relative to space.
+world now as it stands the object will
+always be moving forward but we don't
+actually want it to move if there's no
+input so what we can do is create a
+float called input
+magnitude and just set that equal to
+input direction do
+magnitude so uh that's essentially the
+length of this input Direction Vector so
+it will be one if any of the arrow keys
+are held down and zero otherwise so if
+we multiply this over here by the input
+magnitude then if there's no input it
+won't move so let's uh save this and try
+it out so press play and we can now move
+around
+so that's very nice but I would like to
+smooth things out a bit so that uh the
+turning and the moving Isn't So abrupt
+so let's go back into the script and I'm
+going to start by getting a smoothed
+version of the input magnitude so I'll
+create a float smooth input
+magnitude and then we want a public
+float called the smooth move time so
+I'll set that equal to about
+0.1 so that's sort of roughly the amount
+of time it will take for the smooth
+input magnitude to catch up with this
+target input
+magnitude then the smooth damp uh method
+that we're going to be using we'll need
+to keep track of the velocity of the
+smoothing so we need to create a float
+called something like Smooth Move
+velocity for it to uh store that value
+in and we can then say
+smooth input magnitude is equal to math
+f. smooth Dum from the current value so
+that's the smooth input magnitude to the
+Target value which is just the input
+magnitude and then it wants a reference
+to the uh current smoothing velocity and
+so we use the ref keyword so it can
+actually modify the value in that
+variable and we pass in Smooth Move
+velocity and then the smooth time which
+is just our Smooth Move time
+all right so if we then
+multiply our uh move amount here by
+smooth input magnitude instead of just
+input
+magnitude
+then if I now play this we should see
+that as I move up there is some
+smoothing applied now one weird thing
+that's happening is that when I let go
+of the keys the character starts moving
+upwards because as soon as I let go the
+keys the angle is being reset to zero so
+so let's actually apply some smoothing
+to the angle as well and we'll fix that
+problem so I'm going to create a public
+float called Turn speed I'll set that
+equal to about
+8 and then I'm going to keep track of
+the current angle in a variable over
+here and we then say
+angle is equal to and I'm going to use
+the mathf lurp angle method to lurp from
+the current angle to the Target angle
+with a speed of time do Delta time
+multiplied by turn
+speed all right so then we just uh
+multiply by the angle instead of the
+target
+angle and if we save this we should see
+that there's some smoothing applied to
+the rotation now but we've still got
+this problem that when I let go of the
+keys it resets the angle to zero so what
+we can do is tell it to stop inter cting
+the angle when the input magnitude is
+zero so simplest way to do that would
+just be to set the speed here to zero
+when the input magnitude is zero which
+we can of course do by just multiplying
+by the input magnitude so if we do that
+and save and
+play this should now be working how we
+wanted
+to all right now of course currently
+there isn't any Collision detection
+being applied so if we create some sort
+of
+obstacle just make a big Cube
+here like so and going to make a new
+material for
+obstacles I'll apply that there and
+maybe make that a red color so if we now
+move into this obstacle uh we just go
+straight through it so to fix this let's
+go into the player and add a rigid body
+component
+we'll then of course want to reference
+to that component in our player script
+so let's create a rigid body variable
+here called simply rigid body I guess
+and then in the start
+method we can say rigid body that should
+be with a small R because it's the name
+of our
+variable is equal to get component of
+type rigid
+body now we'll be using this rigid body
+to set the players rotation
+and position so we can actually get rid
+of these two lines and remember that
+rigid bodies need to be updated in the
+fixed update method so we'll create void
+fixed
+update and in here we can set our rigid
+body's rotation just with rigid body do
+move rotation and now want say Quan for
+the new rotation of the rigid body so we
+can say Quan do Oiler which is a method
+that converts a a Oiler angle to a
+querian so our Oiler angle is of course
+just Vector 3. up multiplied by
+angle and then we want to set our rigid
+body's position so to do that we're
+going to need to know the current
+velocity of the player so let's go up
+here and create a vector 3
+velocity and at the end of the update
+method we can set velocity equal to
+transform. forward so that's the
+direction multiplied by move speed
+multiplied by the smooth input
+magnitude so then we say rigid body.
+move position and the new position is
+equal to the old position so rigid body
+do position plus the velocity multiplied
+by time do Delta
+time all right so if we save this and
+press play we can still move around as
+before only
+now can see that we're actually
+constraining to
+collisions all right so with the player
+mostly done I'm going to shift him out
+of the way quickly and reenable the
+guard and I want to mess around a bit
+with the spotlight settings so first of
+all I don't want the spotlight to be
+sort of Whited out by the directional
+light that we have so I'm just going to
+tone down the intensity of that a bit
+all right so the main thing that we can
+see is this spot light and I'm going to
+bring it up a little bit on the Y AIS so
+it's a little bit
+brighter and also going to change the
+shadow type to hard Shadows so that the
+obstacle actually udes the
+light uh if we rotate the guard we can
+see that working fairly nicely uh it's
+not super accurate at the moment but if
+we turn the bias value down over here
+then you can see it uh is a little bit
+more
+accurate I'm also going to reduce the
+range to about 13 but one thing we have
+to be wary of is that the range is 13
+but once you actually get 13 units out
+the light is very faint so a player
+playing the game might sort of misjudge
+how far the guard can see which would be
+a little bit
+irritating so we're not going to use
+this range value as the actual distance
+that the guard is able to see we'll use
+a slightly smaller value um but we can
+use this spot angle here for the guard's
+view angle so let's go into the guard
+script and to get a reference to the
+spotlight so just public light
+spotlight and then also a public
+float view
+distance and then a private float called
+The View angle and we'll set the view
+angle in the start method just view
+angle is equal to spotlight Do Spot
+angle all right and I just like to have
+a way to visualize the view distance so
+we can just draw a line using gizmos so
+I'm just going to quickly set gizmos
+docolor equal to perhaps color. red and
+then gizmos I'll draw a ray from the
+guard's current position in the
+direction just of the guard's forward
+Direction and multiply that by The View
+distance all right so let's go into
+unity and and on the guard we can now
+apply the
+spotlight and increase the view distance
+and you can see this red line being
+drawn here and I'd say that about at
+about 10 that's where the light is still
+very clearly visible so I'll use that as
+my actual view distance for the
+moment okay so I'd now like to give you
+the challenge of determining if the
+guard can see the player and that's
+basic on three factors the first being
+is the player within the view distance
+the second being is the player within
+the view angle and the third being is
+the line of sight to the player
+obstructed by an
+obstacle okay so I'm going to start out
+by adding the player tag to the player
+object and I'll use this in the guard
+script to get a reference to the player
+transform so I'll create transform
+player and then in the start method I
+can say player is equal to game object.
+find game object with tag passing in
+player and then get the transform
+component of that game
+object all right and I'm going to create
+a method that returns a bu called can C
+player and the first thing I'm going to
+check is if the distance so Vector 3.
+distance between the guard's position
+and the player's position is less than
+the view
+distance now of course if you wanted to
+optimize this a tiny bit you could
+compare the square distances instead
+since that's a tiny bit faster but we
+won't worry about that for now uh so
+having passed this first check we want
+to see if the angle between the guard's
+forward Direction and the direction to
+the player is within the view angle so
+let's say Vector 3 direction to player
+is equal to player do position minus
+transform.
+position do
+normalized and then we can say float
+angle between guard and player is equal
+to Vector 3. angle between the guards
+forward Direction and the direction to
+the
+player okay so that will just return the
+smallest angle between the two so we can
+now say if the angle between the guard
+and the player is less than the view
+angle over two then we've passed the
+second check and All That Remains is to
+see if the line of sight to the player
+is blocked by an obstacle so to do that
+I'm going to cast a aray from the
+guard's position to the player's
+position with a mask to pick up only
+obstacles and if that Ray hits anything
+then we know that there's an obstacle in
+the way so I'm going to create a layer
+mask so public layer mask I'll just call
+this the view
+mask and then in here we could use
+physics. raycast but it's probably
+slightly easier to use physics. Line
+cast in this case which is the same
+thing it just allows us to pass in two
+points to cast The Ray between so we
+wanted to start at transform. position
+and end at player. position and we'll
+pass in the view
+mask all right
+so if that hit something then there's
+obviously something in the way so I'm
+going to add a little exclamation mark
+here to say if we haven't hit anything
+in that case we've passed all three of
+our checks and we can return true so
+we're saying we can see the player but
+if any of these fall through then we're
+going to return
+false okay so now in an update method we
+can just test this out by saying
+something like if can see
+player then I'll just set the spotlights
+color to color do
+red and then as soon as the player is no
+longer visible I'd like to set the
+spotlights color back to its original
+color
+so I'm going to have to save that at the
+beginning I'll just create color uh I
+call this
+original Spotlight
+color and in the start method you can
+say original Spotlight color is equal to
+spotlight. color and then here we can
+say spotlight. color is equal to the
+original Spotlight color all right let's
+try this out so I'm going to have to
+remember to
+add a obstacle layer to this obstacle so
+let me create that
+quickly and add that there and then on
+the guard set the view mask to be
+obstacle all right let's try this
+out so I'll walk into the field of view
+and turns red and then as soon as I exit
+it goes back to Yellow so that does
+appear to be working as intended oops I
+fell off the map but otherwise that's
+all looking good Okay so until next
+episode I'll be leaving you with the
+challenge of Designing a small level and
+making it so that if the player makes it
+to the end point then a congratulation
+screen pops up and if the player is
+spotted then a game overc screen pops up
+with an option to retry the level I
+think it might also be nice if when the
+guard spots the player the spotlight
+turns red over the course of say 1
+second and if the player manages to
+escape the field of you in that time
+then they're still safe and the
+spotlight color turns back to Yellow all
+right until next time cheers

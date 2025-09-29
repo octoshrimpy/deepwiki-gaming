@@ -1,0 +1,421 @@
+hi everyone in this episode we're going
+to be starting work on our custom
+terrain Shader for now just getting it
+to draw different colors based on the
+height of the terrain and over the
+course of the next few episodes we'll be
+adding in support for textures and some
+other fancy stuff let's start by
+creating a new Shader so I'll just right
+click create Shader and we'll use the
+standard surface Shader as our starting
+point so just call this terrain and then
+let's go onto our mesh material that
+we're using and set the Shader for that
+to our custom terrain
+Shader all right let's then open the
+terrain Shader up and for those of you
+that haven't worked with surface shaders
+before the main point of Interest here
+is the surf function which is going to
+be called for every pixel that our mesh
+is visible the main thing that we want
+to do in this function is set the color
+of our surface at that point and we do
+this using the surface out put standard
+parameter and in particular by setting
+its albo
+property so for example if I delete all
+of the stuff in here and simply say
+output. albo is equal to float 3 01
+z uh this referring to red green and
+blue and then save this you can see that
+the entire mesh turns
+green okay so ultimately what we're
+going to want to do in this Shader is
+blend between different textures based
+on the height of the
+surface so what would be very helpful to
+have inside of our surf function is some
+value between 0o and one telling us how
+high the terrain is at that point now by
+setting our input struck to have a float
+three called World pa uh we can get the
+world height of the surface at that
+point but we're also going to need to
+know what the lowest and highest points
+of our terrain are in order to get that
+value between 0o and
+one let's start just by deleting all of
+this extraneous stuff so we don't want
+any of those properties and we don't
+want any of these variables here either
+we are however going to want a float
+called Min height and another float
+called Max
+height we're now going to need one of
+our scripts to send the Shad of the
+values for these two
+variables so the script that has access
+to that sort of information is our
+terrain datas script so let's create
+over here a public
+float and let's call this Min height all
+right we'll make this an accessor with
+only a get property so we'll tell it to
+return uniform scale multiplied by mesh
+height
+multiplier multiplied by the mesh height
+curve
+evaluated at zero all right and
+then for the max
+height that will be pretty much the same
+thing we'll return uniform scale
+multiplied by the mesh height multiplier
+but this time it will of course be the
+mesh height curve evaluated at
+one all right so we now have a way of
+getting the minimum and maximum height
+of our
+terrain but it shouldn't be the terrain
+data that is sending uh information to
+the Shader because we have our texture
+data script to do that so let's create a
+new public method going to call this
+update meth
+Heights and this is also going to taken
+material as well as a float for the Min
+height and a float for the max
+height it will then say material do set
+float so we're going to send that value
+to the Shader remember in the Shader we
+called it Min height as well make sure
+you write it exactly the same as you
+wrote in the Shader otherwise obviously
+it's not going to work and then we pass
+it in the Min height and the same thing
+here material. set
+flat Max
+height and pass in the max height value
+all right while we're here let's just
+add the create asset menu
+attribute all
+right now we're going to go into the map
+generator and when we generate a new map
+data uh just at the end here we can say
+here texture data dot update mesh
+Heights let's pass in our terrain
+material as well as terrain data. Min
+height and terrain data. Max
+height now it's worth noting that these
+values aren't actually going to be
+correct if we have applied a falloff map
+because then what used to be the highest
+point in the terrain might have been
+flattened down to a fairly low point so
+we're going to have to account for that
+later on for now we're just going to not
+worry about it so let's save this and in
+our terrain assets let's create a
+texture data
+asset just call this default texture and
+if we go to the map generator let's add
+the default texture asset into the
+texture data slot and let's also add our
+mesh material in
+there all right so now going back back
+into our Shader let's use the
+information we now have to set our
+terrain to be white at the highest
+points and fading to Black at the lowest
+points so using our world position y
+value we want to get zero if it's equal
+to the Min height and one if it's equal
+to the max height so let's create a
+little uh function here that returns a
+float and we can call this inverse LP so
+it'll take in a for the minimum value B
+for the maximum value and then just a
+float value for the current
+value all
+right we'll then simply return the
+difference between value and the minimum
+value divided by uh the difference
+between the maximum value and the
+minimum
+value this is assuming however that
+value is actually in the range of a and
+b so it's not less than a or greater
+than b
+but we don't necessarily want to assume
+that so we're actually going to saturate
+this result which just means to clamp it
+in the range
+01 so now in our surf function let's say
+float height percent is equal to inverse
+lurp and we're passing in Min height Max
+height and then
+input. World PA doy
+let's then set our color to be simply
+height
+percent one note if you're not used to
+working in this language which by the
+way is CG a variant of highle Shader
+language uh the function has to be
+declared before you call it so if I were
+to put this function down here uh we'd
+get an error because it hasn't uh been
+declared yet so I'm going to put this
+back over here save this and go into
+unity and uh now we're going to want to
+generate the map and so now that we've
+sent the minimum and maximum mesh height
+values to the Shader it's drawing a nice
+gradient from black to white of course
+since we are using a falloff map here as
+I talked about we're not getting the
+full range of values so until we sort
+that out let's go into our terrain
+assets and just turn off the falloff map
+and for the same reason just make sure
+that your noise normalize mode is set to
+local for the time
+being before we continue our work on the
+Shader I want to address something
+that's a little bit annoying so if we go
+into our texture data script let's just
+do a little print out when the mesh
+Heights are updated so you can say
+debug.log
+uh Heights
+updated and we should see if we save
+this and go into Unity
+then when this
+recompiles it will get a Heights updated
+call however the mesh has turned
+completely white indicating that those
+values have not been set in our Shader
+and the reason for this I believe is
+that when the scripts recompile and we
+get our onvalidate call back which uh
+ultimately leads to the heights being
+updated it then sets the heights but the
+Shader recompiles after that and so the
+heights get
+cleared as a work around for this let's
+head over to our updatable datas script
+and instead of notify of updated values
+being called immediately when onvalidate
+is called We're instead going to make
+use of uh the editor application update
+callback so we'll say Unity editor.
+editor application.
+update and we'll subscribe our notify of
+updated values method to that and then
+because we don't want uh this to be
+called every frame therea we will
+immediately then unsubscribe it uh from
+that call back once the method is
+actually called so this will just delay
+the calling of this method until the
+Shader is actually finished compiling so
+if we go back here you can see we now
+get this call back and the values have
+been set in the Shader now the one thing
+this doesn't address is if we actually
+make a change to the Shader itself say I
+just add a comment here and
+save uh you can see we don't get any
+call back for this and the Shader loses
+its data so because I'm not aware of any
+call back for when a Shader finishes
+compiling the only thing I can think of
+to make this slightly less painful is to
+make it that if we manually update our
+texture asset it then reloads the
+previous Min height and Max height
+values so to make that happen let us
+create a float up here called saved
+minheight as well as saved Max
+height and let's remove this debug.log
+here and before we update we can just
+say saved Max height is equal to Max
+height and similarly saved Min height is
+equal to the Min height that we
+receive then when apply to material is
+called we can update the mesh Heights
+passing in our material as well as the
+previously saved Min height and Max
+height
+values all right so if we just wait for
+the scripts to recompile we should get
+our call back as normal and this should
+work
+fine but if we go into our terrain
+Shader let's make a change or just
+delete the comments and save you can see
+this clears here but now if we manually
+update our text
+reset that reloads after a
+moment all right so with all of that out
+of the way we can start making some more
+rapid progress on our Shader so as I
+mentioned we're going to ultimately be
+blending between different textures but
+for now let's just get it working with
+colors since that's going to be a little
+bit easier so opening up our texture
+datas script let's create a public color
+array which I'm going to call the base
+colors as well as a public float
+array which I'll call the base start
+Heights so each of these floats will
+just termine the starting height for
+each color and they'll all be in the
+range 0 to one so we can just add a
+range attribute here 0 comma
+1 okay and then when we apply to
+material we'll want to say material do
+set color array let's call this the base
+colors and pass in our base color
+array and we'll also want to say
+material. set float
+array call this the base start
+Heights and pass in of course base start
+Heights now we'll also be passing in a
+third thing
+material do set int this will be called
+the base color count and I'll explain
+why we need this in a moment but this
+will just be base colors.
+length all right so going into the
+Shader we can make some more variables
+here int base color
+count then a float 3 for our base colors
+this is an array but unlike in C the uh
+square brackets come after the variable
+name not after the
+type all right and then
+float base start
+Heights as always remember of course
+that these need to be spelled exactly
+the same as We spelled them over here we
+won't get any sort of error things just
+won't work so it's a very easy way to go
+wrong uh now what we do need to do is
+initialize these arrays with a certain
+size so we're going to create a constant
+static int called the max color count
+let's set this equal to say eight is the
+maximum amount of colors we can have and
+we'll pass that in
+there and now maybe you can see the
+reason for having the base color count
+because the size of these arrays is
+always going to be Max color count but
+we're not necessarily going to have that
+many things in them hence why we need to
+know exactly how many things we have in
+them so what we'll now do in our surf
+function is Loop through all of our base
+colors so four and the syntax here is
+exactly the same as C in I equal z i
+less than base color
+count
+i++ we'll now want to set the current
+color but only if the height percent is
+above the corresponding base start
+height so let's create a variable called
+Draw
+strength and we want this to be zero if
+the height percent is below the base
+start height and one if it is above the
+base start height so we can set this
+equal to S of height
+percent minus the current base do height
+so base start
+Heights
+I so currently this will be -1 if the
+height percent is below the base start
+height and one otherwise so we want to
+clamp that negative 1 to instead be zero
+and we saw how to do this before using
+the saturate
+function all right so now we can simply
+say output.
+lbo is equal to
+base
+colors I multiplied by the draw
+strength but hold on there's a problem
+if the draw strength is zero then we
+will be
+overwriting the output Elbo with plain
+black but we don't want this if the draw
+strength is zero we should instead
+retain whatever Ela was set to
+previously and we can do this by saying
+output elb is equal to the current albo
+value multiplied by 1 minus the draw
+strength plus the rest of this so if
+draw strength is zero then this whole
+term here will be zero and uh this will
+evaluate to one so we'll be setting the
+albo just equal to itself in other words
+we retain what we had
+previously that is great so let's save
+and go into Unity
+and all sorts of errors this is just
+because our arrays are currently empty
+so let's open these up let's just start
+off with a size of two for both of
+these and I'll make this say red and
+then
+blue and let's just turn on auto
+update and it turns out that that isn't
+actually what it was complaining about
+so let's let's go in here I think I
+spelled something wrong uh yes I didn't
+add a g in there which is very bad so
+just save that let's go back here and
+update this and there we go so our
+second slider is currently at 05 which
+determines the starting height for the
+blue color you can see if we move this
+down then that starts lower down and if
+we increase the value of course the blue
+starts higher up and the same thing for
+the red if we make the start above zero
+then it will move up and just a plain
+black will take its
+place okay so what if we want to add in
+a third color let's increase the base
+colors to three and we'll also increase
+the base start Heights to three but now
+the Shader here is complaining because
+our arrays have been resized so the way
+to get around this is just to save the
+unity project and then update and should
+be happy
+now so let's make this color say yellow
+and move this over here all right we've
+now got three
+colors just a quick something I forgot
+about uh you'll notice that if I save
+this then this of course all loses its
+data and if I press update nothing
+happens but if I change the values of
+one of the sliders then all our data
+comes back to which is a bit strange uh
+the way to fix this is to go to our
+updatable data editor script and when we
+update we're going to say editor
+utility. set
+dirty Target which will just notify that
+something has changed so uh it knows to
+update it so
+now if we save and go onto our text dat
+and update you can see that works fine
+now all right so that is everything for
+this episode in the next one we will
+just continue working on the Shader so
+until then cheers

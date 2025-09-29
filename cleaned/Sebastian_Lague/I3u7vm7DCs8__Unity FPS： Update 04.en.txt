@@ -1,0 +1,26 @@
+hey guys welcome to update 4 of my
+current game project
+um
+you can see I've added in these this new
+weapon box system where you can
+pick up pick up these two weapons and
+then you can swap between them
+unfortunately I did have to backtrack a
+little bit you can see uh the player no
+longer has any Arms This is just because
+uh I was having some issues with that
+they'll probably be back in the next
+update
+I did pretty much rewrite the uh the
+game from scratch
+um
+because I just figured out a much a much
+better way to uh to code everything you
+know whether it make it easier to
+implement uh new weapons and new things
+in the future as you can see earlier the
+battles now do um the damage to
+surrounding objects and this is the new
+weapon the Bulldog okay thanks for
+watching and I'll see you in the next
+update

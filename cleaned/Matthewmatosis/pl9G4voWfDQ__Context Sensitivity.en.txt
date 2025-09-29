@@ -1,0 +1,1092 @@
+ghost trick is an entirely
+context-sensitive game there's only one
+action button the trick button and it
+always does something different
+depending on which object is possessed
+i'm not about to renounce my love of
+this game but i do see it as an outlier
+because i've come to believe that most
+games which stand the test of time share
+one thing in common they minimize the
+amount of context sensitivity
+before we go any further it seems wise
+to highlight why this has become a
+larger issue over time and then try to
+clarify what does or doesn't count as
+context sensitive the a button in
+ocarina of time is a perfect starting
+point normally it causes link to roll
+but pressing it in front of an npc will
+initiate dialogue instead elsewhere it
+might be used to pick up a pot or open a
+chest put simply the outcome of a button
+press changes depending on the context
+the same is true for the a button in a
+link to the past but the term context
+sensitive rose to prominence with the
+advent of three-dimensional games which
+often presented more complicated worlds
+than before while the complexity of
+environments exploded by an order of
+magnitude the complexity of controllers
+could only increase a comparatively
+small amount by adding two sticks and a
+few buttons after decades of refinement
+controllers have become much more
+complicated but it's still arguably not
+enough for 3d games
+if we imagine potential actions in a 2d
+environment and then examine what
+players can actually accomplish with a
+controller it's clear that most if not
+all types of movement can be
+accommodated celeste features an
+eight-way dash on top of regular jumps
+and gimmicks which cover just about
+every style of locomotion dust force
+features robust movement with
+complicated momentum and directional
+attacks even a game like beautiful joe
+could have fully featured varied
+movement options along both axes while
+still primarily focusing on combat an
+equivalent 3d control scheme would allow
+players to see the entire surrounding
+playfield while also having access to
+movement abilities which work along each
+possible combination of axes 3d games
+are arguably unable to fulfill that
+first condition since the perspective
+has to be subjective as opposed to 2d
+where it can be objective but regardless
+you might at least argue that a good 3d
+platformer reaches a similar level of
+control as celeste true in some ways but
+certainly not in others remember it's
+not just that you can fall downwards you
+can also dash downwards or upward or
+diagonally this single ability covers
+eight directions which roughly
+encompasses every direction possible in
+2d the 3d incarnation of shinobi has a
+similar dash ability and since it uses
+an analog stick it's not even locked to
+eight directions which seems better at a
+glance but doesn't give the full picture
+under normal conditions dashes in
+shinobi are always parallel to the floor
+but the 3d equivalent of a circle is a
+sphere for this to be celeste's 3d
+counterpart the dash would need to be
+capable of moving upward downward left
+right forward backward diagonally
+downward to the rear left diagonally
+downward to the front left diagonally
+upward to the rear left and so on it
+doesn't work that way because the
+controller can't support it after all
+the analog stick itself is mapped to a
+2d plane in order to represent that
+third axis the stick would need another
+layer of analog movement in or out as
+well
+first person perspective necessitates an
+alternative control scheme where we can
+easily envision an ability sending the
+character in any direction thanks to
+free aiming still this does come with
+limitations since the player will have
+to take their eyes off a target if they
+want to dash elsewhere regardless of the
+perspective or the control scheme there
+always seems to be some kind of
+trade-off which isn't necessary in 2d
+now this doesn't mean that 3d games are
+automatically bad all it means is that
+controlling a character becomes much
+more complicated in 3d space traversing
+super mario bros requires only two
+directional keys and a jump button
+whereas getting even basic control over
+quake guy requires four keys a jump
+button plus a mouse which occupies a
+separate hand and even then your
+movement options are technically limited
+by which direction you're facing in all
+likelihood there will continue to be
+controller improvements over time but
+it's only natural that a 2d game would
+be easier for us to manipulate in order
+to continue making complex games in 3d
+environments with current control
+schemes it therefore seems necessary
+that certain actions be streamlined or
+shared by a single button hence an
+increased amount of contact sensitivity
+now we should try to define the
+difference between sensitive or
+insensitive if we take zelda's a button
+as our example the distinction seems
+intuitively simple but the term context
+sensitive can't be taken to mean its
+literal definition the term is only
+useful if it can be used to distinguish
+context sensitive actions from context
+insensitive actions but such insensitive
+actions may not even exist take space
+invaders it might be tempting to say
+that moving left or right is context
+insensitive since the player can do so
+freely without restriction except there
+is at least one tiny constraint if
+you're touching the edge of the screen
+you can't go any further in this context
+the action of moving left isn't possible
+even shooting could be considered
+context sensitive since there's a
+maximum rate of fire put another way
+that means in the context where a bullet
+has just been shot the shoot button
+doesn't do anything these kinds of
+technicalities can be found everywhere
+for example in a platformer you can't
+jump unless you're grounded and you
+can't double jump unless you're already
+in the air
+perfect insensitive actions may exist in
+some cases the counter example to space
+invaders is defender since the play
+field loops back on itself it's always
+possible to move left or right no matter
+the circumstances sometimes doing so
+will get you killed but as long as it's
+still an option we might count that as
+context insensitive with the one catch
+being that you can't move both left and
+right at the same time
+of course that's a pedantic objection
+but it illustrates my point depending on
+how rigorously we want to define the
+term it might even be impossible to come
+up with an example of a truly context
+insensitive action without getting too
+bogged down in semantics it may even be
+true that the very definition of an
+action requires some amount of relevant
+context to distinguish it from other
+actions at the very least there usually
+seems to be some kind of constraint
+involved and even if we found some
+unconstrained actions we're forced to
+admit they're the exception rather than
+the rule
+nearly all actions are technically
+context-sensitive in some way making it
+a questionable label and yet i feel the
+term taps into a real if somewhat vague
+distinction to be made between two broad
+kinds of outcome to an input
+something which blurs the line would be
+picking up a shell in super mario bros
+3. this is reliant on mario being
+positioned next to a shell while the b
+button is held but you might not
+consider it a contact sensitive action
+maybe that's because the b button
+doesn't interact with items in any other
+way it does also cause mario to run but
+its effect on an item is always
+identical there's something about this
+level of consistency which grounds our
+button press on the controller as a part
+of the game's rule set in a way which
+feels natural like an extension of our
+own body much of this can probably be
+attributed to the use of consistent
+visual language eco is a cinematic
+platformer so it leans toward more
+weighty animation but it's important to
+note that doesn't necessarily mean an
+increased amount of context sensitivity
+even the most responsive fast-paced
+action title would appear to have
+lengthy animations if your experience of
+time was halved or to put that another
+way the combat of something like demon
+souls isn't context sensitive just
+because it runs at roughly half the
+speed of something like devil may cry
+it's also worth noting that contact
+sensitive animation isn't synonymous
+with context-sensitive action most 3d
+games have at least some
+context-sensitive animation such as
+inverse kinematics which can be used to
+determine how a character's feet should
+rest on slopes similarly a character
+might turn their head to look at nearby
+objects but neither of these animations
+are mechanically relevant it only
+crosses from animation to action when it
+affects the underlying game state in
+some way how the character's body parts
+behave could be considered a visual
+flourish for the purposes of this video
+what we really care about are how the
+visuals impact a player's understanding
+of the mechanics
+in eco the boy can climb chains which is
+a specific context but notice how there
+are only chains to climb this way apart
+from one rope it's always chains which
+matters because the visuals of a game
+aren't just about setting the scene they
+also convey information about each
+item's mechanical purpose in other words
+when your brain processes a game
+environment it actually has two layers a
+visual layer and an implied mechanical
+layer by using a single type of object
+it becomes part of the game's visual
+language and as a result it seems to get
+translated into a mechanical object much
+more easily by your mind like mario's
+cooper shells you stop questioning how
+you might interact with chains and
+instead add them to your understanding
+of the game's rule set this is why if
+you could go back in time mario's grab
+action probably would seem somewhat
+context-sensitive the very first time
+you did it but thanks to consistent
+visual design this feeling quickly
+dissipates
+clarity is important but unfortunately
+it isn't everything kratos also
+exclusively climbs chains in the norse
+god of war game but unlike eco it's not
+possible to initiate this behavior by
+simply walking or jumping onto a chain
+instead an arbitrary button needs to be
+pushed which automates the process of
+attaching to the chain sometimes causing
+kratos to move several steps in the
+correct direction without player input
+for this reason i hope we can agree that
+climbing in god of war is more
+context-sensitive than eco even if only
+a little in turn eco can be compared to
+a shadow of the colossus which uses a
+grassy surface as a consistent visual
+cue and also enshrines climbing as a
+core element of gameplay allowing it to
+feel even less context sensitive again
+finally we can compare this to breath of
+the wild's climb anywhere approach which
+seems even less sensitive than shadow of
+the colossus this looks like a spectrum
+ranging from more contact sensitive to
+less context sensitive rather than a
+hard distinction
+although i spent an hour reviewing
+breath of the wild in a separate video i
+didn't give this aspect of its design
+the spotlight it deserved of course the
+a button pulls multiple duties as an
+inspector collector and interactor but
+outside of that it's a remarkable
+example of context insensitivity
+considering the plethora of interactions
+which are made possible through its
+underlying systems
+fishing mini-games had been a long time
+inclusion for the series which was
+conspicuously absent from this
+installment especially strange when
+considering the survivalist premise
+however if you imagine the developers
+were aiming to minimize the amount of
+contact sensitivity then it makes
+perfect sense in previous entries of the
+series some of the minigames used custom
+control schemes but in breath of the
+wild every single one uses core gameplay
+mechanics instead phishing isn't a
+mini-game but it's something you can
+kind of do just by using the tools
+already provided in a game that might
+take 100 hours to complete there isn't a
+single moment where it snaps into a
+different mode of play there are some
+occasional restrictions on what link can
+do but never substantial changes or
+additions hard to imagine that's a
+coincidence
+while i can't speak to anyone else's
+experience one reason i found this game
+so enchanting was it difficult to
+articulate quality of the gameplay which
+made it somehow reminiscent of 2d games
+knowing that the prototype itself was
+made in 2d it seems worthy of scrutiny
+this talk doesn't call attention to the
+idea of context sensitivity and they may
+not have even thought about it in those
+terms but just look how the 2d version
+gets translated into 3d when you want to
+light a stick on fire in the prototype
+there's no need for a contact sensitive
+action you just pop the stick into the
+fire by pressing the attack button
+breath of the wild works the exact same
+way on a surface level this prototype
+just seems like a fun way to determine
+which interactions will be possible so
+the developers know what systems the
+full game will require but it's actually
+much more than that they didn't simply
+use this prototype to generate or refine
+ideas it also determined exactly how the
+player would interact with each mechanic
+if you can cut down a tree just by
+swinging your sword in 2d then the 3d
+version should work the same way prior
+3d zeldas always required a
+context-sensitive prompt for pushing
+objects but the 2d prototype works
+differently so breath of the wild does
+as well i now believe that the 2d
+feeling i couldn't put into words
+actually stems from a lack of context
+sensitivity a large part of this game's
+value is attributable to the way it
+blends this insensitivity with a robust
+set of simulations and the kind of
+pre-made open world only possible on a
+major publisher budget
+zelda isn't the first series to undergo
+this shift toward context insensitivity
+although resident evil 4 is such a
+prominent example of quick time events
+which are about as contact sensitive as
+you can get outside of those it does a
+phenomenal job of working its mechanics
+into the actions leon can innately
+perform in this game guns aren't just
+weapons they're versatile tools which
+can unlock doors deflect projectiles
+disarm traps rescue collectibles and
+even do some fishing there's a few
+places where pushing objects around is
+crucial but outside of those moments the
+only major context-sensitive element
+during combat are these attack prompts
+when attempting to conserve ammo these
+special attacks take on a larger
+importance ganados need to be in a
+vulnerable state for these actions to
+become available but if there was some
+way of signaling that to the player then
+we could easily ditch the prompt and
+have a dedicated roundhouse kick button
+instead shinji mikami's very next game
+godhand did just that jean can freely
+kick to his heart's content but an enemy
+needs to be in a vulnerable recovery
+animation for the full hit reaction to
+take effect guard breaking an opponent
+triggers an audio visual cue indicating
+the opportunity if resident evil 4 had a
+similar system then players would have
+to time and space their kicks carefully
+rather than allowing the game to
+automate that process
+this example also demonstrates where
+contact sensitivity is felt ganados have
+different hit reactions depending on
+their animation state and place of
+impact it seems impossible to formulate
+any way of explaining this which doesn't
+sound like context sensitivity in the
+context where a ganado is running a shot
+to the leg will trip them intuitively
+this doesn't feel contact sensitive in
+the slightest though which is obvious if
+we think about this in terms of simpler
+games the difference between hitting or
+missing a space invader depends on the
+enemy's context but likewise it doesn't
+feel context sensitive we mostly feel
+context sensitivity through the player
+character not elsewhere
+looking at all these examples they seem
+to outline context sensitivity as a
+process of automation or interpretation
+it arises when an invisible layer
+inserts itself between the player's
+input and the output on screen there's
+at least two major reasons why this can
+have negative consequences firstly it
+can remove the possibility of failure
+which is illustrated by those chains
+from earlier another reason why these
+feel more contact sensitive than eco is
+because you can't fall off them at least
+in eco it is possible to miss a jump
+onto or off of a chain the only way to
+botch a highly contact sensitive action
+is to accidentally perform it when you
+didn't mean to once an automated action
+starts it can by definition never be a
+failure because the player has no
+control over that intermediate stage
+this might explain why context-sensitive
+actions can be appealing to designers
+since accounting for all the possible
+behaviors of a user is one of the
+hardest tasks to accomplish in any piece
+of software let alone games by
+automating certain processes the
+potential for player interference is
+reduced or even eliminated which
+accordingly reduces some development
+burden in theory this allows for an
+increased focus on other aspects of the
+game but of course that benefit may not
+always materialize
+whatever the reason for why
+context-sensitive elements appear their
+existence gives rise to a second problem
+which is more pervasive more subtle and
+more important the existence of
+context-sensitive actions leads to
+uncertainty about the outcome of an
+input
+disabling the balance prompts in debt
+stranding also happens to disable all
+button prompts which indicate when sam
+can use an item vehicle or terminal
+playing it this way illuminates a
+problem if you're in a precarious
+position and want to mount a ladder you
+have no way of knowing for sure whether
+pressing the action button will snap you
+to the ladder or punch the air
+context can be fuzzy i might think i'm
+sufficiently close to the ladder and
+pointing the right way but the algorithm
+might see it differently for a multitude
+of reasons to be fair these kinds of
+scenarios have become more common but
+they're far from new if you need to
+crouch near a staircase in castlevania
+you might find yourself walking down it
+instead and thus taking a fireball to
+the face these problems are both the
+result of fuzzy context
+nowadays the most common way i think
+this uncertainty presents itself is with
+lock-on or aim assist shinobi suffers
+from this problem immensely at times
+core gameplay revolves around building
+up power by killing weaker enemies then
+using that power to perform one-hit
+kills on larger opponents this is
+clearly established as the optimal way
+to play with the scoring system
+incentivizing players to kill everything
+in the fewest possible strikes but
+despite it being such a crucial
+component the lock-on system fails to
+take it into account even during boss
+fights it will run its usual
+prioritization algorithm which seems to
+favor enemies that are on screen then
+enemies which are closest this can
+sometimes result in frustrating moments
+where you hope to lock onto one target
+but get a different one instead shinobi
+is such a fast-paced game that saying it
+requires split-second decisions could be
+misleading to be precise it actually
+rewards actions which are performed
+faster than human reaction times that
+might seem confusing or difficult to
+believe but many games work the same way
+executing a juggle in devil may cry
+requires players to make assumptions
+about the near future state of enemies
+in order to press buttons fast enough to
+keep them airborne shinobi is similar
+except that enemies often die in one hit
+which means that playing shinobi
+competently requires a player to jump
+between different targets frequently as
+such players need to trust that the
+lock-on will do what they want while
+they input their next move before they
+can visually confirm the result of
+pressing the lock on button usually this
+works but sometimes it doesn't this is
+especially detrimental to shinobi since
+it's so fast paced and so punishing but
+playing any game at a high level will
+require players to trust every tool in
+their arsenal in this sense shinobi
+merely shines a spotlight on a problem
+which has been widespread ever since
+ocarina of time popularized zed
+targeting shinobi would be greatly
+improved by prioritizing weak opponents
+above all else which is what players
+will obviously want to do but that
+wouldn't remove the game's reliance on
+lock-on to accomplish tasks which could
+be performed directly in 2d if you're
+playing a twin stick shooter the task of
+circle strafing an opponent is done
+entirely through player input whereas
+for demon souls there's no way to point
+to shield one direction while moving
+another direction without using lock-on
+something similar is true for shinobi
+where the only way to add a vertical
+component to the dash is to lock on
+depending on the game some actions are
+simply impossible without utilizing this
+feature this increases context
+sensitivity because when a player
+presses the lock on button an algorithm
+must decide which target to face which
+means for a split second the game is
+essentially playing itself
+at their worst these kinds of
+context-sensitive behaviors force you to
+react to an action you never intended
+your character to make those
+malfunctions cause the invisible layer
+to shimmer into view generating a kind
+of frustration which would be impossible
+to experience in a less
+context-sensitive game for example
+spectre knight's signature move is a
+contact sensitive slice which
+automatically overwrites the attack
+button when a viable target is close as
+a result attempting to do a neutral
+attack in the air might cause an
+accidental slice instead and if two
+targets are next to each other there's
+always a risk of pressing the button
+just as the highlighted target changes
+causing spectre to move in an
+unpredictable manner this is a type of
+lock-on which doesn't require a
+dedicated button a soft lock which is
+more commonly found in 3d games probably
+because 3d camera systems tend to make
+precise positioning more difficult
+consider this moment from devil may cry
+i know the next time i press the attack
+button i'll softlock to a new target the
+one i'd prefer to hit is to my right so
+i'm holding the analog stick as far
+right as i can this foreground enemy is
+a bit closer though and for all i know
+the algorithm will prioritize proximity
+over the relatively minor difference
+between a straight right input and a
+lower right input on the analog stick
+the intuitive probability i estimate for
+this bad outcome is one percent a single
+percent might sound small but it's not
+to understand why it's important to
+recognize that we're talking about
+controls the word controls pops up in
+discussions and in menus so often that
+it's easy to become numb to its true
+meaning the thing you control most often
+in life is your own body
+assuming you're in a healthy condition
+if i ask you to extend your index finger
+what probability would you assign to
+this event
+my answer is one hundred percent
+technically i know all manner of things
+could go wrong in the interim but
+barring some freakish unavoidable twist
+of fate the chance of me extending my
+finger at will really is one hundred
+percent it's that reliable it's so
+reliable we use our hands to play
+incredibly complex games and sometimes
+forget we have hands while doing that
+this is what games are competing with
+because we all know how easy it can be
+to control something so games are at
+their best when their controls reach 100
+certainty
+now you might say control mishaps occur
+all the time the analog stick or a mouse
+have a level of precision which is nigh
+impossible for a human to fully master
+likewise even digital actions such as a
+simple jump can become incredibly
+difficult when attempting to execute a
+frame perfect trick we don't just have
+to think about extending our fingers but
+also exactly when or by precisely how
+much
+in most cases you'll probably find that
+control mistakes happen due to momentary
+indecision which can't be solved by any
+control scheme or alternatively it might
+be the result of tight timing which
+again is something that will never go
+away since players will always try to
+push games to their limit those
+situations drop our ability to execute
+certain tricks below 100 but at the very
+least we can say that we don't want to
+stack this imperfection on top of
+another imperfection
+this is where resident evil 4 and godhan
+swap places because resident evil 4
+manages to avoid a soft lock but god
+hand doesn't play them back to back and
+you'll probably find some relief knowing
+that leon will aim the gun precisely
+where you direct him whereas gene will
+sometimes snap from one target to
+another of his own volition going back
+to my example from devil may cry i
+actually soft locked to the marionette
+behind me which goes to show just how
+unpredictable these systems can be at
+times to be fair this is a particularly
+bad outcome which would probably never
+happen in devil may cry 5 but that
+improvement has nothing to do with me
+it's only less likely nowadays because
+the programmers have added more checks
+and balances
+lock-on algorithms are deterministic but
+in the moment it's always fuzzy since
+the outcome must be dynamic there will
+always be edge cases there will always
+be some scenario where the determining
+factor crosses from 0.99999
+to 1 which is the kind of analog change
+that's indistinguishable for a human
+depending on the game even a screenshot
+combined with precise knowledge of the
+controller inputs and the full
+implementation details of the lock-on
+algorithm might not be enough to
+determine which character will be chosen
+since each character could be within a
+certain range of sub-pixel positions
+as shown by the spectre knight example
+it's also not enough to just highlight
+which target will be chosen because the
+delay between the current frame and the
+input gives time for the outcome to
+change in summary there's a temporal and
+spatial resolution gap between the
+player and the computer these gaps can
+be reduced by higher frame rates and
+more pixels but will never disappear
+unless the player and computer
+essentially merge
+given the improved reliability of
+lock-on systems in the short time span
+between the first devil may cry and the
+fifth it's safe to assume that further
+improvements will be made there's many
+approaches which could be used to
+improve the reliability of such a system
+but for the sake of this thought
+experiment let's imagine two variations
+the first technique uses a machine
+learning approach where play testers are
+instructed to flag the lock-on system
+anytime it returns an undesired result
+using that feedback as training data it
+arrives at an algorithm which works for
+players of all skill levels and
+attitudes when the lock on button is
+pressed the algorithm is run and the
+result is never undesirable
+the second technique uses additional
+hardware an eye tracker which is precise
+enough to match the frame rate and
+resolution of the game this presents to
+the user as a small cursor which is
+always in the center of their vision
+when the lock on button is pressed the
+selected target is whichever one
+overlaps with the cursor if no target
+overlaps no target is chosen
+even though the first technique never
+fails it requires interpretation of
+player input and therefore is context
+sensitive the second technique has a
+possibility of failure thanks to the
+temporal resolution gap but it doesn't
+require interpretation and therefore
+isn't context sensitive
+even if you try to argue that the eye
+tracker is somehow a form of
+interpretation it's a level of
+interpretation which the player
+themselves can understand and account
+for no different to the buttons on a
+controller the possibility of
+misinterpretation isn't necessary to
+make something context-sensitive even if
+a lock-on system never failed some
+players may still find it dissatisfying
+as long as they don't have exclusive
+control over their avatar
+by now i hope to have demonstrated my
+conception of contact sensitivity but in
+case you think this is a petty issue i'd
+like to highlight some evidence to the
+contrary if you view trends over the
+past few decades in light of everything
+i've said so far you'll notice that
+shooters began to really take over with
+the rise of 3d that's not to say shmups
+weren't popular but they existed in a
+more comfortable equilibrium alongside
+action games and platformers once games
+moved into 3d shooters really began to
+dominate to the point where shooting
+itself spread to more genres than ever
+before at this point it might even be
+fair to say that shooting is the default
+method of interaction for 3d games
+several major explanations for this
+phenomenon have already been put forth
+in this video to recap context
+sensitivity is felt through the player
+character across hair removes fuzziness
+from the targeting process and 3d camera
+systems tend to make precise positioning
+more difficult
+that last point seems especially
+relevant to shooters since controlling
+the camera is the gameplay this removes
+the need to juggle attention between
+actively playing and merely framing
+giving shooters a huge advantage over
+other genres
+pointing the camera to fire projectiles
+which appear in fixed locations is a
+very low contact sensitivity action and
+the entire industry seems to have
+gravitated towards it
+conversely platformers were hit
+particularly hard by this transition
+because for them cameras introduce even
+more sensitivity this stage in crash
+bandicoot 4 is a straight line so you
+could be forgiven for thinking that the
+d-pad would suffice in reality pressing
+up on the d-pad will cause crash to go
+askew unfortunately this strange outcome
+isn't unique to this stage or even this
+game it's actually happening all the
+time the d-pad just makes it more
+obvious if you position yourself so
+you're directly aligned with a crate
+then try to jump on it the camera will
+track crash as he moves unless it stays
+perpendicular to the direction of
+movement this means that the necessary
+input to land on the crate is constantly
+changing unlike a 2d game there is no
+way to move left or right in absolute
+terms only relative to the camera and
+since the camera can shift of its own
+volition this causes every input to
+become an exercising co-op with the
+computer if you've played a significant
+number of 3d games with dynamic camera
+systems then you've already cultivated
+this skill of perpetual adjustment even
+if you just want to walk in a straight
+line you're constantly shifting the left
+stick ever so slightly to account for
+the actions of your virtual partner who
+controls the camera it's a testament to
+the human mind that so many of us can
+become so good at this that it becomes
+an unconscious exercise but even so it's
+innately more strenuous and imprecise
+than the absolute direction offered by
+2d games this might help explain the
+decline of platformers
+developers attempted to adapt 3d
+platformers in various ways perhaps best
+illustrated by the super mario series
+which has continually evolved its camera
+system bowser's fury opts for minimal
+intervention which is exactly what makes
+it so remarkable it's passive to the
+point where neglecting the right stick
+will often leave the camera in a
+terrible position the developers were
+certainly aware of this because the very
+first tutorial is about looking rather
+than moving it shares this in common
+with odyssey where the camera adjusted
+itself more frequently but was still
+relatively passive and as a result it
+can sometimes fail in spectacular
+fashion if the right stick remains
+unused players are now expected to
+control the camera themselves which
+seems like the kind of added complexity
+nintendo would typically avoid for the
+beginner-friendly mario series by
+contrast 3d world took the approach of
+building the game around the camera
+rather than vice versa these two systems
+could be considered opposites in many
+ways but they share one thing in common
+both allow skilled players to act with
+precision more easily than many prior
+entries in the series since you're no
+longer forced to play co-op with likitu
+think about it this way the cost for
+reduced camera sensitivity in the mario
+series was the addition of an entire
+analog stick to the control scheme and
+yet nintendo saw this as the more
+desirable outcome
+it would be unwise to dwell on an appeal
+to the authority of nintendo or the
+popularity of monster hunter but it's
+worth noting that capcom's current
+best-selling title ever is an action
+game without any type of soft lock or
+move assist which at least proves that
+such elements aren't a prerequisite for
+commercial success thanks to their
+absence hunts are almost entirely about
+positioning and aiming attacks where the
+bulk of contact sensitivity comes from
+each weapon's attack strings such
+strings cause the same button to execute
+a different action depending on the
+player's state which clearly meets even
+a loose definition of contact
+sensitivity still similar to mario's
+turtle shells or eco's chains adherence
+to a simple set of rules allows players
+to acclimate to this contact sensitivity
+more quickly bayonetta features an
+intuitive system where attacks are
+mapped to hands or feet and accompanied
+by an impressive variety of consistent
+audio visual cues which inform players
+about what will happen when the next
+button is pressed monster hunter strings
+are not nearly as elegant which makes it
+more difficult to adapt when switching
+weapons despite that monster hunter is
+ultimately less context sensitive
+because both games have attack strings
+but only bayonetta has a soft lock it
+really shouldn't be surprising that
+players would enjoy aiming their attacks
+with precision and thus taking all the
+credit for landing a juicy combo on a
+weak point any kind of accomplishment
+can only fully belong to the player if
+they're the one with exclusive control
+over their avatar the more the burden of
+control is shared the less responsible
+the player is for the outcome monster
+hunter's influence might also explain
+why from software's recent titles remain
+similarly low on contact sensitivity
+while there are issues with lock-on
+outlined earlier at least there's no
+interference with your general movement
+or attack direction both of these
+examples share other commonalities such
+as progression systems and multiplayer
+but it seems they found success at least
+partially because of what they lack they
+don't have soft locks move assist quick
+time events or any other intrusive
+context-sensitive elements the absence
+of those elements might be of paramount
+importance for many people
+the rise of shooting the fall of
+platformers the direction of super mario
+and the popularity of monster hunter are
+all indicators pointing away from
+context sensitivity i won't argue that
+the matter is settled by these examples
+as some counter examples can be found
+but i'd like to address at least one
+objection licensed games these tend to
+be quite popular and also have higher
+levels of context sensitivity maybe
+because developers struggle to implement
+a preconceived set of actions within the
+limitations of a modern controller it's
+possible that many players enjoy these
+games simply for their gameplay but it
+also can't be ignored that a licensed
+game exists because the license itself
+is popular enough to be appealing for
+that reason they shouldn't be used as
+evidence one way or another in relation
+to context sensitivity
+licensed or not excuses only go so far
+the amount of context-sensitive
+grappling hooks in recent titles has
+become comical and spider-man one-ups
+them all by using webs to open doors as
+well this means you can't even open
+doors while standing next to them
+because it's done via a
+context-sensitive prompt sometimes you
+have to walk further away from a door
+before this prompt will appear which
+means they now function in an exact
+opposite way to their real-world
+counterparts that's a particularly
+absurd example but these problems are
+not usually so overt in fact they can
+seem small and specific to individual
+titles sometimes you move to the wrong
+grappling point sometimes you pick up an
+item by mistake sometimes you snap to
+the wrong enemy players can't express a
+preference for reduced contact
+sensitivity unless they know what to ask
+for but contact sensitivity tends to
+hide in plain sight individually they
+seem like minor unrelated annoyances but
+they actually belong under the same
+umbrella
+after everything discussed so far it
+would be tempting to say that contact
+sensitivity is undesirable but there's
+at least one complication if a designer
+were to prioritize the reduction of
+contact sensitivity above all else it
+could lead to some strange places for
+example a designer attempting to add a
+wall jump might decide to use a
+dedicated wall jump button for that task
+so as to eliminate any overlap with the
+regular jump button applying that
+principle to every action would get
+restrictive and unwieldy pretty quickly
+to some extent it seems desirable for
+inputs to have multiple functions since
+it can streamline the process of control
+which should allow designers to add more
+functionality by freeing up the
+hypothetical wall jump button for
+something more useful it's a difficult
+quandary but the designers of super
+metroid already threaded this particular
+needle a super metroid wall jump
+requires samus to be next to a wall
+while she's turning around as a player
+this means a quick flick in the opposite
+direction before pressing the jump
+button which can be tricky to master at
+a glance it seems convoluted but it
+serves a purpose because it dramatically
+decreases the likelihood of an
+accidental wall jump in the intervening
+years many games have implemented wall
+jumps but this might be the only one
+where i've never wall jumped by mistake
+that's because most games simply check
+whether the character is close enough to
+the wall without considering that a
+player might want the more neutral
+trajectory offered by a double jump
+instead again this happens because of
+fuzzy context i might want to get close
+to a wall but not so close that i
+trigger a wall jump by mistake it's hard
+to know that boundary for sure
+especially since many games are
+deceptive about what counts as touching
+the wall super metroid solves this
+problem by adding an additional
+requirement to the wall jump which
+removes that last bit of fuzziness from
+the context this even allows players to
+be touching a wall and space jump up it
+instead without any risk of accidentally
+triggering a wall jump granted it might
+not look like much on video but there's
+peace of mind here i have no doubt
+whatsoever that samus will stay flush
+with the wall no matter how many times i
+press the jump button that certainty is
+precious that certainty is control
+not everyone would like ghost trick but
+for those who do being unable to predict
+the outcome of the trick button can be
+enjoyable in its own way some of the
+interactions in this game are surprising
+and made all the more delightful because
+of that surprise even so it's still an
+outlier because most of the time inputs
+are the way players express their
+desires to the game with that in mind
+designers should be aware that core
+gameplay tends to be lower in contact
+sensitivity and as such the existence of
+highly contact sensitive actions might
+be a sign of superfluous or poorly
+integrated mechanics at the very least
+it's important to remember that the
+idealized interactions of an imaginary
+player don't always translate to reality
+doubly so when that player is forced to
+cooperate with a system they can never
+fully understand
+likewise players should be aware that
+contact sensitivity isn't just when a
+button prompt appears on screen if you
+find it frustrating when the computer
+seems to misunderstand inputs or even
+just dissatisfying to know that the
+player character is not exclusively
+within your control then the underlying
+problem might be context sensitivity
+as for my opinion i believe that games
+can get away with a certain amount of
+concessions i really don't think the a
+button has been much of a problem for
+the zelda series largely because there's
+such little overlap in what it does it's
+uncommon to have a chest pot and npc all
+right next to each other and even then
+an undesirable outcome isn't going to be
+catastrophic the way it might be for
+shinobi a generic interact button isn't
+necessarily a grievous flaw but it is
+the first step down a path that can lead
+to some aggravating places many of the
+minor annoyances in modern games are all
+this same class of problem
+unfortunately since context sensitivity
+covers such a vast range of issues
+there's no silver bullet solution but
+thinking every challenge can be solved
+the same way is half the problem in the
+first place

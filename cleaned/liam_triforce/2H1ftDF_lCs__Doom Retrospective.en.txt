@@ -1,0 +1,2946 @@
+few words in the english language hold
+as much oppressive weight as the word
+doom
+four letters one syllable so much power
+sometimes it can be hard to look away
+from such a doom that exists in our
+world
+it's everywhere and that is exactly why
+id software allowed people to weaponize
+it
+in their little game from 1993 a
+reprieve from reality
+an outlet for releasing frustration you
+weren't facing
+death or destruction you were bringing
+it it was very much worthy of its title
+prior to this game doom was a scary
+prospect
+but practically overnight the first
+thing that came to mind was someone used
+the word was
+you guys want to play doom in fact a lot
+changed overnight when doom came out
+that clip from friends is one of many
+examples of how doom became a household
+name in the 90s
+it was being referenced in all sorts of
+different media it was being played at
+work and slashing productivity
+its multiplayer games were crashing
+networks at universities all over the
+place
+at one point it was installed on more
+computers than microsoft windows
+it was a phenomenon and i think we all
+know why
+doom was an exhilarating and challenging
+burst of creativity and excitement
+and it excelled at forcing the player's
+hand and thrusting them into the action
+but doom wasn't just about weaponizing
+its namesake
+throughout the series doom hangs over
+you and experiencing it
+escaping it or otherwise conquering it
+comes in many forms
+through dark and uncertain corridors its
+puzzling layouts
+daunting challenges and oppressive
+atmosphere doom was
+far more than what level designer sandy
+peterson once called the computer
+equivalent of guacamole
+in pretty much every iteration of doom
+weaponizing textbook despair and raising
+hell
+took some effort but it was so
+meticulous in crafting a fun experience
+that it made venturing through hell and
+back
+unforgettable this is a constant
+throughout the doom series
+its developers and designers are
+constantly looking for ways to mess you
+up
+you have to stay on top of your weapons
+your health your ammo all while
+desperately trying to navigate
+labyrinthian and atmospheric gauntlets
+and enemies overwhelm you at every turn
+with the odds stacked against you
+you have to turn the tables and make the
+demons fear you
+the way the series conditions you to
+this is where its genius
+truly lies in this video we'll be
+covering every main entry in the doom
+series
+i'll be dissecting each game to
+understand how its gameplay levels and
+everything in between
+utilize the concept of doom in both the
+player's favor
+and the games we'll be discussing the
+series evolution
+what it brought to the industry its
+legacy and how it has survived after all
+these years
+i'm liam triforce and this is a doom
+retrospective
+after prototyping a 3d engine in the
+early 90s its software released
+wolfenstein 3d in 1992
+and with it came major innovations in
+real-time rendering technology and game
+design
+with an unorthodox method of displaying
+3d environments for the time
+john carmack used raycasting to
+selectively render what the player could
+see from their field of view
+rather than everything around them this
+allowed wolfenstein
+as well as the 3d contemporaries that
+would follow to run
+smoothly on pcs of that time period the
+rest of the team used this engine to
+create the action game they'd wanted to
+make for a long time
+inspired by the early 80s dos game
+castle wolfenstein
+they built a game that was all about
+navigating mazes and killing enemies
+you'd find treasure and food to refill
+your health as well as keys for
+unlocking doors and proceeding onward
+through each floor
+it was crude but it was fast and it was
+unlike anything the industry had seen at
+that point
+the speed of its engine was maintained
+by its excellent gameplay
+although it had limitations limitations
+that the developers wanted to build upon
+in order to create something truly
+timeless for one
+wolfenstein 3d's levels are made up of
+rooms of equal height
+look at them as though they are dungeons
+in the original legend of zelda
+rooms that connect to each other and are
+spread across a single floor
+with keys strewn about to create a
+puzzle box of sorts wolfenstein is no
+different
+however this made it difficult to
+communicate level elements to a player
+effectively with routes for progression
+in zelda your route is ultimately clear
+even if the means of proceeding isn't
+in wolfenstein you're gonna find
+yourself checking every door to find
+your path
+oftentimes the halls of castle
+wolfenstein will lead you to dead ends
+with
+treasure for score and extra lives lying
+around both of which the industry was
+slowly evolving away from
+as home consoles and pcs became better
+homes for games than arcades
+and as games shifted away from the
+arcade conditioned high score philosophy
+what i think the designers strove for
+most was giving each level identity
+beyond unique art on the walls
+an escape from those boxed in series of
+corridors
+thankfully john carmack's upgrades to
+the engine allowed for this to become a
+reality
+once dubbed the doom engine and later
+idtech 1 graphical trickery enabled the
+engine to simulate different levels of
+elevation in a level when in reality the
+game existed solely on a flat 2d plane
+this is why the game will automatically
+land your bullets in enemies that appear
+to be above you
+walls and floors could also move to
+shift in accordance with scripted
+sequences and there was an actual
+lighting solution this time
+the team at id software poured their
+blood sweat and tears into doom
+adrian carmack and the other artists
+were sculpting clay models of the
+enemies
+taking photos of them at different
+angles and creating 2d sprites based on
+those models
+john romero was crafting some of the
+most complex level designs that the
+engine could handle
+to the point where his fellow
+programmers then had to figure out
+equally complex ways to accommodate for
+the levels
+midnight december 10th 1993.
+the first episode of doom was uploaded
+to the internet as shareware
+with the full game available for people
+to purchase directly from id software
+if they so desired and you all know the
+rest
+the game is nearly 30 years old at this
+point but i still think doom holds up
+scratch that it doesn't just hold up it
+kicks ass
+it is crucial to the history of video
+games and nothing ever aims to dilute
+its focus
+kill demons find secrets solve puzzles
+unlock doors
+it never compromises on that vision
+let's talk about why doom was such an
+important game in the wake of its
+release
+and why it deserves to be experienced
+today first of all
+you select the first episode pick your
+difficulty level and bam you're in the
+game
+doom makes itself known right away
+through bobby prince's metal midis
+and the game begins at steady
+communication of ideas right here
+the first level of doom is painfully
+bare bones at first glance
+but it establishes the cornerstones of a
+doom level in a straightforward and
+subtle manner
+the first area is empty with no enemies
+in sight with three paths for you to
+take
+if you head straight you'll run into
+your first possessed soldiers but if you
+head left
+you'll be rewarded with a suit of armor
+that will cut down the amount of damage
+you receive from enemy attacks
+and the third path is a secret one of
+the first things a player's eyes will be
+drawn to upon loading in
+will be this open field just outside of
+the base there's a suit of mega
+armor sitting in a pool of toxic waste
+which will overcharge your armor all the
+way up to 200 percent
+giving you significant protection from
+damage for a long time if you can make
+it last
+a great way to kick start your journey
+and the secret path stacks you up on
+bullets and gives you a chance to sneak
+up behind the demons
+grabbing the armor however is dependent
+on finding a switch in the starting area
+that'll open a secret path outside all
+of this stuff
+informs you of what is possible in doom
+sure you may have a clear path forward
+but
+being well equipped for the journey
+ahead isn't always guaranteed
+as such you'll need to explore and think
+outside of the box
+check every nook and cranny and you'll
+be rewarded with new weapons ahead of
+their intended introductions
+and power-ups which both give you an
+edge in combat
+this will also intimately familiarize
+you with the level in front of you
+the act of which will become a recurring
+theme at the beginning of each level
+you'll have no idea where to go or what
+to do
+but by the end it'll be like you've
+lived there
+the game continues to prepare you for
+the road ahead in the second level
+you're introduced to key cards
+one path is locked and the other leads
+into a room with the key card you need
+surrounded by enemies
+the path forward also establishes how a
+level's layout can organically drive the
+action in doom
+all it takes is a swarm of imps in a
+tight space to get the player to start
+making split-second decisions
+doom's combat channels that primal shoot
+anything that moves
+instinct but it is equally methodical
+it's about picking the right tool for a
+job
+whilst you strategically conserve ammo
+for the strongest enemies in the
+toughest encounters
+it's a pretty engaging loop even today
+because it's either you or your enemy
+if you get hit that's on you you need to
+be prepared for anything
+and you'll need to either scour for
+health and armor pickups
+or push back harder than them circle
+strafe around them use your surroundings
+as leverage
+know the best ways to deal damage you
+get the idea
+you're always moving and you're always
+thinking but levels are by far the most
+important factor in doom's combat
+and they are the reason doom on the
+whole has stood the test of time
+locking you into a room as you acquire a
+new weapon or shutting the lights off
+after grabbing a key card
+forces you to think on your feet
+navigating claustrophobic maze
+especially in the dark
+means anticipating an ambush from around
+every corner
+this conditioning process only becomes
+more relevant as you proceed
+and the level designs become even
+crazier each episode starts you off with
+a default loadout but they don't
+compensate for this in enemy placement
+at all
+meaning that you immediately have to
+start shooting and hunting for better
+guns
+at the beginning of episode 2 you're
+introduced to portals which adds an
+entirely new layer of complexity to
+solving these labyrinths
+suddenly it's as if two separate levels
+can exist at once
+and they intersect with each other
+thanks to the key cards and while you're
+figuring this all out
+they're throwing pinkies and soldiers at
+you lots of them from here they go hog
+wild
+the second level of episode 2 has a
+cluttered and elaborate containment area
+linked to a central hub that feels like
+the uac attached their building to a
+temple in hell
+and this central hub also branches off
+into a series of segmented areas with
+three key cards
+and plenty of secrets because of the
+nature of the level
+enemies aren't nearly as relentless but
+they can mess you up from across
+long distances if you let your guard
+down the third level however is the
+exact
+opposite it's a claustrophobic winding
+maze with plenty of enemies that force
+you to act
+quickly and effectively and the deimos
+lab continues to merge the uac into hell
+creating a mixed gauntlet of everything
+you've learned
+the creativity never seems to die down
+as the game ramps up in challenge
+if there was ever a time to put your
+pathfinding and resourcefulness to the
+test in finding secrets
+it'd have to be in episode 3. when i
+said that doom asked you to put work in
+before you could rip and tear
+i meant it boss enemies become regular
+goons by this point in the game
+and ammo doesn't grow on trees so you'd
+best know why you're using each weapon
+and how much ammo you're gonna need to
+stave off the armies of hell
+the levels themselves brutally sell this
+balance you need to strike
+there are times where you'll need to
+choose the most efficient path
+navigate a maze-like wasteland with dead
+ends that each hold pieces of the
+level's puzzle
+complete sandboxes clear gauntlets and
+all while the demons continue to
+relentlessly pursue you
+some pursue you a little too closely i
+really hate lost souls
+especially when they're in large groups
+because they swarm you like little
+mosquitoes
+but otherwise i have a blast solving
+these levels
+and they serve as proof of how puzzling
+level design can organically create
+tension
+dictate pacing and drive combat in spite
+of its age
+the level design of doom is a master
+class in creating enthralling and
+creative fps levels
+they obviously don't fit the pace of
+every game but the lessons are universal
+in fact doom is one of the main reasons
+i am so passionate about level design
+and not just because it was one of the
+first games i ever played the levels
+communicate so much about the game and
+carry the fun through to the end
+thanks to these levels doom's primal and
+fierce combat loop is conveyed as
+something that needs to be treated
+like a game of chess in which you need
+to use the right pawn for a job
+in an uncertain landscape and in this
+case your opponent
+is the level one of the key components
+in creating a good first person shooter
+from a modern perspective
+is making the shooting feel good i mean
+i probably didn't need to tell you that
+but something that i feel they must also
+do is let the levels dictate how the
+shooting takes place
+simple or primitive shooting mechanics
+especially in doom's case
+can only thrive in an environment that
+allows them to do so
+let me give you an example from a more
+recent game you might think that call of
+duty zombies was so successful because
+it just gave players an opportunity to
+turn their brains off and shoot
+but the mode is way more intelligent
+than you'd think
+sure you'll be shooting zombies by the
+thousands with no nuance or variation to
+its core combat
+but without juggernog just two hits is
+enough to kill you
+even with juggernog affording you five
+hits one swarm is all it'll take to send
+you to an early grave
+so you'll have to plan accordingly
+navigate effectively around the map to
+avoid getting cut off by zombies
+think two steps ahead communicate with
+your teammates use your weapons
+strategically while preserving resources
+and most importantly watch your back a
+lot of planning and thought goes into
+surviving for as long as possible
+it's not just a shooting gallery and you
+can trace the origins of this design
+philosophy
+straight back to doom mindless on the
+surface but
+attentive and strategic as you learn the
+rules of the road
+of course it was their first attempt at
+fleshing out a game of this kind
+there were bound to be missteps certain
+levels are a bit
+much and they go overboard with their
+complicated layouts
+the unholy cathedral in episode 3 is an
+endless maze with so many moving parts
+that a puzzle box with intelligently
+implemented combat spaces
+turns into okay everyone's dead where do
+i go
+and then you spend 10 minutes retracing
+your steps before you find the one path
+you missed
+this is perhaps the greatest weakness of
+old school doom's level design
+the map you can access is rudimentary
+and only conveys so much information
+so in the more complicated stages you
+may find yourself walking through the
+same hallways you've already visited to
+gather more information
+and then you get lost and have to
+remember everything on the opposite side
+of the spectrum
+i have a strong distaste for the added
+4th episode in the ultimate doom
+thy flesh consumed the levels are
+cluttered with enemies and the terrain
+is
+unforgiving any inspiration that i can
+draw from its flexible level designs
+are undermined by the pits you have to
+cross while fighting barons cackos and
+these goddamn mosquito monsters
+just a barrage of [&nbsp;__&nbsp;] on my screen all
+at once genuinely there are some great
+ideas in these levels
+this central hub full of enemies
+connects to tightly packed areas that
+have keys lying in wait
+and it all loops back around once you
+can memorize where you've been and then
+you have these massive hell cities with
+multiple buildings to search
+however doom thrives when its level
+design directly inspires combat
+whereas the level design in episode 4
+actively works against it
+i can barely keep track of what's under
+my feet or the walls that surround me
+let alone the demons i'm trying to kill
+if you ask me and i know you didn't but
+i'm gonna say it anyway
+sigil is what episode 4 should have been
+in 2019
+john romero came back to doom and
+designed his very own unofficial episode
+which would later become official in the
+bethesda published source port on
+consoles
+the imagination of doom's sinuous design
+is heightened by romero's decades of
+experience with the genre
+take a look at this level you have three
+paths to take from the very beginning
+and while you have to do them all
+eventually
+it later becomes an endurance run of
+memorization and calculated movement
+you also have a motley crowd of level
+shapes and layouts tense lighting
+terrifying corridors intelligent enemy
+placement in comparison to episode 4
+a perfect amount of challenge for
+testing even the most seasoned of doom
+players
+and for demonstrating once more how
+doom's combat can shine brightest
+in the situations that a designer can
+create
+sigils existence in and of itself is
+hard evidence of doom's legacy
+because of the formula that had been
+established doom's engine in combat
+provided up-and-coming game designers
+with endless possibilities
+so then came the mods and the wads once
+upon a time
+i said that there were plenty of
+community mods and maps available for
+half-life 2 thanks to the source engine
+doom mods make the number of mods for
+hl2 seem
+tiny in comparison i won't discuss these
+mods in full detail because
+doom mods exist in their own world
+separate from the context of the
+series's evolution
+but they absolutely represent the legacy
+of this game
+brutal doom in particular feels almost
+like an oddball reimagining of the
+original game
+rather than just an ultra violent
+upgrade weapons are reworked
+and enemy ai and attack patterns have
+been rewritten to intensify the core
+combat
+loop there are a lot of mods and if you
+enjoy doom in any capacity
+its software's episodes are only the
+beginning that said
+id software did create a proper sequel
+to doom in the form of doom 2 hell on
+earth
+although it feels more like a cross
+between a sequel and an expansion
+i'll explain doom 2 focused primarily on
+expanding level sizes thanks to
+advancements in the engine
+meaning more demons more boss enemies
+amongst regular demons
+and more possibilities for hiding keys
+it only added one new weapon the super
+shotgun
+and a few new enemy types including the
+mancubus revenant pain elemental and the
+god forsaken archville
+the new demon types as you'd expect
+increase the variety in combat and level
+design
+and make no mistake the super shotgun
+may be the only new weapon but
+it quickly becomes the most reliable one
+in the entire game
+tons of damage and plenty of ammo to
+draw from despite it using two shells
+per shot
+the new demons counteract its
+devastating power therefore introducing
+a new way to balance your weapon
+strategy
+aside from that the basic combat pattern
+goes largely unchanged
+what does instill innovation in this
+pattern is the focused level design of
+doom 2.
+levels often have discernible theming
+even more so than the original game
+you have the uac facilities that show
+you the ropes followed by the expansion
+of both sides and ideas as you connect
+the dots in a jungle of halls and towers
+my favorite levels take place in the
+city because you have a ton of buildings
+in an enclosed space that are separate
+by design and appearance
+but connected through key cards portals
+and shortcuts
+that and there are demons overlooking
+every corner of the city so there's
+nowhere to run
+so much thought and consideration went
+into these levels and this continues
+into hell
+barrels of fun and the monster condos
+serve as the most poignant examples
+more so the monster condo as its areas
+are themed after rooms you'd find in a
+mansion and puzzles fall in line with
+that description
+the other level that certainly makes a
+name for itself with its central idea
+is the chasm i don't think i need to say
+it but
+this is probably the worst level in doom
+2 by a long shot
+remember episode 4's tricky platforms in
+hellish enemy placement
+well imagine that distilled into a
+single level and cranked up to 11.
+just re-watching this footage is giving
+me anxiety i can remember how frustrated
+i was with the thin past and the lost
+souls
+and i remember getting lost and having
+to trek all the way back through the
+same paths i'd already traversed
+this should be a textbook demonstration
+of how easy it is to get lost in levels
+this big
+and this becomes especially apparent as
+the game draws to a close
+their goal of making bigger levels was
+certainly achieved but in levels like
+the chasm
+you begin to wonder if that goal was
+justified doom 2's best levels are
+densely packed and make great use of
+their size
+whereas levels like this are bloated and
+confusing
+the game at the very least has an
+astounding conclusion for the time
+period
+the icon of sin is intense due to the
+terrain and the sheer amount of enemies
+throwing themselves at you and it's hard
+to maintain patience
+and while all of this is going on the
+music is nothing but a faint
+ominous whistle
+doom 2 is a great sequel even if i use
+the word sequel loosely
+it feels more like a definitive version
+of the original game with greater
+theming
+proper design cohesion more enemies and
+a more powerful version of the same
+engine
+however the january 1995 issue of next
+generation magazine
+sum the game's circumstances up better
+than i ever could
+now that the first person interface has
+become the design of choice for the
+entire industry
+id will need to find new innovations or
+it will quickly find its playing
+catch-up in its own game
+niche so what did they do
+they made quake but first a brief
+intermission as we asked the age-old
+question
+can it run doom in the 90s doom was
+something that was best experienced on a
+pc
+but home consoles where the vast
+majority of gamers played during that
+time period
+deserved a chance to have doom this
+resulted in a slew of home console ports
+that all aimed to give players that
+chance
+with varying degrees of success
+so just for fun let's take a brief look
+at the history of console doom ports
+the best console version of doom to
+release in the 90s if you ask me
+is the playstation version in one
+package you get doom and doom 2 with
+enhanced graphical effects
+and a terrifying soundtrack composed by
+aubrey hodges
+who would later go on to create a
+bone-chilling score for doom 64.
+more on that later doom on the
+playstation was an entirely unique and
+worthwhile experience
+transforming each encounter and every
+hallway into an unpredictable bout with
+demons that can easily overwhelm you
+the atmosphere completely shifts and it
+makes those tense moments from the
+original dos version
+that much more horrific speaking of
+horrific
+the sega saturn version was based on
+this port but it was horrible
+it was originally going to use a
+hardware accelerated engine that would
+deliver the definitive console port of
+doom
+but id software denied the use of this
+engine due to the texture distortion
+that occurred
+thus forcing the developers to use
+software rendering and causing the end
+result
+to have an unplayable frame rate still
+due to it having the finesse of the
+playstation version i guess it's
+technically better than the 3do port
+this one has an interesting history
+developed by art data interactive
+it was promised to be an ambitious
+conversion with more content and
+graphics superior to the dos version
+but due to uh mismanagement
+a sole programmer rebecca heinemann was
+contracted to complete a port of the
+game
+in 10 weeks the soundtrack was
+re-recorded by the ceo of art data and
+his band in a garage
+and the end result sounds pretty good
+and the engine was modified and
+optimized to the best of rebecca's
+abilities in the time that she was given
+the end result was simply put impressive
+for being completed in a 10-week
+deadline but
+definitely not the port that was being
+hyped up back then
+if you'd like to learn more rebecca
+discussed the full story in a video
+i'll leave a link to that in the
+description each console port has its
+quirks and
+nearly all of them are missing content
+the 32x version looks and runs well but
+it has music that sounds like somebody
+emptying their
+bowels
+this is not the fault of the genesis
+sound chip this is just
+poor utilization of it take a listen to
+the kick-ass metal soundtrack of thunder
+force 4.
+this is the kind of stuff that only the
+genesis was capable of back then
+and it's a shame that the doom
+soundtrack couldn't be translated well
+the jaguar version was developed by id
+software themselves
+and by all accounts it's a great port
+but rather than having butchered music
+there isn't any music at all during
+gameplay the super nintendo and game boy
+advance ports are both comparable
+and they both have a low resolution and
+inconsistent frame rate the low
+resolution is more tolerable on the gba
+smaller screen
+and both of these ports especially the
+super nintendo port
+were astounding technical achievements
+when they were released
+they definitely laid the groundwork for
+what was possible when doom's source
+code was released to the public
+as technology got better console doom
+ports would eventually become viable
+ways to experience the game
+with the 7th and 8th generation ports by
+nerve software
+being excellent equivalent options for
+those without access to a home computer
+although for a game like doom you don't
+necessarily need a video game console
+in 1997 it released the source code for
+doom
+and thus began the era of can it run
+doom
+in which skilled programmers ported the
+game to
+anything with buttons and a screen
+printers an atm
+a thermostat a calculator even a
+pregnancy tester can run
+doom truly we are blessed to exist in a
+timeline wherein you can find out you're
+pregnant
+and play doom on the same device
+with all that said what is the best way
+to play doom today
+well there are a ton of source ports
+available on pc right now
+if you'd like to play the game in its
+original unaltered form with
+customizable controls
+then your best option is chocolate doom
+it aims to be as accurate as possible to
+the original dos release
+even maintaining bugs found in that
+version for the sake of the video
+this is how i recorded all of my footage
+for doom and doom 2
+and it's usually how i prefer to replay
+the games today
+otherwise most people swear by gz doom
+it is fully customizable inside and out
+supports high frame rates and almost any
+mod that you can think of will work with
+it
+including sigil in fact the config file
+tells you to use gz doom
+for years it's been the go-to source
+port for plenty of people
+however the more recent and official
+unity port has come to rival it
+regardless you have plenty of great
+options
+quake was id software's first truly 3d
+game
+complete with jumping 360 degrees of
+vision and multi-level layered
+structures and levels that weren't
+possible in doom
+it carried an unsettling yet
+unmistakable atmosphere with it
+beautifully and terrifyingly evocative
+of lovecraftian horror
+it was a great game and it sent
+shockwaves throughout the industry
+up until this point any game that
+attempted to imitate doom or flesh out
+the core of its identity
+would be perceived as a doom clone quake
+changed everything the term first person
+shooter would be adopted
+the wasd mouse combo was popularized
+and thus began a new era for the genre
+and the genre would expand and transform
+as it incorporated elements from
+adventure games
+rpgs stealth games and more until the
+first person perspective became just
+another means of delivering games
+as the years went by designers were
+constantly finding new ways to create
+shooters half-life's unbroken narrative
+was carried through to the end with
+scripted sequences
+breathing life into the black mesa
+research facility and the resident's
+cascade that started it all
+everything unfolded before your very
+eyes without it ever taking control away
+from you
+but on top of that it involved the
+player in problem solving in order to
+proceed
+forcing them to assess the world around
+them and think differently about how to
+approach situations
+and then the full-blown modernization of
+the first-person shooter genre as we
+know it came along
+halo combat evolved this game
+demonstrated how a decidedly linear
+shooter could differentiate its levels
+with varied encounters
+and colossal enemy bases that you'd have
+to storm either on foot with strategy
+or with a high-powered vehicle it also
+had a strong focus on its weapons
+you could only carry two weapons at a
+time but each of them had their own
+distinct purpose
+and they can benefit you when used
+effectively it's an adaptation of what
+made the combat of doom work so well in
+the first place
+and you have to play aggressively in
+order to obtain the more powerful
+weapons at a level
+it's all about thinking critically
+resourcefully and carefully
+although the game was unquestionably
+straightforward from beginning to end
+the game asks you to consider so much
+and that careful consideration
+the planning that goes into storming a
+base or taking down hordes of elites
+is what kept halo alluring throughout
+its run with bungie
+right up to the fall of reach as
+shooters continued to innovate and
+prosper in their own ways throughout the
+2000s
+shooters like doom and quake were slowly
+but surely left in the dust
+games were constantly iterating on the
+conventions that doom established
+here are some examples perfect dark had
+a freeform and interconnected objective
+system
+itself an extension of rare's other
+revolutionary shooter goldeneye
+an objective system was a flexible and
+dynamic way to replace finding key cards
+in a level
+you were meeting ever-changing criteria
+in order to advance
+finding the figurative keys to proceed
+rather than literally
+half-life 2 allowed its players to take
+control of a detailed physics engine to
+solve puzzles kill enemies
+well do just about anything really halo
+implemented a regenerating health system
+to keep its pacing in check and in order
+to assist players in sharpening their
+decision making
+things were moving pretty fast when doom
+was to make its triumphant return and
+show the new guys how it's done
+it needed to either rethink the fps
+genre or stick to its guns
+and modernize its core gameplay doom 3
+did neither of those things while the
+game was commercially successful
+i don't think it's a stretch to say that
+it became a footnote in both doom's
+history and the genre's history
+today it finds itself sandwiched between
+the legacies of both of its direct
+competitors that year
+the two big h's but it is an important
+game to the legacy of doom
+it made mistakes mistakes that future id
+software designers
+would take into account the game's
+opening closely follows in half-life's
+footsteps
+almost too closely like you're given
+ample time to explore the uac and learn
+about the experiments they're running
+but then you face a cataclysmic event
+that forces you to trek back through the
+halls of the facility
+learning and becoming properly equipped
+as you do so
+it's uh it's half-life to a t i mean i
+guess you can play super
+turbo turkey puncher 3 in this game
+can't do that in half-life
+if nothing else the game's opening is a
+phenomenal demonstration of the engine's
+technical prowess
+the lighting can powerfully accompany
+any mood the designers want to set
+a pentagram can suddenly illuminate a
+dark room while the hideous colors of
+hell seem to pop
+and the shadows are strong so strong in
+fact that they are actually part of the
+game's design
+much like the flickering lights or
+sudden power outages in the original
+doom
+here's what i mean the shadows in this
+game are so thick
+that you'll need to use a flashlight in
+order to see anything
+this incentivizes exploration in a
+pretty unique way
+and while you're checking dark areas for
+goodies you never know what might be
+lurking in there waiting for you
+doom 3 is a survival horror game by
+trade and it does a lot with that
+moniker
+there's no music in most instances
+meaning the only sounds to accompany you
+are the ambient sounds of the uac
+and the footsteps of nearby demons it
+keeps you on your toes
+and you'd better be prepared because the
+combat of doom 3
+is a nice blend of old school doom and
+grounded resident evil-esque combat
+your starting weapons are intentionally
+underpowered for most of the game
+the pistol has a low firing rate and
+does minimal damage and the shotgun
+needs to be almost crammed right down a
+demon's throat in order to be most
+effective
+yeah i know that's how shotguns work but
+it's not nearly as lenient as it was in
+the original doom games
+where you could use it as a rifle if you
+wanted to if you're even a touch too far
+away from your enemy
+it'll take a few shells to kill them
+even the smg is pretty
+weak it has a large clip but it chews
+through ammo
+although the game won't overwhelm you
+with enemies relying on these weapons
+which you'll often need to do
+makes micromanaging multiple demons
+especially in dark and claustrophobic
+spaces
+much more difficult however the caveat
+to all of this is that they are
+excellent for conserving ammo for your
+more powerful weapons like the chain gun
+rocket launcher and plasma rifle so that
+when you're faced with the more
+difficult and harrowing battles
+you'll have awesome weapons to rely on
+as a reward for toughing it out
+this keeps the game tense in most areas
+and because you need to push forward in
+order to deal the most damage with
+weaker weapons
+you'll be putting yourself in harm's way
+more often which incentivizes thorough
+exploration with your flashlight
+my favorite aspect of doom 3's survival
+horror focus actually ended up being the
+flashlight
+i mentioned how effective it is in
+checking the shadows but there's
+something else that keeps things spooky
+in the original game you couldn't have
+your flashlight and gun equipped at the
+same time
+this means that in battles that take
+place in almost pitch black darkness
+you'll have to rely on the muzzle
+flashes of your weapons the sounds a
+demon is making
+and your own memory in order to survive
+this is something that makes doom 3 a
+uniquely anxious game to experience and
+i mean that in the best possible way
+the bfg edition attaches the flashlight
+to your weapons which
+tears down a lot of the horror the
+darkness in doom 3 created
+so i'd personally recommend playing the
+original version on pc
+or xbox that is
+if i were actually able to
+wholeheartedly recommend this game
+because i don't think i can doom 3 may
+have an excellent combat loop
+but it doesn't carry the game to the end
+these industrial hallways that i've been
+showing you make up about 90
+of the game you occasionally have to do
+some pathfinding or solve a puzzle but
+most of the game is just killing demons
+at the same pace in the same locations
+the hell levels are great but you have
+to wait until the end of the game to see
+them
+the story feels pretty thrown together
+with none of the nuance that made
+half-life the game that it was
+i can't remember the name of a single
+character from this game and i can
+barely remember the events that led up
+to the marine entering hell
+it feels like a story only existed so
+that they can string together gameplay
+elements and levels
+at first i thought the pda could have
+given me more of a reason to become
+invested in the game's story but
+it ended up being one of the worst
+aspects of this game
+essentially there are audio logs strewn
+about the world of doom 3 that contain
+passcodes for ammo lockers the lockers
+themselves are immensely useful as they
+contain supplies but you can only find
+out the code for unlocking them after
+listening to each
+individual audio log entry all the way
+through
+it'd be nice if you could listen to them
+and commit them to memory as you venture
+towards them
+but oftentimes the audio logs will be
+placed right in the vicinity of the
+storage locker
+forcing you to sit around and wait for
+the code to be spoken
+it'd be nice if the audio logs were
+either more informative as parts of the
+game's lore
+or if they were the only pieces of story
+you could really get like in metroid
+prime
+but most of them discuss things that are
+completely irrelevant to you
+or your current situation imagine if
+doom 3's different areas
+not that there are many different areas
+all told a story you could watch
+unfolded remnants
+such as the corpses strewn about broken
+machinery and escape demonic experiments
+in the vein of half-life's questionable
+ethics chapter
+audio logs would inform you of what
+happened in the area giving you context
+for the new enemy you'd find yourself up
+against
+kind of like the faison mines in metroid
+prime once again
+but unfortunately none of that was
+attempted
+all of this makes doom 3 a very dull
+game
+i wish i could be more excited about
+slicing up a powerful demon with a
+strategic use of the soul cube
+or feel satisfaction when i managed to
+clear out a dark room with nothing but
+my intuition to guide my bullets
+but the truth is the game's best ideas
+are flattened and stretched across its
+run time like a rolling pin to a firm
+ball of dough
+and what's saddest about this game is
+that its best elements had already been
+done before
+in doom 64.
+released by midway games in 1997 doom 64
+was a terrifying take
+on the core gameplay of doom its enemies
+were powerful
+its lighting was consistently eerie its
+art direction and setting offered
+anything but comforter familiarity
+and its levels would confuse and squeeze
+the life out of the player
+often using more complex scripting than
+the original doom games to change the
+structure of levels
+as you find keys and press switches new
+problems begin to unfold before your
+eyes
+the levels in doom 64 are so intricate
+there are so many paths to take and so
+many routes to remember
+and no two levels have the same shape
+and while you're exploring the strongest
+demons storm through the hulls hunting
+you down
+you'll hardly know what to expect the
+game is constantly trying
+its damnedest to crush you under the
+weight of its winding labyrinths and
+brutal combat
+and while you're trying to stay alive
+and make it through levels the game's
+atmosphere doesn't give you much hope or
+pushback
+it is unnerving to say the least you're
+walking through abandoned castles and
+cities in hell
+with ambiguous environmental
+storytelling to back them up
+one of my fondest memories with this
+game being spooky as all hell
+pertains to the level dark citadel you
+have this central lap that you run with
+faint light coming from the windows
+and there are rooms adjacent to this
+hallway but in those rooms our bodies
+strung up on the walls dark traps a
+library maze
+and enemies waiting around corners some
+of them just
+wander these dimly lit halls it's really
+creepy
+it just goes to show you how effective
+minimalistic storytelling can be in doom
+and what doom 3 could have done instead
+adding to the horror
+you also have the utterly petrifying
+soundtrack courtesy of aubrey hodges of
+doom ps1 fame
+the drones in this game are harsh
+industrial
+and really [&nbsp;__&nbsp;] nasty one of the
+songs even samples a baby
+crying
+aubry is really good at making me
+squeamish and i really miss his work on
+doom
+when you pair this significant upgrade
+to the design of doom with doom 64's
+knack for horror
+you get what i believe to be the true
+doom 3.
+it manages to introduce genuine fear
+into doom without compromising on its
+dna
+it pushes you to earn that carnage that
+the series is known for allowing the
+player to unleash
+if it's pushing you then you push right
+back
+and that is what doom is all about it's
+not perfect
+it has a ton of levels which puts a
+damper on its effectiveness as you inch
+closer to the end of the game
+these levels are all well designed but
+it becomes harder to appreciate them as
+you go through the same motions over and
+over again
+especially because this is the third
+doom game in this style
+truthfully it may have been a result of
+the dry cut formula that many shooters
+were drawing from
+which as i discussed was changed and
+built upon in future fps games
+that and due to the length and challenge
+of certain levels being stripped of your
+weapons and sent back to the beginning
+like the original doom games
+is more frustrating that it is
+justifiably punishing
+there's also an enemy that shoots out
+lost souls like a machine gun so
+i'm gonna have to automatically dock
+points off of this game it's easy to
+draw comparisons between doom 64 and
+quake
+because quake accomplished similar
+things but doom 64 does so much with the
+limitations of its engine
+making it an impressive game for totally
+different reasons
+oh and one final thing of note many
+people played this game back when it
+came out
+and one of those people was a future
+game director
+named hugo martin i wish hugo mock was
+my dad
+robot was my dad was my dad was my dad
+was my it was the first doom game he had
+ever played and he appreciated how it
+kept the player on their toes
+he'd take the lessons he learned as a
+fan and developer of games with him
+when he eventually joined id software
+and reintroduced doom to the world
+along with marty stratton and the team
+however
+it would take quite a while for that to
+happen
+after doom 3 the series entered its
+second hiatus
+doom 4 was alluded to and announced
+between 2007 and 2008 with john carmack
+inferring that the gameplay would be
+more in line with the classic doom games
+it then entered development hell both
+fans and developers at id
+agreed that the game that it was shaping
+up to be wasn't doom
+it was a cinematic scripted story-driven
+shooter that drew
+unfavorable comparisons to call of duty
+and not many people at id
+including creative director kevin cloud
+were feeling very
+confident in it the game was being
+developed during a relatively bleak era
+for
+shooters the call of duty series which
+once had honorable roots
+became an annualized franchise
+delivering game after game of the same
+old
+[&nbsp;__&nbsp;] at one point it delivered cinematic
+and scripted gameplay with unparalleled
+finesse
+and i'll cite call of duty 4 as a prime
+example modern warfare had something to
+say about
+war and it contextualized its combat and
+its pivotal moments in such
+beautiful ways but eventually this
+passion dried up
+very minut changes were being made to
+the core gameplay every year
+and that intelligent yet straightforward
+level design framework was being milked
+dry
+you'd be hard-pressed to find die-hard
+fans of call of duty ghosts or advanced
+warfare
+that said the franchise still makes a
+shitload for activision
+setting records with every new game and
+generating billions of dollars in
+revenue every year
+and of course everybody wanted a slice
+of that pie
+it got to the point where other
+franchises were being corrupted by the
+late 2000s early 2010's fps checklist
+quake 4 the turok reboot the later
+battlefield games
+medal of honor that one still stings
+first person shooters dominated a
+quarter of all video game
+sales by 2016. these games were gonna
+print money regardless
+but in the end they all borrowed
+mechanics from each other
+meaning that new games in the genre
+blended together
+what the genre needed was a
+reintroduction of elements from the past
+the old school fps formula was malleable
+as proven by the games that evolved from
+them
+in an oversaturated market of games all
+trying to do the exact same thing
+the old had an opportunity to become new
+again and to be honest
+doom and it's 90s contemporaries always
+held their own charm
+despite being the first of their kind as
+shooters evolved further and further
+away from finding keys and non-linear
+mazes
+and introduced concepts that became
+mainstays like reloading
+regenerating health and
+rollercoaster-esque scripted level
+design
+these old-school shooters slowly began
+to have a place in the industry again
+and the talented people at machine games
+would be the first to prove it
+wolfenstein the new order was a game
+changer when it came out
+it managed to elegantly blend old and
+new fps tropes into one coherent game
+you had maze-like level design with
+health and armor pickups to find
+integrated into a stealth system that
+kept encounters dynamic
+a skill tree that rewards you for
+finding your own playstyle rather than
+mindlessly allocating skill points to
+different branches like so many other
+games from the 2010s
+you could carry as many weapons as the
+designers allowed and
+dual wield pretty much all of them but
+you also had mechanics like ads
+and reloading to maintain the game's
+frantic yet calculated pacing
+and best of all you had the story they
+managed to incorporate this emotional
+narrative into a game that is
+unabashedly and hilariously violent
+the game was brilliant and it proved
+that there was still fight left in the
+fps genre
+it came out in 2014 which was also the
+year that doom 4 was finally re-revealed
+at quakecon
+the fps renaissance was upon us and we
+were about to find out why
+doom 4 was re-titled simply and boldly
+as
+just doom and it received a standing
+ovation at quakecon 2014 behind closed
+doors
+before finally being shown to the public
+at e3 2015
+i had my reservations as i'm sure many
+of us did back then
+i thought the glory kill system was
+hokey and i wasn't sure of the gameplay
+itself
+but i appreciated the return of the key
+cards and puzzle box level design
+as well as the game's sense of humor
+regardless
+all we could do from then on was wait
+about a year later
+the game came out i didn't have a pc or
+a console that could run it at the time
+but i started to hear great things about
+it the game wasn't just an
+ok reboot supposedly it was good
+really good suddenly i had an
+overwhelming urge to play this game
+was doom finally back after all these
+years
+i finally acquired the hardware
+necessary to play this new doom game
+later that year and without hesitation
+i began playing and then i beat it
+and then i beat it again and then i went
+for every upgrade
+and then i went for every collectible
+and then i went for every achievement
+and then i was replaying the game just
+for the hell of it needless to say
+they nailed it but how well
+let's take a look they are rage brutal
+without mercy but you
+you will be worse rip and tear
+until it is done
+the game's first moments are highly
+revered and for good reason
+it wastes no time whatsoever it makes a
+statement
+and it's really damn effective in
+showing you the ropes you awaken a
+coffin with a curious mark on it
+you smash a demon's head in and suddenly
+you're in the game you're shooting [&nbsp;__&nbsp;]
+up
+the game illustrates just how powerful
+you are with the prater suit being
+decorated with candles
+and your helmet carrying that same mark
+from the coffin the same coffin that
+people were bowing down to
+the game tries to communicate narrative
+to you but this new doom guy isn't
+having any of it
+in every doom game your motivation has
+simply been to kill demons
+you've never needed anything more not
+even in doom 3
+but of course they are the first to poke
+fun at needing justification for that
+matter
+this moment right here bridges into one
+of the sickest title drops in history
+i'm willing to take full responsibility
+for the horrible
+effects of the last 24 hours but you
+must
+understand our interest in their world
+was purely for the betterment of mankind
+everything has clearly gotten out of
+hand
+this introduction was a huge deal when
+the game first released
+and it still holds up pretty strongly
+today the team
+understood that first impressions were
+everything and rather than bloating the
+player's first minutes with tutorials
+and exposition
+we understand exactly what we need to do
+and we have assumed the role of the doom
+slayer
+when his reactions are in line with ours
+smash that urgent energy
+fist bump that action figure yeah
+we're one in the same while parts of the
+game are contradictory to its stance
+such as moments where they lock you in
+rooms with characters and you're forced
+to listen to the
+info-dump context on you a lot of this
+is masked by the game's cognizant tone
+and personality
+your character couldn't give less of a
+[&nbsp;__&nbsp;] about the ramifications of his
+actions and
+why should he all he knows is that the
+uac is harvesting energy from hell and
+that's no good
+in reality what context did we really
+need for doom back then
+none you'd only get bits and pieces of
+story as you'd clear each episode and
+that was all you really needed
+want more fuel they killed your beloved
+daisy rip and tear
+doom 2016's intro harkens back to that
+philosophy
+in the best possible ways this was
+refreshing not just for a doom game but
+also as a reprieve from the plentiful
+amount of heavily scripted shooters that
+were so far up their own ass the only
+thing they could give you a taste of was
+for the first time in years all you
+really needed
+was a gun and something to shoot
+speaking of shooting
+combat is also very effectively
+introduced in these first moments and
+it's here where i learned how crucial
+glory kills were
+to this game's design these were an
+adaptation of a mechanic that existed in
+doom 4's early days
+and they were sped up significantly here
+essentially when you shoot an enemy
+enough they'll stagger and start to glow
+signaling an opportunity for a melee
+finisher now before i say anything more
+these glory kills are a joy to watch
+that much was clear to me from the very
+beginning
+considering how tongue-in-cheek this
+game is over just about everything
+including the events of its own
+narrative these over-the-top finishers
+are creative
+hilarious and positively satisfying
+they are slapstick in nature as if the
+demons are made of play-doh but there
+are so many of them and they all carry
+the momentum of the game despite briefly
+taking the control away from the player
+you can stomp on demons like their
+goombas break their jaws sweep their
+legs slit their throats with their own
+[&nbsp;__&nbsp;] teeth
+even rip them in half completely a
+massive kudos to doom 2016's animation
+director shinichirohara for leading the
+weighty and impactful animation in this
+game
+and they don't just exist in the game
+for spectacle's sake hell no
+every time you land a glory kill you're
+guaranteed to be rewarded with a pool of
+health
+that may seem like a small detail but in
+heated battles
+killing demons in this manner could make
+the difference between life and death
+so when you're low on health you'll need
+to force yourself to look for a demon to
+kill
+this organically gets the player
+thinking about strategy and target
+prioritization in a fight
+when you're low on health you'll need to
+avoid the tougher demons and sort out
+the smaller ones for health regen
+you constantly need to be on the move
+and you constantly need to be making
+decisions
+the glory kills are effective and
+gratifying in this way as they force you
+to stay in the action when you're in
+danger
+rather than allowing you to run from it
+chainsaw kills serve a similar purpose
+although you are rewarded with pools of
+ammo rather than health
+and you need to be clever about your
+usage due to the thing's limited fuel
+supply
+every demon will take a different amount
+of fuel to kill and you should only have
+this thing on you when you need it most
+another element key to this game's
+combat are the enemies themselves
+if there's one thing doom 3 did really
+well it was differentiating attack
+patterns between enemies
+the pinky was terrifying in that game
+because it was much faster and jumpier
+than you could have ever hoped to be
+so you'd absolutely have to prioritize
+them before you could think about
+running
+doom 2016 fleshes out attack patterns
+even more so
+we've come a long way since the days of
+different wandering sprites shooting at
+you
+imps run and jump unpredictably hell
+knights will deliberately chase you down
+and deal significant damage with their
+slam ability
+soldiers exploit their defensive
+capabilities to catch you off guard
+pinkies will charge straight into you
+and throw off your combat rhythm if you
+aren't paying attention
+mancubai will melt you if you stick too
+close to them and barons use a mixture
+of strategies to trip you up
+this will innately get you thinking
+about weapon strategies
+a mancubus may be powerful but they are
+mostly stationary so you don't need to
+worry about using weapons that stagger
+often
+barons may be asking for some strong
+firepower while an explosive shot from
+the shotgun could satisfyingly clear out
+groups of common fodder
+this super shotgun is an incredibly
+reliable way of leading a full frontal
+assault
+even if it leaves you vulnerable to
+everything else and if you're afraid of
+being overwhelmed
+try keeping your distance with some
+rockets or a long shot from the goss
+cannon
+varying your weapon usage also keeps
+your ammo supply up across the board
+which further enables you to raise hell
+and not only that
+but cycling through your weapons during
+an encounter with a stronger enemy can
+also deal
+far more damage than just sticking to a
+single one take a look at this
+a hell knight comes out of nowhere i
+jump away from its first attack and then
+rocket ssg goss cannon boom he's gone
+sure i was able to do this because it
+was just the two of us but it serves as
+a testament to not only this game's
+beautiful grasp on arena combat but also
+how well
+knowledge of your arsenal can serve you
+in a fight which are both core elements
+at the heart of the doom series
+this is especially apparent in boss
+fights which quite literally boil down
+to shooting it until it dies
+you're not made of ammo and they'll
+constantly try to catch you if you ever
+slow down
+which in and of itself is an extension
+of the game's arena combat to begin with
+the spider mastermind in particular is
+pretty tense
+there are periods where touching the
+floor for too long could spell your end
+so you have to deliberately focus on
+shooting that weak point while platforms
+crumble underneath you and you
+desperately try to stay afloat
+again not unlike what the rest of the
+game has you doing
+you can also unlock weapon mods to
+further diversify your playstyle
+and you can upgrade the ones you like
+the most there are many ways to turn the
+tables
+and it all comes to a head in the game's
+final level waves of enemies closing in
+on you in swarms
+power-ups for when you desperately need
+a change of plan and some rapid-fire
+decision-making all make for some of the
+most liberating moments in doom
+truly you shouldn't have any reason to
+be afraid at this stage
+with everything the game has taught you
+the demons should be fearing you
+and what better way to empower the
+player in this moment than with some of
+mick gordon's soothing melodies
+i've made an entire 45 minute video on
+this topic
+i honestly consider it a companion piece
+to this retrospective because
+mick gordon played a significant part in
+defining this new era of doom
+he essentially created his own
+instrument to channel a unique type of
+hell into the music
+he transformed a brief that asked him to
+forgo guitars
+because he realized how important they
+were to doom and therefore
+he would emulate guitars with his new
+doom instrument mix a chainsaw with a
+low
+9 string guitar riff and eventually
+sneak it in wherever he could to give
+the player the psychological push they
+needed
+this only scratches the surface of what
+techniques he used and the soundtrack
+absolutely deserved every award it
+received
+once again lots of discussion in my
+video on the music of doom
+but the sheer anger in its composition
+completes the game's flow of combat
+you're jumping around the arena
+switching weapons rapidly to micromanage
+a ton of enemies at once
+and throwing yourself at them in dire
+moments to regain your health the game
+has beautifully introduced you to its
+rhythm
+and staying on top of everything and
+utterly desecrating demons is glorious
+violence in video games can be used
+effectively in so many ways
+you can use it as a means of disturbing
+the player making them laugh
+or as a form of payback when you are
+faced with a challenge
+so fierce or an enemy so daunting
+completely turning the tides and tearing
+them limb from limb
+will flood the brain with dopamine as
+you acknowledge that you were finally
+able to win
+and doom 2016 absolutely nails this
+it's you against the armies of hell but
+that's just fine
+combat is only half of what makes this
+game great though the game's level
+design takes us back to what made doom
+the game that it was
+you find keys across levels and pick up
+new weapons along the way
+but things are a bit more segmented this
+time although you'll still find enemies
+placed across each level
+this focused combat i've discussed
+usually comes from the game locking you
+in an arena or gore nest before you can
+proceed
+these are focused skirmishes that
+control the game's progression and
+difficulty but there's more you can do
+as things ramp up
+you can upgrade your weapons and their
+various mods with points accumulated
+from each level
+and these points can be allocated in
+order to decrease recharge times on mods
+and otherwise modify them for the better
+in order to kill demons faster
+let's run through how these points are
+unlocked first of all
+you can get them from doing designated
+challenges in each level
+some of these challenges actually loop
+right back around and feed into the
+weapon points
+once more as they ask you to find toys
+and upgrades around the level
+which already fed into your growth in
+combat others are about doing specific
+things in combat
+which can either be really fun
+challenges or killing a manchebus with a
+pistol
+yeah some of them trail a little too far
+off from the game's focused design
+sure i'm going to enjoy going for
+specific glory kills or hunting down
+every secret
+but i'm not going to enjoy going for
+ridiculously specific tasks that break
+the pace of the game
+it doesn't really matter though because
+there are plenty of other ways to keep
+your weapon points up if you're not into
+the challenges
+such as health armor and ammo upgrades
+weapon mod drones and crater tokens for
+upgrading your passive abilities like
+climbing movement
+radar capabilities and more and then you
+also have room challenges which upon
+completion
+unlock an enhancement that you can equip
+and level up by meeting criteria
+pertaining to said roon
+this continues to bring variety and
+strategy into a playthrough of this game
+as you customize your loadout to meet
+your playstyle's needs
+basically everything you do in this game
+feeds into your growth in combat in two
+significant ways
+once through the weapon points that you
+can rack up through everything you do
+and again through the things that you
+are actually doing because they
+contribute to a different kind of
+tangible growth
+it's an absolutely incredible and
+succinct progression system that makes
+playing through the length of doom
+2016's campaign
+feel wholly satisfying it also helps
+that the levels in this game are rad
+some of the best i've seen in a shooter
+of this ilk
+the foundry is a tall multi-layered
+complex that asks you to scale it for
+keys and gorness in a non-linear fashion
+and it's absolutely crammed with
+collectibles catanger sanctum has plenty
+of secrets too
+and it is interwoven as you explore more
+of it and find the colored skulls
+the argent tower is fun to climb but
+it's the ring around the tower with
+collectibles and upgrades that completes
+its design
+although things tend to drag towards the
+end especially if you've been going for
+all those weapon points and you've
+mastered most of the game
+combat still keeps things fresh and the
+act of exploring is always fun thanks to
+how clever id continues to be with the
+locations of their secrets
+doom 2016 on the whole was one of the
+most concisely designed games of that
+year
+and not only was it a return to form for
+the series it was an incredible
+reintroduction of what made first-person
+shooters fun during their earliest years
+like wolfenstein the new order it
+blended old and new fps sensibilities
+seamlessly
+and instilled creativity in the genre
+once more that same year we got
+overwatch titanfall 2
+prey and not long after new blood
+interactive came along and put out dusk
+of medieval and more
+whether you were looking for something
+retro or something modern shooters were
+back in business
+and id software weren't about to kill
+the momentum that they had created
+doom eternal was announced at e3 2018
+and as you could probably imagine
+i was ecstatic i just wanted more of
+that excellent gameplay loop they
+created
+bethesda's decision to support 2016
+through multiplayer dlc genuinely
+puzzled me
+as deathmatch was not the part of the
+game that critics and players were
+raving about
+i suppose they didn't feel they needed
+to push single-player dlc due to the
+existence of snapmap
+which allowed players to easily publish
+their own custom levels but its creation
+features were fairly limited
+i really wanted to see how id could
+expand on the solid foundation they'd
+built in 2016
+but i guess they saw a full sequel as a
+more viable option
+and it didn't take very long for me to
+understand why a couple months later at
+quakecon 2018
+we finally got to see footage of this
+game in action hugo martin and marty
+stratton once hoping that people would
+be receptive to their new take on doom a
+few years prior
+appeared confident in showing their new
+game off in front of their newfound fans
+they are so passionate about the work
+they do and we'll talk more about that
+later on
+but in this moment it was a treat to see
+that they were as excited as we were to
+see the doomslayer rise again
+i love this it's like his excalibur and
+you'll notice there's a little
+thing on the end there we call it the
+meat hook and you're gonna love what you
+could do with that thing
+it's it's totally my new favorite
+they uh they were right the elation in
+their voices coupled with the frenetic
+movement based gameplay
+made the wait for this game even more
+painful it was delayed past its original
+november 2019 release date
+finally arriving on march 20th 2020 the
+same
+day as animal crossing new horizons
+the explosion of crossover art and
+animation that came out of that
+made the global circumstances looming
+over us hurt a little less
+both provided me with that dopamine rush
+for very different reasons
+and made for one hell of an evening let
+me tell you it's a moment in doom
+history that i don't think we'll ever
+forget
+and it was made all the more special by
+doom eternal's title screen theme
+as i outlined in my video on the music
+of doom 2016's soundtrack called back to
+the first three doom games on occasion
+and adapted those riffs for that
+signature mick gordon style
+but the icon of sins whistle from doom 2
+went untouched and eternal
+bridging into a harsh return evocative
+of the guttural chainsaw guitar combo of
+the previous game's title screen
+it was an amazing way to welcome a doom
+veteran back to the series
+and things would only get better from
+here
+once again no time was wasted you're
+just plopped into the game
+and you must go forth and kill demons
+from there our first level is aptly and
+respectfully named
+hell on earth and what an amazing first
+level it is
+it is even more effective at
+communicating everything than 2016's
+intro was
+and yet it retains that resentful no
+[&nbsp;__&nbsp;] mindset
+do maternal may have a greater focus on
+its storytelling but that doesn't mean
+it isn't fully aware of how little
+upfront storytelling actually matters to
+this series
+like 2016 the slayer's actions once
+again accurately reflect how most
+players should feel about what's going
+on
+and these moments honestly speak for
+themselves
+the beast does does he not seek enhanced
+power
+gifts to aid him in his noble conquest
+perhaps in return for life you can't
+just
+shoot a hole into the surface of mars
+these moments only reinforce instances
+where the doomslayer actually appears to
+be invested in something
+since he shows little concern for most
+things if he is willing to kneel before
+a sentinel
+or create a backup of vega before nuking
+him in 2016's case
+i'm immediately willing to understand
+his logic like
+vega was a comforting neutral presence
+throughout doom 2016
+merely a tool at the disposal of the uac
+he wasn't responsible for hell being
+unleashed on humanity
+and therefore why should the slayer have
+to do away with him
+in eternal vega assists the slayer in
+the salvation of humanity and he once
+again provides you with company in a
+rather lonely journey
+while doom 2016 was certainly better at
+creating tension with its brooding
+atmosphere
+do maternal excels at making its most
+vivid landscapes feel lived in
+that's past tense by the way you can
+tell that these places were once
+bustling civilizations but
+have either been evacuated wiped out or
+are under siege by the forces of hell
+exaltia was once home to the royal
+sentinels but it's more or less a ghost
+town now
+a kingdom trapped in stasis but the
+green grass and stone towers are
+massively appreciated as an escape from
+the douro locations of previous doom
+games
+to a similar effect this is urdak it is
+both
+beautiful and haunting as if you are
+attempting to bring a life into
+something that wishes to remain dead
+and seeing as it is powered by a
+so-called purified form of argent energy
+this is a paradise that deserves to
+remain lost
+speaking of dead people necroval is
+perhaps the most disturbing level in the
+game
+samuel hayden walks you through the
+process of how human souls are sorted
+tortured tenderized and finally
+converted into argent energy
+a lot of its imagery is evocative of
+some of doom 93's creepiest moments
+like that moving wall of faces then
+you've got the city that's been overrun
+by the fleshy super gore nest
+the capital city of hell taurus nabad
+it's all quite a step up from the same
+uac hallways and jaws of hell that we've
+seen way too much of in doomed
+previously
+and these settings aren't just for
+telling a story or dazzling the player
+the levels in this game are more of what
+you'd expect from doom however they have
+been slightly streamlined to push
+players forward in mastering the game's
+combat system
+this might sound like a step backward
+but it is
+well justified and i'll elaborate weapon
+points can only be unlocked by clearing
+encounters this time
+so that means shooting demons to a
+bloody pulp along the main path
+clearing secret encounters that spawn a
+calculated assortment of demons for you
+to kill in an enclosed space
+or by clearing slayer gates ultra hard
+focused arenas that assault you with
+large amount of some of the toughest
+demons
+all in one place of course exploration
+items still exist in eternal
+you can still find crater tokens all
+around the map and upgrading your suit
+is non-linear this time
+rather than upgrading specific suit
+categories gradually
+you can now freely choose to unlock each
+upgrade at any point in the game
+and save up for the ones you want most
+you can also find the newly renovated
+argent cells for upgrading your health
+armor and ammo
+now called sentinel crystals this time
+each upgrade corresponds to a specific
+unlockable perk
+essentially just buffing your existing
+abilities a little bit more
+runes are now solely focused on being
+strategic playstyle enhancements that
+you can discover in levels
+to compensate for the ass load of
+upgrading possible with prater
+tokens now like before they're
+interchangeable pieces and a play style
+that you can create for yourself
+there are a few new collectibles as well
+including sentinel batteries which can
+be allocated to unlock weapon mods
+crater tokens and sentinel crystals all
+around your ship
+kind of like metroid prime 3. the game
+also features extra lives in its
+campaign rather than exclusively in an
+alternative arcade mode
+you don't earn these things through a
+scoring system or anything you
+actively have to seek them out if you
+die while holding onto one
+you'll immediately respawn with full
+health right where you died in the
+middle of combat
+just when i thought it wasn't possible
+to repurpose extra lives in a modern
+game
+it's software finds a simple and elegant
+way
+so there's still plenty to collect but
+because these items don't feed into the
+weapon point system anymore
+exploration and combat are further
+removed from each other than they were
+in 2016.
+i understand that that may be
+off-putting but the game
+really wants you to understand its
+combat system the developers put an
+insane amount of time and effort
+into delicately crafting a combat loop
+that has substance
+doom eternal is much harder than its
+predecessor
+and it is not afraid to kick your ass if
+you're unprepared
+so as a blanket statement yes
+you should absolutely be pushing
+yourself to explore for upgrades
+just so that you can protect yourself
+and have an edge in combat when you need
+it
+and trust me you will
+you should also be challenging yourself
+to understand doom eternal's astounding
+combat cycle
+it is so involved that it makes doom
+seem tame in comparison it is
+brilliantly structured
+endlessly rewarding and despite
+everything that you're seeing on screen
+right now
+anyone and i mean anyone can do this
+because it is effectively communicated
+to you throughout your journey
+and the more you put in the more you get
+out of it
+let's rewind to the first level once
+more after retrieving your first weapon
+mods
+the game will introduce you to the
+arachnotron the arachnotron has a weak
+point
+it's turret once you take the turret out
+the poor thing is essentially rendered a
+walking target
+so pop a sticky bomb on its turret
+switch to your full auto mod and blast
+it into oblivion
+as you unlock further weapon mods and
+more powerful weapons you'll discover
+new and more efficient ways to destroy
+its turret
+a precision scope shot with the assault
+rifle a ballista missile
+even a single rocket is enough varying
+the methods in which you take out this
+weak point
+will afford you more ammo for your other
+weapons in the long run
+and trust me you're gonna need all your
+weapons to beat this game
+as you make your way through the rest of
+the campaign you'll be introduced to new
+weak points
+headshotting imps and soldiers will kill
+them instantly the cacodemon is weak to
+a swallowed sticky bomb or grenade
+a charging pinky can be utterly
+humiliated with a swift blast to its
+tail
+the carcass's shield can be shot with a
+plasma weapon to detonate it and hurt
+demons in its vicinity
+and the mancubus and revenant are
+rendered useless if you take out their
+guns or jets respectively
+now when you throw all of these demons
+in an arena together you'll have to
+juggle all of these weak points
+at the same time and remember their
+attack patterns are aggressive
+clear those slayer gates and unlock the
+unmaker beat those secret encounters
+level up your weapon mods so that you
+can eventually master every aspect of
+this game's design
+let's talk about the tools put in place
+to help you on this journey
+you can dash twice before you need to
+recharge and the super shotgun has an
+aptly named meat hook
+that can latch onto enemies and pull you
+towards them this move alone sold me on
+the game
+and there's always a practical use for
+it especially in wide open areas
+glory kills are back of course but there
+are other options that exist pretty much
+entirely in the heat of battle
+if you're ever running low on ammo these
+lowly imps that once posed a threat can
+now be viewed as
+ammo packs thanks to your trusty
+chainsaw as long as you have at least
+one pip on your chainsaw
+you can replenish some of your ammo off
+of these fellas in high intensity arena
+battles these demons are begging to be
+chainsawed
+yeah the chainsaw functions similarly to
+doom 2016 otherwise
+but because it automatically recharges
+it keeps you in the fray you no longer
+have to run around looking for ammo
+during a fight
+you've also got the flame belch which
+causes demons to bleed armor pickups
+the more demons you burn the more armor
+you get back there's the glorious blood
+punch which is a fine crowd control tool
+and you can upgrade it to have enemies
+explode into health
+and then there's the ice bomb which can
+stun enemies in place
+and if you upgrade it they'll bleed
+health as you shoot them in this state
+so you have sources of health armor and
+ammo available to you in any fight
+and the strategy comes from knowing
+exactly when to use them
+if you panic and use your belch or ice
+bomb too early the rewards you reap from
+them will only last on a short term
+basis
+you have to formulate a plan allocating
+your weapon points to mods is also
+extremely important to mastering this
+game
+in fact it's right there on the screen
+weapon mastery
+like doom 2016 mastering each weapon
+will assist you practically in battle
+and tangibly with each weapon mod's
+capabilities improving
+here are some of my favorite examples of
+what can be done after i seek out every
+optional challenge
+unlock things with the weapon points
+i've earned and finally master each mod
+a headshot with the assault rifle scope
+will cause aoe damage which is great for
+crowd control
+detonating a rocket will lodge shrapnel
+in nearby demon's flesh
+causing additional damage the sticky
+bomb launcher can hold five bombs at
+once
+which utterly decimates crowds weak
+points and even bigger demons themselves
+a fully charged heat blast will result
+in the plasma rifle's damage being
+overcharged for a brief period
+the chain gun's mobile turret mode will
+never stall meaning that you can just
+shoot for as long as you need to
+and finally my favorite upgrade the meat
+hook will light attached demons on fire
+causing armor to spill out of them so
+not only are you using the meat hook for
+movement's sake
+once you achieve mastery with it it
+becomes yet another pawn in this game of
+mental chess
+such emphatically satisfying rewards for
+my efforts and using them correctly just
+rewards me even more
+it's just endless depth this endless
+cycle of fitting the right pieces into
+the jigsaw puzzle of doom eternal's
+combat rhythm
+and i feel it's necessary to establish
+what can be done once you put that
+effort in
+because it establishes that while
+exploration doesn't directly affect
+combat
+it can still reward you with that same
+tangible and psychological experience
+needed to get better at this game
+even with all of this knowledge
+committed to memory the game doesn't
+pull any punches
+when you're first introduced to the doom
+hunter it's a tough boss battle
+this thing will scoot and toot all over
+the arena it's damn fast and its
+missiles are deadly
+it is a great test of everything you've
+learned up to that point
+its weak point is its hovercraft and
+destroying it will cut off its missile
+supply and [&nbsp;__&nbsp;] its speed
+so you'll need to deal with that quickly
+but your weapons can only shoot so fast
+especially at that point in the game
+and the designers intentionally cut each
+weapons ammo reserves down
+significantly so what can you do well
+one of this game's little tutorial video
+shows you how beneficial hot swapping
+your weapons can be
+you don't need to do this in order to
+finish the game as players not equipped
+to deal with action games might find the
+act of doing it overwhelming
+however switching weapons on the fly as
+you assess each situation has always
+been a core part of doom's design
+in doom eternal it has been streamlined
+so that you can do it to negate
+reloading and recharge times
+while also spreading your ammo
+consumption across all of your weapons
+rather than draining a single one
+so in order to kill this doomhunter i
+switch between my scoped assault rifle
+my rocket launcher and my super shotgun
+a few times until the hovercraft
+and eventually the boss are no more and
+just when you thought you'd already turn
+the predator into prey
+the hell priest spawns two of them this
+is how you turn
+simply beating a boss into mastering a
+boss a step that doom eternal doesn't
+take lightly
+our next example the marauder
+all of the enemies in doom internal up
+to this point ask you to perform a
+certain task to kill them
+even the big demons ask something of you
+despite not having definable weak points
+mowing them down an eternal is a lot
+more difficult when you're being swarmed
+so you'll have to prioritize your
+targets and give yourself the time and
+space to kill them later
+don't worry mr tyrant it'll be your turn
+in a second
+the difference between every other demon
+and the marauder is that they'll always
+be open and receptive to your bullets
+the marauder is a demon that you have to
+punish within a specific window
+in which his eyes glow green if you're
+too far away he'll send his dog after
+you
+or throw his axe and he'll sprint after
+you and find you no matter where you go
+and if you're too close he'll shoot you
+at medium range he'll lunge at you and
+that's your only moment to strike
+during that stun period which was made
+more obvious in a recent update
+you'll have to deal as much damage as
+you possibly can before he starts moving
+the world doesn't stop for the marauder
+though and that is made especially
+apparent in the level sentinel prime
+where they spawn a marauder alongside a
+ton of disruptive demons
+you'll have to drop everything you're
+doing and kill him or pull off some
+excellent movement to thin out the herd
+first
+either way these scenarios are
+relentless and that's why your first
+fight with a marauder takes place in an
+enclosed arena it's just you
+and him hey remember hot swapping
+doing this efficiently isn't something
+you can learn in one night
+but it'll utterly mutilate demons in a
+matter of seconds if done
+correctly there are different variations
+and speeds that you can experiment with
+until you feel comfortable
+this contributes to the speed in which
+you deal with enemy weak points
+as well as crowd control and tankier
+demons in their entirety
+it makes for some of the most satisfying
+skirmishes i've ever had with demons in
+this game
+and for some of the most graceful combat
+i've ever experienced in a first person
+shooter
+it's not the blazingly fast nature in
+which i switch and shoot my weapons that
+makes it feel good
+it's that i am in control of every weak
+point that i destroy
+every demon that i slaughter every piece
+of loot that i draw from them
+and every weapon that i choose to switch
+to in order to solve a problem
+so what does this have to do with the
+marauder well once you are successful in
+landing a stun on him
+you then have a limited amount of time
+to do as much damage as possible
+before he attacks again for the sake of
+control and because i am not
+nearly as skilled as i make myself seem
+i focus on swapping between my super
+shotgun and ballista for each stun
+while occasionally throwing in a grenade
+after diligently stunning him each time
+i finally catch him and finish him off
+but of course this isn't the last time
+you run into the marauder
+they gradually place him in more
+precarious situations as i've
+demonstrated
+until it gets to the point where he's
+just another demon to kill he's a much
+faster demon
+but still a demon nonetheless and he'll
+go down
+when i decide he'll go down at one point
+this guy was one of my biggest hurdles
+in mastering due maternal i was tripping
+over him at every turn because he was
+the ultimate test of dumaternal's combat
+rhythm
+he was fast he exploited your spatial
+awareness and he was hard to manage
+because his mechanics are opposite that
+of other demons
+but when you catch him in his own loop
+boy does it feel great
+the marauder also invites some of the
+most creative kill potential i've seen
+in this game
+essentially if you have the time and
+space to focus on marauder
+you can stun lock them into a one cycle
+combo this means you can do stuff like
+this
+the chain gun shield is underrated the
+marauder is such an essential enemy to
+do maternal's design
+by inverting the principles that you've
+been conditioned to they've essentially
+forced you to see the entire game in a
+different light
+every weak point every demon every
+weapon
+and every minute movement you make can
+be optimized for efficiency and survival
+it takes tremendous diligence to get in
+that zone once you're in there
+you'll discover one of the greatest
+dopamine fueled single player games
+ever crafted dealing so much damage in
+such a short time span became such a
+rush
+that i swear i fried my dopamine
+receptors fighting the con maker
+all of the thought that goes into
+selecting your weapons and mods
+is channeled into a frenzy of
+platforming and hot-swapping mayhem
+i killed her in record time just
+unloading every round i had from all of
+my guns
+and popping a maker drone whenever i
+needed a refill i tried not to miss a
+single beat
+and it paid off and that's why i [&nbsp;__&nbsp;]
+love this game
+it encourages creativity it endlessly
+rewards diversity in your weapon
+utilization
+and it feels euphoric to rise above the
+challenges at hand
+it's funny really i've described do
+maternal's combat as this intricate game
+of demonic chess
+but when you break it down it's all
+about using the right tool at the right
+time
+much like the original doom doom
+eternal's loop is so unique
+and it's its own beast in many ways but
+in spirit
+it channels the original game by being
+both strategic
+and primal and we've seen how strategy
+factors into its design
+all that's left to show you is the
+unbridled rage
+and bloodlust that you can unleash when
+everything falls into place
+and you know how to use each weapon
+effectively and exploit every weak point
+adeptly
+demons will drop like flies before you
+for all intents and purposes
+you are their doom the only thing they
+fear
+is you
+so
+now despite all but mastering the game
+despite having 25 extra lives left over
+by the end of my campaign on ultra
+violence
+and despite tearing my way through the
+exorbitant demon counts and master
+levels
+the game's ancient gods dlc still kicked
+my ass
+seriously it makes the campaign look
+like child's play
+it is meticulously crafted to bring out
+the best in its players
+at every turn you get an inkling of this
+through the unholy amount of tough
+enemies they throw at you in the
+beginning
+but it really begins to sink in at the
+end of the uac atlantica facility
+after every ambush and reducing every
+demon in my path to ashes
+including this poor mancubus i felt that
+i was
+a little proficient at this game i think
+that's a fair assumption to make
+i can keep my head above water but as i
+proceed toward my objective
+i'm locked in and two marauders emerge
+from their portals
+two so that's two wolves to keep track
+of
+two green flashes to micromanage and two
+barrages of attacks going on at once
+if you thought managing a marauder
+alongside every other demon in the game
+was tricky enough
+how about balancing two of them this dlc
+pack came out at a time when the
+marauder was being harshly criticized by
+certain figures in mainstream game
+journalism i won't comment on whether or
+not those criticisms were
+justified try try playing with a
+controller
+maybe but i think showing you clips of
+how you can keep tabs on this [&nbsp;__&nbsp;]
+without breaking your own pace
+as well as the case i've made for him
+are proof enough of how important he is
+to the game
+and if you feel like he's dealing too
+much damage while you're trying to learn
+his patterns
+there's absolutely no shame in turning
+the difficulty down
+none there's a reason the difficulty
+selection even exists
+but the marauder is both a study tool
+and a question on the final exam
+of doom internal cycle of shooting and
+the next logical step in the marauder's
+difficulty curve
+would be to introduce two of them the
+next step after that would be to make
+him faster
+the ancient gods introduced a new enemy
+type called spirits
+they possess enemies to give them more
+health speed and damage
+to kill them for good you'll need to use
+the microwave beam mod on them until
+they explode
+introducing a dedicated target that
+you'll need to prioritize in the
+ever-changing landscape of doom
+maternal's combat sandbox
+one of the optional slayer gates in part
+1 throws everything at you
+an arch vial spawning the big demons an
+armored maker drone which like the
+marauder
+is only killable when it flashes green
+and two doom hunters in a very small
+arena
+very difficult but with the diligence
+and skills i've accumulated i can kill
+everything eventually
+then comes in a possessed marauder it's
+like a marauder
+except you have less time to react and
+he has many more opportunities to
+embarrass you
+capping such a brutal slayer get off
+with this thing and then
+finally killing it will make any player
+feel like a god
+which ties back into the thesis of doom
+eternal itself
+and that's what the ancient gods is it
+gives 110 percent
+and it crushes you if you let it it is
+an extension of doom eternal's purpose
+and i am here for it what i appreciate
+most about ancient gods part one
+is how concise and focused it is it has
+such a beautiful understanding of what
+makes a good difficulty curve
+lots of big demons two marauders and a
+marauder in a very tight and enclosed
+space
+a spirit a spirit possessing a big demon
+a spirit possessing a marauder
+and finally two spirits possessing
+heavy-hitting demons in the final boss's
+case
+you've got a few little demons to shred
+for ammo and very few
+resources to draw from you have to let
+loose an unrelenting barrage of damage
+as they dart around the arena and you
+need to use every platform to your
+advantage
+the ancient gods part 2 is similarly
+concise and it gives you a new toy to
+play with
+the sentinel hammer can stun any demon
+for a long period of time including the
+marauder
+although to directly counteract over
+reliance on it for simply killing demons
+they introduce screechers you don't want
+to disturb these things
+anything that hears its screech will
+become buffed until they die
+like speed buffed and damage buffed you
+don't want that
+it is hell but once again it goes to
+show how much
+thought actually goes into shooting
+demons in due maternal
+using the hammer effectively is key in
+defeating the final boss
+the dark lord himself right before this
+fight
+they give you a cheeky little area to
+mess around in just popping off your
+full auto mod until you're ready to
+proceed
+in the fight any mistake is too great as
+he reaps health from any damage he deals
+you need to dodge every swing of his
+massive sword and anticipate every
+devastating shield bash
+it's really easy to hate this boss it is
+incessantly punishing
+and threatens to reset your progress
+with each mistake you make
+basically to deal damage you need to
+counter his green flash and then follow
+it up with a hammer swing
+during his stun period you need to deal
+as much damage as you possibly [&nbsp;__&nbsp;]
+can
+at one point i think i managed to sap
+nearly half of his health bar which gave
+me room for
+error however the window of opportunity
+for executing the stun
+shrinks as the fight proceeds you can
+refill your hammer by killing these
+grunts that he spawns
+but sometimes he'll spawn hefty demons
+right after that are best dealt with by
+using the hammer again
+if you decide to use weapons to deal
+with them all of your focus is drawn
+away from the dark lord which can result
+in you losing progress as he steals
+health from you while you aren't looking
+or your own demise it is an overwhelming
+balancing act but because of how the
+boss is designed
+defeating it acts as a mark of mastery
+over this game's combat
+the ultimate test the be all and all
+of doom eternal and that's why i love it
+dearly
+another thing that's great about the
+ancient gods the soundtrack
+after id software and mick gordon parted
+ways speculation rose over who would
+fill his shoes
+and those were massive shoes to fill no
+one could ever truly encapsulate or
+mimic what he accomplished with his
+unique compositional stylings
+without it feeling disingenuous with
+that in mind
+processing their potential pick for a
+composer became a lot easier for me
+there was only one person they could
+pick for the job that would make people
+happy
+andrew hulschelt released a cover album
+a few years back that faithfully
+reorchestrated every song from the
+original doom
+and he included an easter egg at the end
+as a reference to doom 2. as you enter
+the icon of sins boss fight you'll hear
+a voice that says something in reverse
+famously john romero's head sits impaled
+on a spike just outside of your view
+in andrew's album he included this
+easter egg
+to win the game you must
+and so they did
+having already been a fan of his work
+thanks to dusk i was eager to hear some
+of his work on do maternal and what i
+love about his work is that he embraced
+the fact that no one can truly replicate
+an artist with such individuality as
+mick gordon
+this wasn't mick's soundtrack this was
+andrews
+and he was free to imbue his own style
+into the game his trademark rhythmic
+groove based metal tracks are in full
+effect
+and i deeply appreciate them but perhaps
+the most
+underrated aspect of the ancient gods
+dlc was its ability to demonstrate the
+return of humanity
+there's the reclaimed earth level that
+gives hope for the re-establishment of
+society
+and the intro to amora which is strongly
+and very blatantly evocative of avengers
+end game but then there's the intern
+he's such an amazing
+genuine and relatable companion
+throughout these dlc packs
+because he was such a huge nerd he was
+willing to help out in any way he could
+not just because it would see humanity
+restored
+but also because he was able to geek out
+over the slayer's actions
+and directly provide him with support
+without clamming up like everyone else
+does
+what a chad and wouldn't you believe it
+his nerdiness is a direct reflection of
+who the doomslayer really is on the
+inside
+a big old geek in the fortress of doom
+you can actually enter the slayer's man
+cave he's got a toy collection that
+triple monitor setup
+a few guitars laying around and you can
+play doom 1 and 2
+in their entirety at his desk but he
+also has a painting of his beloved
+pet rabbit daisy and a picture of his
+family
+doomslayer may be this unparalleled
+bringer of destruction
+but he's also human he experienced
+losses just as everyone else did during
+this crisis on earth
+and this gives context to pretty much
+everything he's ever done
+in 2016 and eternal not that you really
+needed context to begin with
+and yet these details are entirely
+optional clues to who he is
+and are easily missed tying us back to
+the brilliant handling of 2016 and
+eternal's narrative
+of course the geeky stuff is likely just
+the developers pouring a bit of who they
+are into the game
+check out the slayer's book collection
+green eggs and pentagram
+the caco in the rye the ripping tree don
+slayote
+slayenstein fifty shades of sleigh eat
+ripped hair
+this is the most detailed part of the
+game and it's something that you might
+pass up completely
+the slayer's man cave is a testament to
+how passionate the team is about their
+game
+hugo martin is a model director always
+eager to discuss the decision making
+that goes into designing do maternal
+in almost every interview he's quick to
+justify his thinking and liken the
+various moving parts to other art
+mediums
+he's a great big nerd just like us but
+he isn't deceptively charismatic or
+anything in these interviews
+he is so open to accepting criticism and
+implementing changes into the game so
+that it's always at its best
+he's acknowledged bugs and retroactively
+criticized decisions that he made
+like the tentacles in the fog for
+example in the ancient gods part 1.
+he's completely willing to admit when
+he's made a mistake
+i highly recommend that you check out
+the interviews he did with tyler
+mcvicker
+he goes into detail about a lot of the
+stuff that i've mentioned and i don't
+want to steal his or tyler's thunder
+i will always strive to be the kind of
+creative that hugo is
+and i have to reassure him by saying
+this do maternal
+is one of the greatest experiences i've
+ever had in any medium of entertainment
+i will continue to replay this game for
+years to come
+because i'm never truly done with it i
+can always improve
+and even if i'm just messing around and
+playing a few master levels it still
+puts up a fight and i don't feel like
+i'm aimlessly shooting at things until
+i've had my fix
+it is everything that i could have ever
+wanted in a first person shooter
+and here we are we've seen the various
+ways that doom allows us to weaponize
+its namesake
+and how each game has its own take on
+turning the tables
+but for years it's always been more than
+that doom is as far removed from realism
+as you could possibly get with a video
+game
+it is the kind of escape that people
+have always needed it might seem like
+people crowding around a pc at work to
+play doom back then would be
+counterproductive
+but that was kind of the whole point
+stressed about work
+play doom anxious about the future play
+doom anxious
+play doom board you get it
+it is a universal remedy as you work
+through these problems and move on with
+your life
+you'll always have an outlet to ease
+some of the tension that comes with
+these problems
+if doom truly was the mindless game that
+some have perceived it as
+it wouldn't be fulfilling as an outlet
+if it was
+mindless you'd shoot some demons and
+turn the game off when you get bored
+and that's why when i shower preys on
+the doom games that have you earn your
+dominance over demons
+it's because it's coming from a very
+real place
+doom was there for me when i needed it
+most when i was sick with leukemia
+severely anxious in high school and
+stressed in college
+it was a comforting presence and because
+i actually had to use my brain and
+reflexes to play well
+it took all of my focus away from what
+was worrying me if only for a moment
+it helped me and it continues to help me
+and that's why i've been a doom fan my
+whole life
+so yeah it's a pretty good game but
+based on the colossal legacy it created
+for itself
+i don't think you needed me to tell you
+that i've been liam triforce
+thanks for watching now
+you guys want to play doom oh
+you know what's fun about that
+what the [&nbsp;__&nbsp;]
+what's up goodbye
+we traded
+you don't mind

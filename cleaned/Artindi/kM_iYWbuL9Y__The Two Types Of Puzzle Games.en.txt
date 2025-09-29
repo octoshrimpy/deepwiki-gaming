@@ -1,0 +1,250 @@
+few days ago i was sent a game called
+pusheep the developer was hoping to
+understand why their first commercial
+game didn't perform as well as expected
+upon release and with a question like
+that i was very intrigued and so i put
+on my detective's gear and started
+playing the game what i ended up
+learning about puzzle games though was
+completely unexpected push sheep is a
+puzzle game and the rules of the game
+are very simple you can move one warrior
+sheep at a time in a straight line but
+only towards other sheep and only if the
+target is at least two spaces away
+upon contact the second sheep will
+continue moving in the direction it was
+hit until it runs into an occupied space
+or falls off the board the goal in each
+level is to remove all the evil sheep
+from the board without letting any
+warrior sheep fall off
+throughout the game a few extra
+mechanics are introduced such as larger
+sheep that can't be pushed by smaller
+ones spaces that swap colors or special
+blocks that let you control the black
+sheep when activated this was the
+foundation for a honestly well-crafted
+puzzle game but after playing almost
+every level in the game here's what i
+found
+one of the main reasons we play games is
+for novelty a well-crafted game can
+provide a new concept to learn about and
+experiment with puzzle games are a
+little trickier though because ideally
+they have to do this twice in two layers
+the first layer of novelty is pretty
+standard for any game which is the
+unique mechanics or set of mechanics
+that form the foundation on which the
+rest of the game is set up these are
+explained and taught readily right at
+the beginning of a game in puship the
+first layer of novelty is the rules that
+govern how a sheep can move about the
+board and these rules are taught to the
+player in an excellent way the second
+layer of novelty is where it gets a
+little tricky this layer is a bit more
+unique to puzzle games because it is the
+introduction of new ways the core
+mechanics can be used and this is best
+done in the form of a puzzle now i would
+recommend watching all the video essays
+you can find on what makes a puzzle good
+or how to craft a good puzzle i'm not
+really going to do that here just know
+when it comes to the second layer of
+novelty the puzzle needs to force the
+player to experiment with the mechanics
+they already know about in order to
+understand something deeper this is why
+a good puzzle makes the player say oh of
+course that makes so much sense when
+they find the solution
+and push shape though the second layer
+just doesn't really seem to be present
+push-up has an interesting rule set but
+every level lacks that aha moment which
+comes with getting past a conundrum
+designed specifically to teach more
+about what you already know the first
+time i thought this was going to happen
+was in this level it seemed impossible
+to complete because there was always
+just that one sheep that i just couldn't
+get an angle on after quite some time of
+pondering and wondering trial and error
+i finally figured out i just needed to
+move this little sheep first then
+everything fell into place however this
+little discovery was to the detriment of
+the rest of the game every level after
+that i was no longer saying i guess i
+need to think outside the box on this
+one instead i was saying i guess i just
+got the wrong order let me try again
+now yes throughout push sheep new things
+are introduced at a regular pace and
+taught to the player appropriately but
+these all fit under that first layer of
+novelty because you're not learning
+about deeper ways to use existing
+mechanics but just being introduced to
+new ones
+let me give you a few examples of the
+second novelty layer in action using my
+own puzzle game paradigm now i'm not
+going to pretend that paradigm is the
+perfect puzzle game far from it but i'll
+leave that for you to decide you can
+play it if you want for free on itch.io
+self pluck yeah i know pretty good in
+paradigm you try to get from point a to
+point b getting past obstacles by
+cloning yourself the first layer of
+novelty shows all this information
+quickly in a short one-room tutorial and
+a level that forces you to create a
+clone in order to progress
+then immediately after that the second
+phase of novelty starts when you are
+dropped into this room with nowhere to
+go it is here that with a little bit of
+experimentation you will realize when
+you spawn clones they will appear just
+in front of the active clone and knowing
+this allows you to get past the rest of
+the level which requires you to
+experiment with that concept thoroughly
+in new and interesting ways and this
+nuance to the core mechanic is then used
+throughout the rest of the game another
+short example is when these enemy robots
+appear you quickly learn that they will
+attack you if you are in their line of
+sight and upon contact the clone will
+die and the robot will temporarily be
+disabled and fall to the ground this is
+the first layer of novelty along with
+learning robots can activate buttons in
+a level soon after the second layer is
+when this level comes up here you have
+to lure a robot to turn off a laser for
+you and then you find an elevator that
+can only be activated by a button that
+is impossible to get to it is here that
+the player will need to remember slash
+rediscover that robots fall when they
+are disabled
+now when i explain it in the order that
+i just did it's going to seem pretty
+obvious but every player i've watched
+play this level all had a visible aha
+moment when they finally realized what
+they needed to do and better still this
+knowledge is used in later levels
+both the spawning in front of the player
+and the robots falling are mechanics
+that were there the entire time and only
+when the conundrum is presented
+specifically to force the player to use
+that nuance will they need to explore
+and learn about it more deeply there are
+many more examples of this in popular
+puzzle games such as portal where the
+ability to throw yourself using gravity
+is introduced or in baba is you where
+after you learn that moving around
+sentences changes the rules of the game
+literally every puzzle becomes a aha
+moment because of the endless yet
+controlled possibilities and nuances
+this mechanic presents you can still
+have a good puzzle without this second
+layer of novelty in fact it's actually
+pretty typical in many classic puzzle
+games such as sudoku crosswords
+minesweeper or even that one would block
+game with these types of puzzle games
+though as long as you know the rules
+every level or iteration is basically
+the same as the last all you need to
+know is the rule set and no matter the
+layout of the level the strategy remains
+basically the same
+this is the issue i had with jonas
+tyroller's video titled how to design a
+puzzle game in 5 steps if you follow
+these steps you are probably going to
+end up with only a first layer of
+novelty type puzzle game which is great
+i mean there's nothing wrong with that
+but you probably won't be making the
+next braid or portal by following the
+steps in his video at least not likely
+after speaking to the creator of pusheep
+though i learned he didn't follow these
+instructions but rather was inspired by
+some of the great pc puzzle games out
+there like baba is you however even
+though pushi was inspired by games with
+a second layer of novelty it sadly lacks
+that layer itself and this is nothing
+against the creator of pushy poor even
+the game pusheep is a well-crafted game
+it's just much better suited for mobile
+and as best as i can tell this is why it
+failed all the novelty is shown in the
+trailer played in the free demo and seen
+in any of the reviewer playthroughs
+while these are excellent marketing
+techniques for selling a pc game it
+doesn't work so well for games that
+should be free to play on your phone
+because why would you play a mobile game
+when you sit down at your pc after work
+now maybe i'm wrong there might be
+puzzle games that feel like mobile games
+out there that still do well on steam
+but i don't think so i mean maybe snake
+bird but probably not i haven't played
+that game though so maybe you guys can
+prove me wrong in the comments section
+other evidences of pusheep being a
+mobile game though is the fact that the
+game is best viewed from a simple
+top-down perspective there's no need to
+make it 3d at all sure it's cool but it
+adds nothing to the gameplay also having
+three save game slots is just kind of
+pointless because once you've unlocked a
+level you can go back and play it at any
+time and the solution to any puzzle is
+almost always going to be the same
+now maybe i'm wrong about everything
+i've said so far and i've just been
+digging for something that isn't
+actually there maybe the game failed
+simply because of bad luck or difficult
+indie marketing but it is extremely hard
+to quantify bad luck instead the best i
+can do is ponder about game design so
+while push sheep's failure may only ever
+be guessed and theorized about at least
+it provided the space for me to view
+puzzle games in a new light and now that
+you've watched this maybe you have too
+even though pushy didn't perform super
+well on steam
+it still accomplished something quite
+remarkable
+big thanks to the creator for sending me
+his game it was very educational at
+least for me if you'd like to try it out
+for yourself there is a link in the
+description thanks for watching and have
+a beautiful day

@@ -1,0 +1,532 @@
+welcome to the fifth part of this pathf
+finding series so what I'd like to look
+at in this episode is uh creating some
+sort of system whereby units in the game
+can actually request paths uh from the
+pathf finding script and um then
+actually follow those paths along in the
+game world so one thing to keep in mind
+of course is that if we've got a whole
+bunch of units all requesting a path at
+the same time uh it might cause the game
+to sort of freeze for a few moments
+while it's doing all the calculations so
+ideally we we want to create a system
+that can actually take all these
+requests and sort of spread them out
+over multiple frames so to do this we're
+going to create a c script and we can
+call this something like path request
+manager and I'm going to add this to the
+AAR game object that we created and if
+we just open this up in mon develop um
+I'm going to first quickly say using
+system. collections. generic because
+we're going to want to use a to uh to
+store all of the
+requests um we also want to just say
+using system because we're going to want
+to use something called an action which
+I'll explain in a
+moment um so we're going to create a
+public static void uh method called
+request
+path and uh this is going to take in a
+bunch of things a vector 3 path start a
+vector 3 path end and the this action I
+was talking about so this request path
+method is obviously what's going to be
+called from our unit class and uh since
+it's not getting a response necessarily
+immediately since as I said we're going
+to spread out the requests over a number
+of frames it's instead going to pass in
+a method um called something like say on
+path received and we'll store that
+method and uh we'll call it once we have
+actually calculated its path so we're
+going to store that in an action
+and uh this can just take in two
+parameters um one will be a vector 3
+array for the actual path and the other
+can be a boin um just to say whether or
+not the path uh the path request was
+successful so we can just call this the
+Callback and uh now we want to create a
+data structure which can uh hold all of
+this information
+so we'll create a little struct we can
+call Path
+request and uh this is going to have
+a public Vector
+3 path
+start public Vector 3 path
+end and a
+public
+action call back and and we can also
+just create a little um Constructor here
+pulic no
+Public public path request takes in a
+vector
+3core start Vector 3
+underscore end and once again this
+action call underscore call
+back and we just quickly need to set
+everything oops so that's path start
+equals underscore uh
+start path end equals underscore end and
+finally the Callback which is of course
+equal to underscore
+callback um so now what we can do is
+create a
+q of path
+requests called our path request
+Q as it is equal to a new Q of path
+request
+and uh we also want to store the current
+path request so we can create a path
+request current path
+request all right
+um now we're going to want to access
+stuff uh from the static method so we're
+going to have to create a little static
+variable
+static uh part path request manager we
+can just call this instance and in our
+wake
+method we'll just set the instance equal
+to
+this so that now um after we have
+created A New Path request so we'll just
+say path request new request is equal to
+A New Path request and we'll pass in all
+the re all the relevant stuff like the
+path start the path end and the
+Callback um once we've done that
+we can now say
+instance. paath request q. NQ which is
+just how you add stuff to a que NQ the
+new
+request and we're also going to want to
+call a method that we're going to create
+in a moment called try process
+next so let's go go ahead and create
+that void triy process
+next and uh this is going to see if
+we're currently already um processing a
+path and if we're not then it will ask
+the uh pathf finding script to process
+the next one so um let us create a
+reference to the pathf finding
+class and let's also create a
+um is processing
+path and in the awake method we can just
+set pathf finding equal to get component
+type of path
+finding and uh in try process next we'll
+say if we are
+not um if we're not processing a
+path and also if the path request Q is
+not empty so if the count is greater
+than
+zero then we're going to say that the
+current path request is equal to path
+request Q DQ which is how we get the
+first item in the que um and that I
+should also note actually takes the item
+out of the
+que and uh we can say is processing path
+is now equal to
+true and
+um over here we'll call pathf
+finding
+dot uh let's call this start find path
+and we'll have to pass in the the
+current path request do path
+start and the current path request.
+start end oops start end uh that doesn't
+make any sense path end sorry um of
+course star find path doesn't actually
+exist at the at the moment we'll go
+ahead and create that uh in a little bit
+let's first create a public void
+finished processing path so this will be
+called by the uh by the path finding
+script once it's finished finding the
+path this will take in a vector 3 array
+for the path and a bol which we can call
+success and um now we'll just simply
+call the current path request.
+callback um with the path and the
+success
+variable and we can also and I'll say is
+processing path is equal to
+false and if you'd like you can now try
+process the next PATH okay so now that
+we've finished our path request manager
+class let's go and create the start find
+path method in the pathf finding class
+so just open up pathf finding and I'm
+going to create a public
+void start
+find path and this will take in Vector 3
+for the start position and a vector 3
+for the Target
+position and basically all this class is
+going to do is it's just going to start
+this F path co-routine of course it's
+not a co- routine at the moment we're
+going to make it one just by saying ion
+numerator and at the end here we'll just
+say yield return null to make it uh wait
+for one frame before
+returning and uh so we'll just say start
+Co
+rottin find path
+and we'll pass
+in start
+position and Target
+position all right so let's just clean
+up some of the stuff we have here we
+don't want this update method anymore um
+and we don't need the Seeker or the
+target anymore since we're now using
+this path request manager
+class
+um I'm going to say Target position in
+there um so now once it's once it's
+found a path that needs to call the
+finished processing path on the path
+request manager script so uh we need to
+get a get a reference to that so we can
+just say path request manager we can
+call this maybe um request manager and
+in the awake method we'll just say that
+request manager is equal to get
+component path request
+manager all right
+so after we wait for one frame we want
+to call that um that finished processing
+path method which uh takes in a vector 3
+array for the uh path so let's create a
+vector 3 array at the top here um can
+just say Vector 3 can call this the
+waypoints and by default this can just
+be equal to a vector 3 array with a size
+of zero and that method also took in a
+bu um to see whether or not the path
+finding was a success so we'll create a
+bu uh
+path uh I guess we can call it path
+success and by default this is equal to
+false and that will only be true if we
+actually find a path so if the current
+node is equal to the Target node then
+path success equals
+true and uh instead of returning we just
+want to Break um just to exit out of
+this pathf finding Loop and I'm going to
+uh cut this retrace
+path out of there and that's going to
+come at the end here and we're going to
+say
+if the uh path find was a success then
+our waypoints array is equal to retrace
+path method which is going to make
+return a vector 3
+array and uh
+and now we can just say request manager.
+finish processing path and we'll pass in
+the
+waypoints and we'll pass
+in path
+success now
+um one little optimization we could do
+is just after we've created the start
+node in the Target node um and before we
+do all of this lengthy path finding we
+can say if the um if the start node uh
+if the start node is
+walkable and the target node is
+walkable only then will we actually
+bother to do any of this path finding
+because obviously if either of them are
+not walkable then um there's no chance
+of finding a
+path all right so let's have a look at
+our retrace path method um we needed to
+return a array of vector 3s for our
+waypoints um at the moment all it's
+really doing is setting the grids path
+equal to path um we're using that just
+for visualization we're going to remove
+that now and just to sort of do a bit of
+housekeeping as it were we're going to
+go into the grid class and we no longer
+want the grid class to have anything to
+do with the path so we're going to
+delete everything pertaining to the path
+uh in this onra Gizmo's method um so
+just delete all of that and delete its
+path uh
+variable and we've got this bull up here
+only display path gizmos well that's no
+longer an option so we're going to
+change this to display uh
+grid
+gizmos and we'll say only draw these
+gizmos if grid is not equal to
+null and this spool that we've just
+created is
+true all right do I have an
+extra I think I have an extra bracket in
+here and just remove
+that all right and save and back to our
+path finding class retrace path all
+right
+so we're going to look at path smoothing
+in another episode but what I would like
+to do for now is just to simplify the
+path somewhat so that the way points are
+only placed wherever the path actually
+changes Direction so we don't have
+hundreds of sort of Superfluous
+waypoints so I'm going to create another
+method here which also returns an array
+of vector 3es called uh
+simplify path and this will take in a
+list of
+nodes uh we can call
+Path and before we actually reverse the
+path we're going to call simplify path
+uh passing in this list of nodes path
+and we'll say Vector 3 array way points
+is equal to the result of this method
+and then instead of reversing the path
+we're going to instead reverse the
+waypoints and finally we will return the
+waypoints all right so let's look at how
+we can simplify the path uh first we
+need to create a list of vector 3s which
+we can call our
+waypoints and this by default will just
+be equal to a new list of vector 3es we
+can create a vector 2 um to store the
+direction of the last two nodes so we
+can just call this direction old and by
+default this will be equal to Vector
+2.0 and then we're going to do a for
+Loop we'll say for I equal
+1 forign I = 1 I less than path. count I
+++ then we're going to say Vector
+2 Direction new is equal to a new Vector
+2 and we now want to get the direction
+on the x axis uh between the last two
+nodes so we'll say um path IUS 1 which
+is of course why we started at in I
+equals 1 um path IUS one
+minus path I uh do grid X for both of
+these and for the y- AIS can just copy
+paste it will be exactly the same except
+obviously grid
+Y and then we can simply
+say if the Direction new is not equal to
+the direction
+Old then uh of course the path has
+actually changed Direction and we want
+to add this Waypoint to our waypoints
+list so we'll say waypoints do add path
+I do World
+position and uh then after that we want
+to set the direction Old equal to the
+Direction
+new finally once we finish that Loop we
+just want to convert this list to an
+array and return that so we can just say
+return waypoints do to
+array so this should now all be
+working um let's save it and just hope
+we don't get any errors in unity
+um no overload for method reverse takes
+zero
+arguments okay it looks like I am using
+the wrong terminology to reverse this uh
+Vector 3 array here turns out what we
+need to do is use
+system and uh now if we just find our
+place again we can call array do
+reverse and we pass in that
+array all right so now if we go back
+into Unity should all be good now okay
+so of course we're going to need to
+create a little uh unit class to to
+actually test if this is all working so
+I'm just going to call this
+unit and let's open this
+up and this is going to have a public
+transform
+Target and uh let's see we're also going
+to want to create a float for its speed
+we can just set that to something like
+five by default
+maybe and uh we're going to want a
+vector 3 array for our path
+and we're also going to want an integer
+called Target index which I'll explain
+when we get there and now in the start
+method we can say path request manager
+do request path path start which is
+obviously our own position transform.
+position path end which is going to be
+the targets
+position and we need to give it a call
+back so let's just
+um say on path
+found and we'll create that now public
+void on path found and uh this took in a
+vector 3
+array for the New Path and a bull for
+path successful
+all right so once we get our new path we
+can say um if path
+successful then we'll uh set the path
+equal to the New
+Path and we'll start a follow path co-
+routine so we can just say start co-
+routine follow
+path and maybe we should actually stop
+this co- routine first in case it's
+already running obviously in this case
+it won't be since we're just doing this
+once in the start method but if you
+actually want to implement this properly
+into your game then um you'll obviously
+be doing this multiple times so we can
+just say uh oops we can say stop Co
+routine follow
+path and let's create this ion numerator
+now called follow
+path and uh we'll create a vector 3 for
+the current Waypoint and by default that
+can just be the first uh Vector 3 in the
+path
+array and then we'll just say while
+true if our transforms position is equal
+to the current Waypoint position then
+obviously we need to uh advance to the
+next Waypoint so then we'll use this
+target index Plus+ so this is just sort
+of the target index of the way point in
+the
+path um and then if the target index is
+now greater than or equal to the paths
+uh
+the I don't know it's not autocom
+completing the paths
+length then we can just say
+um yield break which is how you just
+sort of exit out of a co- routine we're
+finished following the path
+um otherwise we want to set our current
+Waypoint equal to the vector 3 in the
+path at Target
+index all right and then each frame we
+just want to move our transform closer
+to the current Waypoint we'll just say
+transform. position is equal to Vector 3
+and we'll use the move towards method
+passing in our current position so
+that's transform. position our Target
+position which of course the current
+Waypoint and a speed which is just
+speed all right and then since we're in
+a CO routine we just want to say yield
+return null to uh move over to the next
+frame all right let's save and uh just
+pray that this works um we do have an
+error if
+Target uh this is meant to be Target
+index sorry all
+right any more errors no no looks like
+we're good let's just create a um
+actually we can just use the Seeker game
+object I suppose just add the uh where
+is it add the unit to
+it and drag in the Target as it's Target
+a transform and now we'll just press
+play and we get an error lovely so um
+the error seems to be coming from the
+grid class
+and uh it's basically saying that the
+grid is null at this point which um can
+only mean that our unit is actually
+requesting the path um over here before
+the uh before the grid actually has time
+to generate itself so um if we just
+change the start method to an awake
+method instead uh that should solve the
+error since um that will then be
+guaranteed to execute before the uh the
+unit start method so let's go back into
+unity and try this again
+and the unit does seem to be following
+the path nicely although it's a little
+bit
+Speedy we just change that to
+one let's try
+now okay so it's following its path
+nicely um I would still quite like to be
+able to um see a sort of Gizmo
+representation of this path that it's
+taking so let's let's do that in the uh
+in the unit class we'll just create a
+little uh public void on draw
+gizmos and in here we can say if the
+path is not equal to
+null then uh we can just do a little
+Loop um we'll start it in I equals
+Target index um since we don't want to
+draw the the way points that we've
+already passed
+um I less than path do
+length I
+++ and then we can just say gizmos do
+color equals say color.
+black and um we can just draw a little
+Cube gizmos do draw
+Cube at path I dot oh no that is a
+vector 3 already um and we give it a
+scale so just say Vector 3.1
+maybe and um let's also draw lines to
+just connect up our way points since uh
+there might be sort of space quite far
+apart now that we've removed all the
+extra ones so um we can just say if I is
+equal to the Target
+index then we'll say gizmos do draw
+line from our current
+position to path
+I since if I is equal to Target index
+then that means that um this this is the
+line that we're currently sort of moving
+along so we want it to sort of uh move
+with us um otherwise we can just say
+gizmos do draw
+line from path
+ius1 to path
+I all right and before I forget um
+should probably be multiplying the speed
+by time. Delta time in in this move
+towards
+method and we can just turn up the speed
+up to maybe um something like
+20 all right he is following his path
+really
+nicely um let's see if we just make a
+bunch more of the Des grabe the
+Seeker duplicate him a bunch of
+times yeah that's that's really
+cool all right that's everything for
+this episode let me know what you'd like
+to see covered in the future episodes
+and uh until then cheers

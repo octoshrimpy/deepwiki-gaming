@@ -1,0 +1,377 @@
+hi everyone welcome to episode four so
+in this episode we're going to be
+tackling climbing slopes so to start off
+with let us duplicate this uh ground
+cord and just rotate it to get a nice
+little uh slope in our game and if we
+press play you can see that we can
+actually already climb this slope but
+the problem is we climb it really really
+slowly and ideally what we'd want is for
+the player to actually climb All Slopes
+as if it was just moving along flat
+terrain and afterwards we can apply some
+modifier to make it move more slowly uh
+at greater angles
+so let us go into our script our
+controller 2D script and uh I should
+just mention the way we're going to be
+detecting the slopes is by looking at
+the uh bottommost horizontal Ray when
+we're moving as that is what we know
+will be colliding with the slope so in
+horizontal collisions if we hit
+something the first thing we want to do
+is we want to get the angle of the
+surface that we've hit now the way we do
+this is pretty simple because when our
+raycast hits a surface it stores that
+surface as normal which is basically a
+direction that is perpendicular to the
+surface now uh if we have two directions
+we can obviously quite easily get the
+angle in between them so the second
+direction that we use is global up and I
+think it's pretty intuitive to see that
+uh the angle in between our normal and
+Global up is going to be the same angle
+that we're looking for so this all
+translates into code AS float slope
+angle is equal to Vector 2. angle and we
+give it our two directions hit do normal
+and Vector 2 do up all right and we can
+even do a little print out of the slope
+angle and we'll only do that if
+uh if I I is equal to Z in other words
+this is the bottommost
+aray all right let's see if it's getting
+it right if we look at our angle here
+this is
+32° so we should get a print out of 32
+when we walk up
+there and as you can see it's correct
+all
+right so it will probably be quite a
+good idea to Define some angle for the
+maximum slope that we can actually climb
+so I'll call this my Max climb
+angle and I'll set this to something
+high like 80 so now in our horizontal
+collisions if I is equal to not
+and if uh the slope angle is less than
+or equal to the max climb angle we can
+stop printing out since we know that
+that is working we're then going to call
+a a new method we're going to create
+called climb
+slope and uh this is going to take an a
+reference to the
+velocity as well as slope angle all
+right so let's uh go just below this
+vertical collisions method create a void
+climb slope takes in a ref Vector 3
+velocity and a float for the slope angle
+now as I mentioned we want our speed
+when climbing the slope to be the same
+as if we were moving normally so what
+we're going to do is we're going to
+treat the velocity on the x- axis as the
+total distance up the slope that we want
+to move then using that Target move
+distance and the slope angle we want to
+figure out what our new velocity X and
+velocity y should be which of course
+brings us to some wonderful
+trigonometry so here's our slope and uh
+in white are the variables that we know
+there's D standing for our move distance
+and there's Theta standing for our slope
+angle and what we want to find out are
+the variables in Red X and
+Y now if you've done any trigonometry
+you'll have heard that the sign of the
+angle is equal to the opposite side over
+the hypotenuse so we can say that sin
+Theta is equal to y/ D now we're trying
+to Sol solve for y so we divide 1 by the
+entire equation to get 1 / sin Theta =
+d/ y then we multiply both sides by y to
+get y/ sin Theta = D and finally we
+multiply both sides by sin Theta to get
+y = d multiplied sin
+Theta and we can of course do pretty
+much the same process with cosine to
+solve for x Okay so as I said the move
+distance is going to be equal to our
+velocity on the x- AIS but since this is
+the distance we of course want to get
+the positive value of that so we use
+math f.
+absolute of velocity
+dox and now we can calculate our new uh
+values for velocity Y and X using that
+trig we just looked at so velocity doy
+is equal to math F do sin
+of uh slope angle and since that's in
+degrees we want to multiply it by math F
+do degrees to radians to of course
+convert it to radians and now we want to
+multiply by move distance then for
+velocity
+dox this is the same story except using
+cosine slope angle multiplied by math F
+do deg to
+radians multiplied by move distance and
+now we want to make maintain our
+Direction uh whether we're going left or
+right on the x-axis so we'll multiply by
+math F do sin uh not SI n
+SN of velocity
+dox all right let's go into unity and
+see how this is looking so as you can
+see we can climb our slope and as long
+as this is uh less than or equal to 80°
+we should be able to climb it just fine
+um let me actually just make it Greater
+than 80° quickly see what
+happens yeah we can't climb it it's just
+acting as a wall so the slope climbing
+is roughly working but uh there's a
+bunch of little things that we need to
+fix to start with the most serious we
+can no longer jump when climbing up a
+slope back into monod develop there are
+two reasons for this jumping disorder um
+the most simple of which is uh since
+we're now climbing the slope our
+velocity Y is positive meaning that in
+our vertical collisions we are detecting
+collisions above us not below us and our
+player can only jump if there are
+collisions below us so in our climb
+slope method since we are climbing the
+slope we can just uh assume that we're
+standing on the ground and usus directly
+set collisions dot below equal to true
+so that's the first uh problem out of
+the way the other problem problem is
+that whenever we try jump um our
+horizontal collisions get applied first
+and it says okay I'm still climbing a
+slope and uh it just goes ahead and
+resets the velocity y so um it's no
+longer jumping basically so what we want
+to do is instead of directly setting
+velocity y we want to create a float
+called something like uh it's call it
+climb velocity y
+and we can set this equal to this whole
+bunch of stuff
+here and now we'll do a check we'll say
+if velocity doy is greater than climb
+velocity y then we can assume that we're
+jumping and to check if that assumption
+is correct let's just do a little print
+out jumping on
+slope and otherwise
+we'll do all of this we'll
+uh set our velocity X we'll set our
+collisions below and we'll set velocity
+y equal to the climb velocity y so let's
+see if we can jump
+now we can and you can see that uh
+jumping on slope is being called when we
+jump so that's obviously working okay so
+just one or two things that I want to
+quickly do before we go on to fix the
+other problem problems um first of all
+since we no longer need this print out
+I'm going to delete that and uh it's a
+bit redundant to have an empty if
+statement of course so let's change this
+to less than or equal to and we can
+delete the else
+part um in the Collision info I'd also
+like to create a public pool for
+climbing
+slope and in reset we'll say climbing
+slope equals
+false and uh in the climb slope method
+if we do climb the slope we can also set
+collisions do climbing slope is equal to
+True um while we're at it let's actually
+create
+a public float to store the slope
+angle and we're also going to
+want the slope angle old in other words
+the slope angle that we had the previous
+frame and the way we'll set that is just
+in the reset method we can say slope
+angle old is equal to slope
+angle and after that slope angle is
+equal to zero to reset it all right so
+uh back in our climb slope
+method we can also set collisions do
+slope angle equal to the slope angle all
+right now in the horizont onal
+collisions
+um if we're climbing the slope we don't
+necessarily want to check the rest of
+the Rays because it might interfere with
+our slope climbing so the only time that
+we want to check uh the other Rays is if
+we're not actually climbing the slope so
+if not collisions do climbing slope or
+if uh the slope angle is actually
+greater than the
+uh the max climb
+angle then
+we want to uh we want to check the rest
+of the Rays for collisions now uh let's
+have a look at some more problems that
+we're having so uh the next is you can
+see that we're not actually always um
+properly sitting on the slope when we're
+climbing up it and the reason for this
+is uh say we're moving along and at this
+point our Ray hits and it says okay
+we're climbing up the slope so it starts
+moving like this what we actually want
+to do is once it hits the slope we want
+to move it the rest of the distance to
+the slope and only then start actually
+climbing the slope
+so over here in our horizontal
+collisions um just before we call climb
+slope we're going going to create a
+float distance to slope start is equal
+to zero and now if the slope angle is
+not equal to collisions do slope angle
+old in other words we're starting to
+climb a new
+slope then the distance to the slope
+start is going to be equal
+to hit do distance
+minus of course skin
+width and uh we'd also want to say
+velocity
+dox minus
+equals distance to slope start
+multiplied by our Direction so um we're
+subtracting that distance to the slope
+start from the velocity X so that when
+we call the climb slope method it uh
+only uses the velocity X that it will
+have once it actually reaches the slope
+now of course we want to add that uh
+that distance to slope start back on to
+the velocity once we finish climbing the
+slope so afterwards we'll say velocity
+dox plus equals distance to slope start
+multiplied by Direction
+X all right so let's save and give that
+a
+go as you can see we are now properly
+sitting on the slope
+and uh if we were to have another slope
+over
+here we uh climb that smoothly as
+well all right as far as I'm aware there
+are two more problems that we need to
+fix um just to quickly demonstrate them
+both the one is uh if there is an
+obstacle overhead as we're climbing up
+the slope we sort of
+uh Jitter
+around and the other is if there is an
+obstacle that we collide with from the
+side while climbing the
+slope we bounce up and down so we need
+to fix those Let's uh start with this
+one so the reason for this um sort of
+bouncing behavior is that uh we're
+climbing up the slope and we're
+detecting a collision from the side and
+we are now reducing our velocity X so
+that we don't go through the Collision
+but um we're not updating our velocity
+on the Y AIS so what we want to say is
+uh if we are actually um climbing a
+slope so we can say if collisions do
+climbing slope then we want to set the
+velocity y so that uh it's still sitting
+on the slope when we move with this
+amount of velocity X now of course we
+don't know our move distance anymore so
+we can't use the S or cosine method that
+I showed earlier but um we can do pretty
+much the same thing using tangent so
+we'll say velocity doy is equal to math
+f. tangent of collisions do slope angle
+and make sure that you use collisions.
+slope angle not simply slope angle since
+slope angle is not necessarily the angle
+that we're climbing since it's updated
+with uh each of the Rays and the one
+we're climbing is only the one where I
+equals
+z um so as as I say collisions. slope
+angle multiplied by math F do de to
+radians multiplied by the absolute value
+of velocity
+dox okay let's save that and see if it's
+working it is that's good news so we
+just have one more thing to fix for our
+climbing
+slopes um of course descending slopes is
+another story you can see we're bouncing
+all over the place when we descend them
+but uh we'll worry about that next
+episode so the thing to look into now
+is collisions above
+us okay all right now the reason for
+this problem is pretty much exactly the
+same thing that we saw with the
+horizontal collisions where we collide
+with something so velocity X is being
+reduced but the velocity y was remaining
+the same so we had to recalculate it for
+the slope um here if there's a collision
+above us of course velocity Y is being
+reduced so it stands to reason that we
+need to recalculate velocity X so let's
+go ahead and do that if collisions do
+climbing
+slope then
+velocity dox is equal to and uh I just
+quickly want to explain the tangent this
+time all right so we know our slope
+angle Theta and we know our y velocity
+and we're solving for our x velocity so
+we start off by saying tan Theta is
+equal to Y /x and then we multiply both
+sides by X to get x * tan Theta = Y and
+then we divide both sides by tan Theta
+to get X is equal to y ided by tan Theta
+so let's type this up quickly velocity X
+is equal to Velocity doy ID math f.
+tangent of collisions do slope angle
+multiplied by as always math f. degrees
+to
+radians multiplied by to keep our
+Direction math F do sin with a G of
+velocity
+dox all right let's see if this works
+okay it would appear that Victory Is
+Ours um we just need
+to make 100% sure that everything is
+working I can't rotate this properly
+that everything is working on the
+opposite side um in case we forgot to
+multiply by our Direction somewhere no
+that seems to be working fine
+um put this here test that
+out it all seems to be working very well
+so that is climbing slopes in the next
+episode we will look at descending
+slopes until then farewell

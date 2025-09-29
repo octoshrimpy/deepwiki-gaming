@@ -1,0 +1,131 @@
+hey everyone my name is art Indy and
+joining me for these 10 tips is fellow
+youtuber and Godot Gammage and tutorial
+maker game endeavor say hello my dude
+how do you everyone
+I'm game endeavour and now you know me
+too doo doo doo doo these 10 tips all
+have to do with the animation player
+node a node that allows you to animate
+things in the engine keep in mind though
+these are just tips for using the
+animation player node not a full
+tutorial I'm sure there are full
+tutorials out there and if you would
+like game endeavor has a video on making
+a run cycle animation which is where I
+learned how to use this node I will have
+a link to that in the description and in
+the meantime when you have the animation
+player selected you will see some new
+tools in the toolbar the first three are
+attributes location rotation and scale
+depending on which of these you have
+toggled on when you click on this little
+key button a keyframe of the node you
+wish to animate will be added to your
+animation at the location of this little
+blue bar here
+not sure what to call it the car thingy
+will auto add keyframes as you move the
+blue bar and the node you wish to
+animate the animation players timeline
+is in seconds with one tenth of a second
+being the default step this is fine if
+like me you haphazardly throw some
+surprise together flail them about and
+hope that it passes as animation but
+proper animators might like to know that
+you can change this to animate two
+frames per second for a more standard
+animation timeline by default that blue
+sliding bar thing will snap to every 0.1
+seconds on the animation track you can
+change the snapping value here as well
+as her and ostap in with this toggle
+button which is conveniently named snap
+and if you do you can play your
+animation in slow motion by sliding the
+bar up and down the tracks for those who
+care this is called scrubbing and it can
+make it easy to fix little errors or
+just to see your animation a little bit
+better
+you can change the evening of your
+animations by selecting your keyframes
+drag selecting if you want to select
+multiple frames and editing the easing
+in the inspector right-clicking will
+allow you to set the type of easing that
+you want and doing this modifies how the
+easing is applied when left click
+dragging to adjust easing value you can
+add some unique tracks by clicking on
+add track and including a track that
+will let you call methods in your
+scripts and one that will let you play
+sounds at key moments in your animations
+if you're using a cutout style of
+animation then you can blend animations
+together so that changing animations
+isn't so sudden and jarring giving your
+animations a more smooth feeling keep
+rotations in mind however as they can be
+a little tricky often rotating opposite
+of how you might desire it took me a
+while to find it but I knew it had to be
+here this little button will autoplay
+the animation as soon as it loads in the
+game this is great for if you don't want
+to start the animation through scripts
+or whatever other reason you might have
+I'm sure there's other good reasons I'm
+mostly here just to show you where it is
+you know and it it's kind of easy to
+miss you can queue multiple animations
+to replace sequentially via the cube
+method this is useful if you want to
+start one animation and then transition
+to another after it's done for example
+if you want to flash the player to
+indicate that they've been damaged but
+then transition to a blinking animation
+that is looped during their
+invulnerability and then stop the via
+timer you can make your animations play
+over and over again by toggling this
+animation looping button however your
+animations will animate their way back
+to their starting keyframes each time
+they loop this can be good for some
+things but if you want your animations
+to keep their position at the last
+keyframe on the track you can click on
+this drop down and select a clamp loop
+interpolate rather than a wrap loop
+interpolate by now you may have noticed
+the animating properties and Godot is
+done smoothly most of the time you're
+going to want to gradually transition
+from one value to the next but this may
+not always be the case for example if
+you want to change the region area on a
+sprite atlas you can do this by changing
+the update rate from continuous to
+discrete in
+ulis will the update the value on every
+frame interpolating between the two key
+frames while discrete will only update
+the value once per key frame hopefully
+you found these ten tips helpful and
+just so you know during this
+collaboration we made another 10 tips
+videos for game endeavors channel where
+we gave 10 tips for better game feel it
+was released at the same time as this
+video so here's a link on the in screen
+head over there and check out his video
+and his channel
+big thanks to game endeavour for joining
+me and thank you so much for watching
+have a beautiful day

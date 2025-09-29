@@ -1,0 +1,257 @@
+hey everyone welcome to episode 8 so the
+next couple of videos are going to be
+dedicated to building our random map
+generator uh before we begin though I
+thought it'd be nice to show you
+essentially what we're aiming for so uh
+in the finished script in the inspector
+here you can see I've got a couple of
+properties that I can play with uh for
+example I can Define the size of the map
+in terms of how many tiles it has and I
+can just do General things like um
+change the size of the tiles and play
+with the width of the outline around the
+tiles um probably the most important
+thing though is this little obstacle
+percentage slider here which I can use
+to just uh populate the the map with uh
+obstacles uh one important consideration
+though is that the the map generator
+should always be ensuring that the the
+map is fully accessible in other words
+uh it shouldn't spawn a uh an obstacle
+over here because then we have the sort
+of isolated region and if an enemy were
+to be spawned inside of there then we'd
+never be able to get to it that should
+be frustrating um so yeah if if I turn
+the obstacle percentage all the way up
+to 100 you can see it's it's not
+actually filling the entire map it's
+it's still making sure that we've got
+this this area that's traversable and I
+can generate um variations on this by
+just clicking the generate new seed
+button and uh yeah so then there are
+just a couple of uh other aesthetic
+things that we can play with for example
+uh can set a foreground and a background
+color get some uh interesting
+interesting combinations here um also
+can mix the colors up like that it's uh
+maybe not the prettiest example but you
+can get some cool things going and we
+can also sort of set random Heights so
+we can define a minimum and a maximum
+and then just have it uh have it sort of
+randomizing between that so yeah now
+that you've got a basic idea of what we
+are shooting for Let's uh let's begin
+programming this
+okay so back in our project um I'm going
+to create a new scene uh just to be nice
+and organized so we'll call this our map
+generator scene and we can just do all
+of our map Generation stuff in here
+until it's ready to be implemented into
+the game so I'm going to create a new
+empty game object and just going to put
+this at 0000 0 and I'll call this the
+map and let's create a new
+script for the map generator and we can
+just apply that to the map object and
+open it up okay so to start with uh
+we're going to want to create a public
+transform uh for our tile prefab that
+we're going to be
+instantiating and let's also make a
+public Vector 2 for the size of our map
+and let's make this public method
+generate
+map okay so if we go back into Unity
+Let's uh let's set some of these things
+up um I'm going to be using a quad for
+my tile prefab so let me just remove the
+mesh collider component from that and
+I'll rename this to uh rename it to
+tile okay as you can see by default
+quads sort of face forward so we'd want
+to rotate it by 90° on the x axis in
+order to get it to lie flat on the
+ground um so okay let me drag that into
+my prefabs folder and delete it from the
+scene and add the prefab as my title
+prefab and I'll just set the map size to
+maybe something like 10 by 10 okay so
+back in the generate map method we're
+going to want to Loop through our Map
+size uh so we can Loop through first on
+the x axis by saying 4 into x = 0 while
+X is less than map siiz dox we increment
+X by one do the same thing for y let me
+just copy that and rename X to Y and
+change Map size. X to map size. y okay
+so we're going to want to first of all
+calculate the position at which we're
+going to be spawning the tile into the
+world so Vector 3 we can call this tile
+position equals new Vector 3 so to
+calculate the leftmost edge of our
+of our map we can say
+negative uh Map size dox over 2 and if
+we were to spawn the tile in at that
+position it would put the center of the
+tile at that position so we actually
+want to shift that by 0.5 to put the
+edge of the tile at that position and
+then we just add X to that so that it uh
+moves along with each uh with each step
+in the
+loop for the y- axis we can just put it
+at zero the ground plane
+and uh for Zed we'll basically want to
+do exactly the same thing as over here
+but of course using uh negative map
+size. y uh plus
+0.5 + y all right and then we can say
+transform we can call this our new tile
+is equal to and we'll be instantiating
+the tile prefab at the position we just
+created and remember we want to rotate
+it by 90° so that it lies flat in our
+game world so Quan Dot and uh let's
+translate this into Oiler angles so we
+can say coronian do Oiler and uh we say
+Vector 3. right which is the xaxis
+multiplied by 90 all right so let's uh
+save and see if this is
+working getting an error here I always
+forget to do this uh we need to cast our
+inst instantiated object to a transform
+so that it sort of agrees with this over
+here okay so let's press run and uh okay
+nothing's happening but uh that's quite
+expected because nothing's calling
+generate map let's let's call it from
+our start
+method okay generate
+map
+uh there we go let's run it
+now and here we go we have a uh nice map
+um it looks like I've forgotten to uh to
+divide my map size on the y axis by two
+because it's uh it's not centered so
+let's uh let's run that again all right
+so now it's centered nicely and we've
+got this map that's uh created out of a
+bunch of tiles so of course at the
+moment you can't actually see that
+they're individual tiles so let's uh
+let's create a public float outline
+uh call it outline percent uh
+perhaps and uh we can just clamp that to
+a range of 0 to
+one all right and then after creating
+our tile we can say new tile do local
+scale is equal to Vector
+3.1 and we can multiply that by 1 minus
+our outline percent so if outline
+percent is one then the entire thing
+will be outline because the local scale
+will be zero so let's try this out set
+my outline percent to maybe 0 2 run and
+yeah we've got uh we've got a nice
+little tiled map set up now uh it's it's
+frustrating every time I make a change
+having to run the game again so uh we're
+going to create a little editor script
+that will just sort of keep on calling
+this um so that it will refresh now of
+course since we're going to be doing
+that uh we need it to actually destroy
+all the tiles that it's created um
+before creating them again otherwise
+we're going to end up with millions of
+tiles in our hierarchy so we want to
+create an object to store all of the
+tiles under so let's create a string
+which we can call holder
+name and we can just call this uh the
+generated map all right so this is this
+is simply the name of the object that
+we're going to create to store all of
+these under and then we can say if
+transform. find child uh with the name
+holder name so if if that object exists
+then we're going to destroy it so we'll
+say destroy immediate transform do find
+child hold the name and we get the game
+object cuz you can only destroy game
+objects and the reason we're using
+destroy immediate by the way instead of
+instead of just normal destroy is that
+since we're going to be calling it from
+the editor uh we have to use this
+destroy immediate version all right so
+after destroying it if it exists then uh
+we're going to create a new map holder
+transform map holder
+equals uh new game object and we can
+pass in a name which will be the holder
+name and we can get the transform
+component of that and then uh let's also
+just put this map holder under our
+current transform so we can say map
+holder. parent is equal to this
+transform and when we generate our new
+tile we say new tile. parent is equal to
+the map
+holder so what we have now is simply
+When We Run the game under our map we
+get a generated map object and under
+that is organized all of our tiles nice
+so let's create an editor script which
+means we need a new
+folder called
+editor and this is not just me trying to
+be organized you do have to put it in
+the editor folder and we can call this
+our um let's just call it our map editor
+all right open that
+up and at the top here we're going to
+want to say
+using a Unity editor and instead of
+extending mono Behavior we are going to
+extend the editor all right so we need
+to say which class or which script this
+is an editor for so we say custom
+editor type of and we give it our class
+which is map
+generator okay and we can remove all of
+this stuff the only method we want is a
+public
+override of the on inspector GUI method
+and we can start off just by calling the
+base method so that it draws all the
+default stuff and then uh we want to get
+a reference to our map generator script
+we can call uh we can call map that's
+equal to Target which is the object that
+this that this map editor um is an
+editor of and we want to cast that as a
+as a map generator
+script all right so now what we can do
+is each frame we can say map
+dot generate
+map okay let's uh let's try this out um
+it will only run uh while this map
+generator is open so if we go into
+another object that won't be running and
+uh yeah you can see we can play with
+this nicely now and it updates in real
+time so that's that's a huge a huge help
+uh when we're trying to design our
+levels all right uh that's that's
+everything for this episode and uh yeah
+see you in the next episode cheers

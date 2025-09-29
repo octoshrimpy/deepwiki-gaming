@@ -1,0 +1,314 @@
+when we think about single-player games
+it can be useful to picture the
+interactivity which occurs between the
+player and the computer the player feeds
+the computer inputs by moving some body
+part while the computer feeds the player
+outputs in the form of audio visual
+information these two types of
+communication form a feedback loop which
+can provide innate enjoyment all by
+itself that said the surface level of
+the feedback loop is clearly not the
+purpose of the game otherwise it could
+be automated with a mechanical button
+presser a player's job is not merely to
+provide inputs and enjoyment is not
+merely derived from seeing those inputs
+registered on screen instead it might be
+more useful to say that a player brings
+their desires into the feedback loop
+inputs are a means to those desires the
+jump button is pushed in time to avoid a
+fall the attack button is pushed in
+order to destroy an enemy naturally
+players need a reason to take any action
+at all and therefore motivation is what
+the game provides pitfalls appear to
+provoke a jump enemies appear to provoke
+an attack of course a pair of wards will
+never truly sum up this complex
+interaction but desire and motivation
+seem like a reasonable enough summary
+generally speaking the fundamental input
+output Loop is how it feels to watch
+someone else play a game whereas their
+desire a motivation Loop is how it feels
+to actually play a game generally
+speaking programmers concern themselves
+with the input output Loop whereas game
+designers care more about the desire
+motivation Loop the latter Loop is built
+on top of the former so even for game
+designers it's vital to remember that
+information can only flow through the
+provided channels all of the internal
+game data is ultimately conveyed via
+different wavelengths of light and sound
+which are then reconstructed in the
+player's mind a player sees a miniature
+world because they're capable of
+interpreting audio visual cues correctly
+without that interpretive ability the
+outputs seem meaningless if that sounds
+outlandish just picture an animal alien
+or artificial intelligence staring at a
+game designed for human consumption it's
+not hard to imagine them being perplexed
+by the display
+supposing it one day becomes possible to
+connect players more directly to games
+it might be the case that audio visual
+communication is no longer necessary
+hypothetically a game might send signals
+which directly stimulate a player's mind
+in such a way as to cause certain
+perceptions bypassing any need for
+interpretation taking this a step
+further the game might even Force
+players to adopt certain desires or
+behaviors for example a score attack
+game could have a toggle which forces
+the player to believe that scoring is
+the most important goal whether such
+technology ever becomes possible or not
+it clarifies the concept of
+interactivity even if a merger only
+happens temporarily for that period of
+time it would no longer be possible to
+draw a meaningful distinction between
+the player and the game setting aside
+any worrying implications of such
+technology this could be a very
+enjoyable activity but it would cease to
+be interactivity
+interactivity requires a gap between the
+player and the game which means that
+some amount of interpretation must
+happen in the player's mind such
+communication is inherently ambiguous
+but can be quite subtle and nuanced
+nonetheless for example what does this
+image represent
+a simple answer would be that it
+represents the character's Health
+display but perhaps you've already
+skipped to a deeper intuition which can
+be summed up more easily danger these
+are two different levels of
+interpretation the first order
+interpretation understands the purpose
+of the health bar which can be
+rationally explained as a simple
+measurement of a quantifiable statistic
+the second order interpretation
+understands the implication of the
+health bar being low which is
+immediately intuitive but quite
+difficult to fully articulate after all
+there are many different behaviors the
+player might wish to adopt because of
+this low health bar games frequently
+involve life or death situations for the
+protagonist to overcome but thankfully
+those struggles are not real so even if
+a game features diegetic death and
+respawn for the protagonist the only one
+truly punished by a setback is the
+player therefore we might say that
+punishment is a way the game motivates
+players similarly players often seek
+rewards for their accomplishments and
+these rewards could be considered
+another form of motivation put simply
+the game attempts to provide positive
+and negative motivation in the form of
+rewards and punishments respectively
+certainly there are tense moments on the
+cusp of failure where punishment feels
+imminent but remember every piece of
+audio visual information must be
+interpreted by the player in order to
+make any sense with that in mind we
+should ask a simple question who
+ultimately punishes the player
+if you're reluctant to admit that it's
+actually the player who self-punishes
+some reflection on your own experiences
+might make this more obvious have you
+ever been frustrated by a certain game
+only to notice that other players seem
+totally unperturbed by similar events
+have you ever enjoyed a particular
+moment in the game only to notice that
+other players became frustrated at that
+same moment have you ever found the game
+to be rewarding only to revisit it and
+find that it no longer provides such
+satisfaction have you ever found a game
+to be pointless only to give it a second
+chance and find much more enjoyment than
+before it's my belief that any
+reasonably experienced player must
+answer yes to at least one of these
+questions the first two prove that
+desires can vary between players while
+the last two prove that desires can vary
+within a single player over time it's
+possible to feel rewarded by a game one
+day and not the next therefore rewards
+and punishments are not solely a
+property of a game at most they're a
+combinatorial property of the game
+itself and an interpretation of it even
+a large setback need not feel punishing
+if you find every moment of gameplay to
+be intrinsically enjoyable
+of course designers have many Methods at
+their disposal to provoke a feeling of
+punishment or reward developers refer to
+these tools as extrinsic motivation
+because they originate from outside of
+the player extrinsic rewards include
+achievements unlockables loot narrative
+progress cosmetics and so on at this
+point we enter the realm of psychology
+which could postulate theories as to why
+certain types of players value certain
+types of motivators but it's not
+necessary to know the underlying causes
+for the purposes of this discussion
+motivators become widespread because
+they often work if they didn't then
+different motivators would be deployed
+instead as such we can assume that
+typical motivators are typically
+appealing but as long as Humanity
+retains any diversity at all then it
+must be true that certain players will
+never care about certain types of
+extrinsic motivation some people will
+never care about Cosmetics whereas some
+will never care about achievements
+similarly any given player is not
+necessarily compelled by every single
+form of extrinsic motivation this might
+even vary depending on the game if the
+story is particularly engaging a player
+might become more invested in narrative
+progress than usual or if the gameplay
+is especially enjoyable they might use
+Collectibles as an excuse to extend
+their play time assuming a developer
+just wants to create a broadly appealing
+game it might seem wise to include as
+much extrinsic motivation as possible
+but there are at least some exceptions
+where motivations can conflict with one
+another cutscenes always take some
+amount of time to resolve so if a
+developer includes cutscenes in an
+effort to maximize a player's narrative
+motivation they will inevitably cause
+some portion of narrative averse players
+to suffer however slightly every second
+indulging the story is another second
+that player's intrinsic desires are not
+being met which causes their average
+enjoyment to drop put simply extrinsic
+motivation can backfire the term
+extrinsic motivation is obviously
+applicable to certain types of rewards
+but it's also relevant in minute cases
+for example why are Mario's coins such a
+successful motivator even though their
+instrumental value is sometimes quite
+low a large part of their desirability
+probably comes from the simple fact that
+they resemble a valuable real world
+object and they make a pleasant noise
+when touched if picking up a coin caused
+Baby Mario to cry players might avoid
+them no matter how advantageous they
+were likewise when Ratchet and Clank are
+showered in bolts it sounds similar to a
+slot machine's payout
+perhaps these kinds of subtle
+associations could be considered
+exploitive but developers don't always
+have an alternative because the game
+itself could be considered a form of
+extrinsic motivation one which promises
+a somehow enjoyable experience before
+even progressing past the title screen
+players are already hoping to derive
+something from the interaction this even
+applies to less hedonic genres and
+styles such as horror where players
+expect a partially negative experience
+along the way sometimes the payoff for a
+scary or dour game only arrives after an
+entire playthrough when the player finds
+catharsis or can enjoy the intellectual
+stimulation offered by retrospection
+whatever the case there's always the
+hope of something ultimately positive so
+developers can't be expected to deny
+every desire every time
+subversion is also not a foolproof way
+of avoiding extrinsic motivation since
+the player might have opposing values to
+the developer inverting my example from
+earlier if a developer removes all
+cutscenes in an effort to eliminate
+extrinsic motivators they will cause
+some portion of narrative averse players
+to feel more rewarded rather than less
+over time any subversive game will also
+develop a reputation and it will become
+more likely to attract players who see
+its unusual elements as an enjoyable
+aspect of the experience so not only is
+it unreasonable to expect developers to
+avoid extrinsic motivation it may not
+even be possible for them to do so it
+seems as though some developers have
+deployed extrinsic motivators as a
+cynical way of compensating for
+otherwise lacking gameplay but even so
+extrinsic motivation is not inherently
+bad rather the important thing to note
+is that even the most overt extrinsic
+motivator always requires an intrinsic
+spark in order to have any effect this
+is not to say that the intrinsic
+component is always under a player's
+control it would still qualify as
+interactivity even if every instance of
+damage caused the player to be stabbed
+in the abdomen by an automated knife
+nobody could be expected to override
+their aversion to such a horrific
+punishment by willpower alone but we can
+also see that a sufficiently numbed and
+Reckless player would still not be
+motivated by fear
+thankfully these kinds of physiological
+responses are less pronounced when
+restricted to audio-visual feedback an
+extremely loud noise or a flashing light
+might also cause a nigh uncontrollable
+response but accepting certain stimuli
+it seems reasonable to assume that
+players can exert a certain amount of
+control over their intrinsic motivators
+therefore in many cases players can
+simply invalidate extrinsic motivation
+no matter how many tricks are deployed
+games happen in your mind including
+their punishments rewards and everything
+else in between
+to the extent that you can influence
+your own mind you can also influence
+your experience with any games you
+choose to play

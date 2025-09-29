@@ -1,0 +1,64 @@
+Making an RPG in Unity might seem like a
+pretty big challenge. RPGs are often
+both system and content heavy. However,
+in this series, we will try to boil it
+down to a few key subjects that are
+central for almost any RPG. And to keep
+things simple, we've split the videos up
+into two categories: gameplay and
+graphics. I'll be handling the gameplay
+side. Here, we'll learn how to create
+stuff like player and camera movement,
+interactables and items, an inventory
+system, equipment, character stats,
+enemy AI, and combat. For the graphics
+side of things, I've teamed up with
+Sebastian Lake, who's a fellow tutorial
+creator. Hello. I'll be showing how to
+model, rig, and animate a simple
+character in Blender, complete with a
+basic set of armor and a weapon. I'll
+also be showing how to take these
+graphical elements and integrate them
+with the game play. So, in these
+integration episodes, we'll be writing
+code to trigger the correct animations
+as well as to interface with Brachie's
+equipment system to have the equipment
+graphics actually show up on the
+character and animate correctly along
+with him. Now, since some of you may be
+interested exclusively in the coding
+side of things, or others perhaps
+exclusively in the graphics, the series
+will be split into two separate
+playlists, gameplay and graphics. The
+gameplay playlist will contain all of
+Brachie's coding videos, as well as my
+videos on integrating the graphics with
+the code, while the graphics playlist
+will just contain my Blender videos.
+Make sure to subscribe to Sebastian's
+channel so you don't miss a video in
+this series. The first video on gameplay
+will be up on my channel this Wednesday,
+so stay tuned. Until then, Sebastian has
+a bunch of other game dev videos you can
+check out. I'm super excited to get
+cracking on the game. If you want, you
+can download the environment we'll be
+using from dev assets. The pack will be
+updated as we go. Also, in case you get
+stuck, we've made the source code
+available on GitHub. There will be a
+link for both in the description. Other
+than that, thanks for watching and I
+will see you in the next video. Thanks
+to all the awesome Patreon supporters
+who donated in June. And a special
+thanks to Hans Huffton, Ypa Miglesen,
+Will Goat, Thomas Woy, Stone Gamer,
+Cyborg Mommy, Jason Theido, Derek
+Heamsk, and Faser Marifi. If you want to
+become a patron yourself, you can do so
+at patreon.com/brackchies.

@@ -1,0 +1,589 @@
+hi guys this is part five and today
+we're going to be implementing a
+character death system so we're going to
+be working with ragdolls because
+ragdolls are a lot of fun
+so um
+let us first
+give our player some means by which to
+die so i'm going to
+import a sawblade model um just into my
+models folder over here just drag this
+into my scene and
+change its coordinates oops i'm failing
+to select this to 0 0 and 0
+and also need to rotate this negative 90
+on the y
+um
+and actually this is looking a little
+bit small i want to make it a bit bigger
+this position it's something like that
+and just put it over there
+okay so
+just remove this animated component
+we're not going to use it
+okay and we are going to create a new
+script quickly called saw blade
+and
+we're actually going to um i'm going to
+apply this script not to the saw blade
+but actually just to the blade because
+it's just going to make our lives a
+little bit easier because it's actually
+the blade that we want to spin around
+and do the like collision detection for
+the player or whatever so i mean you
+could of course put it on here and then
+have um
+links to the to the blade but let's
+rather
+keep things simple like this drag it on
+here
+and we'll open this up
+and we can create a public float speed
+and just set this to 300
+and um
+now
+in the update method we're going to want
+to
+say transform so this is the blade dot
+rotate
+now
+we want to know which axis we're going
+to be rotating around so if we go into
+unity
+and just press w to change to these um
+these directional axes like this
+and
+let's just click on here to go to global
+and we can see that we wanted to rotate
+around this blue axis right
+to make it spin like this
+so
+that blue axis
+rgb
+red green blue corresponds to the axis
+xyz
+so that is our global
+z-axis
+so
+we want to transform.rotate around the
+z-axis which is also known as vector3
+dot forward
+we can multiply that by speed multiplied
+by time dot delta time
+and by default it will rotate around its
+local axis we want it to rotate around
+the world axis since we were in global
+and
+so we can just do something like that
+so um
+just to quickly demonstrate um
+we'd want to be rotating around
+the
+red axis if we're doing local rotation
+so
+r
+for red is the x-axis which is actually
+three dot left or right
+um
+but yeah it doesn't matter which one you
+want to do just
+the global seemed easier
+um
+i don't want perspective mode now i want
+to view from the side
+okay
+now this should be spinning
+and it is okay good
+and i also want to add a
+sphere collider
+and if we just come in a bit closer we
+can see that this is perfectly around it
+um i want to make this a little bit
+smaller actually just so that the player
+doesn't feel like he ever dies cheaply
+um unless you want your game to be
+frustrating then you know by all means
+make this even larger
+um
+so now
+we're going to say that this is a
+trigger
+and um to the player
+we are where is the player now all the
+way up here okay
+we're going to add a physics
+rigid body
+and we don't we don't want this to use
+gravity and we want to say it is
+kinematics it could be all the movements
+could be controlled by the script not by
+physics
+and we just need this because um just
+remember to apply this to your prefab
+and then we can just hide this player
+again
+um
+this is just so that the
+the trigger
+will um pick it up
+so um
+we should actually make this box
+collider on the player a trigger as well
+so just apply
+and hide again
+okay now in the saw blade script we can
+say
+void on trigger enter
+and that takes in a collider c
+and
+we can just say if c dot tag is equal to
+oh i forgot my f i said it but i didn't
+write it if c dot tag
+is equal to player
+then
+and will
+send some message about inflicting
+damage over here once we've set that up
+so
+back to unity
+um
+actually let's check if this
+collision detection is working at the
+moment so we can just say debug.log
+die
+okay
+now let's see
+when we walk into this
+we do not get a message saying die so
+that is not working correctly
+um
+does our player actually have the tag
+player assigned to it it doesn't
+so player is one of the default tags we
+can just apply that
+remember to apply the changes to your
+prefab after everything you do
+and now we'll go back here
+now you can see it's printing out die
+okay
+so
+we want this um
+we want to have some script that's going
+to sort of be the base for all
+creatures in the game be a player or ai
+controlled or whatever
+um so we're going to have a
+a new c script and we can just call this
+entity or
+sentient or whatever you want to call it
+and just open this up and um
+this is going to have a public
+void um
+take damage since we want all things
+fuel to take damage
+and it's going to take in a float for
+well we can just call this damage
+and this is going to have a
+public float
+health
+and over here
+we'll say
+health
+minus equals
+damage so
+subtract the damage from the health
+and we can then say
+that if the health is less than or equal
+to zero
+then we want to die
+okay
+and we can create another public void
+over here called die
+and uh
+yeah
+that should
+be fine for now let's go to our
+player script where is it player
+controller
+and um
+we can say that this
+extends
+entity
+okay
+so now
+it has access to
+well it inherits these these methods and
+variables so we can now see that if we
+go on to our player
+there's now a health variable that we
+can set
+so let's give it some health say 10 for
+now
+apply the
+change um
+and
+we want uh
+we want the saw blade
+on going the player tag we can say
+c
+dot
+get component and we want to get the
+entity component
+and from there we can call take damage
+and
+we'll just say take 10 damage that dies
+immediately for now
+um
+let's go back here and see if this is
+working
+oh well we've got no way to see if it's
+working actually we need to go into our
+entity
+and give ourselves a debug.log over here
+we can just say die again
+and now
+let's see
+okay so that is being called
+so it's just important to understand
+that even though on our player there's
+no
+script called entity and we're getting
+the entity component
+it's um it's getting the entity
+component through this player controller
+which is extending entity
+so now
+let's see what do we want to do we want
+to make a ragdoll so let's go into our
+models let's drag this player model in
+and once again we're not going to need
+this animator component so we can just
+remove that and
+let's just give it this black material
+that we're using for the time being um
+and we can say game object create other
+and let's find the ragdoll over here
+so setting up a ragdoll in unity is very
+easy it's basically just got this drag
+and drop menu it's just a bit tedious
+but um
+doesn't really matter it doesn't take
+too long let's just um
+drop all these bones out
+um
+just like this okay
+so first thing we need is our root bone
+so that will just be this over here
+we need our left hips
+so in my case that is the upper left leg
+and the
+lower leg
+lower left leg for the left knee and
+then the foot
+right hips
+leg upper
+lower
+foot
+and for the left arm
+upper arm lower
+and same thing for the right arm you can
+see what i mean by being a little
+tedious but um
+it's got nice results so we'll bear
+through um middle spine uh i guess
+that's the chest
+and for the head
+that's the head
+and um
+yeah we can just leave that like it is
+and we'll just hit this create button
+so now you can see that this has
+all sorts of fancy stuff going on it's
+generated colliders and
+directions and all sorts of stuff um
+for it to calculate the physics of how
+this player is going to die
+so we can just
+let's just set this to zero we want to
+demo this dying um i believe i have my
+scale set to 0.3 on all axes
+um
+okay so the only thing i'm not really
+happy about is this big box collider
+over here
+which i believe is this one over here
+um
+let's just have a look at
+what this is doing right now um
+let us take our player prefab and just
+apply this um
+non-functional state that it's in right
+now so it doesn't um
+okay so we can say sort of um
+it's hanging on this uh box collider it
+has over here
+so um
+i'm going to
+drag this up to the uh to the sort of
+belly region over here and just create
+something like this
+okay and um
+i'm also interested in what's going on
+with the with the hedge here um the
+collider seems awfully small for this
+let's turn the radius up a bit
+um
+so you can just fiddle with
+all these collider sizes and then if you
+really want to get into it then there's
+all this stuff over here but i've never
+dared to look at the stuff
+i wouldn't know where to begin
+so
+let's uh play this
+okay so that is looking pretty good um
+good job unity physics engine let's turn
+this into a prefab so into our prefabs
+let's call this uh
+player ragdoll
+and we can just drag this in
+here and now we're safe to delete this
+okay i am recording right okay thank god
+um
+let us
+do what let's instantiate this player
+ragdoll when the player dies so
+we're going to go into the player
+controller actually we're going to go
+into entity
+and we're going to create a public
+game object
+ragdoll
+and over here in the die we're going to
+say
+um
+game object
+r for ragdoll
+actually let's call this ragdoll
+instead of game object um we're going to
+create a ragdoll script later on
+we call this r is equal to
+instantiate
+um we're instantiating the ragdoll
+and let's see
+we want to instantiate it obviously at
+the
+transform's position and the transform's
+rotation
+and we want to instantiate as a game
+object but then
+we want to um
+get the ragdoll component of this game
+object so dot get
+component
+ragdoll capital
+r because the script that we're
+referring to not the game object we just
+created
+and uh
+yeah just like so
+and then we can just say destroy
+this.gameobject
+um
+it will instantiate a ragdoll and then
+destroy itself
+um now let's create this ragdoll script
+i keep referring to
+ragdoll
+okay that will fix that error over there
+and
+we want to assign that script to the
+prefab so we can just add component
+scripts
+ragdoll
+and
+um
+okay we'll be doing some stuff in there
+but for now let's just see that this is
+working uh hold on we um
+we made our player invisible let's just
+set this to visible apply and turn off
+visibility again
+okay here we are
+so now if we run into this
+nothing's happening because we haven't
+assigned the ragdoll variable we just
+need to drag it in there
+okay we'll just hit apply
+i should actually get into the habit of
+um
+setting my values in the prefab because
+then i don't have to hit apply every
+time
+but anyway
+now if we run into here you can see our
+player dies
+but
+things are not quite perfect yet
+because
+say we're doing something like this
+we're sliding and we get up now
+the ragdoll resets to its initial
+standing up position
+and plays um well simulates its its
+death physics from there
+so we need to
+set the ragdoll
+all its bones to the same position as
+the player's bones when it's
+instantiated
+so that's what this ragdoll script is
+going to do we're going to have a
+public void
+called
+copy pose or set pose and this is going
+to take in a transform um
+pose let's say
+okay
+and
+in this entity script um we're going to
+say r dot
+copy pose and want to copy the pose of
+this transform okay so you can just say
+transform or this dot transform
+and uh yeah now we're going to add the
+code in for this copy pose
+okay so what we want to do is we want to
+have a list of all the bones in this um
+pose transform we've been given and all
+the bones in the ragdoll
+um now
+we're going to use something called a
+list just because it's got a very nice
+function which is just um dot add rather
+than using like an array where we've
+got to
+worry about all the indices and stuff we
+can just say
+using system.collections.uh
+generic
+and this will allow us to
+use um these lists so we can say private
+list and we've got to give it a type so
+it's going to be of type transform
+i'm going to say this is equal oh we
+need to give it a name um let's call
+this pose bones
+um
+and this will just be equal to a
+new
+list of type transform
+and we can just copy this this is gonna
+be the same thing but we'll just call
+this some ragdoll bones
+okay
+and um now we're going to have a
+private void over here which we can just
+call
+add children
+um
+and this is going to take in a transform
+parent okay
+and uh it's also going to want to know
+which list to
+add add the child bones to
+so it's going to take in a list
+of type transform
+okay
+and we can just call that list
+okay
+and now
+how this is going to work is we're going
+to say
+list dot add okay and we're going to
+want to add the parent first
+and then
+we're going to say for each this is
+going to iterate through all the
+children
+for each transform t in parent
+we want to add children so we'll be
+calling this script from within i mean
+we'll be calling this method from within
+this method we're going to want to add
+all the children
+of that transform
+to
+the list
+okay
+so
+yeah i think that makes sense
+i hope that will make sense
+um
+then we can say add children
+over here
+and the first children we want to add
+are the
+children of the pose and we want to add
+that to the pose bones list
+okay and then we also want to add
+children
+um
+from this transform
+and we want to add that to the ragdoll
+bones list
+okay
+now we can go for
+each transform
+let's call this b for bones in
+pose bones
+so we're iterating through all those
+bones
+now we want to say
+for each
+transform r
+in uh
+ragdoll bones
+if um
+the name
+of the
+bone in the ragdoll
+is the same as the name of the bone in
+the um
+in the pose bone so b don't name
+then
+we have
+found two matching bones so we can just
+say r dot euler angle so that's the
+rotation is equal to b dot euler angles
+so now the rotation is the same
+and uh we do we can just say um
+i can just say break
+um i will just jump out of this
+first for each loop and go on to the
+next one since it's been found
+um
+and this might look like a lot of
+processing that it's got to do but it
+will only take the computer like a split
+second and um
+just keep in mind that it's only doing
+this once for each ragdoll so it's
+really not a problem we don't have to
+optimize this too much
+so yeah that should be working
+let's have a look um
+over here let's um slide
+well actually slid perfectly there we
+want to
+go in here
+ah i just can't kill myself
+absolutely failing to kill myself okay
+there we go so
+you can see it didn't jump up like it
+was doing before um
+i think that is in fact everything for
+this part so i'll see you in part six
+thanks for watching bye

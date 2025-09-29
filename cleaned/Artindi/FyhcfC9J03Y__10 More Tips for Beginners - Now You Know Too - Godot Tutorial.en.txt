@@ -1,0 +1,102 @@
+hey everyone my name is art indy and
+this is ten more tips for godot
+beginners
+if you haven't seen the first one be
+sure to check that out link will be in
+the description though the sound quality
+is not as good as this one just a heads
+up but I'll stop wasting your time now
+and get to the tips in no particular
+order if you have a lot of nodes or
+objects all in one location you can have
+this button selected and then when you
+click on the location it will make a
+list of everything that is there however
+it might still be hard to move just one
+of them if that is what you need so I
+would recommend changing the position of
+the one you want to move in its
+transform attributes there are lots of
+places where you can access your scripts
+such as in the script tab at the top
+through the script icon next to a node
+or other places however the only place I
+have found that gives you the option to
+delete a script completely is in the
+file system just right-click on the
+script you want to delete and click the
+delete button for debugging purposes
+like many code editors you can add
+breakpoints to your code by clicking
+next to the line number if you do this
+then when you run your code it will stop
+the program at that line and it will
+show you all the active variables
+objects and other relevant information
+this will help you slow down the code
+for troubleshooting letting you step
+through one line at a time to see what
+is it going on to remove a breakpoint
+just click on it again
+if you drag a sprite into the scene
+display it will automatically add a
+sprite note as a child to whatever note
+is currently selected
+speaking of jacking and dropping the
+file system does allow you to drag and
+drop files into it if that is easier for
+you it is an option depending on your
+art style there are sprite importing
+presets that you can use to adjust your
+sprites so they have the correct look
+for your game select this bright in the
+file system and click on the import tab
+there's a preset button with a drop-down
+menu of the most common importing
+settings select the one you want and
+click rien port if you edit a sprite
+directly from the project file system
+then when you save it you do not have to
+reinforce it and you can get a
+practically live editing of sprites this
+way this can be useful for when you have
+to tweak little things back and forth
+and you need to see it in the scene to
+know if it's right you can duplicate any
+node in the scene by clicking ctrl D
+however I have found that sometimes
+attributes for duplicated nodes will be
+shared you can merge nodes and all the
+children from completely different
+scenes by right-clicking on the node at
+the head of your scene or whatever node
+you want to merge the new node to then
+select merge from scene at this point I
+like to just click on the little button
+right here and it will open up a view of
+all the scenes in your current project
+just select the scene you want and
+choose the node you wish to merge by
+double-clicking
+fault dark-blue theme or most game
+engines will only let you use a dark
+theme if you pay a premium Godot will
+let you choose your theme freely just
+click on editor editor settings and
+theme here you can change the color
+among many other things so if you like
+hot pink for your editor theme you got
+it or barf coloured I have found a
+liking for a jet black theme feels
+really clean and it's easy on the eyes
+just kidding that's all there is there
+is no 11 so
+for watching that if you enjoyed it and
+you want to see more you know what to do
+you want to leave a question or comment
+down below if you can think of any other
+cool tips be sure to put those in the
+comments as well if you want to shoot me
+an email you can like feedback and you
+guys are really cool thank you so much
+have a good one

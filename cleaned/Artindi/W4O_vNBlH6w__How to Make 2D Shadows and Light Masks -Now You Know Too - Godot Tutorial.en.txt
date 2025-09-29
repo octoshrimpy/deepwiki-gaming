@@ -1,0 +1,90 @@
+hey stick around I'm going to show you
+how to make shadows with your TV lights
+in Godot as well as how to add lightness
+make your game spooky and stuff
+hey everyone my name is art indy and
+this is a quick tutorial on adding
+shadows to your 2d games in Godot by
+adding shadows you can make the lighting
+in your game feel more realistic as the
+light will seem to interact more with
+objects in the game rather than just
+feeling like part of the art this can
+even become a core mechanic of your game
+communicating more to the player than
+you otherwise would be able to
+you'll need to know how to make a 2d
+light in the first place the first thing
+you might want to do is watch my video
+on how to make to lighting in Godot not
+a sub plug it's just something that you
+need to know before you can learn how to
+make shadows my video just happens to be
+the shortest quickest way to learn how
+with it being about three minutes long
+if you don't want to watch it then
+here's a quick recap of what I covered
+there you cannot use any other colors
+for this part into the texture field and
+you're done hope you caught all that
+once you have made a 2-d light and
+you're feeling happy with it and go
+ahead and add a light a cleaver to
+denote to your scene if you click on the
+light occlude or - you know it will tell
+you that it needs an uncrewed or polygon
+2d or a shape that will cast the shadows
+and you cannot move it till it has one
+you can create it there or in the
+attributes of the light occluded 2d to
+make this all a little easier when you
+add the light occluded to denote to the
+scene added directly as a child to
+whatever it is that we'll be casting the
+shadows be sure that your Z indexes and
+layers match between the light and the
+equator nose otherwise it isn't gonna
+work and to make sure that you're not
+feeling stupid wondering why it doesn't
+work for an hour to make sure to enable
+shadows on any of the light to denotes
+that you wish to be affected I of course
+have never forgotten to do this
+actually just kidding there really isn't
+a step three okay so let's move on to
+light masks so a light to denote has a
+drop down menu for its mode but by
+default it's set to add what this does
+is it makes the wider parts of your
+sprite be the most intense parts of the
+2d light and the dark parts have less
+intensity if you change this to subtract
+then it inverts those qualities if you
+change it to mix I'm not really sure
+what it does and the last option is mask
+what this does is it changes your light
+into more of a screen the wider parts of
+your sprite will allow light to pass
+through and the darker parts will block
+that or wider has higher opacity and
+darker has lower pasady you may want to
+get a more specific sprite though let me
+show you what I mean make your life
+sprite but instead of having nothing on
+the edges make it black it just works
+better and then maybe make it bigger too
+this isn't very specific and it's kind
+of hard to explain why but if you mess
+around with different things then you'll
+figure out what will work best as with
+many things the best way to learn is by
+experimenting a little and adjustments
+will probably need to be made to fit
+your unique circumstance and with that
+hey thank you so much for watching if
+you enjoyed that and you want to see
+more you know what to do otherwise feel
+free to leave a comment question or
+suggestion down below or you can even
+shoot me an email any feedback is much
+appreciated thank you so much

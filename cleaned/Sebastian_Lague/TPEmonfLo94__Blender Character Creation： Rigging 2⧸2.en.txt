@@ -1,0 +1,285 @@
+welcome to rigging part two so uh where
+we last left off we' identified some
+sort of problem areas with our rig and
+uh we're going to hopefully address uh
+each of those in this part so um the
+first problem we came across was that
+when we rotate the arms the whole sort
+of neck seems to cave in and the sort of
+side of the body stretches terribly so
+what we're going to do is we're going to
+select our our mesh object and we're
+going to press control tab just to go
+into weight painting mode and we can see
+if we uh select each of these bones just
+by right clicking on them we can preview
+their weights so
+um if we just press T in in weight paint
+mode that will bring up our options here
+where we can select our brush type and
+our change our brush radius strength uh
+all that sort of thing what we want to
+do first of all though is just go into
+options and uh turn on X mirror such
+that if we change anything um on one
+bone the same change will be reflected
+on the other side of the body which will
+save us of course a lot of
+time um so let's start with this chest
+bone over here and uh let's just draw in
+some weight uh just along like
+that
+um I'm just going to undo that I want to
+reduce the
+uh the strength of the brush a little
+bit just so I can apply this more
+gradually and
+uh on the upper arm I'm going to go into
+subtract just subtract around here
+subtract all of
+that and around the back as
+well seems to have caught a bit of the
+face okay that's looking much much
+better
+um can continue to tweak it but
+uh that's that's okay for now and let's
+just check the hands
+um the
+thumb yeah that seems to have
+automatically uh weight painted itself
+quite
+nicely uh the next problem area was the
+head which um as you can see has become
+coming detached from the hair over here
+so I'm just going to go in edit mode and
+just I'll change the change the
+selection tool to face and uh just
+select this whole top part of the of the
+Hedge here and if we just go into this
+um little mesh data section here um I'm
+going to select the headbone in pose
+mode um let's
+see okay so now you can see we've got
+the head vertex group selected and I'm
+just going to say assign and that will
+assign all of these vertices um with a
+weight of one to the
+headbone and I want to go into the neck
+bone and remove all of these vertices
+from the neck Bone's influence and you
+can see now that uh this is behaving a
+lot
+better
+okay um
+all right we've got this rather
+disconcerting issue of the sort of hips
+um coming out of the side of the
+body we definitely need to do something
+about
+that um let's start
+by um with the Torso bone
+selected can just select this entire
+area over
+here and I'm just going to assign this
+all I just including these bottom fa
+faces of the jacket just going to assign
+that all to the
+Torso um oops I've inadvertently
+assigned the head as well just quickly
+remove
+that all right so that helps a little
+bit
+um let's just go
+into um textured mode here so that we
+can see yeah this problem is still
+occurring however so um back in weight
+paint
+mode we can just uh select
+our uh upper leg
+bone and I'm going to remove all of
+these faces from it also remove the
+jacket faces as
+well uh just like that just remove and I
+want to remove it from this as well
+remove all right so now that problem
+should be completely gone and uh it is
+indeed
+gone but um the sort of deformation at
+the top of the leg here is uh not quite
+how we want it so let us go back onto
+add and I'm going to turn down the
+radius of my brush a bit and just
+manually paint in some weight at the top
+here uh didn't mean to brush the leg
+over
+there don't want to really catch any of
+the
+jacket okay let's see how that's looking
+that is indeed looking much much
+better yeah we seem to have completely
+eradicated that
+problem yeah I'm quite content with that
+just make sure our torso is working
+nicely still it is okay I'll just select
+everything alt R alt G to clear the
+pose um um going to save
+quickly let's see so the other problem
+that we noticed was the foot uh not
+bending very nicely so um let's go into
+weight painting mode on the
+foot and uh okay so these are just our
+control bones so we're going to have to
+press alt H to unhide our actual uh
+deformation bones and um the toe bone
+seems to be um pretty pretty perfect uh
+it's just this bone here the um what is
+this called the foot bone is
+uh not quite how we want it so I'm going
+to just select maybe this whole sort of
+um back section of the boot and just
+make sure I deselect it on the uh on the
+right hand side of the character and I'm
+just going to assign that completely to
+foot. left and
+uh let's see how that's looking now if I
+just maybe um move this out of the way
+here uh still not quite right I'm going
+to go onto the upper leg and I'm just
+going to remove this part that I added
+to the foot bone just remove it from the
+upper leg
+bone whyn't that
+work oh cuz I'm looking at the at the
+left leg sorry about that um
+uh I'm looking at the right leg is what
+I meant to
+say okay that's looking better that's
+definitely looking
+better yeah in fact that's
+um that's pretty much exactly how I want
+it I
+think I can maybe add a tiny bit of
+weight in here
+yep that looks
+good
+um just need to do the same changes on
+the other side since when you're working
+like this uh with the vertex groups in
+edit mode it's not actually mirroring um
+on both sides of the of the
+rig so I'll just uh select this
+quickly and uh deselect the ho of the
+left side I can just apply this to uh
+foot. right and also remove it from the
+lower leg
+right and once again um we can just add
+in some custom weight along
+there all right so let's test that
+out yeah looking good looking
+good let's see what there any other
+problems uh with our
+rig that's working
+fine the arms are working good we
+checked the hands
+earlier this is all
+good this is
+fine yeah okay so it seems that
+everything we've got so far is working
+quite
+nicely um the very last thing to do on
+our rig is to add in a little um hat
+bone at the moment the hat is being
+controlled completely by the head uh
+which is fine but um we might want to
+animate the Hat actually coming off
+maybe he tips his hat to someone or uh
+it blows off in the wind or something so
+um let's add in a new bone I'll just
+shift C to Center my cursor shift a add
+in a bone and we can put it over here
+and just uh move this up this is our
+hat all right so we need to apply this
+um to the to the Hat mesh so first of
+all let's just select the entire hat
+mesh and uh just remove it completely
+from the headbone just remove that um
+we're going to want to add in a Vertex
+group for this hat bone that we just
+created so we can just uh add in a new
+vertex group here and we can double
+click click it to name it and we want to
+name it the same name is our bone so
+that's just hat and now if we just
+select this all and assign it to the Hat
+vertex group you can see it's now been
+added on here so that's great um now of
+course we wanted to follow the head
+around but the problem with just
+directly parenting it to the head is
+that then if in the middle of the
+animation we want it to come off the
+head then
+um then we're going to want to animate
+it sort of UNP parenting from the head
+so the way we can do this is instead of
+just parenting it conventionally
+um uh in edit mode we can do it with a
+constraint so let's select the headbone
+shift right click select the Hat bone
+shift contrl C and add in a child of
+relationship
+constraint okay so you can see this is
+now
+a um it's a child of the of the head if
+we move this around it rotates with it
+let's just say clear uh set inverse
+sorry and now you can see it's nicely
+sitting on his head and um the really
+great thing is we've got this influence
+slider that we can actually animate and
+if we just turn that all the way down to
+zero you can see it's no longer affected
+At All by the by the head and we could
+take it off and make it Blow Away In The
+Wind and if he retrieves it and puts it
+back on his head we just animate the
+influence going back to one and it's now
+back on his head so that's wonderful um
+by default I'll set that to one yeah
+just leave it like that all right so
+we're very nearly done here I quickly
+want to go into edit mode and just
+select all the bones and once again
+pressing crln just uh recalculate the
+role on the X Y and Z axis and uh
+finally let's just go into pose mode and
+hide these uh extraneous foot bones that
+we displayed earlier for the weight
+painting so that's these four over here
+and also these um
+these yellow ones just hide those and
+then press alt R alt G to get everything
+back into place so the very last thing
+that we need is just to create a root
+bone so uh pressing shift C to make sure
+our cursor is centered can go into edit
+mode and press shift a to add in a bone
+and uh we want to make this sort of lie
+straight down on the ground so let's
+just change our snap type to increment
+and we can just uh hold down control to
+snap in increments and it'll easily
+allow us to position it just like that
+um let us name this our
+root and this is not a deform bone and
+we can just parent the Torso bone to the
+root we want to parent both of the uh
+leg control bones to the root and we
+also want to parent all of our um our
+pole targets to the root so now that
+this one bone can move everything
+around and we've now got a pretty
+satisfactory finished Rak so thank you
+very much for watching and uh in the
+next part we'll look at animating this
+guy so yeah hope to see you there cheers

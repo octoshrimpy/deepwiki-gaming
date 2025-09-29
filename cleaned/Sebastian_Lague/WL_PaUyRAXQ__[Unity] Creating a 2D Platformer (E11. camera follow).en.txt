@@ -1,0 +1,364 @@
+hi everyone welcome to episode 11 so our
+goal today is to make a nice little
+camera follow script so the basic idea
+is that the player is inside of an
+invisible box which I call the focus box
+and the player can move inside of the
+box and the focus box only moves when
+the player pushes against the side of
+the box so the camera then follows the
+focus box around and also of course
+looks ahead a bit to the left or to the
+right depending on which way the player
+is moving the reason this technique is
+pretty popular in Platformers is because
+it essentially eliminates any
+unnecessary camera movement all right so
+now that you've seen how it works in
+theory let's try implementing it okay so
+to start with I'm going to create a new
+cop script called camera
+follow and I'm just going to attach this
+to the main
+camera and open it
+up and I want to create a public
+controller 2D variable to store the
+target which the camera will be
+following uh most probably the player
+and we also want a vector 2 for the size
+of the focus area around the player so
+I'll just call this Focus area
+size and then let's make a little struct
+for the focus area itself call it Focus
+area and we're going to want to know the
+center of the focus area at all times so
+that we can track it um so let's make a
+a public Vector to Center and then
+internally uh the focus area is going to
+need to know the left the right and the
+top and the bottom of the bounds so
+let's create a float um left and right
+and a float top and
+bottom and let's also create a
+Constructor public Focus area which will
+take in a um a bounds for the targets
+bounds in other words the bounding box
+around the player and then also a vector
+2 for the
+size so we can uh start
+off setting left so that will be the
+Target bounds. Center dox minus size dox
+divided by
+two and right of course will be Target
+bounds. Center dox plus size dox
+over2 and the bottom we want that to be
+at the player's feet so that will simply
+be Target bounds do uh
+minimum doy and the top will be equal to
+Target bounds. Min doy plus the full
+size on the Y
+AIS okay so our Center is then going to
+be a new Vector 2 and we can get the
+midpoint between two points by adding
+them together and then dividing by two
+so we'll say left plus right divided by
+two and then top plus bottom ided
+two okay so next we're going to want a
+method for updating the focus area's
+position um when the target sort of
+moves against one of the edges so just
+create a public void just going to call
+this update and take in the players
+bounds once again so let's call that
+Target
+bounds
+and let's first check if the target is
+moving against either the left or the
+right Edge um so let's create a float
+called shift X and I'll just say that
+equal to zero and then we can see if
+Target bounds dot
+um Min dox is less than our own left
+Edge then we're going to want to set
+shift x equal to Target bounds. min. x
+minus
+left otherwise if the target bounds
+right Edge max. X is greater than the
+focus area right Edge then we're going
+to want to set shift x equal to Target
+bounds. Max dox minus right all right
+and then we can just shift everything
+horizontally by shift X by saying left
+plus equals shift X and right plus
+equals shift X okay we just need to do
+the exact same thing for the Y let copy
+it to save some time rename this to
+shift
+Y and change Min dox to Min doy less
+than bottom
+Min doy minus
+bottom and here Max doy greater than
+top max. y minus top and finally we'd
+want to add shift y to the top and the
+bottom Edge okay we'll also want to
+update our Center position so let's just
+copy that uh bit of code in here and in
+case we want to know how far the um the
+focus area has moved in the last frame
+let's store a vector to up here I'll
+call this public Vector to
+Velocity and we'll have to assign that
+in our Constructor so we can just say
+velocity is equal to Vector
+2.0 and over here we can say uh velocity
+is equal to a new Vector 2 Shift X for
+the x-axis and and shift Y for the Y
+AIS okay so let's go up to the top here
+and uh let's create a start
+method and just above the start method
+we can create a focus area variable
+called our Focus
+area and in the start method we'll say
+Focus area is equal to a new Focus area
+and we'll pass in our Target bound which
+will be Target do collider do
+bounds and we'll pass in our Focus area
+size and then we'll make a void late
+update and late update is usually used
+for camera follow scripts just because
+it means that all the player movement
+has already been finished for the frame
+in its own update method so here we can
+say Focus area do update and we'll pass
+in Target do collider do
+bounds okay and to test that this is
+working um let's create a undraw gizmos
+function start off by setting gizmos
+color equal to a nice transparent red um
+so one for r z for g z for B and maybe
+about 0.5 for the alpha and and then we
+can just say gizmos do draw Cube pass in
+our Focus area do Center and for the
+size our Focus area
+size okay now one potential problem is
+that target. collider is being assigned
+if I just uh press command y to hop over
+to this variable here it's being
+assigned in the Rayos controller's start
+method so if our camera follow start
+method is called before the Rayas
+controllers uh start method that means
+that the collider will be null and we'll
+get all sorts of Errors so I am going to
+change the start method to an awake
+method since that is called before start
+and uh I'll just create a public virtual
+void
+start and just to put something in it
+I'll put this calculator spacing there
+all right so let's now give our Focus
+area a size um I'll make this 3 by five
+perhaps and let's assign the player
+press play
+and the focus area bit seems to be
+working very very nicely um we now just
+need to get the camera to follow it
+around so back into the camera follow
+script
+let's start by just getting something uh
+pretty crude working um going to create
+a public float called vertical
+offset and uh in the late update method
+can say Vector 2 Focus position is equal
+to the focus areas Center plus Vector 2
+do up multiplied by our ver
+offset then at the end of the late
+update method we can say that
+transformed. position is equal
+to
+focus uh Focus
+position um plus Vector 3. forward
+multiplied by -10 just so that the
+camera is in front of the level on the
+Zed axis um we are going to have to cast
+this to a vector 3 and suppose since we
+are trying to add a vector 3 to it um
+okay so let's test this out I'll set my
+vertical offet to
+one and
+uh okay so the core functionality seems
+to be working very very nicely um All
+That Remains to be done is some look
+ahead on the x-axis and probably some
+smoothing on the Y AIS because uh can be
+a little bit abrupt at the
+moment um yeah so let's go into the
+camera follow script and uh I'm just
+going to arrange this to be over
+there and let's create a public
+float um look ahead distance
+X um another public float for the look
+smooth time
+x and finally a public float for the
+vertical smooth
+time okay um going to want a bunch of
+floats down here as well um we want to
+know what our current look ahead x value
+is we want to know what the target look
+ahead X is that we're smoothing
+towards uh we'll want to know
+the direction um
+let me let me call this look ahead
+Direction
+X and we're going to want to
+know the smooth look
+velocity X for the smooth Dam function
+and also the smooth
+velocity
+y all right um so starting off let's say
+if
+the velocity of the focus area on the
+x-axis is not equal to
+zero then we can set our Focus Direction
+sorry our look ahead Direction equal to
+the
+sign of focus area velocity
+dox and uh we're going to want to say
+that our Target look ahead X is equal to
+l ahead Direction X multiplied by look
+ahead distance
+X and uh we can say that our current
+look ahead X is equal to math F do
+smooth
+damp and we'll pass in our current look
+ahead X and for the Target our Target
+look ahead X for our current velocity
+we'll pass a reference to smooth look
+velocity X and for our smooth time that
+will be our look smooth time x then we
+want to add this on to our Focus
+position so we can say Focus position
+plus equals Vector
+2 whoops Vector 2. right multiplied by
+current look ahead X and uh let's
+quickly see what this is looking like um
+so look ahead distance let's make it
+something dramatic like four so we can
+easily see what's going on for the
+smooth time I'll just make it0 2 and 02
+all right let's run
+this okay so you can see it's swinging
+nicely from side to side
+um one thing that I don't like is that
+uh if I just touch the edge and then
+stop it swings all the way um I'd rather
+that it sort of stopped or sort of came
+to a smooth stop if if the player
+stopped and uh would only sort of
+complete uh the the full look ahead if
+you kept moving okay so in order to
+achieve this we're first going to need
+to know the input of our player so we
+can get this from the player input
+Vector in the controller 2D if we just
+make it public and I don't want it
+showing up in the inspector so we'll
+just add this um now one thing to be
+aware of is that our player has got some
+degree of smoothing to its movement um
+so what that means is that if we're
+holding down the left key for example
+and then suddenly we s switch to the
+right key the player will continue to
+sort of move left for a few frames as it
+sort of slows down and then accelerates
+right now we only want to set our Target
+look ahead X if the focus area is moving
+but because of that smoothing thing the
+focus area could be moving left
+meanwhile the player is actually moving
+right so let's say that we only want to
+set our Target look ahead X if the input
+is in the same direction as the focus
+area is moving so we'll say if math f.
+sign of
+target. player input dox is equal to the
+sign
+of focus area do velocity dox now keep
+in mind of course that the sign of 0 is
+1 so uh this could be equal to this even
+when the player is not actually having
+any input so we must add
+and the
+target. player input. X is not equal to
+zero so in that case we want to set our
+Target look ahead x to the full
+amount otherwise we want to stop our
+Target look ahead X from going very much
+further um we don't want to just stop at
+dead of course cuz that would look
+unnatural so rather what we'll do is
+we'll say Target look ahead X is equal
+to the current look ahead X and then we
+want to add just a fraction of the
+remaining distance so we'll add um the
+look ahead Direction X multiplied by
+look ahead distance x minus the current
+look ahead X so this gives us how far we
+need to go to complete the look ahead
+and then we'll just get some fraction of
+that by dividing it say by
+four now we don't want to keep setting
+this over and over again so let's create
+a bull called something like um look
+ahead
+stopped and uh we'll say if look ahead
+has not been
+stopped then we'll set
+this and we'll also set
+look ahead stopped equal to
+true and then as soon as the look ahead
+resumes over here we can say look ahead
+stopped equals
+false all right so hopefully that's
+working the last thing we want to do is
+just quickly give some vertical
+smoothing so we can say Focus position
+doy is equal to mathf do smooth damp
+we'll pass in the camera's current uh y
+position so transform position y the
+target will be the focus
+positiony and the current velocity we'll
+just pass a reference to that smooth
+velocity y we made earlier and the
+smooth time will be the vertical smooth
+time all right let's see how this is
+looking um I'm just going to set my look
+smooth time to something like 0. five
+just to make it a bit smoother and uh
+press play so our look ahead is working
+nicely and if I stop
+moving the camera doesn't go all the way
+which is nice for just small changes
+especially when you're jumping on
+platforms you don't have the camera sort
+of swinging wildly from side to side can
+be quite
+nauseating um and
+our vertical smoothing is present um of
+course you have to watch out with
+vertical smoothing if you have sort of
+lots of high jumps in your game um
+imagine I've got a oops I've got a
+platform all the way down here and I
+jump off you can see the smoothing um
+sort of loses the player and it only
+catches up once it lands so uh if if you
+have lots of jumps like that um let me
+move the player back up here if you have
+lots of jumps like that you might need
+to set your vertical smooth time equal
+to zero so that it just uh follows it
+instantly um otherwise the vertical
+smooth time is pretty nice to have all
+right thanks for watching cheers

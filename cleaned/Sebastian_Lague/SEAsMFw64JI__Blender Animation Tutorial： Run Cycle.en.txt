@@ -1,0 +1,265 @@
+hi guys so today we're going to be
+looking at creating a very simple Run
+Cycle in blender um just something like
+this so uh you can download this
+character from a link in the
+description and it should look something
+like this so this is the starting file
+here and as you can see this character
+just got a very simple rig apply to it
+you can control the leg and foot like
+so and uh the arms you just control
+regularly and um yeah it's pretty much
+how you'd expect these bones um point
+the
+knees and yeah it's everything so I'm
+just going to reset the positions there
+and we'll get
+started so let's split our view and go
+into the dop sheet action editor and we
+can create a new action and we'll just
+call this run and we can press this F
+button over here to make sure the
+animation doesn't get
+deleted and now we can set up our first
+position okay so for our first position
+it's going to be where the character's
+right leg is just about to make contact
+with the ground so um this leg will be
+trailing back here somewhere and uh this
+leg will be about to make Conta just
+like
+that and uh he'll be leaning forwards
+into the the
+run with the head a little bit back so
+that um he's still looking
+forwards even lean them a little bit
+more I
+think do something like that and we're
+not going to worry about the arms yet
+we'll do those later let's select
+everything press I to insert a key
+frame and um let's go on the next frame
+where we're going to have the character
+at the lowest position in the Run
+um so this this leg is going to be flat
+on the
+ground and it'll be quite a bit down
+like
+this and this leg will be sort of
+thrusting
+forwards let's insert that key
+frame and go one forward again actually
+let's go two forwards this time we don't
+need to rarely worry about this middle
+key frame here we can just let the
+computer fill it in um the next big the
+sort of imp portion frame is on frame
+four where he'll be coming up like
+this and uh the first going to be just
+sort of pushing off the ground here um
+we can sort of make it uh flatten a
+little bit like
+that and
+um this leg will have come all the way
+past to
+there and the foot will be now pointing
+upwards something like that I'd imagine
+and we can insert the key
+frame now let's go into this middle one
+that we skipped out and just correct
+this here we want this to be completely
+flat on the ground like
+that and uh this foot we actually want
+to be pointing straight down to the
+ground okay said the key frame so now
+we've got something that looks like
+that okay so the next frame um both feet
+are going to be off the
+ground and the foot's no longer going to
+be bent so you can just press alt R to
+clear the
+rotation and uh now this will be lifted
+off and this can be sort of stretched
+out a bit
+more and we'll insert the key frame
+actually want him his whole body to move
+up a little bit
+higher something like that
+yeah okay now for the next frame um you
+still going to have both feet off the
+ground and you'll just
+be sort of coming down slightly
+um but just very slightly something like
+that I just sort of want him to hang in
+the air for a moment there and then on
+the next frame he's going to come down a
+lot and this foot will be about to make
+contact again which is of course the
+same as this Frame over here only um the
+reverse so we can just select everything
+here press control C that will copy the
+pose and we can come here to the last
+frame and press shift control+ V which
+will paste it in reverse and we can
+press I to add the key
+frame so now we've got it going all the
+way like this and and
+contact so now is a good time to tweak
+things and then we'll do the swinging of
+the arms and then we'll copy all these
+key frames over um for the other for the
+other side so let's see what's not quite
+working um this looks
+good going down and then he starts
+coming
+up um I don't this be Bann quite so
+much
+okay now I think there's too much
+downwards movement over here it's too
+it's too
+sudden so over here let's um make him
+already come down a little bit
+more yeah maybe this is leg shouldn't go
+so far out cuz then it's having to come
+back too
+far yeah that looks more natural I
+think now from the front view I want to
+do a similar sort of thing just going
+through each frame and uh seeing what we
+can alter for the better so um the knees
+are a little bit sort of um pointing in
+a bit too much so let's
+pull this out just like
+that
+um and insert a key for
+there and we don't want it to keep
+resetting to how it was so once again we
+can just delete these
+here let's
+see okay so over here now it's pointing
+out too much wanted to come in a
+bit so
+there still be out over there but over
+here just come
+back
+okay and this
+knee be out a little bit over
+there otherwise it's looking
+good so we want the reverse to be pasted
+on the end here once again so just
+select everything contrl C and shift
+control+ V over here and and just I
+Ander the key
+frame so that's looking good um
+obviously that's way too fast in the end
+we'll probably going to scale it by 1.5
+or
+something but um yeah we don't want to
+do that
+yet what we want to do now is just um
+get these arms swinging so let's first
+clench these um his hands into a fist so
+we can just select the finger bone and
+double tap
+r and just clench them up nicely like
+that um I did a pretty shoddy job
+unfortunately on the rigging of the
+fingers but uh hopefully this will do
+just for the purposes of this
+tutorial
+so that's looking good let's um bring
+these arms closer into the
+side H just something like that let's
+select everything and press I insert the
+key
+frame and
+now let's place these from the side
+where we want them so this leg is
+currently back so this arm must be
+forwards you can just give this hand a
+bit of
+swing and this one will just be the
+reverse of
+that um maybe maybe just a little bit
+more
+though just like that okay and we can
+insert that key frame and uh we'll do
+the same thing we did with contrl C go
+all the way to the end and shift
+control+ V just
+um hold
+on why did it not paste my fingers in
+oh okay so what we need to do is and see
+that on each of these frames here it's
+being reset um because we key framed
+these all in
+initially so um let's just select all
+these bones
+here and now you can see which ones they
+are because they're highlighted in this
+view so the first frame is how we want
+it and all the frames after that are not
+how we want them so let's select all
+those key frames
+I press X and
+delete
+okay and now we can go here and contrl C
+shift control+ V and press I to insert
+the
+frame okay so now it's swinging like
+this so that's good but um we actually
+want when the when the player I mean the
+character is uh completely off the
+ground this is going to be the furthest
+point of the swing and then it's going
+to come back a little bit over here so
+on this Frame here we're going to have
+this swung as far back as it's going to
+go just something like
+that and insert that key frame and then
+so it swings all the way out and then it
+just sort of starts coming back over
+here um let's swing this out even
+further I think
+yeah that might be too much I'm not sure
+we'll only really see when uh when we
+put it all together um let's make this
+curl a little
+bit okay now we're going to mirror all
+these key frames on the other side
+so let us select all of these and uh
+we're going to press control old du to
+bring up the
+preferences and in the add-ons tab go
+down to
+animation and you want to enable this
+flip animation addon
+um and then you can press T in the 3D
+View and you can see you've got this
+flip animation over here and we want to
+have a pend mode turned on so we don't
+want to replace these key frames we want
+to add to them and our end frame is
+seven so make sure your end frame is
+seven and now for this to work we also
+need to go down here and turn on
+automatic key frame insertion and also
+press this little key
+icon and now we can just say flip
+animation and you can see it will have
+done that for
+us so that's all good
+now let us see how this looks um so we
+can scale this out by about
+1.5 let's see this last frame is key
+frame 19 so we want our end frame to be
+key frame
+18 since frame 1 and 19 are exactly the
+same and now let's um let's hide these
+bones and press play okay so I think
+that's a decent enough result um I hope
+that you have learned something from
+this and that you can apply this to your
+own animations so yeah good luck and uh
+thanks for watching cheers

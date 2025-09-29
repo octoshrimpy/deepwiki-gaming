@@ -1,0 +1,441 @@
+Hi everyone, welcome to episode 13. So
+today we're going to be working a little
+bit more on our spawner. Uh basically
+what we want is to pick a random tile
+from the map that does not contain an
+obstacle. So we'll call that an open
+tile. And uh we want that tile to just
+sort of flash red for a few moments and
+then spawn in the next enemy. So let's
+go into the map generator. And uh we're
+going to want to store all of the tiles
+that we spawn in so that we can access
+their positions. So I'll just create a
+2D array of transforms
+and call this the tile map perhaps.
+And then over here we can just say tile
+map is equal to a new array of
+transforms. And we can give it a size of
+current map dot map size.x X and map
+size.y.
+All right. Then when we're actually
+spawning in all of the tiles, we can say
+tile map
+XY is equal to the new tile that we've
+just instantiated.
+All right. So now we've got a Q of
+coordinates for getting a sort of random
+coordinate of any tile in the map. We
+want to be able to do the same thing for
+any open tile in the map. Um, so
+over here we have a list of all of the
+coordinates that we're that we're
+generating. And what we'll do over here
+where we spawn in the obstacles is we'll
+create a new list of coordinates. We can
+call this perhaps all open coordinates.
+And initially this can just be set to a
+copy of all of the tile coordinates. And
+then what we'll do is when we spawn in a
+new obstacle, we'll actually remove the
+coordinate that that obstacle is being
+spawned at from all of the open
+coordinates. So can say all open coord
+and we remove the random coordinate at
+which the obstacle is being spawned. So
+then
+uh same thing that we were doing earlier
+uh where we set our shuffle tile Q uh to
+a sort of shuffled array of all of the
+tile coordinates. We can just copy that
+paste it down here and just replace this
+with shuffled open tile coordinates and
+instead of all tile coordinates it will
+of course be all
+open coordinates.
+Okay. So
+similar to our get random coordinate
+method, we'll have a public method that
+returns a transform and we can call this
+get random open tile.
+Okay, so this will start off the same
+way as the get random coordinate method
+except obviously using the shuffled open
+tile coordinate Q instead. So we'll just
+replace that in both of these lines. And
+then it will return from the tile map we
+created uh the tile at coordinate random
+coord.x and random coord
+oops random coordy.
+Okay. Uh that should be a square
+bracket.
+Okay. So let's now use this in our
+spawner class. So, uh, when we're ready
+to spawn a new enemy, let's just cut
+this code here. Um, we're going to start
+a co- routine. So, uh, iron numerator
+can call this spawn enemy.
+Okay, just paste that code in there. So,
+let's call start routine spawn enemy.
+All right, we're going to want to get a
+reference to our map generator class so
+that we can get uh those open tiles. So
+let's say map generator. We can call
+that map. And in the start method before
+we call next wave, we can just say map
+is equal to uh find object of type. And
+of course be of type map generator.
+And then what we'll do in the spawn
+enemy uh corine is we'll start off by
+saying transform uh we can call this our
+random tile I guess is equal to map do
+get random open tile.
+Okay. Then we're going to want to make
+this tile flash red. So we need access
+to its material. So we can call this
+maybe just tile mat is equal to random
+tile dot get component. We need to get
+the renderer component and then get the
+material of that. And we want to store
+its original color so that we can sort
+of go between our flash color and the
+original color. So we can say color
+maybe just oops should use the American
+spelling color initial color is equal to
+and we get tilemat color. Okay. Uh let
+us
+define a flash color as well. Um I'm
+just going to set this equal to the
+default red. Should be fine. And we're
+going to want a spawn timer um which
+starts at zero just so we can count uh
+how much time has passed since we
+started this co- routine. Then at the
+top here I'm going to make two important
+variables. The first being the spawn
+delay. Set that equal to 1 second. So
+that's just how long the tile is going
+to flash for before it actually spawns
+the enemy. And uh then a float for the
+tile flash speed. So how many times it
+will flash per second. I'll say maybe
+four. Okay. So what we want to do is
+we'll say while the spawn timer is less
+than the spawn delay,
+we'll obviously be increasing the spawn
+timer plus equals time dodelta time. And
+we'll want to say yield return null,
+which just uh waits for a frame. Okay.
+Then we want to make the tile flash. So
+tilemat doc color is equal to and we can
+use color.lurp to lurp between its
+initial color and the flash color we
+defined. And then we need to give it a
+percentage. So we want something that's
+going to go from 0 to one and back to
+zero and back to one and so on uh this
+many times in a second. So there's a
+great method for this called math f.
+Pingpong. We pass in a time. So that
+will be our spawn timer. And we want to
+multiply that by the flash speed we've
+defined so that it goes faster. And it
+needs a length as well. So it'll be one.
+So it goes between zero and one. Okay.
+Can close that off. And uh once this is
+finished, once the spawn time is
+surpassed the spawn delay, then uh it
+will just run this code um to actually
+spawn in the enemy. Of course, we want
+to not spawn it in at vector 3.0, but
+rather at our random tile position. So,
+we can say random tile dot position and
+maybe just add say vector 3.up
+multiplied by one or well, I suppose you
+don't need to multiply by one. That's a
+bit pointless. Okay, so let's save and
+see if this is working. I will uh say
+maybe my first wave has got 10 enemies.
+Okay,
+let's press play. And we get a random
+thing flashing.
+Yeah, that seems to be working quite
+quite nicely. I'm getting trapped in
+here. Um, but yeah, that was actually
+Whoa, he can attack through there. I
+didn't think he'd be able to do that.
+All right. Um, probably something we
+should look into at some point. So, uh,
+at the moment, a very effective
+strategy, I believe, okay, I'm not
+pulling it off very well at the moment,
+but a very effective strategy would be
+to find a little hideyhole and really
+just stay there. Um,
+it's pretty hard for them to get pretty
+hard for them to get at you. So, what I
+want to do is to make it so that after a
+certain amount of time, uh, if you
+haven't moved very far, it will actually
+start spawning enemies at your position
+so that you get overwhelmed.
+So in order to do this um let's go into
+the map generator class and let us
+create
+a public method that's going to because
+at the moment we've got a we've got a
+vector 3 method that converts a
+coordinate to a position. What we need
+to do now is to use the players position
+and convert that into a coordinate. Um
+uh because we're going to want to get
+the tile at that coordinate. So let's
+let's create a public transform. Um we
+can call this maybe get tile from
+position.
+Okay. And this just takes in vector 3
+position.
+All right. So to write this method,
+let's have a look at how we're
+converting a coordinate to a position
+since uh this method will basically just
+be the reverse of that. So we're saying
+uh let's let's just look at the x-axis.
+We say maps size.x x / 2 + a half + x
+ultiplied by tile size. So let's write
+this out quickly. Uh let's say that
+position and this is just worrying about
+the x-axis. Position is equal to
+negative map size
+two
+plus a half. And then we were adding x
+and we were multiplying everything by
+tile size which I'll just abbreviate as
+ts. So we're trying to solve for X here.
+So we can start off just by dividing
+everything by TS. So P over TS is equal
+to
+negative size
+over two. And since this is also over
+two, we can just add one here plus X. So
+obviously to isolate X, we're just going
+to subtract this whole thing. P over T S
+uh plus the size
+min -1 / 2 equals X. So we now know how
+to find X and obviously Y is going to be
+pretty much the same thing. So we now
+know how to write this method. We can
+say int x is equal to position dox.
+And remember we're dividing that by our
+tile size. Then we were adding we're
+adding the map size. So current map dot
+map size.x
+we are subtracting one and we're
+dividing that by two. Okay, make sure
+you say 2F. And uh since we're saying
+this is an integer, we're going to want
+to round it to an integer. So we'll say
+math found to int.
+All right.
+Uh we use round to int by the way
+instead of just sort of casting as an
+int like this because uh when you cast
+as an int it will always round down uh
+even if it's sort of say 1.9 it will
+round to one whereas this will uh round
+to round that to two. So we can copy
+this for y
+just change the name and basically
+everywhere it says x we change it to y.
+Okay. Um, now we're going to be
+returning from our tile map, uh, the
+tile at X Y. Uh, now, of course, we're
+operating within pretty strict bounds
+here. X and Y have to be contained
+within the tile map. So, if we're trying
+to get a tile from a position that was
+off the map, then we get an array index
+error. So, we want to clamp these to
+reasonable values. So, we can say X is
+equal to
+math f.clamp clamp. So, we're clamping X
+between zero and uh tile map getlength
+on its X-axis.
+And for Y,
+just change that to Y, that to Y. And
+this is on its Y-axis. So, tile map
+getlength one. Okay, so that should be
+working. So, the next thing to do is to
+go into our spawner script. And I want
+to get a reference to the player. so
+that we can keep track of their position
+to find out if they're sticking around
+in the same place for too long. And
+also, we want to know when the player
+dies that we can stop spawning enemies.
+So, we're going to use that on death
+event. So, let's get a reference to the
+living entity of the player. Can call
+this player entity. And we also want a
+reference to the transform of the
+player. So, we can just call this player
+T for transform. And in the start
+method, we can say player entity is
+equal to find objective type. And we can
+just get type player. And that should
+cast down automatically to the living
+entity type.
+And then we can say player transform is
+of course just equal to the player
+entity.
+All right, we'll wor we'll worry about
+the ondeath event in a moment. Uh let's
+first set up this whole anti-amping
+thing.
+Uh let's let's make a bunch of variables
+for this. We can have a float to
+determine how often we check for it. So
+we can call this um maybe time between
+camping checks.
+Okay. And
+uh float for the next camp check time.
+Okay. Uh, we should give this a value
+actually. Say we check every two
+seconds. Then we're going to want a
+vector three for the position that the
+player was at the last time that we did
+this camping check. So we can maybe call
+this camp position old. All right. And
+then we also want maybe I'll put it up
+here a threshold distance for how far
+the player has to move between camping
+checks in order for it to count as not
+camping. So we can say float camp
+threshold
+distance
+I'll say maybe after you you have to
+move uh say 1.5 units in 2 seconds.
+Okay. And then we can just have a bool
+is camping. Okay. So what we want to do
+in the start method first of all is just
+to say that the next camp check time is
+equal to the time between camping checks
+plus the current time. And we want to
+set the camp position old equal to the
+players current position. So player
+t.position.
+Okay. Okay. Then in update we'll say if
+the current time is greater than the
+next camp check time then the next camp
+check time will be equal to time dot
+time plus time between camping checks.
+And we can set this bool is camping
+equal to a condition. And that condition
+will be that the distance
+between the players oops the player's
+current position and the uh the camp
+position old
+is
+less than
+the camp threshold distance.
+Okay. Okay, so is campaign will be true
+if the player has not moved more than
+the camp threshold distance in this
+time. Uh, having done that, we'll want
+to set our new uh camp position old. So,
+we can set that to camp position old
+equals uh I keep misspelling player
+player transform.position.
+Okay, so when we spawn in the enemy,
+we'll get our random tile, but then
+we'll say
+if is camping,
+then we can set our random tile, which
+of course is not so random anymore,
+equal to map dot
+get tile from position. And we give it
+the player's position.
+In fact, I think random tile is maybe
+not the best name. I'll just call this
+the spawn tile.
+All right. So, let's try this out. Uh,
+press play and I'm just going to stay in
+one position
+and let's see what happens.
+Okay, they seem to be spawning in the
+same place, but not exactly the right
+place for some reason.
+So, if I just stick around here, they
+all seem to be spawning over there. So
+there's there's clearly something wrong
+with our our method for getting the tile
+from our position. Um
+so
+yeah, we we're we're saying position.y,
+which is well an easy mistake to make
+because we're working with the Y-axis,
+but of course in 3D space when we're
+talking about Y, we're actually talking
+about our Z position. Okay, hopefully
+this works now.
+So, going to stick around over here. And
+you can see it starts spawning on my
+position after a few seconds. Same thing
+should happen. They start spawning
+there. Okay. And we're getting this
+error, but we'll fix that in a moment.
+Um, so that's that's nice. We have to
+sort of keep moving around otherwise
+we'll basically get overwhelmed.
+Okay.
+So, yeah, they're spawning there. Let's
+just make sure that if we keep running
+around, uh, they keep spawning randomly.
+All right. Well, finished all of the
+spawns at the moment. Let's try it this
+wave.
+Okay, they do seem to be spawning in
+random positions. That's good.
+All right, so it seems it seems like
+it's working pretty well. Okay, so that
+that error that popped up earlier was
+just because our player had died and uh
+it was still trying it was still trying
+to use the player's position in a number
+of places.
+So
+uh what we should do
+is we've got a onene enemy death method.
+Let's also create void on player death.
+All right. And when the player dies, we
+can basically just disable this. So we
+can say bool uh maybe just call this is
+disabled.
+And our update method will only run if
+not disabled.
+Okay.
+So when the player dies is disabled gets
+set equal to true.
+And in the start method, we'll say
+player entity dot on death. And we'll
+subscribe our onplayer death method to
+that. Okay, let's try that out quickly.
+Just play the game once.
+Just let these
+nasty green monsters kill us.
+And no error. So everything's working.
+Uh after I ended the video, I suddenly
+realized a small mistake I'd made. uh we
+can actually get an error by sort of
+teetering on the edge here and waiting
+for that camping thing to kick in and we
+get array index is out of range and uh
+that's just because I was um not
+thinking entirely straight. Uh so when
+we clamp these values um it can never be
+equal to the length of tile map because
+of course arrays are zerobased. So we
+actually want to subtract one uh from
+the lengths over here and then uh it
+should be errorproof hopefully. All
+right, thanks for watching.

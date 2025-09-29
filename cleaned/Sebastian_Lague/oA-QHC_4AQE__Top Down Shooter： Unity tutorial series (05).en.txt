@@ -1,0 +1,273 @@
+Hi guys, welcome to part five. So the
+first thing we're going to do today is
+set up a system whereby the player can
+switch weapons uh using the number keys
+1 to nine. Uh
+so let's first create a new weapon that
+we can actually switch to. So I've got
+this very simple shotgun model which you
+can download along with its uh with its
+audio from a link in the description.
+And to get this set up, we're going to
+drag in our weapon template prefab that
+we created
+earlier. And also, we'll drag the weapon
+model into it. And let's just correct
+the bullet spawn position. Later on, we
+might want to add in the ability to have
+multiple spawns like with this double
+barrel shotgun, but for now, let's just
+keep things simple. Um, and same story
+with the shell ejection point. And like
+in the case of a pump pump action
+shotgun, we might not want the shells to
+eject automatically, but we'll just keep
+it automatic for now since it's easier.
+Um, let's also apply the appropriate
+material to
+this. And uh, well, that looks like a
+scary warning, but uh, that's Unity's
+problem, not mine. Um, what else do we
+want to do? We need to import a audio
+clip. So, I've got this very nice
+shotgun audio, which I'm going to name
+shotgun shoot. And uh you can also
+download this from the description. Uh
+it sounds something like
+this. Very
+powerful. And I'm just going to drag
+this into the audio source
+here. Okay, we also, well, at least I
+want my shotgun to be semi. Um, and we
+need to set the gun ID to one. Uh, later
+on we might have a separate ID for this.
+Um,
+uh, but for now we'll just use the
+assault rifles hold
+animation. And I think that's everything
+we need to worry about for now. So, we
+can just call this
+shotgun and drag it into the prefabs
+folder. Okay, we can delete
+it. And let me just see if I can clear
+this.
+Okay, now going on to our player. Let's
+uh drag the shotgun into the guns list.
+So that is our second gun now and
+opening up the player controller. Let's
+make our way to the bottom of the update
+method where we will have a for
+loop starting at int i equals z and
+going to i less than
+guns.length and incrementing i each
+iteration.
+So, how this is going to work is um we
+want to check basically which which
+numerical key is is being pressed down.
+Um and of course we only care about the
+keys that fall within the range of guns
+that we have. So if we have two guns
+then we care about keys one and two. And
+of course one thing to remember is that
+um if we press down key one that relates
+to the zero element of our guns array.
+Um so when we're checking if input do
+get key down
+um we want to say I +
+1 like that. Um but now get key down
+takes in a string or a key code but in
+this case we're going to be using a
+string. So the way we can force an
+integer which is this i + 1 which I'm
+going to enclose in brackets. The way we
+force this into a string is just simply
+by saying
+plus quotation marks just like that. Um,
+but this is only going to check the top
+row numerical keys. We also want to
+check for the numpad keys in case the
+user prefers using those. So we'll say
+or
+input.get key down. And this works in a
+very similar fashion except the integer
+is enclosed in square brackets. So we
+start off with a quotation mark square
+bracket plus and now I + 1 in
+parenthesis and then we add to that the
+last square
+bracket just like that. Um,
+now if that is the key that's being
+pressed down, then we want to equip
+gun
+I and we want to break. And break just
+means
+um what sort of loop is this currently
+in? It's in this for loop. So just stop
+running this for loop. Even if we
+haven't reached guns.length, just stop
+running it. Just break out to here.
+Um, okay. So, let's test this
+out. Um, so I'm going to press two and
+that switch to the shotgun
+nicely. And, uh, if I press one, then of
+course, um, it'll switch back to the
+assault rifle. So, I'm not sure if in
+the finished game we're actually going
+to want to be able to carry nine guns at
+once and switch between them. I mean,
+maybe we will, but uh this might be
+swapped out for some sort of uh
+interface for changing your guns. I
+don't know. We'll see how the game
+evolves. Now, the next thing that we
+want to do is we want our guns to
+actually be able to damage things. So,
+let's create a C# script, which we'll
+call entity. Um, so the player as well
+as any AI or whatever will all extend
+entity.
+Um so for example entity is going to
+have this public float
+health. Okay. And um first thing that I
+actually want to do is I want to create
+a C# script for the
+player. So the player controller is
+basically the player's input. But for
+things like the player's level and all
+their stats
+um we want a separate class for that
+basically. And that's the
+player. And this is going to extend.
+Instead of mono develop, it's going to
+extend
+entity. And I'm just going to delete all
+of this for
+now. And now if
+we drag the player class onto here, you
+can see it's got this uh health
+variable, and that's coming from the
+entity class. So let's just set this to
+10 for now.
+Um, so also what entity is going to have
+is it's going to have a public
+void take damage and this is going to
+take in a float damage and it's going to
+say health minus equals the amount of
+damage that it's taken. And then just
+for testing we'll say debug.log
+log
+health and if health is less than or
+equal to
+zero then we want to die not dictionary
+entry die
+uh let's create this public void
+die and we can debug
+log dead and then we might as well also
+to destroy the game object. So, we can
+just say uh
+destroy game
+object. Okay. Now, I'm actually going to
+make both of these public virtual
+voids. Uh so, the reason for this
+is like I said, all all the players and
+all the different enemies that we might
+have
+um are all going to extend this entity
+class. In other words, they're not going
+to have their own take damage
+uh method. It's going to all be handled
+by this class. But um
+some some characters we might want to
+respond in a different way. Um you know,
+for example, we might have one enemy
+that explodes when they die and another
+one that just sort of fades away when
+they die, just as a really poor example.
+Um, so we want to be able to access and
+change basically this these methods from
+the from the classes. So here for
+example I could say public
+override and I can choose any of these
+virtual
+uh methods and I'm going to choose for
+example
+die and um if I if I include this base
+die then it will run the code in here
+and then run the code below this. But I
+can also just remove this and instead of
+saying um game object destroy I can say
+like health plus equals 100 or thousand
+so when you die instead of actually
+dying you get 1,000 health. Um that's a
+horrible example of course but that's
+basically what we're doing here by
+adding these uh virtual keywords here.
+Um,
+now let's
+create, well, actually, let's not create
+anything new. Let's just take this cube
+over here, make it a bit
+bigger, and
+uh, I'm going to apply
+the
+entity script to
+it. I'm going to give it a health of 10.
+And I'm going to make this a
+character. So now what we actually want
+to do in our gun class is we want to
+have a public layer mask which we can
+call collision
+mask. And in our raycast
+um over here, we only want to test the
+ray against things that
+uh that that have their layer mask or
+their layer set to our collisions mask.
+So, we can
+just add this mask in here. Um, and the
+reason for this is just that the less
+things that you're testing your rays
+against, the quicker it's going to be.
+Um, so you know, all things like the
+bullet shells, for example, that even if
+the if the gun did somehow fire at them,
+we we actually wouldn't care at all. We
+don't need to know that they've hit
+them. So, we're not going to include
+them in the raycast check.
+So
+now let's go to both of our guns here
+and we want to change the collision mask
+to
+character. And now when we hit
+something we want to check if uh if it
+has this entity attached to it. So if
+hit collider.get Get
+component
+entity.
+Then can just copy this. Then entity dot
+take
+damage damage. And we need to set up
+this damage. Um let's create
+a public float called
+damage. And uh let's just set this to
+one by default.
+Um,
+now let's see if this
+works. Let's scroll over to this uh test
+character of ours and shoot it. And you
+can see in the bottom it is logging the
+current
+health and it died.
+So, that's actually everything that I
+want to cover in part five. Um, next
+time we'll probably be looking at
+replacing this floating cube with
+something more menacing and uh maybe
+getting some very simple AI started, but
+I don't know. I we'll see what I feel
+like doing in part six. And also any
+suggestions that you have for stuff that
+you want to see covered. Um, I can also
+fit that in somewhere. So, thanks for
+watching and uh hope you learned
+something. Cheers.

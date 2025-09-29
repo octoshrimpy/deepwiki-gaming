@@ -1,0 +1,187 @@
+hey if you've ever wanted to stick to
+walls like spider-man or just
+completely defy the laws of physics by
+jumping in the air
+then you've come to the right
+hey everyone my name is artindi and i'm
+about to show you how to
+do wall sliding and wall jumping as well
+as how to do
+double jump in godot now keep in mind
+your game is probably going to require
+something very specific for example
+in celeste they use a completely
+different button to hold onto the wall
+and slide and after a while they you
+know just
+fall down and die another example is
+brawl holla and again you can double
+jump
+three times and you stick to the wall by
+just
+holding the key towards the wall well
+you don't actually stick you kind of
+slide off and die eventually regardless
+whatever your game is you're gonna
+require something very specific i doubt
+there's going to be a tutorial that is
+perfect for whatever game
+you're making so keep that in mind with
+this tutorial
+you're going to need two variables one
+is
+wall slide acceleration and the other
+one is max wall slide speed
+if you are on a wall then you're going
+to be falling at a slower speed than you
+would normally fall out but it's going
+to be a
+constant speed rather than a constantly
+increasing speed like gravity
+so first thing we have to do is detect
+when we are actually
+on a wall if using a kinematic body it's
+actually super easy you can use the is
+on wall function and it will detect if
+you are
+in contact with a wall so if you are
+touching a wall
+and you are either holding the right or
+left button
+then you should wall slide i decided
+that it worked a little bit better for
+me
+to only allow them to wall slide when
+they are falling this function returns
+the smallest value
+between the two values that you put in
+there so it's going to return whatever
+speed you're at if it's
+less than your max speed but once it
+passes your max speed then it's just
+going to return
+max speed it's a great way to accelerate
+to a certain point
+if you're on a wall and you're holding
+one of the buttons and you're falling
+then accelerate at the wall slide speed
+until you reach
+the maximum wall slide speed otherwise
+just fall at normal speed
+and if you're not even touching a wall
+or holding the buttons or anything
+then also fall at normal speed as well
+so that's the wall slide but then you
+also want to be able to jump and so
+that's what this part
+that's what this part is if you press
+the jump button and if you can jump
+which has been set to true
+then jump this is exactly the same as
+you normally had it
+but now we're going to add a little bit
+of extra this is going to detect
+which wall you're on if you're if you're
+on a wall and you're holding the right
+button
+or if you're on a wall and you're
+holding the left button then it's going
+to shoot you away
+from the wall i found that using the max
+speed that you can move at
+is a pretty good speed it seems to look
+good anyway
+here too i just have two variables one
+is
+kind of a countdown the other one is
+where your countdown
+starts and i named them dub jumps and
+max dub
+jumps respectively but
+basically what you're doing is you set
+this to however many double jumps you
+want the player to be able to have
+and then this little bit right here
+will be set to that number and then
+count down each time you double jump
+until it reaches zero and then you can
+no longer double jump so you set it at
+the normal place that you would set your
+ability to jump
+anyway so dub jumps equals
+maximum dub jumps as well as here if you
+have
+wall sliding and then when you hit the
+button jump
+and if you can jump then you'll do your
+normal jump but then
+once you're in the air you no longer can
+jump if dub jumps is not equal to zero
+yet
+as long as you still haven't counted
+down all the way
+then you'll jump there as well and each
+time you do
+then reduce dub jumps by one eventually
+you'll hit
+zero and you won't be able to double
+jump anymore if you think about it
+it's kind of redundant i think that you
+can take dub jumps and plug it into
+where can
+jump is but i didn't want to do that
+here because i didn't want it to be
+confusing i
+wanted to just add code to what many
+people
+already have but potentially you could
+just take this
+and put this here and of course change
+the true or false
+into something equivalent to this
+ideally this simple breakdown of
+both the double jump and the
+wall slide will be something that will
+benefit you
+as you create your own version of it
+if you want to see something a little
+bit more substantial and a little bit
+more in depth i definitely recommend
+game endeavor instead of using is on
+floor and is on wall
+he's using raycast to detect where
+things are
+the goal here again was to provide you
+with
+the logic and to point out exactly what
+kind of steps you might need to take in
+order to create your own double jumping
+and your own wall sliding i don't really
+intend for you to copy this exactly
+because
+the point of this is to simply help you
+create
+your own solutions by showing you how i
+came up with mine
+so i would recommend watching as many
+videos as you can on the subject
+and then taking your own approach and
+coming up with your own solution
+as far as my solution goes
+hey everyone thank you so much for
+watching again i hope this was very
+helpful
+if you have any more requests for
+certain tutorials
+let me know i really don't know
+everything about godot i know little
+things
+i know how to work through logic so i'm
+happy to make little tutorials if you'd
+like
+i do have a couple ideas for some
+interesting tutorials
+that will come later it just takes time
+and man life is busy but thank you again
+for watching i love you guys you're all
+awesome have a beautiful day

@@ -1,0 +1,1862 @@
+So, hello everyone. Welcome to this
+video. This is a live stream recording
+where we are going to create the public
+arcade game Frogger. So, we'll create a
+replica that looks something like uh
+this. And I'm just going to go ahead and
+play it here. So, we have some very
+simple arcade movement controls. I just
+bumped up the speed of the cars here to
+make it a bit more interesting, but you
+can choose any speed you'd like. And if
+you reach the end of the level, our
+score will increase. So, very much like
+the regular uh Frogger in that way. And
+if we get hit by a car, our score will
+reset and it will say down here that we
+lost. And you can create some kind of
+win and end state or you can also create
+a timer so that you don't have infinite
+time to make decisions about when you
+want to uh jump. Right now, we could
+pretty much just stand in the middle
+here and wait for the perfect
+opportunity. Um, but that's um that's
+not something maybe that you want in
+your game. So you can go ahead and add
+whatever you want to this and it's very
+easy to customize. We can change uh
+spawn delays. We can change around the
+speed of our car. We can change um
+different we can have different types of
+cars with different sizes. We can um
+remove a divider here and then have this
+be one huge road that is a bit uh harder
+to pass. Um we can do lots of stuff with
+this. Um but I just wanted to get the
+basic gameplay framework um in here. And
+towards the end, we'll do a full Q&amp;A of
+course as well. So, let's go ahead and
+get started. So, let's go file and then
+new project. And I'm just going to go
+ahead and create a project called
+Frogger Replica.
+And I'm going to select 2D, hit create
+project, and just wait for Unity to load
+everything up. And um meanwhile, I'll
+just have a look in the chat here. See
+if everything's good. Looks like it.
+That's awesome. And uh I can maybe also
+give some background on Frogger. Frogger
+was originally created in 1981
+and it is one of those classic old
+school arcade games before way before I
+was born. Um this game was very popular
+and it's since been recreated in a
+number of different versions. Something
+like Jump Frog or Jump Frog. It's been
+created in Cross the Road. Uh the
+crossing everything. It's so many
+versions. You probably know it under
+some name. Um, and it's just one of
+those things that work. It It's very
+simple and it's just a lot of fun. So,
+let's go ahead and uh start by importing
+a sprite here because we need uh we need
+a few gameplay elements. So, let's
+actually take our camera and just take
+the background here and make it maybe
+dark gray just to get rid of the blue
+color. And I have a few sprites laying
+uh lying around on my computer here. If
+you want to get the same sprites, you
+can go to GitHub. Um there will be a
+link in the description on the video. I
+will upload the project. For now, you
+can just use any kind of uh temporary
+sprite. You can just use basic colors,
+whatever. I'm just going to be using
+these because they look a bit better.
+And I'm just going to import all of them
+at the same time. So, you can see I've
+created a sprite called car. And this is
+just a basic car. A, and actually I
+didn't create this. I I found this on
+the internet. A divider, which is just a
+white line. A frog, which is something I
+just threw together in Photoshop, a
+simple frog, and a road, which is just a
+white canvas basically, and then with a
+drop shadow. So, if we begin with a road
+here and drag that in, you can see um
+make sure it's just centered on the
+transform. You can see we now just have
+a white square. And that's because I
+wanted the ability to make our level
+whatever co uh color that we decide to
+have it in. I think I'm going to go with
+some uh kind of um kind of faded red.
+Something like this. And then do
+something interesting with the
+background as well. I'm going to color
+pick that color and then darken it and
+desaturate it a tiny bit. Something like
+this. I think that looks fine for now.
+You can always play around with the
+colors uh later. And then what we'll do
+is we'll drop in a frog. So we'll take a
+frog here and drag that in as well. And
+we need to add a few components to this
+guy. The first one is a circle collider
+2D. Let's focus in on him on him in the
+scene view here. So we can make sure our
+collider is set up nicely. I think we
+can decrease the radius just a tiny bit.
+U maybe down to something like 42. Uh,
+that looks a bit better to me. And then
+we can also add a rigid body 2D. And of
+course, right now, if we hit play, he's
+just going to fall to the ground. And
+uh, that's of course not something we
+want. So, let's instead go in here and
+choose kinematic. And that means that he
+will only move if he's moved through
+script. So, we won't perform any kind of
+simulation on him when it comes to
+gravity and drag and all that stuff. We
+will move him only uh, manually. And uh
+then we can go and add a new component.
+And we'll call this one the frog script.
+And we're going to make this in C. Let's
+say create an ad. And let's double click
+that to open it up in Visual Studio. And
+meanwhile, I'll take a sip of water.
+Cool. And I can see it's opening on my
+secondary monitor here. So, I'll just
+have to drag it in. Come on. There we
+go. So, I'm going to clean up the script
+a bit. Delete the two using uh tags at
+the very top. and also delete the start
+method. And I don't like this comment,
+so I'm just going to get rid of it. But
+we do definitely want to keep the update
+method. Now, what we want to do here is,
+of course, check for some input.
+Whenever we press in an arrow key, we
+want to move in the given direction. And
+we have four arrow keys, which means
+that we will create four if statements.
+This is a very very simple way to do
+movement because we only want him to
+move when the key is pressed and we
+don't want to do any kind of smoothing.
+We just want him to snap one unit in the
+given direction. And therefore we do it
+in this very simple way. If you want
+smoother and more um should we say
+modern movement, you would use
+input.getaxis
+and then e either horizontal and
+vertical. And this would allow you to um
+get a smooth movement and it would allow
+you to easily move in multiple
+directions. Here we can only move in um
+in four basically. over to the right, to
+the left, and up and down. So, we'll
+just go ahead and create a series of if
+statements here. And the first one,
+we'll say if and then we'll say
+input.get
+key down. And the key that we want to
+check for is key code dot. And then we
+can do right arrow. And this means of
+course the right arrow button on your
+keys uh on your keypad. So, if you on
+your keyboard, Jesus Christ.
+So, if you press the right arrow key, uh
+this uh this will return true. And uh it
+will only do that right when you press
+it, not if you hold it down. And then we
+can go ahead and create some new lines
+here. And we'll need of course a
+reference to our rigid body because we
+want to move our frog using the rigid
+body so that we can still have good
+collisions and check if we hit cars or
+if we reach the goal or whatever. So
+let's go ahead and create a public
+rigid body 2D and we'll call this one
+RB. Then down here we'll say that if we
+press the right arrow button we go RB
+move position. And now a mistake a lot
+of beginners make here is say well we
+want to move uh our rigid body one unit
+to the right. So we go in here and write
+vector 2.right.
+And this means basically that we will
+move zero on the or one on the x and
+zero on the y which means one unit to
+the right. But move position actually
+doesn't move a rigid body by a vector.
+It moves it to the specified position.
+So here every time we press the right
+arrow button we would move to the
+position s uh 1 comma 0. And that's not
+what we want. we want to move from our
+given location in that direction. So we
+actually need to add our current
+position onto this movement vector. So
+we need to say that we want to move from
+RB.position
+our current position plus and then one
+to the right. And uh then we can take
+this if statement here and we can
+duplicate it and we can write else if
+here if you want to be very correct
+about it. And then we can change right
+arrow to left arrow. Oops, not left alt
+left arrow and vector 2.ight to vector
+2. And we can again copy this one more
+time. Else if and this is going to be
+the up arrow and it's going to be vector
+2 up. And finally, else if and this is
+going to be the down arrow and vector 2
+down.
+Cool. So now we will move in any given
+direction. And uh if we save this and
+head back into Unity, we should actually
+see it working right away. Of course, we
+need to reference our rigid body, and
+this is a very important step. Then we
+can hit play, and we should now be able
+to use our arrow keys to move around our
+frog. So, very cool. Of course, one
+thing that we can currently do is move
+off the screen, and we can also exceed
+our top position and the bottom one. So,
+what I do is definitely recommend you
+Whoops. You clamp the movement of our
+frog, but I don't think that's something
+we need to do right now. Um, that's
+something that you can have a look at
+doing if you want to actually give this
+to your friends.
+Cool. So, I'm just going to go ahead and
+save our scene and I'm going to call
+this something like main or level one,
+whatever you want to call it. And, uh,
+the next, of course, step here is to add
+some actual cars. So let's take uh the
+frog fro frog here and move him down on
+the Y by say -4 to put him right here at
+the beginning of our road. And uh then
+we can go ahead and bring in the first
+car. And with the for this car actually
+let me just check the chat here because
+I'm rambling and I know it. Um are we
+using at force? No, we're using
+rigidbody. Position. Um
+let's see.
+How do you fix if your sprite colliders
+are tilted
+uh shifted? Well, if your sprites
+collider is shifted, you can simply go
+and select the frog here. Let's choose
+this as an example. So, if our collider
+started uh off like this, what you would
+do is you would go in here and edit the
+offset on the X and Y to position it
+correctly. And you can also change the
+radius to choose the size. You can even
+go in here and say edit collider. And
+this Whoops. Uh, actually the circle
+collider is probably a bad example of
+this, but you can go in here and stretch
+it around and um sometimes it will allow
+you to move it, but I don't think the
+circle collider will. But that will
+allow you to customize the collider in
+ways that aren't too easy using the
+handles. So that's a way you can easily
+um um change the position of your
+collider compared to this sprite.
+Cool. So let's continue. So let's create
+our car here and let's add a new
+component. And this is going to be a box
+collider 2D. And let's zoom in on this
+and make sure that he is totally snapped
+to our car. And again, I'm pressing edit
+collider here. And now we can actually
+kind of move this in to fit our car
+perfectly. I'm just going to move.
+Whoops. I'm just going to take the car
+collider here and actually make it a bit
+smaller than it needs to just because
+it's so annoying when you die and you
+feel like there was still air between
+you and whatever you hit just to make
+sure that doesn't happen. We're going to
+give it a bit of lever room there. And
+uh that looks good. Then we can add a
+rigid body to this one as well because
+it is going to be moving and we are
+going to be registering collision. So
+let's go and again change the dynamic
+type to kinematic. So now or the body
+type to kinematic. And let's add another
+component. And this is going to be our
+car script. Let's add that. Let's double
+click it to open it up in Visual Studio.
+And in here, of course, we need to move
+the car. So let's begin by again
+removing our two using uh tags up there.
+Let's remove our
+uh for now. We'll remove the start
+method to make things easier. Also
+remove the comment here. And we'll
+change this one to fixed update.
+Because we are going to be moving around
+the car, we might as well do it in fixed
+update instead of update. Fixed update
+is meant for physics. Update is meant
+for everything else. Good. So now we can
+go in here and we can move our car. And
+the easiest way to do this would
+probably again be getting a reference to
+a rigid body and using move position. So
+let's go up here and create a public
+rigid body 2D. Let's call it RB. And
+then down here we can go RB.move
+position. And remember before we took
+our current position which is
+RB.position and then added vector
+2.right
+onto that. And then we multiply with
+that with time.fix delta time to make
+sure that it will move at the same pace
+no matter what system you're running on.
+So again, fixed update is an update or
+is a function that is run a certain
+amount a certain amount of times each um
+second. That means that it's on a fixed
+timer. And say it runs 50 times a
+second. Well, then we want to multiply
+this with 150th of a second. And if it
+runs 100 times a second, we want to
+multiply this with 100th of a second
+because then we will even out the
+position or the movement so that we
+won't move faster the faster fixed
+update runs. And that's just a good
+practice. It won't actually be
+noticeable for one player, but if he
+then compares to another time he plays
+the game or to another system, it will
+be noticeable. So yeah, it's a good
+thing to do.
+So now we should actually move our car
+to the right here. So if we take our car
+and and move him over
+and hit play, we should see the car
+slowly. Whoops. Of course, we need to
+also reference the rigid body. It's easy
+to forget. And hit play here. We will
+see that he indeed moves to the right.
+However, we also want him to move to the
+left. And we want to have this movement
+depend on whether or not we start over
+here or over here. Of course, we could
+go in and create multiple versions of
+the car. One that moves to the right and
+one that moves to the left. But that is
+really impractical. What we want to do
+instead is simply have the car move
+forward. So that if we go ahead and
+rotate our car, so I'm just going to
+rotate it here. He's not going to still
+move to the right, but instead going to
+move forward in the given direction. And
+this way, we can simply spawn him facing
+a certain way and then he will move in
+that direction. But that's not the way
+we're currently doing it because we are
+just adding 1 comma 0 onto our current
+position and that's not relative to our
+rotation at all. Instead, what we do is
+use transform dot forward. And this is a
+vector that is indeed relative uh to our
+uh current rotation. In fact, we
+probably want to use transform.ight
+because forward is in the z-axis as in
+the depth and we are working with 2D. So
+our um forward would in our case be
+right I believe. Yes. Okay. Sometimes
+you have to think about those axes and
+how they relate to the 2D and things. Uh
+it's a weird thing. uh just know that
+we'll be using transform.right.
+The only problem is we could actually
+just go in here and write
+transform.right
+instead of vector 2.right. The problem
+is transform.right is a vector 3 meaning
+that it both has the x y and z. And
+rb.position and move position wants a
+vector 2. That means only x and y. And
+so we need to convert this into a vector
+2 where we just ignore the Z position.
+So to do that, we'll go up here and
+we'll create a new vector 2. And we'll
+call this one something like forward.
+And we'll set it equal to a new vector 2
+where the x coordinate is going to be
+transform uh right.x
+and the y-coordinate is going to be
+transform.right.y.
+And now we've basically converted this
+or taking the first two coordinates and
+stored them in a vector 2 called forward
+that we can then use here. So if that is
+a bit weird, I totally get it. It is a
+bit of trickery. Um, but it should now
+work and mean that when we go in here
+and hit play, our car will now move in
+the direction it it's facing. And we can
+actually go ahead and rotate it on the Z
+here and see that it will just keep
+moving even though we update its
+rotation in real time. This actually
+allows you to create more advanced
+vehicle behavior than you would normally
+be able to. And it's just something
+that's pretty fun to play around with.
+You see, I'm just changing the Z
+rotation here and we're actually driving
+around. And this is actually the basis
+of creating a car controller in a 2D
+view is having it always drive forward
+and then simply changing the rotation
+depending on your input. So that's
+something that you can experiment around
+with if you want to.
+Cool. So the final thing that we need to
+look at for our car is speed. We of
+course want to have control over how
+fast our car should move. So first off,
+let's create a public float called
+speed. And we'll set this equal to let's
+just set it to one by default. And then
+uh we'll go in here and multiply forward
+with time.fix delta time and then with
+speed as well. So we'll just have one
+long multiplication chain here. Let's
+hit save. And we should now see that we
+can control the speed of our car by
+simply bumping up the speed variable. We
+can also make it go in the opposite
+direction if we give it a negative
+speed.
+Uh the cool thing about this is that we
+can now control speed through code to be
+some kind of random number. So we'll go
+in here and make a float speed and we
+can just default that to one. That's
+fine. Then in our start method, we will
+set speed equal to a random number. So
+whenever we want to get a random number
+between a minimum and a maximum in
+Unity, we use random.range.
+And then we specify first the minimum
+number. In our case, this could be
+something like um
+eight and a maximum number which could
+be something like 12. And then we close
+it off.
+And of course, we could just hardcode
+these in, but I want to actually create
+uh some temporary variables. Also, make
+sure to specify these as float so we can
+get um floating point random numbers um
+and not only 8 9 10 11. And that's it.
+So, let's go up here and create a public
+float minimum speed and we'll set that
+equal to 8. And a public float max speed
+and we'll set that to 12. And then we'll
+put min speed here and max speed there.
+Also makes the code a bit more readable.
+So now in Unity, we should have two
+variables, one for the minimum speed and
+one for the maximum speed. And we should
+now see that this car has a random one
+of those two. And you can see in general
+that's actually pretty fast. If we go
+ahead and set our minimum speed to two
+and our maximum speed to six, we can see
+that we get a random number in between
+those two, which is generally a lot
+slower. And of course, the larger gap
+you make between these two numbers, the
+more it's going to vary from one card to
+another.
+Awesome. So that's pretty much all we
+needed to do for a car. Let's remove the
+uh rotation on this car and let's take
+him and drag him into the project panel
+to create a prefab out of him. This way
+we can easily spawn him in in the
+different lanes um as long uh as soon as
+we decide to create a spawn uh script.
+Cool. So, let me just check the chat
+here.
+Uh let's see.
+Yeah, things are looking good.
+Uh,
+see,
+I know you don't need to do this in
+fixed update. I just like to have as
+much movement code as possible inside of
+fixed update. You can do it in update,
+but I recommend whenever you do
+something with movement that doesn't
+have anything to do with registering
+input, do it in fixed update. It's just
+it's just good practice.
+Um, cool. Yeah. So, let's go ahead and
+create a spawner. So, uh, let's go and
+create an an empty game object for this.
+Let's reset the transform. And let's
+call this one something like spawner or
+maybe car spawner. And let's move it to
+the top. Let's also create a new
+component. And we'll call this one car
+spawner. And let's say create an ad.
+Let's double click that to open it up in
+Visual Studio. So, there are different
+components to creating a spawner. And I
+actually have a video series or a small
+one on creating a wave spawner that will
+work in pretty much or at least most
+games. It allows you to create different
+waves um with different types of enemies
+and different timers and time between
+each enemy spawned in a wave and time
+between waves. All that fancy stuff. It
+even has states,
+but that's too advanced for us here.
+What we want is actually something
+really, really simple. We want on a
+fixed timer to choose a random lane and
+spawn a car. And we only have one car.
+We have maybe say four lanes. And again,
+we have a fixed amount of time between
+each spawn. So to do that, we'll go in
+here and again remove these two using
+tags. Don't like looking at them. And
+let's also remove our two methods. Let's
+create a public float. And this is going
+to be our time
+between
+spawns. We can also call it spawn rate.
+However, our spawn rate and the time
+between each spawn are the inverse of
+each other. So, uh, one divided by spawn
+rate would be equal to the time between
+spawns. And the other way around, we
+also call it something like spawn delay,
+which I like to do. So, let's call it
+that. and our spawn delay will default
+to something like.3.
+And remember to put an F here because
+we're dealing with floats. It's just
+good practice. Let's then go inside of
+our update method here. Let's create an
+update method.
+And basically what we want to do, there
+are two main approaches. Actually, there
+are three ways to do this.
+As with game development, there are
+always multiple ways to do things. The
+first one is using um time dot time. So
+what you would do is you would create a
+private variable here and that means
+that we don't have to write anything and
+this would be a float and it would store
+the next time to spawn. And this would
+default at zero meaning right when we uh
+start the game our next time to spawn uh
+is going to be or it's going to be the
+next time to spawn. And then we're going
+to spawn a car. Then basically what we
+do is we check if next time to spawn is
+greater than or equal to time dot time.
+And time dot time is simply the amount
+of seconds elapsed since we started the
+game. So right when we start the game
+that's going to be zero. It's going to
+be equal to next time to spawn. We're
+going to spawn. So we could go here and
+call some kind of spawn card function.
+And then we could set next time to spawn
+equal to our current time plus our spawn
+delay. So say 5 seconds elaps. We spawn
+a car. We are going to set our next time
+to spawn equal to 5 seconds plus our
+spawn plus our spawn delay which is.3.
+So it go it's going to wait until time
+do time is equal to 5.3. In which case
+next time to spawn is going to equal
+time dot time. And then we're going to
+spawn another car and it's going to keep
+going. So we simply uh keep track of the
+next time in seconds to spawn a car.
+When it reaches that, we add a small
+time delay onto it and it keeps going
+like that. That's a way nice way to
+create a loop in the update method. Uh
+that's pretty easy to understand and
+easy to make and that pretty much works
+um or and that works every time. Uh,
+another way to do it is in the same way
+using the update method, but instead
+using a countdown timer. So, we could go
+in here and create a float countdown
+timer. And we could set this equal to,
+uh, say 3 seconds. Let's just say that,
+and I'm just going to give you an
+example here above the other code. So,
+um, what we would do here is we would
+say if countdown timer, um, has, uh,
+gone below or is equal to zero, then
+it's time to spawn a car. And um then we
+can go ahead and set countdown timer
+equal to our spawn delay. So in this
+case we could set it equal to 3 seconds.
+So every 3 seconds we would spawn a car.
+And if it um if it has not yet reached
+zero, it's not time to spawn a car. Well
+then we can go ahead and decrease the
+countdown timer. So countdown timer
+minus equals time do delta time. And
+this means that every second our
+countdown timer will decrease by one.
+And it will do this gradually over time
+by subtracting a small number every
+frame. So that's another way of creating
+a loop within the update method. The
+last way is using co- routines um what
+you see in Unity as that I enumerator
+thing that's a bit more difficult
+because it's um fairly syntax heavy. So
+it can be be a bit harder to understand,
+but it's also something that offers a
+great amount of control. So that's
+something that you can look into if you
+want, but for now we're just going to be
+going uh by this method here, which
+works just fine. So now we have a um
+fixed timer that calls spawn car. So now
+we just need to create a spawn car
+method.
+And what we can do here is uh simply
+instantiate
+a car prefab. And we need a reference to
+that. So, we go up to the top here and
+create a public game object called
+something like car or car prefab. I'm
+just going to call it car. And we
+instantiate that car. And currently,
+it's just going to instantiate at the
+center of our map. If we don't specify
+any position or rotation, it's just
+going to spawn right in the middle. And
+so, that's what we're going to do here.
+We're just going to spawn it
+um without carrying our wear. And we'll
+take our car prefab and drag it into the
+slot. And now we should see that when we
+hit play, it spawns.
+What happened?
+Did we forget a line of code here? Um,
+if time to next time to spawn is greater
+than or equal to time
+plus spawn delay.
+Did I forget something, guys?
+Uh,
+I don't see an issue with this, but
+maybe I'm just being blind.
+Um,
+is greater than. Yeah, this looks good
+to me. I don't know what is causing
+this. Let's try and hit play again. Um,
+oh, for some reason, it's just not
+spawning anymore.
+Only spawns two.
+Hm.
+Did I mess up my if statement? Is
+greater than or equal to time dot time.
+Oh yeah, less than or equal to. Always
+with the comparison signs. Jesus. H you
+guys probably just sat there screaming
+at your screens. I know the feeling.
+Yeah, I was too blind. I did not see.
+Now you can see them spawning regularly.
+Cool. Okay, much better. You got me
+scared for a second, but we figured it
+out together. Cool. So, one thing that I
+just remembered is we probably want to
+put a road here on a different sorting
+layer. So, let's go and add a new
+sorting layer called this one called
+background. And we'll put it at the top
+so it's drawn first. So, and we'll
+select that for our road just to make
+sure that our car will always render on
+top of our road. And we'll also take our
+frog here and um put his order in layer
+to negative one so that our car will
+always drive over our frog. Cool. So now
+we should see those spawning in and
+everything is working. That's awesome.
+And you can see them driving over the
+frog. Now of course we need to vary
+where it spawns. And the way we do that
+is using um spawn points. So, we go in
+here and we basically create an array of
+spawn points and we select a random one
+each time we want to spawn a car. And
+the way we create these spawn points in
+Unity is simply using empty game
+objects. So, let's go in here and let's
+create an empty game object. We'll reset
+the transform. We'll call this one spawn
+point. And we'll set a label up here.
+Let's just do a red label. That looks
+fine. We can then set the position here
+on the white something like negative
+one. and move him over here somewhere to
+let's say uh -6 on the X. I think that's
+going to work fine. We can then
+duplicate it and we can move it up to uh
+two on the Y. We can then take these two
+spawn points, move them over to six,
+positive six or simply remove the
+negative on the X there. And we can take
+these two and simply move them down
+somewhere around there. So the first one
+is going to be one on the Y and the
+second one is going to be -2 on the Y.
+Cool. And we need to flip these two
+spawn points so they point in the
+opposite direction. And we do that by
+simply going into our Z, I believe, and
+writing 180. Awesome. So now it points
+uh they both point in the opposite
+direction. So you can see how they're
+split into different lanes. We'll also
+go in here and just add a few dividers.
+And these just make it easier for the
+player to see the lanes. We'll have one
+at the zero mark here. We'll uh
+duplicate that. Move one down to the -2
+on the Y. And duplicate that once again
+and move it up to now positive2 on the
+Y. And I can see that I've messed
+something up with the spawn points here.
+So, we need the um the spawn point one
+here to go up to uh three on the Y, and
+we need spawn point three here to go
+down to -3 on the Y. There we go. So,
+now we can see how each point spawn
+point is it in its own lane and is
+pointing towards the center of our
+screen. Cool.
+Uh so, what we can now do is store these
+spawn points in an array. An array is of
+course just a list of variables. In our
+case, a list of game objects. So we need
+to go in here and create a public. And
+we could make this a game object array.
+But since we're only going to be using
+their positional data, meaning their
+position and their rotation, we can
+store transforms instead. And we'll
+create an array of these, and we'll call
+them spawn points. Then in Unity, we can
+actually go in here and add them right
+away. And one way you could go about
+this is increase the size of the array
+to four and add one spawn point at a
+time. But, and this is also something
+that I show in my um top 10 Unity tips
+and tricks for Unity series thing video.
+Uh there are only two of those uh so far
+is that you can go up here and lock the
+inspector. You can shiftclick to select
+all of the spawn points and you can drag
+those into the array. And now, voila,
+they are all there. So, it's just a tiny
+bit easier, especially if you have a lot
+of objects, then it's a lifesaver. Cool.
+So, now we have all of our spawn points
+in this array. What we can then do is go
+down here and select one at random. To
+do that, we go in and we first get a
+random number between zero and three.
+Remember every time we want to get a um
+element in an array in our kind in our
+case we want to get a random spawn point
+um we simply access it using an index.
+Zero means the first element. So the
+first spawn point, one for the second,
+two for the third and three for the
+fourth. So we want to get a random
+number between zero and three in order
+to get a random spawn point. And to do
+that, we store we create an integer
+called the random index. And we'll set
+it equal to random.range
+between zero as the minimum. And then
+the length of our array. We could just
+hardcode four here because we have four
+elements. So we can get 0 1 2 and three.
+Uh or we could input and this is a bit
+better to do spawn points.
+And now we simply get the length of our
+array and put it in here. So we get a
+random index into our array and we get a
+random point from that array uh from
+from that array. So we'll go here and
+say we want to store a transform spawn
+point and that's going to be equal to
+spawn points at the random at the random
+index. There we go. So we get a random
+number between zero and three and we
+insert that into a spawn points to get
+the actually point out of our array. We
+call that spawn point and then down here
+we can instantiate a car at spawn point
+dotposition and at spawn point odd
+rotation.
+Cool. So now we should see that this
+just works. So, if we go here and hit
+play, and yeah, all of the cars are now
+spawning appropriately. Cool. And
+they're moving in different directions,
+and each lane has a given direction.
+That's awesome. So, that's already like
+90% of our game here. Now, it's just
+about creating an end and a win state,
+which is fairly easy compared to
+everything else we've done.
+Uh, so yeah, just going to save the
+scene here and see if everything is
+working in the chat.
+Oh, you guys are writing essays in here
+today. That's fun. Uh, but it looks like
+things are working just fine. People are
+saying something about the min speed.
+Uh, that looks fine. Uh, cool.
+All right.
+Awesome. And yeah, so let's go ahead and
+create a um,
+let's see. Oh, yeah. One guy is
+mentioning that you could use invoke
+repeating for the car spawner script.
+That's totally true. Uh invoke repeating
+is not the best thing to use, but you
+could actually just go in here and write
+uh from the start method here void start
+instead of all of this junk. You could
+go in here and write invoke repeating
+and then
+spawn car then a time until we start
+doing this and we'll just write zero and
+then a repeat rate and we could put this
+at um let's say three times a second
+that would definitely work as well. So
+good call I totally forgot about invoke
+repeating. Um, yeah. So,
+let's go ahead and create an end state.
+So, let's say we get hit by one of these
+cars. Well, what do we want to happen?
+We probably want to reset some kind of
+score and we want to restart the level.
+Let's do that. So, let's select the car.
+Let's go in here and add a new
+component. And actually, instead of
+having every car try and register if
+it's hit the player, let's simply have
+the player register if it's hit a car.
+It's better whenever you have this many
+entities inside the scene
+to um check for collision on only the
+player and not on every single car.
+Also, you will notice right now that if
+we leave our game playing here, our
+hierarchy will clutter with cars. So,
+it's a good idea to go in here and have
+the cars be destroyed after a certain
+amount of seconds. It's very easy to do.
+You can simply look up destroying um in
+destroy game object after x amount of
+seconds. It's it's super easy. Uh but I
+definitely recommend you add that. So,
+now we can uh find our frog, open the
+frog script, and in here we'll simply
+create another method. This is going to
+be a void on trigger enter 2D. And you
+need to call it the exact same thing.
+That's really important. And we'll also
+get a some information about what we
+just hit. And the information is going
+to be of type collider 2D. And we'll
+call it collider. And we want to go in
+here and say if collider tag is equal to
+car. So what we if what we got hit by
+has a tag that equals car, meaning we
+got hit by a car, well then we want to
+restart the game. So we can go in here
+and debug.log
+we lost. And we can also restart the
+game using Unity engine
+scene management. And then down here we
+can now write scene manager do.load
+scene. And the scene we want to load is
+scene manager.get
+get active scene
+uh name.
+Cool.
+And all we need to do then is go and
+select our car prefab and add that tag.
+So let's hit add tag. Let's create a new
+tag called car. Let's go to our car and
+set the tag to car. So now when we hit
+play and get hit by a car, nothing
+happens. And the reason why is fairly
+simple. The reason why is that we need
+to go to our frog and mark his collider
+as a trigger. Now we should see it
+working.
+And indeed it does. So it says we lost
+and then it immediately restarts the
+level. Awesome.
+And uh the creating a a win state is is
+pretty much the same thing. We simply
+create a collider up here that when we
+reach it uh we want to win the game. So,
+let's take our main camera and just move
+it up a tiny bit so that we have a bit
+more to to see up here. Let's go ahead
+and create an empty object. Let's reset
+the transform and let's let's call this
+one our goal. Let's add a box collider
+2D. And we should be able to see it
+here. We can now take our object here
+and scale it up. Something like that.
+And then we can move it up until it kind
+of sits right at the end of our road
+here. Right there.
+Cool. And then on this goal, we'll go
+ahead and create another custom
+component. And this is fine that we
+check for uh collision with the player
+on this object and not on the player
+itself because this is just a single
+object just like the player is only a
+single object, not a thousand different
+cars. And we'll just call this one goal.
+And in here, we'll do something very
+very similar to what we just did. We'll
+remove this uh collections up there.
+Instead, we'll have a void on trigger
+enter to D. And we don't even need to
+check if it's the player that entered
+this trigger because that's the only
+thing he'll um that will realistically
+enter. But you can of course do a check
+if you want to. And if he enters, we can
+go ahead and write debug.log log
+uh you of U1.
+Um, of course, we only won this this
+part of the level. You have to do this
+multiple times to get a good score, but
+we'll just write this here. And then we
+want to go ahead and use Unity engine.
+Scene management in order to restart our
+level here. Scene manager.load load
+scene and then scene manager dot get
+active scene and then name. There we go.
+Cool. So, let's save that. And now our
+goal should actually be in place. All we
+need to do is mark that as a trigger as
+well. So, now when we hit play and we
+jump towards Oops. I can see we also
+have to uh reconfigure our uh dividers
+here. But jump towards our goal. You can
+see it says you won and the level
+restarts. That's awesome. And we'll just
+select our dividers and set that order
+in layer to something like -10. And this
+way we'll uh jump above them and not
+under them.
+Cool. So that is kind of the base game.
+The last thing is just adding a score. I
+don't know if you guys want me to go
+ahead and add one or if we should just
+continue onto the Q&amp;A. Let me see. Okay,
+so we've actually been uh been going for
+under an hour. So, let's just go ahead
+and add a quick score and then we'll um
+then we'll move on to the Q&amp;A. So, in
+order to create a score object, we'll go
+UI text and create the actual text of
+our score first. Make sure you're in 2D
+mode and hit F to focus on it. I'll also
+switch to the 2D tools. I'll kind of put
+this in the center of the screen. I'll
+then move it up towards the top. We can
+uh size it up here. I'm holding down alt
+to scale on uh all axes at the same
+time. So scale from the center. Uh let's
+bump up the font size to something like
+30. Change the alignment to uh uh align
+on the center and on the top. I'll also
+change the color to white. And change
+the text here to score. And then some
+number. Actually, I think it's cleaner
+if we just do the number. And then make
+this even larger in font size.
+Something like that looks a lot better.
+You can also make itallic or bold or
+both. Whatever you want to do with this.
+I'm just going to make it normal. And I
+definitely do recommend that you change
+the font. I cannot stand the aerial
+font. I don't know why it has to be
+default every time. Please change it to
+something else. But uh I'm just going to
+stick with it because I don't want to go
+ahead and and download another font. One
+thing that would work great for this is
+the very simple Robboto font. I use it
+in a lot of these small game projects
+because it's this clean and it's it's
+free to use. So I recommend that Robboto
+if you want to get something easily
+that's better.
+Um but yeah, so we have our text here
+and it starts at zero. We can call this
+one score and we can go ahead and add a
+script to this as well. So we'll add the
+score script. We'll double click this to
+open it up in Visual Studio. And in
+here, we'll write a public static
+integer containing our score. And we'll
+default that to zero. And remember,
+static means that we can access this
+variable. Um,
+oh, of course, uh,
+uh, current score.
+Yeah, it's not allowed to be called the
+same as the class. So, we have to yeah,
+kind of improvise on that. You can also
+Yeah, we'll we'll call this one current
+score. Um, so static means that we can
+access this variable not using an
+instance, a reference to an instance,
+but just using the class itself, the
+class type. So, this really easily
+allows us to change the score. And it
+means that if we had multiple instances
+of our score script, they would all
+share the same current score. Cool. So
+now inside of our actually we can just
+in the start method we can change this.
+We can set um our current UI text object
+equal to the score here. Let me see.
+Sorry if I'm kind of
+uh doing this in an unstructured
+fashion. So basically we want to change
+the text um our UIP piece text here
+equal to our current score whatever
+that's equal to at the moment. Uh and we
+do that by first including the UI name
+space. So we can use our uh UI tools. We
+then create a public text in order to
+reference that text object and we'll
+call it score text. And then at the
+start of our game we'll set score
+text.ext
+equal to and then our current score. And
+we need to write two string here to
+convert it from a number into a string
+that our score text can use. So we can
+actually get away with doing this only
+at the start because every time our
+score changes we also restart the level.
+That means when we die we want our score
+to reset our level our level restarts or
+when we win and our score goes up our
+level also restarts. And this is also
+the primary reason why I'm using a
+static integer here is that it will
+persist even though you reload a scene.
+And that's why it's good. It won't
+persist if you close down your game. But
+if you just reload the scene and the
+score script is still there, this number
+will be saved.
+So now we can go into our car into a
+frog script and in here whenever we lose
+we can set score. current score. And
+this is why it's so awesome to use a
+static variable. We don't need to use
+anything like find object of type score
+in order to find that particular score
+and then go current score. Instead, we
+can simply write the type score dot
+current score and we can set that equal
+to zero. And the same thing in our goal
+here. We can write uh
+score dot current score plus equals 100.
+So every time we complete it, we'll get
+100 more points.
+Cool. So this means that now we should
+be able to reference our text object.
+Hit play. And if we complete our level,
+we get 100 more points. And if we do it
+again,
+oh, that was close. We get 200 points.
+And we can keep doing this to rank up
+more points. And as soon as we die, it
+goes back to zero. Awesome. Yes. I'm so
+excited that worked. I got a little
+confused at the end. I think I've been
+talking too much. Good thing that we're
+doing a Q&amp;A now because I won't have to
+talk at all.
+Can you guys do some talking? We should
+like we should feature some other game
+developers on here so so I don't have to
+do all the talking myself.
+Awesome. So yeah, that's pretty much it
+for the game.
+things that you should do uh no matter
+what is probably have some way of
+removing the cars uh so we don't clutter
+our hierarchy and and and really uh get
+performance issues after longer times if
+the player lets it stay idle for some
+reason and restrict the player movement.
+Those two are probably the bugs that we
+currently have. Uh, but other than that,
+it's just about playing around with it,
+adding more cars, creating different
+levels, um, playing around with the
+score, playing around with movement, all
+that stuff. I definitely recommend that
+you just go nuts with it.
+So, yeah, it works.
+Cool. So, that's pretty much um, all I
+had for the tutorial part of this video.
+I think we'll go ahead and transition
+over to the Q&amp;A part now. So, um, ask
+away with your questions, guys. I'm
+going to go ahead and,
+uh, set my layout differently here.
+Transitioning into chat mode. And again,
+I will just say this because people
+always ask about this. I will upload
+this, uh, entire live stream. If you're
+just tuning in or missed something, if
+something was too fast, I will upload
+the entire live stream to YouTube
+tomorrow. And I will also upload the
+entire project along with sprites and
+scripts to GitHub tomorrow as well. So,
+don't worry, you'll have access to it.
+Good. So, let's go ahead and have a look
+at the chat here. And I'm just bringing
+everything up here. So, let's see what's
+going on. Um,
+so
+add audio to the game. I'm not going to
+be adding audio to the game uh right now
+because I think, yeah, people have been
+looking forward to the chat segment and
+so so have I. Uh, but uh I will
+definitely have some video content on
+easily adding audio to your game because
+it's something that I chose not to
+include in the how to make a video game
+course. And it's something that frankly
+I've I've covered a little bit, but it's
+not something that I've gone a lot into.
+So, I thought creating some kind of
+standalone video on how you can easily
+add audio elements to your game would be
+pretty good. Especially because Unity
+not so long ago ago really impre uh
+improved their audio features and most
+of what I've covered is using the old
+audio system. I mean now they have a
+full-on mixer with cool VST effects. Um
+so you can do stuff like reverb, delay,
+uh EQ,
+and a bunch of other highp pass, lowass
+filters, compression, uh and then all
+the fancy stuff. Um so that's really
+really nice. So, we can talk about audio
+in a standalone tutorial um soon for
+sure. So, I'll I'll make sure to think
+of something there.
+Um
+let's see.
+If you continue this, you will become
+like video copilot for A or GSG for sim
+4 D. Thanks, man. That I really
+appreciate it. Not really a comment. I'm
+just reading it out, hearing the praise,
+enjoying it.
+I'm I'm actually a huge fan of Video
+Copilot. Yeah, I used to be a huge After
+Effects nerd. Um I did a lot of smaller
+projects. Um love to do special effects.
+Um both 3D stuff, but also just um like
+muscle flash stuff and particles and oh,
+so much fun like creating clones of your
+stuff. All that junk. I've done pretty
+much all of it.
+I mean, Andrew Kramer's is is a really
+funny guy. Um, can you make an in-game
+level editor tutorial series?
+Haven't really thought about that. It's
+really programming intensive, but it
+could also be pretty damn fun. It's
+actually not the hardest thing to do. It
+only becomes hard when you start to talk
+about serializing your in-game editor
+things. U then it becomes a bit more I
+mean, it it's totally doable. It's not
+the hardest thing in the world, but it's
+it's definitely not for a beginner
+audience. It's it's intermediate to
+advance only. Uh but I I'll consider it.
+It sounds like a good idea.
+Um let's see. Are you working on a game
+beside YouTube? If you don't, why? And
+if you are on what? Um I'm not currently
+working on a game um externally from
+YouTube. I'm only working on the stuff
+that I show on YouTube. The primary
+reason for this is I simply don't have
+time. I would love to work on some
+games. I love creating games and I
+always look so much forward to Ludum Dar
+which is coming up pretty soon uh in
+basically like two or three weeks. It's
+going to be a lot of fun. I'm definitely
+going to make a game for that. Uh and
+actually Sophie Sophie Bob will
+participate as well to try and create
+her first uh game in a game uh
+competition. So that's going to be uh
+really fun. Um but yeah, the primary
+reason is just time constraint. Um I I'm
+putting so much effort into the YouTube
+videos and then also on creating these
+uh dev assets, asset packs. Um um and we
+actually have something really cool
+coming up. I should show you this. I'm
+going to show you this. Look at what's
+coming to Dev Assets in just a moment,
+guys. I'm going to show you something
+really cool. Now, everyone get hyped.
+This is uh this is going to be awesome.
+Uh it's going to be released uh Sunday
+9th. So that means in one, two, three,
+four, five days. And it's going to be
+freaking awesome. I'm just going to go
+ahead and find it here. So I have all of
+my files here.
+Let's see.
+It looks like this. This is coming to
+dev assets.
+Get excited. Sci-fi weapons. It's going
+to be awesome. 32 different ones. Oh,
+I'm looking forward to it. But don't
+tell anyone yet. It's only a little
+treat if you made it this far into the
+video. Let Let me find the chat here
+again. So, yeah, it's going to be
+awesome.
+Um, so yeah, I I really just haven't had
+time to uh to look at um to to to look
+at creating a game externally yet.
+Um, will you make a tutorial similar to
+storing data in player preps, but this
+time in a secure way? I mean, there are
+some very easy things you can do to make
+player preps secure. Um, but definitely
+the best way of storing data easily in
+Unity is just picking up an uh an asset
+store solution or a solution from the
+asset store uh that does that works for
+you. Uh, it's basically just about
+adding a layer of encryption and of
+course you can do it manually, but I
+don't think I will dig too much into
+that right now. So that's kind of just a
+tease for now, but at some point I can
+tackle it. There are some really good
+tutorials on on storing uh XML and JSON
+data and how you can encrypt data uh on
+YouTube right now. So, I don't think
+there's much need for me to do one
+um more advanced games in the future
+maybe. Um now that the uh the
+mysterious soon to be released pack is
+coming to dev assets, I will probably do
+something with that. That means probably
+an updated shooting video and also
+something on weapon switching which I'm
+I've been teasing for so long. I know.
+Uh but it's coming. That's a bit more
+advanced. Um for when it in the totally
+advanced I don't have anything planned
+right now, but then again I only plan so
+far ahead, but I definitely want to
+create some more advanced stuff. I want
+to do a video on RTS camera movement. I
+think that could be really interesting
+because a lot of people are asking for
+RTS content. And while I don't think I
+want to go ahead and create a full video
+series on creating an RTS game because
+those are extremely complex, I can
+tackle parts of them. One part being a
+camera and then how you move that
+around. Um,
+let's see here. Trying to find something
+good. Uh, make it the Sims like game.
+No, no, no. That's way too complex and
+it relies way too much on the content
+and all of the props and characters and
+things. It's It wouldn't really work for
+a a tutorial. I'm sorry. Um,
+are there some big difference between
+input get key and input.get button
+except for customization controls? Um,
+not really. No. Um, I mean get button is
+just a better thing because you can
+easily create alternate keys. You can
+create smoother input like with
+horizontal and vertical. It's easier to
+set up for controllers and stuff like
+that. Get key is pretty much just only
+for the keyboard. Uh I just prefer using
+get key sometimes because you know it's
+going to work no matter your preferences
+under the input manager and that's why
+I've used it in a lot of tutorials. But
+really if you're creating a serious
+game, use get button every time. No
+excuse.
+Um let's see.
+Um,
+oh, I loving the uh reactions to the um
+uh to the cipher weapons. That's good.
+Um,
+let's see. Yeah, they're pretty ideal
+for a for the multiplayer FPS series.
+Definitely. Uh, they would fit in nicely
+there, especially because we already
+have that weird sci-fi theme going with
+the the robot. Oh, look who just passed
+by. Say hi. This is Charlie, guys. So,
+some somehow they always manage to
+intrude on the videos. It's It's very
+nice. Um
+tutorial explaining nav mesh soon. Yes,
+I'm so excited about the navigation mesh
+uh coming to Unity now. I mean, it's
+actually released now, but I believe
+that this version of Unity only features
+the low-level API when it comes to um
+updating meshes in real time and stuff
+like that. It still has a lot of
+improvements, but I don't think the
+actual highle components are in there
+just yet. I might be wrong. correct me
+if I am, but as soon as the components
+are there, then I want to make a video
+because then it's easily accessible for
+everyone and I don't want to go ahead
+and and create a video on something
+that's updated just after and made a
+thousand times easier. But I'm so
+excited for the navigation mesh. It's
+it's something that I'm just dying to
+make.
+Um,
+let's see.
+Do you know to put your multiplayer game
+on your own server? Um, that's not
+something that I would squeeze into a
+video. No, I'm sorry. I would recommend
+just picking up either UNET or Photon
+and have them host it.
+It's not something that I'm going to go
+into. First of all, it's not something
+that I'm very good at. It's something
+that I can do, but it's
+I mean only at the point where I'm kind
+of learning as I do it all the time. Uh
+not to the point where I would feel
+comfortable teaching it. So it's not
+something that you're going to see. I'm
+sorry. Uh could you do a simple
+multiplayer game tutorial such as paper
+scissors rock just for beginners? That
+could actually be pretty interesting. I
+think the um uh unit has come a long way
+since I um since we explored it in the
+multiplayer FPS series um
+all that time ago. Um, so might have
+might want to do something for
+beginners, but at the same time, I'm
+just so happy not to do multiplayer
+right now because multiplayer just means
+issues that I mean, I I've never had to
+prepare that much for a video than I had
+to prepare for the multiplayer FPS
+course because something about creating
+multiplayer games just messes everything
+up. It's just a whole another
+abstraction layer on top of like syntax
+and logic, normal coding logic. You have
+this entire thing that's called
+networking. And it's oh, it messes with
+my brain. I I'm so happy not to be
+messing with it right now. And I think
+I'm a lot more productive not having to
+do that. I mean, sometimes I spend days
+trying to figure out how to do
+something, especially because unit was
+so buggy at the time. Uh hopefully much
+of the stuff that I was messing with uh
+has gotten fixed because some of that
+stuff was just not okay. Um but yeah,
+please can I stay away from multiplayer,
+guys? I will probably do something at
+some point, but not right now. Not right
+now. Right now, I have some other things
+that I really, really want to make.
+Um
+let's see. Will I show C++ tutorials
+sometime in the future? in the future
+maybe. Uh C++ is a awesome language. Um
+huge, complex, and sometimes hard to
+understand and at least hard to kind of
+um feel comfortable in. But um I might
+do something at some point. Not right
+now though. Right now my focus is
+entirely Unity. And then I've seen a lot
+and a lot of requests on uh Blender. So
+I wanted also to ask you guys, do you
+guys want to see Blender tutorials?
+because I'm not a good 3D artist, but at
+the same time, so I but I can do some
+basic stuff and I know my way around
+Blender and I've used it for many years.
+Uh, so I I mean, I know how to use it.
+I'm just not an artist. So, if you guys
+really want to see some Blender videos,
+I could do like a threepart Blender
+series, which could be pretty fun. But
+also remember that I have a limited
+amount of time. So, it would mean that
+one of the videos I I mean I upload two
+videos a week. one of the videos would
+probably then be Blender for 3 weeks.
+So, just let me know if if that's
+something you want. The majority here is
+saying yes, I see. That's good to know
+because Blender is fun. I mean, um it's
+always fun to do.
+Uh what's next in your tutorial series?
+I don't know what series you're
+referring to. If you're asking for what
+series I want to do next, well, it could
+be a Blender. That would be nice. Yeah,
+Blender basics would be the goal.
+something like creating a barrel or
+creating a crate from all the way from
+understanding the interface modeling and
+then through texturing and then over to
+importing into Unity. That could be a a
+pretty nice little thing that I I think
+a lot of people have been asking about.
+Until then, please check out um some of
+the tutorials by CG Cookie. They they're
+great. And also
+uh I forget Andrew Price is his name.
+He's awesome. Does really good blend
+tutorials. also recently did a uh a
+beginner uh series if I'm not mistaken.
+So yeah, check that out. Uh but okay, an
+overwhelming amount of people saying uh
+from a bell to character. No, no, no.
+That's where my artistic skills probably
+start lagging a little bit. Um but but
+yeah, we can we can start with something
+basic that could be really fun. I'll
+make sure to uh to keep that in mind,
+guys.
+Uh right now I'm just going to uh tell
+you about my current visual schedule and
+I have it over here to the right. So
+that's why I'm looking over there. Uh
+tomorrow we're going to have the live
+stream air. Um this Sunday, sci-fi
+weapons, get hype. And um Wednesday the
+12th after that is going to be about
+exporting your game in Unity because we
+closed off the how to make a video game
+without showing how to export it. So I
+wanted to create a standalone video on
+that. That's what we'll uh do. And uh
+then after that, I don't have anything
+uh planned yet. So that could be
+navigation mesh if uh the components are
+out. That could be uh the beginning of a
+Blender series. Don't know about that
+yet. Maybe some RTS camera movement.
+We'll figure something out. But lots of
+of great uh ideas bouncing around today,
+I think. Um am I planning to attend
+LoMar this month? Yes, I am. And it's
+going to be so awesome. and Sophie Bob
+is going to attend as well. And it's
+going to be just so much fun. And I
+definitely plan on doing a postmortem or
+one of those behind the scenes videos
+that I've done before
+uh for Diggin and for
+Maniac Inc. Um I had a lot of fun
+creating those videos and and you guys
+seem to like them. For some reason,
+Maniac Inc. did didn't do nearly as well
+uh in terms of the video itself um as
+Diggan. So maybe let me know why because
+I definitely want to, you know, I don't
+want to decrease in quality. Uh but the
+game turned out pretty well. It actually
+uh I'm going to show you guys this.
+Thank you guys to thanks to all the guys
+who were uh who were uh voting. It
+actually got into the top 100. Let me
+show you. Here's the screen here. So
+here's Maniac Inc. the previous game I
+created. And um as you can see here, it
+got into number 25 on fun. I'm really
+really happy about this one because it
+was something I was trying to emphasize
+with the game. I mean, it's not
+something that is by any means
+beautiful. It has this very classic uh
+stick art feel. Uh so I really tried to
+um maximize it for fun and I'm really
+glad that that paid off. You guys gave
+it 46 in humor. That's awesome. I don't
+think that I have uh that I'm that
+funny.
+Apparently, you guys kind of look the
+like the quirkiness of the humor in
+here. Um I think uh creating the title
+screen really helped drive the story
+along. Um or not the t the intro screen
+um where I gave a bit of backstory. I I
+definitely think that was was worth it.
+It was also something that I I created
+pretty pretty quickly. So I I was really
+in doubt. if you guys guys would like
+it, but it it seems like you did. And we
+we got 81 on on the overalls. That's
+that's awesome, guys. Thanks so much. I
+completely forgot uh to mention that.
+Oops. Chat. There we go. Let me bring up
+the chat here again. Where did I close
+the window? There. Cool.
+Um will I make a video about using game
+analytics or Unity an analytics? Maybe
+at some point. I mean, Unity Analytics
+is extremely easy. Uh, and Game
+Analytics is third party, and I'm I'm
+not totally sure if it's totally free.
+Game Analytics.
+Just going to Google that. Uh, I don't
+want to do something on a service that
+isn't totally free. Um, but
+sign up for free. Okay. So, yeah, free
+analytics tool. Awesome. Then they
+probably have some kind of subscription
+plan on top. I'm just kidding. Uh,
+guessing, but yeah. Um, maybe at some
+point analytics for a game is something
+really important and it's something that
+that really can help you maximize the
+potential of your game after release.
+So, I will think about it. Will you make
+a farming game? Probably not right now.
+Maybe at some point. Um
+um
+and to the guys saying that they just
+showed up and missed a bunch of things.
+Uh this live stream will be available on
+YouTube. Just letting you know again
+tomorrow it will be up. Uh can you make
+the next live stream on making a piano
+tiles? Don't tap the white tile like
+game please. it will help all um us on
+using game which uses music.
+Um I'll think about it. I don't know if
+I'm totally sure what it is you want,
+but I'll think about it.
+I I'll have a look into some kind of
+music short game. It's We need to do
+more with audio. I agree with that. Uh a
+nice clicker game. That could be fun.
+Um, what do you like more, programming
+or modeling? I definitely like
+programming more. Uh, not because I
+think it's more fun necessarily, but
+just because I get more fun out of it
+because I'm better at it. I'm sure if I
+was a a good artist, I would enjoy
+modeling just as much. Um, but when I
+then get the opportunity to model
+because I do it so little, it's so fun.
+I mean, you can go nuts and pretty much
+create anything. And oh, it's in this
+world of exploration and possibilities
+and everything I create just seemed to
+be so bad.
+So, I'm sure if I just touch something
+and it looked beautiful, I would think
+it was the most fun thing in the world.
+Um,
+theoretically, will you be able to make
+a game like The Witcher with Unity?
+Theoretically,
+yes.
+That's all I'm going to say.
+Uh, can you do a tutorial on a level
+manager or a game manager? A level
+manager/game manager is going to depend
+totally on the game that you are
+creating. Of course, there's some things
+that you pretty much always want in a
+level/game manager, which is a singleton
+pattern. So, you make sure that you
+always have at least one and only or
+that you always have one game manager in
+your scene, not more, not less. And
+stuff like reloading scenes and loading
+next scene and ending games and stuff
+like that. But again, already there. It
+starts to depend on the game you're
+making. So, it's not pro probably not
+something uh that I'll do right now.
+Where did your old intro go? I love the
+picture on your Oh, thank you very much.
+Uh it went kind of disappeared. Um I
+tried to speed up the pace of my videos
+a little bit and I thought the intro was
+just kind of unnecessary clutter. Also,
+that picture of me is very old.
+So, um yeah, just I wanted to try a new
+format. I I guess you YouTube is weird
+because things work but you still have
+to change them in order to stay
+relevant. And yeah, YouTube is
+also I wanted something fresh. So I
+tried something something fresh.
+Um
+what is the weird O in your name called?
+It's called an. It's actually pronounced
+espion.
+Uh and is a Danish letter. So that's why
+you know know it. It's Yeah, it's what
+foreigners probably have the hardest
+time saying. It's
+um having issues with physics in a 2D
+game I'm developing. Where's the pl best
+place to get help? Well, if it's on a
+particular subject, Unity forum and
+Brachis forum forum.
+Go there. Lot of awesome guys uh
+answering questions all the time.
+uh if it's not on a specific subject but
+some just something you want to learn
+more about uh Quill 18 has some really
+nice Unity 2D physics tutorials. We've
+also done some live streams on using uh
+2D Unity physics which were really fun.
+Line Rider used 2D physics. Um
+we did an Angry Birds replica which also
+used a lot of the physics system. So you
+can check out some of those. We also did
+something on um driving kind of a um
+kind of a balance game driving thingy in
+2D as well. Um and then Unity's official
+tutorials are always great.
+Okay guys, I think we will slowly wrap
+this up now. So final questions and then
+we'll go ahead and close this because I
+also have to get something to eat and
+then start processing all this footage
+and uploading it. Um, so we can
+realistically get it ready for tomorrow.
+Uh, but uh, yeah, I should team up with
+Piggard. Yeah, he's he does some pretty
+uh, good stuff actually. Um, might might
+might contact him at some point.
+Uh, is there a significant performance
+difference between C and JavaScript on
+larger projects? Between C, yes, but I
+just think you mean C sharp then not a
+huge one. No, but it depends on what
+you're doing and what is the large
+project. And actually, I don't know the
+newest benchmarks because Unity has
+changed their the way that they compile
+so much recently that I have no idea
+anymore. It used to not be that great of
+a difference. Um, actually, there almost
+used to be no difference, but uh right
+now it might be that C has the distinct
+advantage. I I wouldn't be the one to
+answer the question. So, yeah, I'm just
+going to evade it. I'm saying whatever
+you whatever you like to use the most.
+Don't worry about performance because I
+don't know the answer. Um, how do you
+find game ideas? Big scale games. Um,
+big scale games.
+I don't think I've ever had a idea for a
+big scale game. If you just mean like
+commercial games, um, not necessarily
+like AAA games. Um, pretty much the same
+way that I find game uh game ideas for
+smaller games. It's just uh about
+finding something that you like and
+messing around with it until you kind of
+get something that works. For me, I
+never get that playing this would be
+amazing, the best game idea ever, and
+then I work on it and then it's done and
+that's it. For me, it's a much more
+dirty process where I just start with
+something that feels fun, something
+something that could be fun for the user
+and then I try and make a game around
+that and I I explore the mechanics as I
+go. much more of an interactive process
+and much more of an exploration um
+process because yeah I I don't get that
+good ideas I guess you have a material
+UI package in that package there in
+material UI screen which is a great
+thing can you show us how to use that
+thing when we used it like changing
+scene it makes a very good wave
+animation
+um
+I don't even remember that stuff anymore
+material the material UI package package
+has actually now come out as an asset
+store thing and um the good and it's now
+paid but it's also very nicely
+maintained and it's a very good package
+so if you want to easily create very
+good-looking UI I really suggest picking
+that up but I don't I'm sorry I don't
+know exactly what you're referring to
+here
+um tutorial about pixel shaders maybe at
+some point um
+do I have any games on the Apple app
+story. I actually do not know, but I
+definitely want to have one at some
+point. Um, how do you promote your game
+as an indie game developer? It's a
+really good question. I think half of
+the promotion as an indie game developer
+is about creating a game that is easy to
+promote. And with that, I mean creating
+a game that people want to share
+themselves playing. Uh, I mean, with the
+entire wave of, you know, YouTube gamers
+and people create
+people playing these games and sharing
+it and having fun with that. Um, that's
+easy marketing and it's free marketing
+if you can get people to play your game
+and have fun with it and make fun videos
+from playing your game. So, I think
+targeting those kind of audiences makes
+makes the marketing itself a lot easier
+because if you don't have a big
+marketing budget, you shouldn't go out
+spending it on Facebook ads or Google
+ads or YouTube ads or anything like
+that. you should much rather try and
+communicate to some of the smaller
+YouTubers in the beginning maybe. And
+you can always aim for larger YouTubers
+if your game grows uh that would might
+maybe be interested in playing your game
+and and sharing it. And then also just
+if you create something that that's
+really different, you can contact
+news magazines and uh stuff like that
+and have them feature a game. Uh and uh
+yeah, so it really depends on your
+situation, but um one one way to do easy
+marketing is just getting in on Steam.
+That that really helps kind of drive the
+whole process a lot less than it used
+to, but it is still a good thing. So
+sometimes the whole uh getting your game
+on Steam process can be a marketing
+thing in itself.
+Um yeah,
+awesome. So
+now I think we are done. Awesome. Thanks
+for all your question, guys. I had a
+blast making everything today. It I
+think it was a really fun tutorial to do
+and an awesome Q&amp;A. We got around a lot
+of different subjects. Now I'm totally
+exhausted for words. So I I need some
+more water and then I need some actual
+food. And um yeah, so thank you so much
+guys. I hope you had fun. And uh some of
+you guys are requesting another cat. So,
+it's good that I have the second one
+here. And she was just sleeping, so
+she's very tired and probably don't want
+to hang out. So, I'll put her down. And
+we'll say thanks for uh today, guys. It
+was so awesome. So, thank you. Bye. Have
+a good one. And uh I'll have this
+uploaded uh by tomorrow. Bye. Thanks to
+all the awesome Patreon supporters who
+donated in March. And a special thanks
+to Derek Hemskirk, Facel Marifi, James
+Kellhound, and Jason Dito. If you want
+to support the channel and become a
+patron yourself, you can do so at
+patreon.com/brais.
+Thanks a lot, guys.

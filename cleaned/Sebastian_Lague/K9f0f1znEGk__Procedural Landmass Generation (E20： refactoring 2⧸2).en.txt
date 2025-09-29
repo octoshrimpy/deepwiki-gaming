@@ -1,0 +1,639 @@
+hello in this episode I'd like to finish
+off the refactoring that I started last
+episode so I'm going to begin in the map
+generator where I'd like to take all of
+this uh threading stuff and move it over
+into its own class called something like
+the threaded data requester so I'm just
+going to cut this out and then in unity
+create a new cop script threaded data
+requester and I'll open that up
+and just paste all of this code in
+there and also going to take the map uh
+thread info
+struct paste that at the bottom and
+finally grab the two cues cut those out
+and put those at the
+top okay now one thing that I dislike
+about this current implementation is
+that for each different type of data
+that we want to be able to request so
+we've got height map mesh data and maybe
+later on there'll be some others we have
+to create a separate CU we have to
+create two methods to handle that data
+and we also have to have this if
+statement and loop inside of the update
+method so you can imagine if we have a
+bunch more uh different types of data
+then this is going to get really out of
+hand so I'd like to uh change the way
+this works a little bit I'm going to
+delete one of the cues and also delete
+the the two methods pertaining to that
+que and the block of code inside of
+update that related to it and I'm going
+to try and make this code work for any
+type of data so starting off I'll just
+rename these methods so instead of
+requesting a height map this is just a
+general request data method and instead
+of being the height map thread this is
+just a data
+thread and the Q is just data
+q and and even this map thread info
+isn't necessarily map info it can just
+be thread
+info all right now to get access to
+actions and threading and all of that
+stuff we're going to have to say using
+system and also using system.
+threading all right so previously uh
+when we called this data thread it would
+then uh generate a certain type of data
+based on which method it was if it was
+the height map data thread or the mesh
+data thread so it would have this call
+to some method and it would be passing
+in all these parameters but of course we
+can't have anything like this anymore
+because uh we want to be able to
+generate any type of data inside this
+one method so instead we're going to
+have to make it so that when someone
+calls request data they have to pass in
+the method that they want to use to
+generate that data so I'm going to
+represent that uh with a funk of type
+object and this is object with a small o
+which is an alias for system.object
+don't get it mixed up with unity engine
+doob those are different things so I'll
+just use small o object and I'll call
+this the
+generate
+data all right so this funk is just
+represented a delegate with a return
+type of object and with no
+parameters so we can use that to
+generate a data object now our callback
+isn't going to be of type height map
+it's instead just going to take in an
+object
+parameter and then into the data thread
+going to pass in this given generate
+data method so over here this will also
+be
+Funk of type object called generate data
+and once again this will take in an
+object and
+here we can just say that our object
+call this data is equal to the object
+returned by the given generate data
+method we then just pass that data into
+our thread info and the thread info
+isn't of type height map anymore uh nor
+is it of type height map up here
+here in fact the thread info isn't going
+to be generic anymore uh rather it's
+going to take in
+objects like
+so and here in the Constructor as
+well all right so that should now
+roughly work I'd quickly like to make it
+a little bit more convenient for other
+classes to access this request data
+method just by making it static now of
+course since it's static it can no
+longer access this instance method the
+data thread so we're going to need to
+make a
+static uh reference to this threaded
+data requester object uh which we call
+the instance and we want to assign to
+that as soon as possible so I'll do that
+in the awake
+method we can just say instance is equal
+to find objective type so we'll be
+searching seen for an object of type
+threaded data
+requester okay so now inside the static
+method we can access this instance
+method by saying
+instance. data
+thread all right so I'll save that and
+I'll save the map generator as well and
+go into unity and we've of course got
+errors from where we were requesting the
+height map and also there'll be another
+one where we're requesting the mesh data
+so we want to replace this with our new
+threaded data requester using the
+request data
+method and now we need to pass in the
+method that we want to use to generate
+the data so that will be height map
+generator. generate height
+map uh currently we don't have access to
+some of this information though so to
+the Constructor I'm going to add
+height map
+settings called height map
+settings and I'm going to replace the
+mesh World size variable with a
+reference to mesh
+settings just call that mesh
+settings and the reason I'm replacing it
+is of course just that that value is
+stored inside of the mesh settings so
+now instead of getting map generator.
+mesh settings we can just use mesh
+settings straight off and instead of
+mesh World size we use use the given
+mesh settings do mesh World size and we
+have to do that in all cases where we're
+using mesh World size so that's just
+over here and here I think now I'd like
+to uh store a reference to the height
+map settings in the mesh settings
+outside of the Constructor here so I'm
+going to create height map
+settings just once again call it height
+map settings and then mesh settings call
+it mesh settings and then in here simply
+say this do height map settings is equal
+to the given height map settings and
+this do mesh settings is equal to the
+given mesh
+settings all right so getting back to
+our request Aral we can start passing
+our parameters into generate height map
+so for the width and height that will
+just be mesh settings. number of
+vertices per
+line and then we want to pass in the
+height
+settings and finally the sample Center
+that we calculated all right so that's
+all the parameters for Generate height
+map and then there's one more parameter
+for the request data method which is our
+callback in this case being the on map
+data received
+method all right now currently this
+won't quite work and that's for two
+reasons uh the one is that the request
+data method is expecting a callback
+which takes in an object and over here
+the unmap data received method is taking
+in a height map instead so let's change
+this argument type to be an
+object now we know that this object can
+be converted to a height map because we
+specifically passed in this generate
+height map method and use this as our
+callback
+so uh we're confident in saying that
+this can be converted to a height map
+like so and I'm just going to call this
+height map
+object and this whole method I don't
+want it to be called on map data
+received instead it's on height map
+received and this should be called
+called height map as well and The Bu
+should be height map
+received okay now there's one more
+problem uh with the way this is
+currently set up and that is that the
+request data method is expecting the
+generate data method to have a return
+type of object and take in no
+parameters now our generate height map
+method has a written return type of
+height map and takes in a whole bunch of
+parameters so the return type isn't a
+problem because it will be able to
+automatically cast just about anything
+to an object but these parameters
+definitely are a problem now one thing
+you might imagine doing is creating a
+new method which returns a height map
+and this can just be called generate
+height map this takes a no parameters
+and all it does is it calls this method
+so if we now pass in generate height map
+over
+here we're passing in a method that
+returns a height map and which takes in
+no parameters so that would be perfectly
+legal and indeed there's nothing wrong
+with doing it this way uh you might
+think it's actually a cleaner way than
+the uh way I'm going to do it since at
+least now we don't have this super long
+line going off the edge of the screen
+but I'd prefer to not have to make this
+separate method here uh instead going to
+use a Lambda expression and it's going
+to basically be doing exactly the same
+thing except we're declaring that new
+method in line so we make an empty pair
+of parentheses to say that this is a
+method that takes in no
+parameters and then we use the Lambda
+operator so an equal sign followed by
+this uh arrow and then we say that this
+is what the function
+returns all right now the other place
+we're going to be getting complaints is
+down in the level of detail mesh class
+uh where we're requesting this mesh
+data so here I want to say threaded data
+requester request data and I'm going to
+pass in a call using the same Lambda
+expression idea
+to mesh generator do generate terrain
+mesh want to pass in the height map as
+well as the mesh settings and level of
+detail
+so we've already got a height map
+reference over here I'm just going to
+rename this to height map and then we'll
+want to also take in mesh
+settings like so and then here we can
+pass in height map.
+values and the mesh settings and then
+the level of detail all right and then
+the Callback is the on mesh data
+received
+method and here we just need to change
+the this to an object I'll rename this
+mesh data
+object and here before we call create
+mesh I'll just cast this to a mesh
+data all right now I'd very much like to
+move this terrain chunk class to a
+separate file because this endless
+terrain uh script is getting very big so
+I'm just going to grab this and I'm
+going to select
+probably include the level of detail
+mesh here and I'm going to cut that out
+go into Unity create a new cop script
+called terrain
+chunk open that up and just paste all of
+that in
+here okay to get access to Vector 2s
+game objects and so forth we're going to
+need to say using Unity engine up at the
+top
+here and then to be able to get access
+to this level of detail info class going
+to go to endless terrain and just move
+it outside of the uh endless terrain
+class so it's a standalone struct so if
+we save that we can then come back into
+the terrain chunk class and just fix the
+remaining problems so first of all we no
+longer have access to the viewer
+position so let's just take in a
+transform for the uh viewer in the
+Constructor here
+and I'll just save this outside
+transform viewer and assign
+it okay and then I'll make a little uh
+Vector 2 accessor called the viewer
+position and this just returns a new
+Vector 2 from the viewers position on
+the x and z
+axis all right then the max view
+distance is simply the visible distance
+threshold of the last element in the
+detail levels array so we can just
+create a float somewhere here Max view
+distance and we can assign to it in the
+Constructor Max view distance is equal
+to detail levels with an index of detail
+levels do length minus one so the last
+element and we get its visible distance
+threshold
+all right now the next issue is adding
+uh the terrain chunk to the visible
+terrain chunks list uh which is in the
+endless terrain
+script now I don't want this terrain
+chunk class to be sort of accessing the
+endless terrain script I'd rather have
+an event called something like unv
+visibility changed and endless terrain
+subscribes to that event and then
+actually adds the chunk itself or
+removes it uh depending on the
+visibility so up here I'm going to
+create a public
+event system doaction it's going to have
+two parameters uh the one will be a
+Terrain
+chunk and the other one will be a bu for
+its visibility and I'll just call this
+on visibility
+changed all right so over here instead
+of adding or removing the terrain chunk
+we'll just say that if that onv
+visibility changed event is not
+null then we're going to invoke it
+passing in this terrain chunk as well as
+the visible pool and perhaps we should
+just put this after the visibility has
+actually been
+set all right the last thing is we need
+access to the collider generation
+distance threshold uh which is a
+constant value stored in the endless
+Terrain script over here and that
+actually completely belongs to the
+terrain chunk so I'm just going to paste
+it in at the top
+here all right so let's now save this
+and set things up in the endless terrain
+script now first of all endless terrain
+is actually going to have a name change
+it's going to be called the terrain
+generator because later on it's going to
+be responsible not just for Endless
+terrain but also for generating fixed
+size
+maps all right now the the map generator
+is going to no longer exist quite
+shortly so I'm going to delete that
+reference and delete that from there now
+to get mesh settings and the height map
+settings and so on uh the terrain
+generator script is actually going to
+have its
+own references to those so a public mesh
+settings and a public height map
+settings and also the third one the
+texture data which could also be called
+the texture settings maybe to uh keep
+things
+consistent all right so now instead of
+referring to the map generator we just
+get our own mesh settings over there all
+right and some quick cleanup we no
+longer need to store this Max view
+distance variable and the viewer
+position doesn't need to be static
+anymore since it's or public for that
+matter since it's no longer accessed by
+the terrain chunk
+and our visible terrain chunks list also
+doesn't need to be static any
+longer okay so we are using the max view
+distance uh variable over here but it
+doesn't need to leave the start method
+so just Define it
+there all right now let's go down to
+where we're creating a new terrain chunk
+I'm just going to cut this onto a
+separate line I'll say terrain
+chunk new chunk is equal to that that
+and of course the constructure has
+changed fairly significantly um we need
+to now let's see pass in the height map
+settings as well as the mesh
+settings and then the other thing that's
+changed is we need to pass in the viewer
+transform over here all right so now we
+pass the new chunk into the uh
+dictionaries ad method and then we're
+also going to want to subscribe to that
+on visibility changed event
+so over here let's create a void on
+visibility changed let me call this on
+terrain chunk visibility changed and
+this takes in a Terrain
+chunk and a pool is
+visible and we can say if the terrain
+chunk is now visible then we want to add
+it to the list so we say visible terrain
+chunks do add the given chunk
+otherwise we of course remove it visible
+terrain chunks do remove chunk all right
+so to subscribe that we just say new
+chunk do onvis onv visibility changed
+plus equals our on terrain chunk
+visibility
+changed okay now I'd like to make sure
+that this uh method is subscribed to the
+event before the height map is requested
+because uh if the height map gets
+received and we update the terrain chunk
+before that method is uh subscribed to
+the event then we might get a change in
+visibility over here uh without it being
+subscribed so it's going to miss a call
+and that would be
+disastrous so to get around this problem
+I'm going to make a public void called
+load and this line where we request the
+data is going to go into the load m
+method and then the terrain generator
+once it's subscribed to that event will
+say new chunk.
+load okay so let me save this and make
+sure it's all working maybe got an error
+or two uh okay so I forgot to pass in
+the uh parameters we need for for
+request mesh we need to pass in the mesh
+settings and I think there's another
+request mesh call over here in the
+update Collision mesh
+so just pass in the mesh settings here
+as well and then we should be
+good all right so now on the map
+generator uh it's lost its reference to
+the endless terrain script since we
+changed its name so let me just go here
+uh what would we call it terrain
+generator all
+right and let me set this up so you have
+to pass in the height
+map the texture data and the mesh
+settings and then has this retained its
+values looks like it has uh one thing I
+must quickly do actually is in the map
+generator uh recall we have the start
+method to apply the texture data to the
+material and update the mesh Heights at
+the beginning of the game that's now
+going to be moved to the terrain
+generator to the start method over
+here so this is going to be called
+texture settings instead of texture
+data and the terrain material I named
+map material here for some reason all
+right so save that save the map
+generator and let's try this out now so
+I'll just press
+play and a whole lot of nothing is
+happening all right that had me confused
+for a little while but just forgotten to
+add the uh threaded data requester to
+the scene that needs to be in there so
+now if I play this hopefully it's going
+to work this time so we've created all
+of these terrain chunks and let me just
+go into top view here and try moving the
+viewer
+around okay so that seems to be working
+and no chunks are getting left
+behind great so last thing I want to do
+is move the remaining map generator
+functionality into the the map display
+class and then get rid of the map
+generator okay so let me open up this
+map display class which I'm going to
+rename to map
+preview and overwrite and then heading
+into the map generator and I'm going to
+grab these different uh
+variables and paste them in somewhere
+over
+here and I also want the on values
+updated and the draw map and editor and
+the validate method so grab those and
+paste them
+in all right so we no longer need a
+reference to map display since this is
+all happening in one
+class and then just to organize this a
+little differently I'm going to uh put
+these uh onv values updated and the onv
+validate methods right at the bottom
+since those are the least interesting to
+me all right and and then we don't need
+to change the scale of the mesh uh
+object anymore since once again that's
+happening in the mesh these days all
+right now I'd also like to make it so
+that uh when we call the draw texture
+method it automatically enables the
+texture object so texture renderer do
+game object. setactive true and it
+disables the preview mesh so I'll say
+mesh filter. game object. set active
+false and then just the other way around
+if we ask it to draw a mesh so set the
+texture object to false and the mesh to
+True okay let's save that and try it out
+got some errors uh okay the whole map
+generator class is going to go delete it
+now say farewell and then over here uh
+we need to link up to the map preview I
+don't know if it'll let me do that with
+all the errors
+um okay we've got errors in this editor
+script this was the editor for the map
+generator but now it's going to be an
+editor for the map preview so just
+change all instances of map generator to
+map
+preview like so and I'll rename this to
+map preview and call this the map
+preview
+editor all right so I'll I'll save that
+and and hopefully that's all the
+errors all right
+uh so going to remove the old map
+generator from there and I'm going to
+put this map preview on a separate
+object uh so I'm just going to say copy
+component and then remove
+component and create empty let me just
+put this at 0000 0 I'll bring it up to
+the top here I'll call this the map
+preview and this is going to hold I
+don't know what the sad object is I'm
+going to delete that it's going to hold
+the uh texture plane and the preview
+mesh let me just rename these to preview
+texture and preview
+mesh and then I'm going to paste the uh
+map preview script on there let me
+quickly add these
+assets height map settings and mesh
+settings
+oops and I'll also want to add the
+material that's
+the uh mesh material I
+think okay so then let me say auto
+update and now it's drawing the noise
+map and if I change it to falloff map it
+draws the falloff map and on mesh it
+will draw the actual mesh now it seems
+to have not updated the texture values
+so let me just go into into the map
+preview and just say that when we ask it
+to draw the map in the editor I'm just
+going to ask it to go texture data do
+apply to material and I'll pass in the
+terrain
+material okay let's try this this
+time all right seems to be working and
+if we uh change the level of detail that
+works as well okay uh one thing you
+might have noticed is that when I asked
+it to draw the
+noise uh you can see it's very sort of
+uh Whited out there's a very high
+contrast and that's just because uh when
+we're asking it to draw the height map
+we're giving it the height map values
+but the height map values are no longer
+between zero and one uh this is
+including the height multiplyer and the
+height curve so instead of passing in
+just the values to the uh texture from
+height map method going to pass in the
+entire height map
+and so then in texture from height map
+going to change this to an actual height
+map
+object and to get the width and height
+it can just use the
+values all right and then when it is
+getting the value over here uh first of
+all we have to say dot values but it's
+going to now squash this into a range
+between zero and one by using the
+inverse L function between height map do
+Min value and height map. max value
+given the height map
+value okay so now when we give it the
+falloff map we have to convert that to a
+height map so we can just say New Height
+map object and the fall of map is in the
+range 0 to one so we can just say the
+Min value is zero and the max value is
+one like so
+all
+right now we should uh see our noise map
+properly and the falloff map should
+still work and the mesh should work as
+well uh very last thing the noise map is
+being drawn really big uh so I think
+that when we're setting the size of this
+plane just divide that by a constant
+10 and that should just be a little bit
+more
+reasonable
+cool the uh preview mesh has got a hide
+on play script attached so it
+deactivates when we enter play mode just
+quickly going to make sure that the uh
+preview texture has one of those as well
+so just add hide on play that is now
+everything so I'm going to save and say
+goodbye until next time cheers

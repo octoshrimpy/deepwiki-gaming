@@ -1,0 +1,605 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 19 in the how to make a 2d
+platformer course in today's video we're
+going to take a look at creating an
+enemy health bar but we're going to do
+this uh by creating a fairly generic
+status indicator script so we're going
+to be able to expand onto this later
+such as adding uh a an ammo display
+something maybe if we want a kind of
+Mana uh all that stuff and also uh we'll
+hopefully be able to use this both for
+the enemy and uh for uh the player so
+that should be pretty cool but before we
+get into it I just quickly want to
+mention that if you have any questions
+go to forum. bra.com and also and not
+many people know this uh brais actually
+has an apparel store uh so if you want
+some cool brais merch uh or some uh uh
+I'm a developer t-shirts there's also a
+right code one they come in many
+different uh shapes and forms and colors
+uh so if you think that's cool check it
+out and also a lot of people help ask me
+how they can kind of help support bres
+uh well one way is of course uh donating
+that's completely optional but links are
+in the description or if you want to get
+something cool out of it uh you can
+always buy a t-shirt that's a percentage
+of of um what it costs also goes to me
+so that definitely helps out a lot cool
+so now that I've self-promoted a little
+bit uh let's go ahead and open up unity
+and uh as you can see I'm currently
+using the dark uh skin but uh of course
+uh all the features that we're going to
+be using are available in unity personal
+Edition so um yeah the first thing that
+we want to do here is just set up the UI
+for what we're going to be making so we
+kind of have so we have a reference so
+we can see what's changing and uh to do
+this I'll go into the scene View and
+select our alien spaceship and on him
+I'll right click go under UI and create
+a uh an
+image and uh you can see that it spawns
+in this huge canvas if you just select
+it and hit F so uh what we'll do with
+this is first off we'll call this uh
+status
+indicator and we'll drag this under the
+alien uh spaceship then we'll change the
+rendom mode to World space so that we
+can uh parent it to our alien SP alien
+spaceship and have it follow around and
+uh next up we are going to uh bump the
+width uh let's just reset the transform
+actually down here and let's make it a
+width of 100 and a height of 100 which
+should be default and uh next up we can
+change the scale so basically instead of
+just uh like uh making it really really
+small by just dragging in on this box
+and setting the width and height really
+low we want to change the scale because
+else uh we are not going to have any
+pixels to work with inside of this area
+we want 100 by 100 pixels to work with
+at least uh when starting out and then
+simply scaling those pixels down so uh
+basically uh we want to set this to like
+0.1 0.1
+0.1 and uh then we can just uh change to
+the uh scaling tool by hitting R and uh
+simply just scale it down even further
+something like that looks pretty good
+and now we can uh drag it up and maybe
+make it a bit smaller here and and for
+that I'm not going to be using the scale
+I only use the scale
+uniformly so that's very important okay
+so next up we can take our image and
+simply snap it to uh scale with our
+entire canvas and uh basically I just
+want to bring this down to make it look
+a bit more like a health bar and uh then
+we want it to uh basically snap to the
+bottom uh and scale uh with its width
+and in order to do that we'll simply
+click this right here uh also because we
+want this to scale in uh kind of from
+the right here to the left we'll have to
+change our pivot point so we can either
+drag that over here in the middle to the
+left or you can simply change the values
+for it here so you can see the only that
+we need to change is simply set the x
+here to zero and it will snap to the
+left Center
+cool so now you can see that if we
+change oops that must be an error if we
+change the canvas here it scales withth
+it and uh it doesn't scale on on the uh
+y
+AIS cool so uh next up I think is um a
+let's do some text also that displays
+our health so let's make this bar here
+uh green and then later maybe we can
+make a change color depending on how
+much health we have left um that's
+definitely something that I want to do
+but I think right now we should just
+kind of get it to where we want it and
+then later we can do that kind of of of
+tweaking um that's also fun challenge if
+you look up Unity gradients so uh and
+we'll just rename this to our health bar
+and next up we'll make a text object and
+you'll notice that this starts out
+pretty big and uh with this we just want
+to place it uh let's
+say at the top here and so that it goes
+from the left to the right and uh we
+want to scale with that but we want it
+to be uh kind of parented to the top
+here so therefore you can select this
+one uh cool and whoops uh what we can do
+now is simply take the whole status
+indicator and bring it down a bit we can
+also change the fun size to something
+like 10 and then we'll change the textt
+here to something like 100 out of 100
+HP uh we'll change the color to
+completely white and uh we'll make this
+a bold text
+object uh next up we'll simply uh drag
+this down something like that and then
+we can again bump this down something
+like that looks fairly decent and you
+will notice right now that our uh health
+bar is rendering um very uh almost Pixel
+Perfect I mean it's it's very sharp on
+the edges but uh the text object is
+currently almost blurred out it's very
+clear that this is not very high
+resolution but uh the reason for this
+and I'll show you just we'll just call
+this health text uh the reason for this
+is if we go into the status indicator we
+currently have a very low Dynamic pixels
+per unit so PPU pixels per unit is what
+kind of help helps us Define the
+resolution per unit that this object
+should be drawn with so the higher you
+the number you put here uh the more
+calculations the computer will have to
+do but at the same time the higher
+resolution we will get and uh you don't
+need to change this much in order for it
+to uh get drastically better you can see
+just from one to two it gets a whole lot
+better and for this I'll put mine all
+the way up to five that might be a bit
+too much but I think that that's a
+pretty fine uh number uh to begin with
+so you can see that that's completely
+crisp and um this might not look
+extremely nice on the recording uh
+because of how it kind of calculates
+pixels but I assure you that it looks
+pretty fine uh when I play the game here
+so that's something you can mess around
+with cool so next up I maybe just want
+to bring this in just a tad so if you
+want to uh scale from the center you can
+simply hold down alt while dragging and
+it'll do that so um I think we'll put
+this at
+75 and 17 so if you want my exact
+numbers you can get them there cool so
+now that we kind of had have that in
+place uh I think it's time uh to go
+ahead and actually make this update via
+script so let's make a status indicator
+script and this is of course going to be
+of type c
+c so status indicator let's double click
+this and it will open up in visual
+studio and again if you want a tutorial
+on setting up visual studio to work
+nicely with unity I just recently made
+one of those so we are going to exclude
+using uh uh system. collections but
+instead we're going to use system Unity
+engine J Unity
+in.i cool and uh we're going to set up
+some references here uh the first
+reference uh I want to keep these values
+private because I don't want them to be
+uh accessed by other the scripts but at
+the same time I want them to show up in
+the unity editor so we can drag them in
+so a cool way to do this is simply write
+out private and then the type and that's
+going to be a type wct transform so we
+can change the scale on that and uh we
+are just going to call this um health
+bar wct or something like that I think
+that's going to be fine and next up a
+private text object called uh
+Health
+text and uh if we want these to actually
+show up we can use this attribute here
+called serialized field so that will
+make them show up in the editor even
+though they are private and that's of
+course the exact same as writing uh this
+I just like to be explicit with uh uh
+that kind of stuff
+cool and uh next up uh we'll maybe uh do
+some checking if we have these
+components um I think we are so inside
+of an uh a wake statement here let's
+actually just make this a start
+statement for now at least we'll say if
+health bar re is equal to null We
+complain a bit so debug.log
+arror and we'll say uh no h of bar
+object
+referenced and this is from the status
+indicator and I we'll just copy
+this and we'll do Health text status
+indicator no Health text object
+referenced cool so I don't want to
+return or anything I just want to uh
+easily be able to see this in the
+console awesome so next up uh we'll make
+a public void and this is going to set
+the health so assuming that we have
+these components I I think we're just
+going to assume that every status
+indicator has a health uh but uh if not
+we can just um simply have stuff like
+Mana or uh ammo points again that uh
+doesn't necessarily need to be uh
+applied U but we'll get into that so
+public void set health and uh what we
+want to do in here uh is basically we
+want to pass in a few things so the
+first one is the int uh Max health or
+let's do the current one first so
+current and then in Max and notice that
+I'm doing these underscores that's just
+to be very explicit about this being a
+um a private variable that is only
+accessible Within the scope of this
+method so um I I I do that that a lot um
+when when kind of showing that this is
+passed in as an argument or created
+inside the method um that's up to you if
+you want to take on that naming
+convention it's fairly standard in in
+C uh cool so once we have that uh in
+here we can simply uh calculate out and
+this is going to be a floating point
+value uh we're going to calculate out um
+kind of the uh percentage of our maximum
+health that we currently have and
+actually let's make that a number
+between zero and one so we'll just uh
+call this one value and again because
+I'm creating this inside the method and
+it won't be accessible out here I'm
+going to do the underscore and uh we're
+going to set this equal to uh the
+current uh Health divided by Max health
+and we'll make sure that we cast this
+into a
+float awesome uh next up what we can do
+is we can simply set our health by re uh
+do local
+scale I think yes local scale uh equal
+to a new Vector
+3 and in here we're going to do a value
+that's going to be our X so that's going
+to be go between zero and one depending
+on how much health we have and then one
+and one we we just want the uh others uh
+other parts to remain the same we could
+also make sure that if we've made some
+changes to the other parts if we kind of
+scale them I think right now we're just
+going to do one F but we could also do
+something like
+this actually we're just going to do
+this for good uh for uh order sake cool
+so that's going to change this scale of
+our health bar and next up we just want
+to change our text so we're just going
+to do Health text. text equals and uh
+then we'll put in the uh current amount
+of Health then we'll do a plus sign
+because we want to do um the the slash
+there and then the maximum
+health and then we'll do space
+HP something like that however we
+however you want to format this is
+completely up to you uh I know that this
+is currently hardcoded and there are
+better ways to do that but I think this
+will be more than fine for now I mean
+it's uh the game is not that complicated
+as of as of yet if it ain't broken we're
+not going to fix it cool so let's save
+that and uh uh this script should
+actually be error free and it should
+actually be working uh but currently we
+don't have anything calling this set
+Health method and that's what we going
+to implement plan Implement into our uh
+enemy script so first off let's just
+make sure to set up our health
+bar and our health text at a later point
+if you wanted to do the changing of
+colors on the health bar uh what we
+would do is in here simply uh grab the
+image component get then change the
+color of that image component and set it
+equal to a gradient that you've created
+up here public gradient uh where the um
+value you use to lur through that uh
+gradient would be underscore value so if
+that makes any sense awesome if not
+we're probably going to get into it I
+don't want to promise it because we have
+so much to do uh but I know that uh
+Unity cookie I think they believe they I
+believe they called No that's wrong it
+wasn't Unity cookie it's a cooking with
+unity they have a tutorial uh doing
+that awesome so let's move on so let's
+dig into our alien spaceship and open up
+the enemy script here and we're going to
+expand just a bit on this because this
+is a a very simple uh way to do a a
+custom class but I kind of want to set
+this up in a a bit more usable uh
+fashion so basically currently we only
+have a health we don't have any value
+staring the maximum amount of Health
+that we allowed to have so if we wanted
+to do some healing uh that wouldn't be
+possible and again if we want to show
+our maximum health that's not currently
+possible either so let's change this
+around a bit so inside of our enemy
+stats we'll do a public int called Max
+health and we won't default this to
+anything just yet then we'll also do
+another another public um in and this is
+going to be called current health
+actually I want to change this Max
+Health to be n capital and the same with
+this current
+health uh but I also want to create a
+private int called underscore current
+health so I don't quite think we've gone
+over Getters and Setters yet so um
+Getters and Setters are basically a way
+to control how we um how we go about
+changing the value of a variable and
+that's why we have a get part which is
+on what we do when we want want to
+retrieve what is inside the variable and
+we have a set part which basically
+allows us to uh change how we uh change
+a value in uh of a VAR of a variable so
+basically inside of this current
+HTH what we do is instead of whoops just
+making a semicolon we open up some
+brackets on a new line cool and in here
+we'll basically basically be changing
+this private integer that's going to
+store the number that we want uh to
+store but we're going to be accessing it
+through this public getter uh get set
+variable so first off let's create a
+getter so whenever we want to get
+something uh get our current health from
+this private variable we'll simply
+return return return that variable so
+get just returns our current help
+but when we want to set it we don't just
+want to set the variable we want to make
+sure that it is between zero and our Max
+Health this will make sure that we don't
+ever go get a negative Health amount and
+that we never get healed or whatever we
+want to do uh above our Max Health
+amount so that's a super cool uh thing
+that we can do very easily by just using
+a uh by using the Set uh keyword so if
+we just wanted to set our current health
+equal to whatever uh uh value that we
+wanted we would simply say that
+underscore current health equals value
+that's the standard getter and Setter
+and you've might seen it uh you might
+have seen it before if you've looked at
+some longer C scripts but what we want
+to do is basically we want to clamp this
+uh between two Val Val so we're going to
+do math.
+clamp and we're going to say the value
+that we want to clamp is called value
+that's uh kind of the keyword that we
+use uh for uh the value that this um
+variable is set equal to and uh then the
+minimum is going to be zero and the uh
+maximum is going to be our Max health so
+this will ensure that every time we
+change our current health we're going to
+uh it's going to be clammed between zero
+and our maximum amount of
+health and uh for some reason I've made
+an error here of some kind so what's
+going on I'll just uh save this out out
+in a second and uh we'll see what's uh
+wrong but uh first we'll just change our
+damage enemy here this is going to be
+changed to current health so whenever we
+want to access it or change it we uh use
+the ncore uh version because that's kind
+of our accessor uh kind of what we have
+to go through in order to get to our
+actual current health so if that's very
+confusing to you at the moment I get it
+uh just know that this is a very handy
+way to control uh
+values so let's just try and save this
+and see what's going on
+here uh cannot implicitly convert type
+float uh to int uh that's because we put
+an F here and the rest is integer values
+uh so we'll just do that and I think
+that should be fine yeah we were are
+using the uh float version of math.
+clamp uh we wanted to use the integer
+version and uh cool so now that we have
+that in place uh another thing I want to
+do with the Enemy stats is I want to
+make sure that uh we set our Uh current
+health equal to our Max Health at the
+very beginning of our game so first off
+uh let's set a default amount for our
+Max health and uh let's simply do that
+up here for now we could make a class
+Constructor but let's just put it there
+and uh then down here I want to make a
+uh method that will allow us to
+initialize such variables so right now
+it's simply our current health later it
+might be uh the Mana and current mana
+and uh all that stuff um but basically I
+just want to have a public void here
+called AIT that will take care of all
+those kinds of variables that will have
+to be set up at uh at um compile time or
+the beginning of
+runtime so inside of this init method
+we're simply going to set our current
+health equal to our Max health and it's
+that easy uh if we wanted to have an
+opponent begin uh or started life with
+only a percentage of our Max Health we
+could create another public method here
+called or another public variable uh of
+type float and uh we'll just call this
+maybe a start percent Health something
+like that and we're going to default it
+to 1f and then you can simply say that
+uh the current health equals Max health
+health time start percent health or
+something like that so you can chop off
+some of an opponent an opponent's Health
+inside the unity editor uh but for now
+we're just going to go with this and
+then we're going to go into a start
+method and uh in here we are simply
+going to set uh say that our
+stats dot
+uh we're simply going to say stats. init
+and also up here instead of just
+creating that there I think we are going
+to say in our startat method that we
+want uh
+stats to be equal to a new enemy stats
+that way we have a complete control over
+when when it will uh create that
+object now now I'm starting to do this
+actually let's do this let's let the
+editor take care of that cool so but we
+definitely want to init it inside of the
+start method there are so many ways to
+do this kind of stuff because we are
+really just creating a lot of code to
+not get very much done but it's
+important once you get a a bit of a
+bigger game which is this is which this
+is becoming U that you do uh this stuff
+because it will really help limit errors
+later and also if you're working
+multiple people on a project this is a
+necessity because it uh really gives a
+lot more freedom to the level
+editors awesome so now that we are in
+knitting the stats we simply want a
+reference to our status indicator so
+we're going to make a public status
+indicator and again I don't want this to
+be public I actually want it to be
+private but I want it to be accessible
+in unity so we're going to make a
+private serialized field and uh it's
+going to be of type status indicator and
+I'm just going to do status indicator
+for the name here the non capital S and
+then in the start method we'll set
+status
+indicator or check if setus
+indicator uh is equal to um
+null and uh here we could say that we
+want to print out a an error if it's
+equal to null or we could just make this
+an optional part and I think we're going
+to do that so not every enemy or um
+whatever is going to need a status
+indicator but it can have one if if it
+wants so therefore we're going to make a
+hitter up here here and headers are uh a
+property drawer um and an attribute that
+will allow you to uh just type in
+something inside of the unity editor or
+inside of the um inspector and uh what
+we're going to type here is just
+optional just Mark that as an as an
+optional feature so if we go down here
+you will be able to see that
+um once this refreshes that we have a
+status indicator and that it currently
+say say optional right above so that's a
+pretty nice way of structuring uh your
+uh inspectors so if staticor uh
+indicator
+is not equal to null we want to uh
+set health and we want to say current
+health oops we want to set stats do
+current health comma
+stats. Max health
+awesome and next up under the enemy here
+uh down below here after we um kill it
+if uh we we don't need to handle its uh
+Health if we just kill it right away but
+we will if it doesn't die so down
+here uh we are simply going to set the
+health uh the same way so we're just
+going to check if it's equal to null and
+if it isn't uh we're going to set the
+health there awesome I I think that was
+pretty much everything we needed to do
+so now we can simply go into our stats
+here and for some reason that's
+defaulting to zero so there we go now
+it's defaulting to 100 and we'll simply
+drag in the status indicator
+oops and uh now we can hit
+play and when we shoot this guy you can
+see his health going down until he dies
+so that was a lot of of code for not
+much functionality but this is going to
+be so easy to build on top of uh later
+we can add a bunch of different
+functionality and I just wanted to kind
+of give you this cool playground where
+you can uh add a bunch of different cool
+uh Mechanics for your game because it's
+going to be as simple as just adding uh
+it into the enemy stats um class and
+then just uh changing it uh or changing
+it with a method inside of the enemy and
+just making sure that you pass that on
+to a method on the status indicator so
+it's it's fairly simple to get uh
+gameplay mechanics and um kind of this
+database of values and the graphics to
+work together awesome so that was
+basically everything for this video I'm
+just going to play around with this for
+a bit just show you how this is working
+and uh I guess I'll see you in the next
+video

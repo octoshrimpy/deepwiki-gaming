@@ -1,0 +1,253 @@
+hi everyone welcome to episode 6 so in
+the last episode we started generating
+this terrain mesh and currently it's
+very flat so we need to add in some
+variable to act as a multiplier for
+these height values so let's head over
+to the mesh generator script and let's
+just add a
+float height
+multiplier as an argument to the terrain
+mesh method and then over here where we
+creating the vertic
+uh we can just multiply this y value by
+the height multiplier so then if we save
+that and go into the map generator
+script we can create a public
+float mesh height
+multiplier and we can just pass that as
+a parameter into the generate Terin mesh
+call so pass in mesh height
+multiplier and save and let's try this
+out
+so we should now get this value to play
+with and uh that seems to be working
+well but one problem of course is that
+the water is also being affected which
+is making it look rather hilly so what
+we'd want to do is just add a curve so
+that we can specify how much the
+different height values should be
+affected by the multiplier so let's head
+over to the map generator and just
+create a public animation curve variable
+call this the mesh height
+curve so uh in unity we should
+now get this
+little curve uh editor that we can play
+around with so the values on the xaxis
+from 0 to 1 represent the actual height
+values that are stored in our map and
+then on the Y AIS we can Define what
+those values become in our mesh so for
+example if we wanted all of the values
+sort of between 0 and 04 to be
+completely flat as we would in the case
+of this water we could say add a key
+here bring this down and just flatten
+that out over there so uh of course this
+isn't actually affecting our mesh yet so
+we can go into the map generator and uh
+pass the mesh height
+curve into the generate rain mesh method
+as well and let's uh add that as an
+argument so
+animation
+curve height
+curve so we'll use this value from the
+height map to get the corresponding
+value from our height curve so we can
+say height curve do
+evaluate and pass
+in our height map value so that's
+basically the uh the value on the x- AIS
+of the curve and it will return the
+corresponding y value
+so let's save that and we can just
+quickly go over to the map generator and
+hit the generate button to see that
+curve come into effect so uh seems like
+our value dip below zero and the texture
+plane is showing through so let's just
+be careful about that and uh of course
+we can play around with these curves a
+bit um but I think that's
+looking pretty
+good so the next thing I'd like to do is
+add in support for multiple mesh
+resolutions so that later on when we
+have large Maps made up of multiple
+meshes uh the sort of mesh chunks in the
+distance can be rendered with fewer
+vertices and triangles to keep the game
+running
+smoothly okay so let's talk a bit about
+how this is going to work so say for
+example we have a map with a width of
+nine in other words we have a set of
+points from 0 to 8 then in our mesh
+generator will be looping through each
+of these points with an increment of one
+so let's just say I equal 1 and in this
+case we'd be visiting each of the points
+exactly once and creating a Vertex at
+that point now we could simplify the
+meesh a bit by instead setting I equal
+to 2 so we skip a point each time and
+only create vertices at 0 2 4 6 and
+8 if we wanted to simplify it even
+further we could use an increment of
+four in which case we'd only have veres
+at 0 4 and
+8 now of course we can't just use any
+value for our increment for example if
+we tried to use a value of three we' be
+creating vertices at point 0 3 6 and
+then we'd find we have no 0.9 to create
+a Vertex at so that clearly doesn't work
+and uh we can say that I must be a
+factor of width minus one so width is 9
+in this case so I must be a factor of 8
+in other words it can be 1 2 4 or 8 but
+nothing
+else all right so if we're using an
+increment of one then the number of
+vertices in our line is of course just
+equal to the width but what happens when
+we increase the increment to say two
+well by looking at the diagram above we
+can see that we'll have five vertices in
+that case and if we use a value of four
+for increment then that will decrease to
+just three vertices so we need a formula
+for working this
+out it's not too hard to AR at 1 we know
+that I must be a factor of width minus
+one so let's just divide width -1 by I
+and see what we get so width - 1 is 8
+and let's use an I value of two so 8
+over 2 is 4 and we know that we should
+be getting five vertices so let's just
+add one to that
+result we can then test this with i = 4
+so 8 over 4 = 2 + 1 = 3 and that's the
+correct number of vertices so we've
+already found our formula so the number
+of vertices per line is equal to width -
+1 / I +
+1 it would be nice to decide on a fixed
+Square size for our mesh chunks so we
+know that when the increment is one the
+total number of vertices in our mesh is
+equal to width time height or in a
+square of course that's the same thing
+saying width squared Unity imposes a
+limit of 65,0 125 vertices per mesh
+which means that our width must be less
+than or equal to 250 5 I'm going to
+settle on a width value of
+241 since as we discussed earlier I must
+be a factor of width minus 1 which in
+this case is 240 and 240 has the nice
+property of being divisible by all of
+the even numbers from 2 to 12 which
+gives us a very nice range of values for
+I to work with Okay so let's go ahead
+and Implement all of the stuff we've
+been talking about so let's open up the
+map generator and we're going to create
+a constant int for the map chunk size
+which will be equal to 241 is
+discussed and uh the map width and map
+height have been replaced by this so I'm
+just going to quickly rename these both
+to map chunk size so that all of the
+instances of it such as uh in these for
+Loops gets renamed so we'll do the same
+thing here map chunk size that's just
+with command R by the way and then we
+can delete
+those okay now let's also Define a
+public int called level of
+detail so remember our increment value
+for the mesh simplification will be one
+if there's no simplification otherwise
+it can be 2 4 6 8 10 or 12 for
+increasing levels of
+simplification so we're going to clamp
+this level of detail variable in a range
+of 0 to 6
+so that we can just multiply the level
+of detail by two to uh to get our value
+for the increment unless it's zero of
+course in which case we're going to have
+to manually change it to
+one let's go down here and pass the
+level of detail into the generate
+terrain mesh method so just add in level
+of detail and in the onvalidate method
+we no longer need to worry about the map
+chunk size or the map width and map
+height as it was originally so just
+delete that all right so we can save and
+go into the Met generator and let's just
+add in level of
+detail as a argument here and we can say
+int
+increment or let's actually be more
+explicit let's call this the
+simplification
+increment uh or even more descriptive
+the mesh simplification increment all
+right is equal to the level of detail
+multiplied by two now as I said if the
+level of detail is zero we'll want the
+MH simplification increment to be one
+otherwise these Loops will never
+complete uh of course these are going to
+be y + equals mesh simplification
+increment and X plus equals mesh
+simplification increment um so if this
+is zero so let's just use the
+conditional tary operator we can say if
+the level of detail is equal to zero
+then so question mark we'll want to set
+the uh simplification increment to one
+otherwise we'll set it to level of
+detail *
+2 all right we'll then want to figure
+out the number of vertices per line so
+in vertices per line is equal to what
+was it again it was the width
+minus1 divided by
+the mesh simplification increment +
+one all right so we'll pass that as the
+width and height into the mesh data so
+that it will calculate the correct
+number of vertices for the array and the
+only other change we need to make is
+over here where we're creating the
+triangles we've added width in a number
+of places which of course before was
+synonymous with the number of vertices
+per line but since that is no longer
+necessarily the case we'll change that
+to be our new variable vertices per
+line okay so now if we go into Unity let
+us uh just generate the map to get our
+new map size our 241 by 241 map and
+let's also just go go on to the shading
+mode and change this to shaded wireframe
+so that we can see the triangles and
+let's experiment with the level of
+detail variable so at the moment that's
+on zero which means uh no MH
+simplification and then as we increase
+that we can see the mesh gets more and
+more simplified up to a maximum value of
+six so this is the most simplified we
+can get and we'll obviously use that
+when the camera is really far away all
+right so that's everything for this
+episode I hope you've enjoyed and I'll
+see you in the next one cheers

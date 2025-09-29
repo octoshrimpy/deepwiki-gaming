@@ -1,0 +1,256 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 17 on making a multiplayer
+FPS in unity this video is going to be
+very short but very very important we
+are going to be talking about
+matchmaking and how you can connect
+players over the internet instead of
+just running multiple clients on one
+computer as we've done so far so finally
+you will be able to send the game to
+your friends and play with them wherever
+they are also on the local network of
+course so um it's very easy to set this
+up therefore the short video but I will
+be explaining a bit about uh how it
+works and some of the pricing stuff um
+so yeah without further Ado let's jump
+right into today's video so you can see
+that I'm here in unity and uh the window
+that we want to find is under window and
+then services and I like to dug it over
+here by the inspector panel and the
+first thing that you want to do here is
+Select an organization if you haven't
+created one of those uh you can go ahead
+and do it I believe it will prompt you
+to do that and uh I'm just going to
+select braies here and then I'm going to
+select create in order to create the
+unity project ID and that's because uh
+any uh services that includes the
+multiplayer uh uh API it includes uh
+stuff like analytics uh Cloud builds uh
+ads all of that uh that Unity provides
+needs to be linked with your project and
+it does that through a Unity project ID
+and that's what we're going to be
+creating here or if you already have one
+set up you can click that button there
+and type it in so I'm going to hit
+create here and now it's basically done
+exactly that you can see I have access
+to ads analytics Cloud build all of that
+stuff and then the multiplayer tab down
+here and that's why we're going to uh go
+down and click that and you can say see
+that it loads just for a moment here and
+then you can see your configuration
+overview and currently it says that
+there's no configuration presence uh and
+what we can do to change this is simply
+hit go to dashboard we also have some
+other uh things we can do in here such
+as uh go to the settings tab if you want
+to rename your project name uh change
+the organization or unlink unlink the
+project uh from the unity uh
+project uh so that's uh that's all uh
+settings that you have access to you
+cannot delete your uh Unity project ID
+in here but you can do that through the
+dashboard up here so let's go on
+multiplayer and hit go to dashboard and
+it's going to open this up in your uh
+default web browser in my case that's uh
+Google Chrome so here we have it and
+it's going to ask you to set this up and
+we do this by first specifying the
+maximum amount of players that we uh set
+room for uh per room so in a Lobby I
+want to have maybe a maximum of 16
+players so I'm going to uh type in 16
+here and hit save and we can basically
+change this at any point so it's not
+really important just uh choose a number
+that's big enough for you and you can
+see you can uh change it very quickly
+right here then we have this statistic
+called the CCU usage CCU means
+concurrent users and it's something that
+uh we often talk about when talking
+about uh Network games and it basically
+means the total amount of users that are
+on your game at any given time and of
+course this is going to vary depending
+on the day and the time of day and uh
+over the life cycle of your or the Life
+Time of Your Game uh but when uh billing
+or when uh calculating how much you're
+going to pay uh any kind of server for
+any kind of uh Service uh you like to
+kind of um predict how many concurrent
+users you're going to need or how much
+room you're going to need for x amount
+of concurrent users and this here should
+show you with maybe a bit of error uh
+how many uses are currently on the game
+and of course we haven't loaded up this
+game anywhere so there's currently no
+concurrent uses on there you can also
+see that my Global CCU limit meaning the
+total or the maximum amount of people
+that can be on the game at any time is
+200 that's because I have Unity Pro if
+you have the default uh Unity version
+you're going to have uh a number of 20
+here and this is only for when When
+developing your game um the amount of 20
+people is going to be fine this is only
+for testing on a few computers so you're
+not going to need any more than that but
+when you act actually publish the game
+then you want to go in here under
+activate live Mode live mode you can see
+here is for multiplayer projects that
+are about to be publicly released to end
+users uh so that means that when you
+want to actually share this with uh the
+world and it's no longer in the uh um in
+the uh development phase but maybe uh in
+a testing phase such as Early Access and
+beta or just release then you're going
+to go in here and uh activate it and
+from there on out you're going to be
+paying for how much traffic you use and
+the reason for this is because unit uh
+servers are expensive and unity have set
+up some servers uh that does matchmaking
+that means they connect users set up
+rooms and uh all of that stuff and also
+relay servers that make sure uh that
+they connect uh that when a client
+connects it connects to Unity servers
+first and then they go from Unity
+servers to whatever other client that
+you want to communicate with and it does
+this to uh avoid problems with uh fire
+wall and that configuration and that
+kind of stuff so that it just works all
+of this stuff can be done manually you
+can do this on your own however it's
+actually kind of difficult and if you've
+never played around with servers before
+and you find the stuff that I show you
+in this video to be um maybe kind of
+difficult uh I wouldn't recommend uh
+beginning with that uh yet I mean uh
+this kind of stuff can be fairly
+Advanced it can definitely be done of
+course it can be taught if you if you
+really want to get into it do that um
+but uh it's not something that you just
+do overnight so uh and that's why Unity
+provides this and I definitely recommend
+that you uh use it so let's look a bit
+on pricing shall we so here you have the
+unity uh Services uh page and you can
+see that it says here that it's backed
+by unity with unity Matchmaker servers
+and the unity relay servers so that was
+what I was talking about and you can see
+that the personal Edition includes 20
+CCU for multiplayer development and
+again this is only under development and
+includes 200 uh for the professional
+Edition so Unity charges .49 uh per
+gigabyte used U by the unity Matchmaker
+and relay servers um and only those all
+of the other traffic um doesn't matter
+and you can see here that they have made
+a tool to estimate the monthly bill that
+you're going to have and uh this is very
+much an estimate things can vary uh it's
+very hard to predict how many concurrent
+users you are going to have how many
+messages they will send how much uh how
+large these um messages are and all of
+that stuff but it's here so if you have
+an idea of what this is going to be you
+can check it out for now I would just
+worry about building the game and um
+seeing if you can you can actually turn
+it into something that's uh worth
+publishing and and if you do then it's
+maybe time to look into this kind of
+stuff so uh but it's it's definitely
+here and you should definitely read up
+on uh different alternatives to uh
+publishing your game online it's it's
+it's a whole world out there there good
+so that's how unity's multiplayer system
+works and how their matchmaking works
+and if we go back into Unity now we can
+refresh our configuration and it's going
+to list here the same information that
+we had on uh in the Chrome tab here so I
+have a pro subscription plan with 200
+CCU limit and uh we're currently using
+zero and what we're basically able to do
+now is if you go under our network
+manager we don't need to change a single
+thing here instead we can simply go
+ahead and hit play and then instead of
+using Lan host and L client we go and
+enable the Matchmaker there and uh Unity
+now can create an internet match meaning
+a room for people to join and uh then it
+can of course find an internet match and
+uh it's really that easy to use so you
+type in a room name you hit create then
+you find and it will uh connect you to
+one of them and you can just um you can
+just choose to connect to the correct
+room
+and uh everything works of course this
+uh UI is very temporary and I definitely
+want to change this in a in an upcoming
+video so that was all we needed to do
+what I'm going to do now is simply uh
+build this for uh the Mac that I have
+standing nearby and I'm going to build
+it for the windows client here as well
+and then I'm just going to record that
+the two are connecting uh uh to each
+other and I'm going to make sure to put
+my Mac on a separate Network so that you
+can see that it does only work on uh
+land so let's do that now and uh of
+course when I'm uh building here just
+going to build settings and then I'm
+switching between Windows and um Mac and
+then I'm just hitting build and choosing
+a place for that to happen so that's all
+I'm doing if you're don't have the U Mac
+OSX here you're going to need to reun
+the installer and choose it as a
+installable component so you have the
+ability to um choose whether or not you
+want to be able to export to Mac and so
+if you has haven't chosen that you
+should go ahead and rerun the installer
+so I'll see you in a little bit so as
+you can see I've set up my Mac alongside
+my Windows computer and I'm just now
+creating a test Lobby on the Mac then
+I'm switching to the window hitting find
+internet match and then I'm choosing the
+lobby that we just created and that
+should bring the two players inside of
+the same room and you can see that all
+of our Network code is working so that
+was pretty much it for this video I hope
+you enjoyed it and I'll see you in the
+next one
+he

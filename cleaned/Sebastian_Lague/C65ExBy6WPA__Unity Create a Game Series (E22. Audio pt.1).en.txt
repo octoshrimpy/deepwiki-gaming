@@ -1,0 +1,336 @@
+hi everyone welcome to episode 22 so
+today I'd like to get some audio
+implemented into the game at last so uh
+I've got a little audio file prepared um
+you can download it from the description
+so it's just got a uh bunch of different
+sound effects some gunshots uh also some
+music composed by Togo
+Ado very funky so uh let's let's go
+ahead and create a new C script we're
+going to call our audio
+manager and we're going to create a new
+empty game object in our scene just put
+that at the
+center and we can call
+that our audio manager just attach the
+script and let's open it up so I want to
+have uh three floats for the different
+volume controls we're going to be
+implementing into our menu later on so
+will be the master volume
+percent the
+uh the sound
+effects volume
+percent and finally the Music Volume
+percent so we can uh control each of
+those two channels
+separately let's now make a public
+method a void method uh for playing a
+sound so this can take in just an audio
+clip and a vector 3 for the position to
+play the sound at and this will just
+make use of the audios source. playay
+clip at Point method and we can just
+pass it in the clip and the position and
+since this is a sound effect we'll give
+it a volume of sound effect volume
+percent multiplied by master volume
+percent
+so this play clip at Point method is
+very handy for short sounds like most
+sound effects uh but it's it's not
+entirely appropriate for music because
+you can't change the volume of the clip
+while it's playing you can only give it
+a sort of initial uh volume so if you've
+got a music track playing and the the
+player wants to sort of change the
+volume settings he's going to have to
+wait for the next track to begin before
+this change has actually take any effect
+uh which is not ideal
+so we want to have an actual audio
+Source game object in our scene to be
+playing the music so we can adjust the
+volume of that whenever we want so we
+are in fact going to have two audio
+sources uh for the music so that if
+we're playing a track and then we want
+to Crossfade to another track uh we can
+we can do that easily so let's create an
+audio Source
+array um
+just call
+that music
+sources and
+then in our awake
+method we can say music sources equals
+new audio Source array with a size of
+two and then we can just do a quick for
+Loop for and I equal z i less than two
+i++ we want to create a new game object
+in our scenes so we can say game object
+uh new music
+source is equal to a new game
+object and we can just give that a name
+say we call it
+music Source uh plus it's number so that
+can just be say I +
+1 then we want to add the actual audio
+Source component to that so we'll say
+new music source. add component of type
+audio
+Source um the add component method
+actually Returns the component that it's
+just added which is very useful so we
+can
+say um music sources I is equal to that
+newly added
+component uh finally to keep things nice
+and organized in our scene let's just
+parent the new music source to our uh
+audio manage game object so transform.
+parent is equal to this
+transform all right so if we save that
+let go into Unity quickly press
+play uh we should have two little music
+sources pop up here okay great
+so uh going back into Mon
+develop we can create a new method a
+public void play music this also takes
+an audio clip for the music
+clip um
+and we can give it an optional float for
+the fade duration if we want to sort of
+fade the clip in so say that's equal to
+1 second by
+default so we when we're fading the
+music we're going to want to know which
+music Source currently has a clip
+playing so let's make an INT here to
+keep track of that we can call that
+active music Source index all
+right so when we want to play a new
+music track we can say that the new
+active music Source index is equal to 1
+minus the old active music Source index
+so it will basically just go 0 1 0 1 01
+and so on uh which is great because we
+only have two elements in our music
+sources
+array so we can then say
+that the music source with an index of
+active music Source
+index has its clip set to the provided
+audio
+clip and we can
+then tell that music
+source that it must start
+playing now the fade obviously has to
+happen over time otherwise it's not much
+of a fade so we're going to want a co-
+routine let's create a little ion
+numerator call that maybe animate
+music cross
+fade takes in a float for the duration
+of the
+fade and we'll call that in our play
+music uh method so we just say start C
+routine animate music cross fade and
+pass in that duration variable
+okay so uh what's wrong I need another
+bracket there so we can have a float
+percent initially equal to zero for how
+far into the cross fade we are and then
+we can just have a little while loop
+while percent is less than one
+so while we're still crossfading we want
+to increase our percentage by time.
+Delta time
+and then we want to multiply that by the
+speed of the Cross Fade which will just
+be 1 divid by the duration so 1 divided
+by
+duration then we can say
+uh music
+sources active music Source index so
+this is the one that we're fading in
+from zero so we'll set its volume equal
+to math
+F.L between zero and the sort of Maximum
+Music Volume which will be the Music
+Volume percent multiplied by the master
+volume percent and then we give it the
+percentage to interpolate between those
+two values so
+we want to do the opposite for the
+non-active music Source index so we can
+get that by just going one minus again
+so we want its volume to go from the
+maximum volume down to zero
+all right and we need to add in our
+little yield statement so yield return
+null okay let us see if that's working
+uh so going to go into Unity hang on
+we've got an error let's fix that
+first uh so I'm meant to say plus equals
+okay
+um let's create a little cop script we
+can just call this our music
+manager and I'll apply that to the audio
+manager game
+object and in here we can maybe just
+have
+uh public audio clip um maybe a audio
+clip array let's just make it an audio
+clip for now um we can call this the
+main theme and another audio
+clip um call this maybe the menu theme
+all
+right so in the start
+method um we want to tell the audio
+manager to
+play the well one of these audio clips
+um but at the moment we don't have a
+very convenient way to access the audio
+manager we'd have to actually get a
+reference to it using sort of get
+component or find objetive type and uh
+since we want any any script in our in
+our game to be able to conveniently
+access the audio manager um that's not
+really ideal but what we can do since
+there is logically only one audio
+manager ever present in the game uh we
+can make it a Singleton so all that
+entails is just having a public static
+reference
+to the audio
+manager uh we can call that
+instance and then in the awake
+method we can just say that the instance
+is equal to this so now if in our Music
+Manager we were to say
+audio manager we could get that static
+instance which is now a static reference
+to the actual instance of the audio
+manager class in our scene so we can
+then call play music on that instance
+and pass it in say our menu theme give
+it a fade duration say of two and then
+just to test things out let's uh let's
+add a little if statement in the update
+method say if input. get key down say I
+press the space key then I want to cross
+fade
+to the main theme all right over let's
+say 3 seconds let's give that a try just
+going have to ass those audio clips
+quickly so main theme and menu
+theme let's press
+play okay so that faded in nicely I'll
+now press uh space
+bar we' got a nice little cross fade
+very
+classy okay let's uh let's go ahead and
+just start implementing some of these
+sound effects uh our audio manage isn't
+quite finished yet but we can work on
+more later so let's open up our guns
+script peps to start
+with um and down here maybe maybe it's
+best suited under the effects header we
+can
+have
+public audio clip um shoot
+audio and then a public audio clip
+reload
+audio all right
+and then uh when we
+shoot say down here we can say audio
+manager do instance. play sound pass in
+the
+um the shoot
+audio and for the position that will be
+can just give it transform.
+position
+okay and let's copy that and find the
+reload
+method so over
+here play sound
+reload all right that should be okay
+let's
+uh let's find our gun
+prefabs over here and let's start
+assigning to some of these
+so gun shoot
+gun one
+reload
+um okay so this all set up um probably
+be a good idea in our audio manager um
+when we're given a an audio clip to
+First just make sure that it's not null
+uh before we play it so if clip not
+equal to null only then will we try play
+it
+okay so I'd quite like it if the um if
+the audio was being played as if as if
+it was sort of being heard by the by the
+player uh at the moment of course the
+audio listener is attached to the main
+camera all the way up in the sky over
+there um so let's remove it from the
+from the main camera and uh it it would
+be a bit awkward to attach the audio
+listener to the player directly
+because when the player dies the object
+will be destroyed and then we won't have
+an audio listener in our scene anymore
+uh which wouldn't be good so maybe what
+we can do instead to get around this is
+just create an empty child of the audio
+manager let's just call this our audio
+listener attach a audio listener
+component to
+that and uh then in
+the in the audio manager class we can
+have a reference uh to
+our audio listener
+transform as well as the player
+transform so let's just set those in the
+awake method so audio listener equals
+find objective type audio listener and
+we want to get the transform component
+of that and then player T equals find
+objective type player
+transform so then if we have a little
+update
+method we can say that as long as the
+player is still alive in other words if
+the player transform is not equal to
+null then we can set the position of the
+audio
+listener equal to the position of the
+player all right um I'm also just going
+to quickly take this opportunity to turn
+down the volume a lot you can still hear
+me talk while we're
+playing okay so let's give this a go
+yeah we're still getting this
+um annoying error uh sometimes when we
+skip uh through the waves using our Dev
+mode hacks but uh yeah it's not very
+high priority since would actually
+happen when you're playing the game
+regularly we'll try to fix it at some
+stage
+though who that that waves hard okay so
+I'm going to wrap up this episode that's
+looking or rather sounding nice um next
+episode we'll continue to work on our
+audio manager a bit there are a couple
+of things we still need to do and we can
+also uh implement the rest of the sound
+effects until then thanks for watching
+cheers is

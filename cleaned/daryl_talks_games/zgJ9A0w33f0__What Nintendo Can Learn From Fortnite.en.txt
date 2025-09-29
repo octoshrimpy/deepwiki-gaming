@@ -1,0 +1,407 @@
+what comes to mind when you hear the
+term autoscroller does it stress you out
+as you think of keeping up with moving
+platforms from level 5 9 of Mario 3 do
+you smile as you think of the Genzo tree
+escape sequence from Orion the blind
+forest where you frantically climb to
+keep from drowning or do you think of
+aggravating deaths in smash bros melee
+where you were left behind at the pokey
+floats love them or hate them audio
+scrolling levels and gaming have been
+around since the dawn of platformers and
+continued to be a dynamic way to change
+the overall pace and feel of any game
+however as the possibility of
+transitioning a platforming game from 2d
+to 3d became a reality developers have
+had to be creative in their quest to
+control the pace of their levels since
+you can't just wipe away one side of the
+screen in mario 64 to keep the player
+moving along my name is Darrell this is
+forging a level and today I want to talk
+about how auto-scrolling transitioned
+from 2d to 3d and how it can continue to
+be adapted in new and exciting ways
+platforming games as a genre began in
+1980 with space panic where you played
+as an astronaut staving off incoming
+hordes of aliens you dig holes as traps
+and then when the baddies fall in them
+you simply have to pave it over to
+dispose of them and that's pretty much
+it the screen here just like most early
+80s platformers was stationary
+throughout the gameplay the steady
+screen meant the entire level was in
+front of you and you could strategize a
+way to win at your own pace however this
+changed in the summer of 1981 when just
+a month before the release of Nintendo's
+Donkey Kong alpha den she released a
+game called jump bug
+in jump bug you drive or well jump as
+the name suggests a Volkswagen Beetle
+along underwater cities to collect
+treasure and avoid a bizarre roster of
+enemies
+however unlike Donkey Kong space panic
+or Burger Time the screen scrolled from
+left to right forcing the player to
+stare on their toes there was no way to
+see the entire board at once so you had
+to be ready for any enemy or obstacle
+that was coming your way
+static strategy was tossed for a more
+upbeat and reactive form of gameplay
+when traversing the ocean in your bug
+you had to be ready for whatever enemy
+was coming in a small window of time
+whereas in a game with a stationary
+screen like pac-man you do exactly where
+each ghost was at all times and Donkey
+Kong you could see how the barrels were
+coming from above and could time your
+jumps appropriately what's most
+significant about the scrolling change
+however is the environment single screen
+games had a single environment so you
+knew exactly where you could and
+couldn't jump in land safely
+however in an autoscroller the
+environment is constantly changing and
+there's little to no time to stop and
+strategize you have to react to new
+landing areas and dangerous flying
+enemies which may be why the mechanic
+didn't catch on right away as innovative
+as Nintendo is with its creation of
+z-targeting
+portable gaming and even the directional
+pad itself it had nothing to do with the
+inception of auto scrolling levels we
+can thank alpha din Chi for that however
+Nintendo would go on to implement the
+idea in some profound ways seven years
+after jump bug auto-scrolling made his
+most commonly known debut in Super Mario
+3 for the NES though it should be noted
+that Nintendo did try it out much
+earlier than that in 1983 when they
+toyed with the idea of auto scrolling
+and a Super Mario Brothers game and
+watch what's significant about this is
+that unlike jump bug the screen did more
+than just nudge you along it could
+actually squish Mario up against a wall
+and caused a game over if you didn't
+move in time in fact some segments were
+specifically designed to trap Mario so
+the screen was more than just a means to
+constantly change your view it was
+actually a part of the environment
+itself and this idea carried over from
+the game and watch skipped mario 1 and 2
+for some reason and then landed full
+swing and mario 3 which is the game i'll
+be taking a look at here for the
+purposes of this video will focus on two
+levels in particular world 1 4 and the
+world 3 airship let's start with one for
+you begin on a hill and in the level
+begins to scroll there are numerous gaps
+and moving platforms with a handful of
+Koopas along the way to keep you honest
+the real threat of 1/4 is falling
+because of a mistimed or second-guessed
+jump so effectively the scrolling is
+continually changing this safe landing
+area and as doing so at a pace that is
+unfamiliar to the player if you're
+someone who takes a level slow to make
+sure you don't miss secrets or because
+you like to take your time and
+strategize this change in pace is
+difficult to cope with on the flip side
+if you play fast or are an outright
+speed runner 1/4 makes you wait around
+for more level to appear when you know
+full well that if it was a normal stage
+it would be easy to shave off those
+precious seconds as an aside these are
+the most common gripes that players have
+with auto scrollers and they are
+understandable we'll come back to this
+in a bit anyways 1/4 as an autoscroller
+forces the player to dance around an
+ever-changing safe landing zone at an
+unaccustomed pace and this can create
+the sensation of unsteady footing and
+perhaps
+acrophobia however on a different stage
+auto-scrolling can also create a sense
+of claustrophobia the world 3 airship is
+reminiscent of the old mario game and
+watch auto scrollers the threat of
+getting squished between the wall and
+the ship itself presents itself quite
+frequently similar to one for the
+airships auto scrolling makes the player
+work and an unfamiliar pace but if we
+look at the safe landing area here it's
+not really a problem the danger you face
+is not a matter of finding safe footing
+but of dodging bullets and wrenches all
+while not overstaying your welcome in
+corners that will soon be lethal this
+makes the player keep up an overall pace
+but cleverly does have you rushing in
+some small bursts to avoid being crushed
+which is different and arguably a more
+fun sensation than we get in one
+but preferences aside this demonstrates
+that auto scrollers can create more than
+one gameplay experience depending on how
+they're used and the landscape of the
+level let's talk about what happens to
+those experiences when we add a third
+dimension transitioning auto scrollers
+from 2d to 3d is tricky
+take for example mario 64 when we add
+that pesky third dimension scrolling the
+screen suddenly does nothing to affect
+the available space it simply moves the
+camera which is not the intention of an
+auto scroller the goal is to make the
+player go a certain pace that they
+typically would not go and force them to
+find footing or dodge obstacles for a
+prolonged period of time and because of
+limited space but there's no obvious way
+to make this happen in 3d if we try to
+literally copy an auto scroller from a
+2d Mario and then paste it into a 3d
+space what would it look like we could
+grab the 2d level
+imagine that it has a z-axis turn on the
+y axis and then take a peek an
+autoscroller essentially places a wall a
+few meters in front of Mario and a few
+behind him so that he can only go
+forward and backward a little bit at a
+time essentially he would be working in
+a moving 3d box to contain him to one
+portion of the stage at a time but if
+Nintendo added a big black box around
+our hero in Super Mario Odyssey it might
+cause some accessibility issues trying
+to look around with the camera would be
+pretty frustrating since you'd be
+battling to keep the Dark Void that is
+the edge of the level out of view and
+when that happens you can kiss all those
+solid reviews goodbye so how do we make
+the transition well Nintendo's solution
+to this is remarkably clever instead of
+placing walls as constraints they simply
+remove the safe landing area altogether
+to keep the player moving this is done
+in a number of ways in Mario 64
+there is a magic carpet that is the only
+safe platform Mario must write it up a
+rainbow but has to jump over blocks
+dodge flames and maintain his footing
+along the way similarly Mario odyssey's
+growing flour platforms keep Mario on
+his toes
+you have to juggle the risk of leaving
+the safe ground for extra moons and
+purple coins but be careful not to get
+left behind probably the most true to
+form example of Nintendo replicating the
+old 2d autoscrollers is the matter splat
+Galaxy portions of the stage are only
+available sporadically as the matter
+creates new platforms for Mario to land
+on but doesn't keep the older platforms
+around for long this is probably the
+closest we'll get to our example from
+earlier where Mario is moving around a
+3d space in a big box only there are no
+walls restricting the player the rest of
+the level simply isn't there which is
+brilliant as far as addressing the
+camera issues go the matter splatter
+galaxy is a great solution it does when
+an autoscroller should do it forces the
+player to keep up a certain pace and
+keeps them on their toes to continually
+search for safe footing but in terms of
+the experience created it can only
+replicate something kin to the feeling
+you get playing 1 for if you don't keep
+up you'll fall plus the stage is not
+excessively difficult most players will
+simply rush to the newest bits of the
+level which removes the threat of
+falling behind and makes the player
+passively wait around for new platforms
+to be created when you remove the threat
+and make the player wait the thrill
+vanishes and irritation takes its place
+so you could argue that any hint of
+acrophobia is no longer in the equation
+for some and since there is no physical
+law following there's not really an
+effective way to create the
+claustrophobic almost trash compacter
+maze-like experience of the airship the
+invisible wall that keeps you moving can
+no longer be a meaningful part of the
+environment putting up a wall in a 3d
+level restricts the use of the camera
+which is never something you want to do
+if you're a developer so by adding a
+dimension we lose the full utility of
+auto scrolling or at least that's what I
+thought until I came across a game
+called fortnight
+you've probably never heard of it it's a
+smaller sort of nish game anyways in
+fortnight and player unknown
+battlegrounds if you prefer that you and
+100 other players from around the world
+are dropped into an area with weapons
+and other materials the goal of the game
+is to be the last player standing it's
+essentially the The Hunger Games online
+in both titles there's a system in place
+called the circle or the storm I the
+circle as well at circle that covers the
+map and will shrink in size as the game
+progresses the purpose of the storm eye
+is to continually make the map smaller
+so that all the players competing will
+be forced to eventually come out of
+hiding and have an encounter with
+another player if you're playing a
+fortnight for example and you're caught
+outside the circle in the storm your
+health will gradually deplete this is to
+herd you into the active playing area
+and keep the pace of the game going now
+admittedly I had never played either of
+these games but the shrinking circle
+mechanic is fantastic it could in fact
+be the mechanic that 3d platforming
+needs to revive the experience we get
+with the airship to clarify I'm not
+saying we should drop a storm eye on top
+of the mushroom kingdom and then make
+the next Mario Party a shooter but to
+illustrate how the circle can help let's
+create a level or at least a very rough
+draft of one in blender we'll call it
+the shrinking Kingdom the stage is on a
+large platform there is a moon in a
+tower at the very center with a few
+purple coins and bonus moon is scattered
+throughout the stage in hidden spots
+Mario starts here and then the player
+starts exploring to find the moon's as
+you explore there is a circular force
+field that is continually shrinking and
+will eventually close in and stop on the
+tower that the center moon is in and to
+be clear it is a solid wall not a storm
+so there's no passing through it the
+wall can crush Mario if he's caught
+between it and an obstacle just like the
+claustrophobic corners of the airship
+now if we think of this wall in terms of
+earlier examples it would be pitch black
+and cost camera issues however the storm
+eye is transparent which should fix this
+problem in fact mario odyssey actually
+comes with the perfect model the force
+field used in the brutal boss fights
+it holds mario in at all sides but it's
+both easy to see where mario is when
+looking through it and easy to see where
+the wall actually is so we can just
+recycle this barrier from
+the brutal fight and paste it into our
+level now the camera issues are fixed so
+what else can we add well
+our wall is physical so let's add some
+tricky maze-like platforming areas maybe
+some segments have winding hallways with
+hidden purple coins and since our wall
+is solid
+Mario can wall jump off it so what if
+some platforms can only be reached by
+using a well-timed forcefield wall jump
+perhaps we can add some hidden pipes
+that allow you to start over from a
+different point on the map with the
+forcefield reset we could add some
+people will stop the wall for a fixed
+amount of time so that the player can
+reach an important spot you could even
+use one to stop the forcefield right
+next to a column so that you can wall
+jump to a very high hidden moon by
+adding a wall to keep the player moving
+instead of just a raising ground we
+dynamically add to the environment
+instead of taking away from it this
+opens up the possibility of carefully
+timed wall jumping segments that require
+speedy play and balancing the risk of
+being crushed with the reward of a hard
+to access goodie not only does it allow
+for some new interactions but the force
+field makes the player keep up a minimum
+pace without penalizing faster players
+1/4 is annoying because you can't just
+speed through due to the leading law but
+with the circle barrier there is nothing
+stopping you from speeding through to
+the center room you can ignore the wall
+and the collectables to go straight on
+ahead of you like however if you do like
+the extra items you are provided with
+the challenge of finding them all
+quickly plus if you find one of the
+pipes replaced earlier you can start
+from another point on the map with the
+fresh start to try and find what you
+missed what do you think of our level
+would you play it I'm pretty satisfied
+with it because I think it illustrates
+that auto-scrolling in 3d is not only
+possible but that there is a lot of
+untapped potential when it comes to the
+idea I also love that mechanics from one
+game can be adapted to fit another and
+create totally new experience if you're
+an aspiring game developer maybe this
+can help you if you're like me and just
+an enthusiast hopefully this is tasty
+food for thought and whether you enjoy
+or hate auto-scrolling you have to
+recognize that it's important and it can
+transform a normal stage into something
+truly unique
+thank you so much for taking the time to
+watch this I genuinely appreciated a ton
+of work went into this one and I'm
+really happy with how it turned out
+as always feel free to share and
+subscribe and let me know in the
+comments what do you think I have a ton
+of video ideas lined up and I post about
+every two weeks
+so stay tuned

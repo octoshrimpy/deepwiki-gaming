@@ -1,0 +1,117 @@
+the best way to fail at making an indie
+game is to never try but let's assume
+you do try here's how to fail so you've
+decided to make a roguelike because
+roguelikes are easy or at least that's
+what you've been led to believe which is
+great you should continue to believe
+that roguelikes don't require the most
+precise and delicate attention to
+balancing out difficulty progression
+random level generation and many other
+things more than probably any other game
+genre nope roguelikes are easy for sure
+probably the genre you should try and
+tackle first if you're new to game dev
+arcade games though now those are hard
+but since you are making a roguelike the
+other thing you should definitely start
+doing is spend time trying to define
+roguelikes and argue with people on the
+internet about how their definition is
+definitely wrong but let's face it your
+definition is probably wrong as well but
+even better than that you are defining
+your game first then trying to fit your
+game into that definition
+if you wanted to succeed you would just
+make a game as fun as possible first and
+then try and define it after but we're
+trying to fail here so pigeonholing
+yourself into specific category is
+actually a really great idea oh you just
+want to make a game with randomly
+generating levels in permadeath because
+you like to cause suffering perfect
+that's all your roguelike really needs
+after all roguelike should have a high
+skill ceiling that can only be reached
+through persistence dedication and as
+much suffering as possible so to make a
+high skill ceiling just make your game
+hard the best way to do this is through
+enemies make them practically impossible
+to fight after all the only skill the
+player needs to improve is reflexes not
+a learned knowledge of the different
+complex behaviors of well-thought-out
+enemies and how they might interact with
+the equally complex environment and
+items in the world that they can only
+learn about through repeated attempts
+you wouldn't want the player to have a
+tangible evidence of improvement with
+each failure no instead make each run
+just a desperate attempt to not suck as
+much as they did the last run
+after all the only thing that's going to
+keep players coming back is that small
+glimmer of hope that they might make it
+at least a little further if they
+actually reach the end why would they
+keep playing your game people who are
+trying to create a good roguelike might
+try to make each run unique and
+interesting by adding random items
+abilities and mechanics in the world
+that have powerful synergies hinting at
+the promise that maybe if the player
+plays one more round they might get an
+extra satisfying combination
+or even if they don't they will still be
+invested because each run will end up
+being completely different than the last
+because their play style will likely
+need to adapt to fit the combination of
+power-ups they've gained but we're not
+trying to make a good rogue-like so
+instead the random items or abilities in
+your game should only give slight
+improvements to health speed or damage
+or other simple things that have nothing
+to do with your core mechanic see
+roguelikes are easy you don't need to
+spend countless hours creating large
+quantities of unique power-ups or items
+that potentially tie into each other
+instead just add a dash ability and call
+it good again the only skill players
+really require to develop is reflexes so
+your randomly generating world can
+consist of just empty rooms or blank
+platforms with long stretches of boring
+repetition
+actually who says the randomly
+generating world needs to be random it's
+only one of the main components in a
+roguelike so it should be basically
+ignored right so while developing if at
+any point something about a roguelike
+just seems like it's too hard to add
+take an easy shortcut or don't add it
+then call your game a roguelite instead
+of a roguelike and hopefully everyone
+will think you know what you're talking
+about so they don't judge your game too
+hard either way if you follow these
+instructions carefully you are bound to
+succeed
+at failure
+hey everyone thanks for watching and
+stuff if you're still here now i guess
+you get to hear me say words
+but if you want to do me a solid you
+could leave a comment it'll boost my
+self-esteem unless it's a mean comment
+that i then i might cry
+because i care so much

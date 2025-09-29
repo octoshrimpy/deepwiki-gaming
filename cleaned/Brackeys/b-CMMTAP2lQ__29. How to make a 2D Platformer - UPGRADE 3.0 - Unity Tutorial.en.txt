@@ -1,0 +1,596 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+this video in the how to make a 2d
+platformer course today we're going to
+be upgrading our upgrade menu uh we are
+going to be centralizing our player
+stats in a uh uh separate script where
+we can have stuff like uh Health which
+we already have and then uh a speed
+variable you can also add stuff like
+weapon damage multipliers and everything
+uh in one place so that other components
+and other scripts can sync up to that
+change the values and then get them back
+and that's going to make it much easier
+for our upgrade menu to just connect to
+the player stats and handle everything
+there so that's going to be super fun
+hopefully we also going to be hooking it
+up to the UI so we can actually see some
+upgrading and uh yeah without further
+Ado let's just dig right into it so you
+can see that I'm here in unity and the
+first thing that I want to do is find
+our player and double click on the
+player script itself uh when we open
+this up in mono develop you'll notice
+that we of course have this stats class
+and we also have an instance of that
+class so let me just drag over the
+window here and we can actually just
+delete the system. collections actually
+we're going to be using that in a second
+so let's not do that however you can see
+that we have this system. seizable and
+this is a public class and it's actually
+separate from the rest in the script and
+this is what I want to use as a base for
+our new mono behavior that we're going
+to be adding so let's copy that using CR
+X let's just cut it out and let's uh
+delete this player stats reference let's
+save that head back into unity and of
+course now we're going to get some
+errors because these stats no longer
+exist and then we can go in here um or I
+mean not on the uh player but on the
+game object and here add the player
+stats this way we are separating all
+player stats from the actual player game
+object so that we can remember what uh
+stats we have and what upgrades we have
+applied even though a player dies and
+then respawns so we can apply that back
+in that's a much better way of doing it
+so let's double click on this now
+opening up in mono develop and now we
+can simply copy the class from before in
+here and make sure to make this a mono
+Behavior we can remove the system.
+serializable and we can change this from
+a public void init that we need to call
+from somewhere else and simply make this
+a void uh wake so we can simply set that
+up in the awake method so that was
+pretty easy we can delete the system uh.
+collections there and now we need a way
+for our player to reference this player
+stats and just like we did with our game
+master where we had this static variable
+that stored the instance of our player
+of our game master we're going to do the
+same with our player stats I'm just
+going to show you what it is I'm talking
+about so if we go under our game master
+you can see that we have this public
+static game master called GM and this is
+the actual instance that lives in our
+scene and we set that equal to our game
+master in the awake method so we're
+going to be doing the same here with the
+player stats it's a very simple uh
+design pattern that makes everything
+much easier so let's do a a public
+static uh player stats and we can just
+go ahead and call this
+instance and then we can make uh inside
+of the awake uh function we can say if
+instance oops if instance is equal to n
+well then we want to set instance equal
+to this and this of course refers to uh
+the player stats instance uh that the
+awake function is running on cool and
+this way we can simply go into our
+player script and we can uh Delete the
+stats. inid and then the stats here
+every time it says that uh we are going
+to replace that with player
+stats do
+instance and if we want to optimize this
+instead of using player stats do
+instance every time we can cast this in
+a variable so that's exactly what we're
+going to do so uh up here we can create
+a private uh player
+stats and we're just going to call this
+player stats or if we want to keep the
+same naming convention we can just call
+it
+stats and but then uh in the start
+method method we set stats equal to uh
+player
+stats do instance and this way we have a
+reference to that uh stat subject so
+that's perfect and we can just save
+everything and and leave it in here and
+uh we don't really need to do anything
+at all and uh we can just head out into
+Unity make sure we don't have any errors
+which we don't and you can see here now
+that the player stats is the one that
+has the ability to change these uh this
+stuff so the max health of our player is
+now controlled under the DM object under
+the player stat script so if we H play
+here we should see that everything is
+currently working and it seems that it
+is you can see here uh if I let this guy
+hit me we actually lose health so that's
+perfect uh and I'm just going to go
+ahead and disable the uh my monitors
+here so that uh the audio won't be
+feeding through the mic great so uh the
+next thing that we can do is add some
+kind of Health regeneration because if
+we want our player to level up his
+health his max Health it would be great
+if we could actually U utilize that the
+max Health has has changed
+uh so let's just have the health go up
+over time and this is a very easy thing
+to uh do we simply head into our player
+script we find the um actually we could
+do this inside of the update method but
+instead instead let's create some kind
+of uh repeating invoke uh so some kind
+of method that repeats itself uh at uh a
+fixed rate and it's great to do it this
+way because we want uh Health only to go
+up uh in discrete numbers we have an
+integer we only want it to go up with
+whole numbers so we can say something
+like uh two times a second we should add
+one to our health for example so uh
+let's first off go ahead and make a a
+public uh float here and this is going
+to be the uh Health Region raid but
+again instead of having this inside of
+our player script let's go ahead and
+decentralize or or centralize this into
+our player stat script so uh we can have
+a
+public uh float and this is going to be
+the region raid and we can default that
+to
+two perfect and then we can go inside of
+our player and then what we can do is we
+can make some kind of uh method here
+called region
+health and this is just going to regen
+one Health each time it's called so we
+can say that we want um our stats do
+health or current health to be plus
+equals and then
+one it's that simple and then we need to
+of course update this on the status
+indicator so you can see here we need to
+call status indicator. set Health using
+stats. Curren health and stats. Max
+Health great uh and what we can then do
+is we can have uh the
+start method invoke this so under our
+start method we can use invoke
+repeating and we can uh give the method
+name regen Health we can give it a time
+until it starts regening and that's just
+going to be um the same as our repeat
+rate so that it doesn't regen right when
+we spawn but after the repeat rate it uh
+it it does and uh we can simply use
+stats. regen rate and maybe we should
+actually rename this to a health
+regenerate just to be more specific and
+you can see it easily updates in here
+and then we can use again stats. Health
+Region rate for the amount of time uh
+that uh it should wait before repeating
+so now this should actually be working
+and we can try and hit play here and of
+course we will need to lose some
+health so let's wait for an enemy to
+appear
+there is one and wait for him to damage
+us and you can see now that our health
+goes up but it goes up only once every 2
+seconds and that's because we need to
+use 1 divided by our region
+raate because right now our region R
+rate was specifying uh the amount of
+times that we needed to wait we need to
+actually have the rate be one divided by
+that so uh this is perfect and now now
+we can try this
+again and see if it's working and now we
+should see regenerate
+um two times a second and indeed it does
+it might be a bit too small on your
+screen I'm going to maximize this in a
+second so you can see that it's actually
+working but trust me it is so that's
+perfect and we can drump jump down and
+respawn here and you will notice that
+when we respawn we have an issue and
+that's because when we respawn our
+maximum health is still
+zero and that's because uh when we uh if
+in the update function here if we jump
+down we damage the player with a lot and
+then uh you can see here that we uh
+check if our current health is less than
+or equal to zero which is it then is it
+would be exactly zero well then we want
+to kill the player but there's nowhere
+in here where we set our current health
+back to the maximum health you can see
+here we have the Kill player and then
+under
+our if I
+find um our game
+manager or game master here we have the
+uh Kill player there we go it simply
+destroys the object and it goes into
+remaining lives and all this but it
+doesn't actually reinitialize the stats
+and we don't want it to we only want it
+to go back to the maximum amount of
+Health everything else that we have uh
+upgraded such as our speed we don't want
+that to be reset so all we need to
+really do is inside of the player script
+here on the damage player uh
+after uh we kill the
+player um so that needs to be up here in
+the startat method all we need to do
+here is simply say that stats. current
+health should be equal to stats. maximum
+health just to make sure we do this
+inside of our our player stats right at
+the beginning right down here in the
+awake but we actually don't need to do
+that we can do it inside of our player
+method uh instead so now when we try and
+hit play
+here and uh we jump down we should see
+that when we respawn our health resets
+to the max health and indeed it does so
+that's perfect and uh that's pretty much
+all we needed to do there now we can go
+ahead and maybe um H move our speed
+inside of this player stats as well so
+if we take a look at our player we have
+a platformer character 2D script and
+this has a max speed that is indeed our
+movement speed uh so if we double click
+on this we can go ahead and just remove
+this from in here we don't want it there
+anymore then we can go under the player
+stats and add a new variable in here
+instead and this is just going to be the
+public float and we're going to call
+this movement speed and set it equal to
+the default 10 as it was in the other
+one and then all we need to do is inside
+of our platformer character 2D script
+find the place where we used the max
+speed which was here and then instead of
+Max Speed write player
+stats do instance and then dot movement
+speed cool and now it will draw from
+that every time we need to move there's
+of course ways to optimize this but it's
+really not going to matter in most cases
+so now let's try and hit play
+you can see we can still move and if I
+go into the GM object and dial this up
+you can see we now move a lot quicker so
+we have the opportunity to now upgrade
+that as well and you can do this with
+any kind of uh variable in the game for
+example under the player we have a
+pistol you can do this with the fire
+rate and the weapon as or and the damage
+as well however if you want to change
+out the weapon it doesn't make sense to
+directly uh take these stats from the um
+from the player stats because then it
+won't change depending on the weapon so
+what you could do instead is have some
+kind of multiplier on the uh player
+stats here just uh something like um one
+uh 1.2 1.3 that multiplies the damage
+and the fire rate for the given weapon
+and you can simply Implement that in the
+weapon by instead of using the damage
+variable directly use damage do
+or damage multiplied by player stats.
+instance. damage
+multiplier and then you can upgrade that
+inside the menu so that would be a great
+way to do that I'm not going to show it
+here but if it's something you want to
+see also weapon switching and maybe
+buying other weapons definitely leave
+that uh suggestion in the comment and uh
+we might do it so um cool that was it uh
+for uh moving everything inside of the
+player stats now we can go ahead and uh
+actually make this changeable or
+editable in the upgrade menu so if we go
+under our UI overlay and find our
+upgrade menu we need to create a script
+to handle this upgrade menu and you can
+see that our uh hierarchy here is or
+project panel is getting a bit cluttered
+so let's go ahead and take our audio
+manager drag it under the scripts and do
+the same with our player
+stats and our money counter
+UI perfect then we can go ahead and find
+our upgrade menu again hit add
+component and now we want to add an
+upgrade
+menu cool and we we need to remember
+that this is only enabled uh whenever
+the um whenever the game object is
+enabled which means when we have the
+upgrade menu uh open on our screen so
+that's perfect we don't need to take
+care of that so the first thing that I
+want to do is display our current health
+and our current speed and in order to do
+that we need a reference to the UI
+elements we have for displaying that so
+I'm going to be using Unity
+engine Unity engine. UI and uh we want
+two serialized field here the first one
+is going to be a private text and uh
+this is going to be our health or maybe
+um yeah our health text you could do
+something like current health text or
+whatever but it's it's actually the max
+health so yeah just Health text is fine
+for now and uh
+excuse me we don't want to default this
+to anything we want to edit this inside
+the
+inspector okay so uh we can simply
+duplicate that and use it down here and
+this is going to be our speed
+text and uh then what I want to do is I
+want to well okay so there are multiple
+way of ways of doing this one is uh to
+have some kind of method that updates
+the health text and the speed text and
+then we call that method um let's say
+whenever we open the upgrade
+menu and uh then we call it whenever we
+press a uh button to upgrade something
+because then it might change another way
+is simply to do it every frame but let's
+actually do a bit of optimization here
+and do it the first way the correct way
+so to say the best way at least and uh
+that is to have a a void which is going
+to update values
+and this is going to set Health text.
+text equal to player stats and that's
+also actually do a reference to our
+player stats so uh let's have a private
+actually let's do that beneath our
+Fields here a private uh player
+stats and we're just going to call that
+stats and then inside of our void
+start we're going to set stats equal to
+player stats do
+uh instance great so Health text. text
+equals
+stats. Max health. two
+string cool and we can uh just do speed
+text. text equals stats do movement
+speed. to
+string perfect and that should basically
+be all we need to do except we need to
+of course call this so we want this to
+be called whenever this game object is
+enabled that means whenever we bring up
+our upgrade menu so void on
+enable and we simply update the values
+there then we can also call it whenever
+we change something so this should now
+load in the correct value so let's try
+and hit play here oh of course we need a
+reference to the two objects so under
+our upgrade menu under our um attributes
+on our health attribute we have the
+health amount let's drag that in there
+there under the speed attribute we have
+the amount there and uh that should be
+all so let's try and hit
+play and now we hit U and this says 120
+and that says 10 that's not correct
+object reference not set to instance of
+an object so what's going on
+here let's double click
+this and for some reason that isn't
+working I think that maybe our stats are
+never
+set which would be annoying so what
+we'll do is instead we'll have this
+reference inside of the unable let's try
+that okay so hit you and now it's
+working so you can see it says 100 and
+it says 10 however we of course wanted
+to say health 120 and speed 10 so uh we
+simply need to add on to this so we'll
+go like this
+health
+and
+speed good and you could can of course
+make this into some kind of variable you
+can edit in the inspector something like
+Health prefix or whatever but uh now for
+now we're just going to hot code that in
+that's not super important and you can
+see that these two values Now update so
+that's perfect the next thing we need is
+some kind of way to upgrade this so uh
+whenever we're dealing with uh UI
+buttons inside of uh Unity scoy system
+all we need to do is make some kind of
+publicly available function that they
+can call uh so we simply need to say
+public void and this is going to be uh
+upgrade
+health and we'll call that from the
+button and uh all this needs to do is uh
+edit the player stats in some kind of
+way so we can say
+stats. Max health and then time SE
+equals and then some kind of multiplier
+and I think that multip multiplier uh
+should either be available inside of the
+upgrade menu or inside of the uh player
+stat script uh for now we are just going
+to make this available in the upgrade
+menu itself so what I want to do is have
+a serialized field here because we're
+not going to be using it outside of the
+script and make it private and this is
+going to be a float and it's going to be
+the um Health multiplier
+that's not correct
+multiplier I think that's correct and we
+can make that something like
+1.3 so uh every time that we um upgrade
+our health it's going to get give it 30%
+more Health than before uh so stats. max
+Health times equals Health
+multiplier and then uh we want to update
+values
+good and uh that is not working and the
+reason why it's not working is because
+this is an integer variable and now it
+needs to convert that so we say that
+this is equal to
+Max Health Times health multipler
+multiplier uh
+stats
+and if we conver convert this to an
+integer how do we need to go about this
+one second
+so we need some kind of way to tell
+it uh I think this is
+correct so let's just try this of course
+we need to call this from the button
+right so uh we have the health upgrade
+button here and you can see that we've
+all already added an onclick event so
+all we need to do here is simply take
+the
+um upgrade menu there drag it in there
+go on function upgrade menu and find the
+upgrade health so now when we hit
+play and we hit U and we hit upgrade you
+can see that it upgrades to
+129 and it rounds down there uh because
+that's just what integers do by default
+so you can see here that we can now
+upgrade our health and this will of
+course uh scale nonlinearly because we
+are adding by a percentage uh so that's
+just fine and uh if we want there are
+multiple ways to do this we can add some
+fancy math we can instead of adding just
+30% each time we can have it Go by some
+kind of
+um polinomial function um and uh there
+are many ways ways to do this but uh for
+now this is going to work just fine if
+you if you want to um investigate this
+further you can go on on Google and
+search for uh something like stat
+scaling function uh or something like
+that and check out the many different
+possibilities for how you want your
+stats to scale good uh and we of course
+need to add the same here
+for our speed so upgrade speed and
+that's going to do the same except now
+we're not talking about Max Health now
+we're talking about movement
+speed we're doing that there and we of
+course now need a movement speed
+multiplier so uh speed
+multiplier ah let's do movement speed
+multiplier and that's just going to be
+the same for us right now you can tweak
+these numbers and it's important you do
+uh to make the game uh the most funest
+possible and this is already in a float
+so that's fine movement speed multiplied
+with multiply it with movement speed
+multiplier and that's going to be fine
+and then it upgrades the values and all
+we need to do is find our speed
+attribute our upgrade button and drag in
+our upgrade menu
+and find the function called upgrade
+speed perfect so let's try and hit play
+here and uh press you upgrade upgrade
+everything is working and it's also
+updating inside of the game so you can
+see here that our Max Max Health went up
+and of course it needs to regenerate to
+that amount of Health but it is indeed
+working and if I just upgrade our speed
+a bunch here who that went crazy so it's
+clipping now CU it's it's so crazy our
+speed multiplier is way too big here and
+we also kind of need to truncate the
+numbers here so um let me just uh find
+the best way to truncate that number and
+uh I'll be right back okay so I think
+all we need to really do here simply use
+math. round to round this off to an
+integer number we could add some kind of
+amount of decimals but I think this is
+going to be plenty for what we're doing
+and I also want to maybe uh twak our
+movement multiplier just a bit uh so if
+we find our upgrade menu here take our
+Mo movement speed multiplier and change
+it to something like 1.1 so if we hit
+upgrade here and upgrade a few times Ah
+that's a bit too little so let's do 1.2
+see how that
+works so this is fun so we can quickly
+get moving uh very very fast so uh
+that's perfect and everything should be
+working now so the last thing that we
+really have to do on this upgrade menu
+is some kind of uh way to spend our
+money and to disable our ability to
+upgrade things when we don't have enough
+money so uh that's going to be uh for
+the next video since this is already
+very long I hope you enjoyed uh this
+introduction on kind of how to shape an
+upgrade menu through code and how you
+can have uh player stats that other
+scripts have a reference to and just use
+but not that are not spread out uh
+through the game uh that's a lot less
+confusing good so thanks for watching I
+hope you enjoyed it and I'll see you in
+the next video

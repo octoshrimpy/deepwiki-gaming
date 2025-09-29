@@ -1,0 +1,31 @@
+hey everyone my name is art Indy and
+today I wanted to show how to add script
+variables that you can edit in the
+inspector so in the game I'm making I
+created this moving platform that can go
+up or down when a button is pushed I
+wanted it to be highly versatile so that
+I could easily use it in level design so
+I made some variables that I can adjust
+from the inspector such as how far the
+platform will travel if it goes down
+instead of up when the button is pushed
+or the speed that the platform moves at
+by doing this I could have multiple
+platforms that move different distances
+speeds and directions but they all use
+the exact same script doing this is
+extremely useful and it turns out it's
+also extremely easy all you have to do
+is add an export at the beginning of the
+line where you declare the variable you
+wish to edit from the inspector and
+while we're done that was probably my
+laziest tutorial ever but perhaps also
+one of the most useful things I've ever
+shown as well so thanks for watching I
+hope this will help you if you have any
+questions I'm happy to help you in any
+way that I can but thanks again you guys
+are all really awesome and have a
+beautiful day

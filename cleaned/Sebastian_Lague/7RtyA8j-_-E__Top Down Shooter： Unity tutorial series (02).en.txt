@@ -1,0 +1,284 @@
+hi guys before we go into implementing a
+simple gun system um I want to show how
+to implement a another popular um
+control system for chop down Shooters
+which is where you use the mouse to aim
+the player and then wsd to move around
+or error keys of course so going into
+the player
+controller let's um take away this code
+and create a void control control
+wsd and we'll paste the code back in
+there um and we'll create another void
+control
+mouse or whatever you choose to name the
+two control
+systems and we can just paste that code
+in there and um in this way we can now
+call either one of them from the update
+method um control mouse or control wsd
+obviously we can't have both I'll
+comment out control wsd for now and uh
+yeah so we can just keep experimenting
+with which one sort of Suits the style
+of the game better and uh maybe even
+give the player an option to choose
+which one they prefer um in an options
+menu or something so the only thing that
+really needs to change for control
+mouse is the way we set the rotation we
+want it to be towards the
+cursor
+so we just needed to get the mouse
+position and we do that by having a
+vector three can call Mouse POS is equal
+to input do mouse
+position which um returns a vector 3 in
+screen space which is
+basically uh bottom left hand corner of
+the screen is xal 0 yal 0 and top right
+hand corner is equal to xal screen do
+width and Y equals screen do height so
+we need to convert that into World space
+which is um the values we're used to
+working with so to do that we need a
+camera so we'll have a private
+camera which we can call Cam and we can
+get a reference to it by saying cam is
+equal
+to camera do main which is whichever
+camera has the main camera tag attached
+to
+it and now we can say mouse POS
+equals cam. screen to
+worldpoint so it will do a conversion
+for us we'll get a new Vector
+3 um Mouse POS
+dox Mouse POS doy and for the Zed value
+we need to know the distance um at least
+on the Y AIS between
+the the uh the camera and the player so
+we'll say
+a cam. transform.position doyus
+transform.position
+doy and now we can set
+the target rotation much like we did in
+the move wsd Target rotation is equal to
+querian dot look rotation mous POS
+instead of input this
+time and
+now let's just copy from our last one um
+the line of code that makes our player
+rotate to face the target rotation over
+time and this isn't going to work 100%
+how we wanted to because it works fine
+here but as we move off the center we
+discover things start not working so
+well and this is because um curnan do
+look rotation which takes in a direction
+it looks from the center of the scene so
+that's Vector 3.0 and it looks in a
+Direction so we wanted to actually be
+looking from the player's
+position so to do that we can just um go
+into where we set the target rotation to
+Mouse position and we can just
+subtract uh the player's position but we
+don't want to subtract their y position
+so we say minus new Vector 3 transform
+position
+dox comma 0 comma transform position. Z
+and this way it will be getting the
+direction from the player's
+position and now everything should work
+fine for this control setup I'm missing
+something um looks like just a missing
+bracket that should work now and yeah
+this control setup is now working as
+it's meant to
+um so like I said we can just switch
+between them here by just adding two
+slashes and taking it
+away and I'm going to actually stick
+with control mouse for
+now uh and we can get on to creating a
+basic gun
+system
+so in our project let's create a new cop
+script called
+gun can open it up
+and let's create a public
+void
+shoot now keep in mind at some point we
+might want to implement Bots and stuff
+that also have guns and we'd rather that
+they use the same gun class that our
+player uses rather than having to create
+a sort of copy of it for them so that's
+why we're going to try keep well not
+good to try we will keep all references
+to input out of this class that will
+happen in the player controller and uh
+send commands to the gun class much like
+the AI class later will
+so uh we need to know first of all when
+we shoot where is the bullet coming from
+so we'll have a public
+transform and we can call this maybe
+spawn projectile spawn whatever you
+want and we're going to be using
+raycasting so we'll have Ray array
+equals
+newray and the origin point of this
+array should be the spawn position and
+the direction should be spawn.
+forwards and we also want to know some
+information about what we hit so we use
+that using raycast
+hit and now to actually implement the
+raycast we say if and this if statement
+will be true if uh if the ray hits
+something we say if physics.
+raycast and we give it our Ray we say
+out hit basically what out does is it it
+gives it this
+um this hit variable and it allows it to
+modify it and then give it back to
+us so that way the the physics. rast
+method can actually send back a whole
+bunch of information in this raycast hit
+class uh and now the last thing that
+we're going to pass in here is a
+distance so later on we might have some
+variable for like the effective range of
+the gun and whatnot for now we're just
+going to keep it simple we're going to
+say float short distance equals
+20 and we're going to say short
+distance and now just to test things um
+we'll say short distance
+is equal to hit do
+distance so that's the distance between
+the origin of the Ray and the object
+that it
+hit and now we can say debug. draw
+array and we want to draw it from of
+course ray. origin in ray.
+Direction and we want to multiply the
+direction by the shot distance so we can
+see how far it went and for color just
+to spice things up we can say color. red
+and we can give it a one second
+duration now to actually make the
+gunfire we need some sort of input so we
+first need a reference to this gun
+public gun
+gun and we can say if input do
+get buttton down shoot which we'll have
+to set
+up then gun.
+shoot who where did that come from gun
+do shoot
+and we can just assign the gun to our
+player
+here oops it needs the gun attached to
+it of course the gun script and we can
+remove this box collider not
+necessary um and we also want to create
+that spawn position so create an
+empty and make it a child of the
+weapon and just move it to like the tip
+of the barrel essentially sort of over
+there and we can just call it
+spawn and remember to drag it into your
+spawn slot
+there and in Project settings input we
+need to create a shoot
+button and I'm going to make my input
+for shoot be either space
+bar or left Mouse which you say mouse
+zero um
+and now let's see if that works we're
+going to enable gizmos here in the game
+view because uh when you do debug. drawr
+that's a gizmo
+essentially
+um hold on we need to actually assign
+our gun
+here and now we can see we're shooting
+and the the Rays actually collide with
+the cubes so that's pretty much exactly
+how we want it to work um one last thing
+how long been recording 11 minutes one
+last thing that I want this gun to be
+able to do one less fundamental thing is
+to be able to
+um have either a semi automatic burst
+fire or
+automatic capabilities so in the
+gun now we could have like a boo um
+saying is semi is first is automatic but
+that's kind of clumsy rather we're going
+to use what's called a enum so we can
+say public enum gun type I notice I've
+capitalized capitalized the G as in like
+a class name or a method name um as
+opposed to lowercase like a
+variable and public enum gun type we're
+going to declare our gun types now we'll
+have a
+semi a burst One Auto
+just like that and now we can say
+public gun type so see we actually
+referring to this enum here and we call
+it gun type just with a small
+G and now if we go into our weapon you
+can see we have this gun type here and
+we can choose from those options we
+created semi burst or Auto
+and
+um I'm going to create a public void
+here called
+Shoot
+continuous this will be for automatic
+fire and basically it will just check if
+the gun is automatic then just redirect
+to the to the shoot method so if gun
+type is equal to gun type I don't get
+confused what's capital and what's not
+we check of the variable is equal to the
+enum dot
+Auto and if it is then we're going to
+shoot and from the player controller
+we'll say okay so if you press the
+button down then just shoot once else
+if if you actually hold the button down
+input. get
+button
+shoot
+then gun. shoot
+continuous and obviously now it's
+checking if you're holding down the
+shoot button is it automatic and if it
+is then shoot and of course later on
+we'll have to implement um rate of fire
+and stuff so you don't just shoot a
+million bullets a second but for now
+they'll be fine we can check um if we
+shoot once it fires If We Hold It Down
+it just FES once remember this is um not
+an automatic gun if we change it now
+though to an automatic gun and play If
+We Hold on the shoot it fires like an
+automatic
+gun okay that's everything for part two
+um bit of a shorter episode but I am
+short in time as well
+so uh yeah we've now got two different
+control schemes that we can that we can
+choose between and uh a sort of solid
+foundation to our gun class so I hope
+you've enjoyed and learned something and
+I'll be back with part
+three most likely sometime tomorrow
+cheers

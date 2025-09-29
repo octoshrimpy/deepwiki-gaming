@@ -1,0 +1,471 @@
+Welcome to the series on procedural cave
+generation. So we're going to be
+generating random cave shapes using a
+process called cellular automter. And
+from those shapes, we'll then use
+another algorithm called marching
+squares to actually turn the maps into
+proper meshes which we can sort of have
+as objects in our game world.
+All right. So to get started, I'm going
+to create a new C# script, which I'll
+call something along the lines of map
+generator. I'm going to create a new
+empty game object. And just drag the map
+generator script onto that. Um can maybe
+just call this something like map
+generator.
+There we go. And I'm going to open up
+the map generator script. And uh let's
+just delete everything in here. So what
+you want to create is a 2D array of
+integers.
+So we just say int square bracket comma
+close square brackets map and uh so this
+basically defines a grid of integers and
+uh any tile that is equal to uh zero in
+the map will be a sort of empty tile and
+any uh tile that's equal to one will be
+a tile that is occupied by a wall. So
+what we want to do initially is just to
+fill this map up with uh random nots and
+ones um just to give us a sort of
+starting configuration because how
+cellular automter really works is we
+start with this random configuration of
+walls and spaces and then we sort of go
+over a number of um sort of smoothing
+iterations in which we make each tile uh
+more like its neighbor. Um, and you'll
+see exactly how that works uh when we
+get there. But um what we'd like to do
+is just create a public integer which we
+can call something like random full
+percent. Um so this is just when we're
+randomly filling the map. Um we want it
+to obey some sort of loose guideline of
+how much should be filled initially with
+wall. Um so this is a percentage. So
+let's just uh add this little command
+here where we can open square bracket
+and say range
+uh n comma 100. So now this integer can
+only be in the range of uh n to 100 when
+we're assigning it in the inspector. And
+uh let's also create a
+public
+integer
+uh width
+and a public int height.
+All right. So now I'm just going to
+create a start method. And inside the
+start method we can simply call a uh
+method we're going to create in a moment
+called generate map.
+And there will just be a void generate
+map.
+And to start with, all it needs to do is
+say map is equal to a new integer.
+And uh
+we just say that its size is width by
+height.
+All right. So if we go into Unity now,
+um on this game object here, we could
+specify a width and a height. So say for
+example 60 by 80 and you can see we can
+drag up our uh random full percent from
+not to 100. So just as a guess we can
+set it at about 45 for now. Um going
+back into mono develop
+let us
+now go ahead and create another void
+called random fill map.
+So I'd quite like to make this random
+full map uh method work based on a seed.
+So if we give it the same seed uh it
+will always generate the same map. So um
+let us create a
+public string seed and um
+can also make a public bool
+use random seed in which case we'll just
+generate its own random seed. uh each
+time. So in the random full map we can
+say if use random seed
+then we can just overwrite the current
+seed set it equal to I don't know what
+will change every time we can use maybe
+time dot time dot to string. All right
+there we go. And um we're going to want
+to create a pseudo random number
+generator. Well, we won't program one
+ourselves. We can actually use uh the C
+one. If we just say using
+system
+that will allow us to say system dot
+random and we can call this our png for
+pseudo random number generator. This is
+equal to uh I suppose we have to say new
+system dot random and it wants an
+integer seed. So we need to convert this
+seed string into an integer. So we'll
+just say seed.get
+hash code. All right. So that will
+return a
+sort of unique uh hash code for the for
+the seed. And now what we can do is uh
+we can do a little loop to go through
+each of the tiles in the map. So we can
+say for int x = not x less than
+uh x less than width
+x++
+and I'll just copy this quickly and call
+it y
+less than height
+and y+.
+All right. So now for each tile we can
+say map XY is equal to. So now we want
+to set it equal to either N or one. So
+let's say that if the uh if the pseudo
+random number generator it will it will
+give us we wanted to give us a number
+between n and 100 which we can do by
+saying um what do we call it pn
+uh pseudo random number generator I
+don't actually like this name really I'm
+going to call it uh something more
+sensible like pseudo random
+um pseudo random do next we can ask for
+the we can specify basically a minimum
+value and a maximum value. So we want
+something between n and 100 and uh if
+that is um if that is less than our
+initial full percent that random number
+then uh then we want to add in a wall
+and if it's greater than it then we just
+want to leave it as a blank tile. So um
+our condition is that it's less than our
+random full percent. Let's put that all
+in brackets. And we'll use this fancy if
+else notation by uh adding in a little
+um question mark. So if it is less than
+the random full percent, then we want
+the map to be the map at this tile to be
+equal to one. Otherwise, which we uh say
+by using a little colon, we want it to
+be equal to zero. And uh let's just make
+sure that I don't have any problems with
+my syntax. Everything seems to be fine.
+So we should now be having a map that is
+randomly filled up. So to check that
+this is rarely working as intended,
+let's create a ondraw gizmos method.
+And we can just say if the map is not
+equal to null,
+then I'm just going to copy this little
+for loop here. Um then for each of the
+uh
+for each of the tiles in the map we
+first of all want to set our color um
+say gizmos.c color is equal to
+um if the map at x comma y is equal to
+one then uh that is a wall tile so we
+can set it to color do black otherwise
+colon we can set it equal to color do
+white
+all right and uh let's create a vector
+three for the position of the gizmo so
+Um that would be we can call that
+position and that's equal to a new
+vector 3
+for the x coordinate. We'll take a
+negative width over two. Um
+and we'll add x. And just to make sure
+things are perfectly centered, we can
+also add 0.5.
+And for the y, we'll just leave that at
+zero. And for the Z uh negative height
+over two
+plus uh Y
+once again just plus uh.5.
+All right. So now we can just draw a
+gizmo at the position. we can say
+gizmosdraw
+cube
+and for its center we just pass in
+position and for its size
+um I guess we can just use vector 3.1
+close brackets semicolon let's go into
+unity and see if this is working
+probably want to go into top view
+um it
+not Clearly, I think the problem most
+likely is that I've forgotten to call
+this random full map from the generate
+map script. We could just do that. Let's
+try again. I'm going to go into top view
+and I'm also going to change from
+perspective to athographic.
+And let's have a look now.
+All right, it seems to be generating a
+nice map. And if we change the full
+percent up to say 80 or 78, you can see
+it uh it seems to have the desired
+effect.
+Change it down to something low like 16.
+Yep. I think we can uh pretty much say
+that it is working. Oh, and also since
+we haven't turned use random seed on,
+let me just put a seed in here. I'll
+just use my name Sebastian.
+And set this equal to 50. And let's see
+if we can make sure that this is giving
+us the same result each time. Uh it's a
+little bit difficult, but let's just
+choose a little spot. Um say over here,
+just memorize that. And if we run it
+again, it does seem to be generating the
+same shape. And obviously, if we click
+uh use random seed, it should generate a
+entirely different shape. All right, so
+this is our starting point. And now, as
+I was mentioning earlier, we want to run
+this through a couple of iterations of
+smoothing to uh actually get a proper
+cave shape out of this. All right. So,
+going back to our map generator class,
+um what I want to do is say that uh the
+the tiles around the sort of border of
+the map are always walls. Um because we
+don't want sort of holes in the edge of
+our map. Um it would look quite strange.
+So
+uh here we can say that if the uh if if
+x is equal to zero or x is equal to
+width minus one
+or
+y is = 0
+or y is equal to height minus one
+Then
+map XY
+is going to be a wall.
+And
+otherwise
+we do our little random thing. All
+right. And uh let me also just correct
+my butchered spelling of pseudo. It is a
+E before the U I believe.
+All right. Um so now we want to do a
+bunch of smoothing iterations. So let's
+create a void
+smooth map
+and uh in our generate map method we can
+do a little for loop for in i= 0 i less
+than uh I don't know five
+i ++
+um so I mean with this five as with
+really all of the values that we'll be
+using in the smooth map method um you
+can really just experiment with those
+because different values are going to
+give
+different types of uh of cave shapes.
+So, um yeah, you can really just play
+around with the values and with the
+rules and see what happens. Um so,
+anyway, I'm using five. So, I'm going to
+say smooth map and uh of course that'll
+be called five times.
+And inside of smooth map, uh let's see
+if we can steal this uh
+little for loop here. We're going to
+want to look at every tile. And one
+piece of information that we want to
+know is how many neighboring tiles
+uh does this tile have which are walls.
+So let's create a little method which
+can uh figure this out for us. We can
+call this something like get
+surrounding
+wall count. This will obviously want to
+know for which tile we want to get this
+information for. So we'll give it an int
+grid x and an int grid y
+and we can create an integer wall count
+which is equal to zero at the beginning
+and we want to do a little for loop. Um
+so we'll basically start um
+by creating a int. We can call this
+neighbor x is equal to grid x - one
+while neighbor x is less than or equal
+to grid x + one.
+Neighbor x increments by one. And I'll
+just copy this for the neighbor y. If I
+just select this and hit uh command r,
+can just quickly rename all of those.
+And just remember to change the grid X
+to grid Y as well. Of course, here and
+here.
+So, all this is doing, in case you're
+uncertain, is just sort of looping
+through a 3x3 grid centered on uh the
+tile grid X, grid Y. So, we're looking
+at all of its neighbors. And um of
+course when neighbor X is equal to grid
+X and neighbor Y is equal to grid Y then
+uh we'll be looking at our current tile
+grid X grid Y and we don't want to
+consider that. So we'll just say uh if
+neighbor x is not equal to grid x or if
+uh neighbor y
+is not equal to grid y
+then we know that we're not looking at
+our original tile.
+In which case we'll say wall count plus
+equals
+um
+map
+neighbor x and neighbor y.
+So if a map neighbor x neighbor y is a
+wall and is equal to one then our wall
+count will increase. And if it's an
+empty tile as you know it's equal to
+zero and well it will have no effect at
+all. um at the moment if if grid x was
+for example equal to zero then we'd be
+trying to get um well maybe x initially
+would be equal to -1 and we get all
+sorts of nasty errors. So we must also
+check that um
+let's see
+let me
+do this check over here if neighbor x is
+greater than or equal to zero
+and neighbor x is less than the width of
+the map
+and the neighbor y is also greater than
+or equal to zero. And finally the
+neighbor Y is also less than the height
+of the map
+then we know that we are safe inside the
+map and we can do that uh that
+calculation over there. Um, if this is
+an edge tile, in other words, we're
+trying to look outside of the map,
+then
+I just want to increase wall count by
+one. Um, just so that we sort of
+encourage the growth of walls around the
+edge of the map. So in the smooth map we
+can now say int
+uh let's call this neighbor wall tiles
+is equal to get surrounding wall count
+x y
+and now we can just make up some simple
+rules. Let's say that if the uh what did
+I call that neighbor wall tiles is
+greater than four
+then
+map x comma y is going to be a wall
+um else if the neighbor wall tiles is
+less than four
+then map x y is going to be an empty
+tile file and uh if it's equal to four
+then we'll just stay whatever it was. So
+let us see what this set of rules looks
+like.
+So let's um well hold on got an error.
+Um it looks like I'm not returning. Yes,
+I did forget to do that. At the end here
+just return wall count. Let's go back
+into Unity. Is that all? Yes. Let's run.
+Okay. So, we have a cool little map and
+um
+let us just
+where's Mon develop? Let's create an
+update method.
+And let's just say every time that we
+press the mouse input get mouse button
+down zero. Every time we press the left
+mouse button, we will generate a new
+map.
+Okay. Okay. So, I'm just going to change
+the width to say 128 and the height to
+uh 72 just so it sort of fits on the
+screen better. And let's play.
+And
+okay, we're getting a pretty nice cave
+shape. Um I think the random fill
+percent is a little bit high. Let's try
+setting that down to 45.
+And yeah, these cave shapes are looking
+much nicer. And um we can see what
+happens if we turn this down say to 32.
+We get this uh rectangular um type of
+cave
+which you know I suppose
+has got its uses. Um you might might
+want something like that. I don't know.
+Um
+and going past 50
+not so good. So probably the the range
+that you're looking for is somewhere
+between 40
+47.
+Um
+yeah, these are this seems to be sort of
+generating the best results. Um just as
+an example of uh how changing one of the
+rules can change the type of sort of
+shapes that you're getting. Um I'll
+change this from less than four to less
+than or equal to four.
+And now if we run,
+let's see,
+you can see that the the types of shapes
+are much sort of much more I don't
+really know how to describe it, but it's
+it's less sort of organic. It it looks
+more like it's
+got some sort of man-made elements to
+it, which is maybe something something
+one would like. Um anyway, so you can
+see how you can just sort of experiment
+with those rules and uh not just
+necessarily
+uh the values there, but you can also
+you can also go a little bit further
+like for example you could for the first
+couple of um steps you could do one set
+of rules and then
+um after a number of iterations you
+could change to a different rule set.
+And of course, you don't only have to
+look at the immediate neighbors, you
+could look at like instead of a 3x3
+grid, you could look at a 4x4 grid. Um,
+whatever. You can you can experiment
+with that if if you're interested. Um, I
+want to change this back to how it was
+um with less than four. So, just looking
+at these different shapes been created.
+Um, you can see that in some cases there
+are sort of these little isolated parts
+or um let's see if I can get another
+example. Here's a good example. The sort
+of like one block walls. Um, all of that
+we'll probably address in the next
+episode. Um, we might either decide to
+just delete these unconnected uh or
+rather disconnected caverns or we might
+connect them up with little automatic
+passageways. Um, so yeah, that'll either
+be next episode or maybe we'll look at
+the um at the marching squares first and
+and come back to that. I'm not sure yet.
+But um yeah, I hope you've enjoyed this
+uh this first episode. And um if you
+have any questions or suggestions either
+for this series or another series or
+whatever um yeah just leave a comment
+and I will see what I can do. All right,
+thanks very much for watching. Cheers.

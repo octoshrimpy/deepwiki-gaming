@@ -1,0 +1,62 @@
+everyone my name is art Indy and this is
+I've got your back I got a question from
+Samia yeah food in sorry I mispronounced
+that I think it's French but she was
+asking about this particular scenario
+where she has three characters and she
+wants to be able to control those
+characters alternatively depending on
+what she selects so one will be
+controlled and the other two will follow
+and if she hits a key then a different
+one will be controlled and there the two
+will follow she said she already has
+following code and so she was just
+wondering about how she could it change
+control between characters so here's
+what I came up with well not here
+actually let's go to here okay so here's
+the scene I have a note that's just I've
+just renamed it active managers to
+regular node added some code here I have
+a global variable and a bit of code that
+will alternate between values of 1 2 &amp; 3
+in my kinematic body for each one of the
+kinematic bodies I'm accessing the code
+from that active manager and then here I
+here I'm assigning it to a local
+variable and then depending on what that
+value is it will allow the the piece to
+either move or follow so really quite
+simple very straightforward hopefully
+this isn't too complicated you can look
+at it and take a picture if you need and
+here I'll look at this one again you can
+did not take a picture but freeze this
+you know what I mean
+and then each of these different
+kinematic bodies or the different
+characters they each have that exact bit
+of code again but with a different value
+so there's a red one and there's the the
+yellow one so depending on what you've
+tabbed through in this spot these guys
+will be able to access that value and
+then either give control to it or have
+it follow super simple super
+straightforward I don't think this is
+necessarily the best solution but it's
+just something that can hopefully get
+the ball rolling for you and get you
+going in the right direction and
+hopefully can benefit other people as
+well but my hope is that this was a help
+to you because I got
+hey thanks for watching you know what to
+do if you enjoyed it or want to see more
+and if you have your own questions about
+anything in the video that you think are
+too weird for anybody to ever make a
+tutorial out of then put it in the
+comment section and maybe I'll get you
+back

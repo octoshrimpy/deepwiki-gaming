@@ -1,0 +1,323 @@
+Super Mario Maker is finally here, which means
+the potential for incredible Mario levels
+has arrived.
+I predict that we’ll see nothing but the
+most ingenious levels by the creative minds
+who made them, right?
+Well, no actually, a lot of them are pretty
+bad.
+Just a lot of enemy spamming and near impossible
+tasks.
+Now I get the urge to want to do this, I mean
+sure, we all put a giant magikoopa on top
+of 3 Bowsers because it was fun, once,
+but one only has to boot up 100-mario challenge
+on expert mode to see the depth of sheer mayhem
+in these levels.
+At first I was disappointed, but it made me
+reflect on how hard game design actually is.
+We often take intuitively designed games for
+granted, but when a blank canvas is placed
+in front of us, it’s hard to know where
+to start.
+So today we’re going to talk about how to
+make a good Mario level: Tips &amp; tricks, and
+do’s &amp; don’ts.
+But there’s a lot to talk about, so I’ve
+enlisted some help.
+Say hi to CJ from What’s With Games!
+……..hey.
+…Alright…let’s dive in!
+You wanna take this first one CJ?
+Sure!
+First off, playtesting is an important part
+of making a great level.
+But you can’t just playtest the level yourself.
+As the maker of the level, you know exactly
+what you’re supposed to do and how you’re
+supposed to do it.
+Not everyone is you; in fact, no one is you.
+It’s pretty unlikely for other people to
+play your level the exact same way you do.
+That’s why feedback from other players is
+so important.
+It also might not be obvious to other players
+where they’re supposed to go next.
+Consider leaps of faith.
+This occurs when the player is forced to make
+a risky move due to lack of direction from
+design.
+These kinds of issues can easily be fixed
+in Super Mario Maker by using Coins and/or
+Arrows to direct the player.
+Coins are especially important when the player
+needs to land in a very specific spot.
+Players follow coins.
+If you make a trail of coins leading to death,
+you’re doing it wrong.
+It’s important to consider the power of
+coins and arrows in telling the player where
+they need to go.
+It’s important to playtest because your
+mind wont be the only one that will play the
+stage.
+I would even take it a step further and encourage
+you to draw out your levels.
+Yeah, like physically draw them out on paper.
+You’d be surprised how much more creative
+you get when you’re only limit is your imagination.
+The easy tendency would be to just start from
+the editor, ya know, cut out a step.
+But it’s harder to see the grand picture
+of your level when you’re only looking at
+it a screen at a time.
+Let your mind run wild with ideas, and then
+worry about the logistics of the actual editor
+once you have the whole level planned out.
+Let’s talk about something more specific:
+Lakitu.
+Err… is it Lack-itu?
+Man, I never know.
+Uhh, you know what, I’m just gonna call
+him Jorge.
+You don’t need me to tell you that putting
+an unfathomable number of Jorges at the top
+of the stage is a bad idea.
+However, it’s a bad idea for more reasons
+than you’d think.
+Most people just see this as an extremely
+hard and unfair obstacle, but it goes beyond
+that.
+If you design a whole level down here and
+the player somehow manages to defeat Jorge,
+they’ll usually be able to take his cloud,
+effectively rendering the rest of the level
+meaningless, whether it was designed well
+or not.
+The chances of the player managing to do this
+is just increased the more Jorges there are.
+If you do decide to implement Jorge into your
+level, make sure you place him in a reasonable
+spot so that the player can’t skip your
+whole level.
+Or perhaps you expected this, in which case
+you can reward the player for managing to
+get Jorge’s cloud by putting something up
+here.
+But keep in mind that the player still may
+have the opportunity to skip the level.
+Another reason people don’t like Jorge is
+because he’s unpredictable.
+In fact, anything random needs to be considered
+before you place it down in your level.
+If the player can’t replicate the same movements
+every time they play, it may not be as fun
+for them.
+I’ve seen levels where Bowser is just placed
+in as a regular enemy, but his AI is completely
+random.
+This can lead to unfair deaths, or even situations
+that are impossible some of the time.
+It’s fine to have a Bowser as a boss, but
+just keep the randomness in mind if you’re
+thinking of going crazy with it.
+Make sure there’s always a clear way out
+of any jam they might get themselves into.
+Sometimes in designing a level, you come across
+a segment that’s less about acting and more
+about thinking.
+I’m talking about puzzles.
+Puzzles shouldn’t be too easy nor too hard,
+though it can be a challenge to balance the
+two.
+In addition to this, puzzles should be satisfying
+to solve.
+Keep in mind that Super Mario Maker doesn’t
+allow you to create checkpoints, so if a player
+loses, they’ll have to start back from the
+beginning.
+Tying this into the Puzzles, designers need
+to recall that players may be forced to solve
+their puzzles more than once.
+and if the puzzle isn’t fun to solve more
+than once, this can quickly turn into a chore
+for the player.
+Puzzles should try to balance both intuition
+and skill.
+A boring puzzle isn’t fun twice.
+Take a look at this level here.
+You get to this part where you have to hit
+these Hidden Blocks to reveal a path upon
+which you can long jump.
+But if you lose later in the level, you have
+to go through the entire ordeal of hitting
+each block again.
+It can get monotonous.
+Isn’t that your level?
+Uhhh…
+Don’t worry about that.
+Hey, at least you used Hidden Blocks in a
+good way.
+In most Mario games, a hidden block is either
+used to create a new path (like this) or help
+the player reach new heights if they’re
+explorative.
+THIS is not a good use of hidden blocks.
+It’s not fun, It’s frustrating.
+And THIS is even worse.
+An inescapable trap is just bad design.
+It forces the player to restart, which should
+only be caused by the player’s mistakes.
+It’s artificial difficulty, not a true challenge.
+You can make a really hard level without being
+cheap about it.
+Now---it’s not a bad idea to reward the
+player for accomplishing certain parts of
+the level, but a designer has to keep in mind
+how some players may respond to having power-ups.
+Generally, power-ups will allow the player
+to take one or two extra hits before losing
+a life, but this can easily be exploited.
+For example, if you see this kind of obstacle
+in your level, a player may feel the risk
+isn’t worth it and might just stroll right
+through, taking advantage of the invincibility
+frames.
+This can be made worse by rewarding the player
+at the wrong times.
+For example, if you approach this segment
+with Big Mario and there’s immediately another
+Mushroom or Flower afterward, there’s no
+sense in acknowledging the challenge.
+Most players would just use the invincibility
+frames, essentially just circumventing the
+obstacle.
+The player’s primary goal is to beat the
+stage, not always to explore everything in
+it.
+You want the player to experience your level,
+not skip it.
+This might seem obvious, but another tip is
+to take queues from actual Mario games.
+Part of the reason we all love this little
+plumber is because his levels are beautifully
+designed.
+Most levels have a specific theme to them,
+and it will expand on that theme as you continue
+through the stage.
+It’ll increase in difficulty, normally ending
+with a final challenge, finishing strong - and
+not too long either.
+Keep your level to one major hurdle, not a
+marathon of them.
+Now, part of the reason I felt so invested
+in Mario Maker is because I actually created
+my own Super Mario World ROM hack way back
+in the day.
+I like to think it was challenging, but never
+unfair or frustrating.
+The goal was always clear, and normally had
+a gimmick or theme attached to each level.
+For example, in one stage you had to follow
+a bullet through the entire level and then
+use him for a massive jump with Yoshi at the
+end.
+Now, let’s say I wanted to recreate this
+level in Mario Maker.
+Let’s use this idea as a specific example
+of all the tips we’ve been talking about
+so far.
+Now, there’s a few differences between a
+Mario ROM hack and Mario Maker, a big one
+being the lack of information blocks.
+I would always put instructions for the player
+in these blocks in my ROM hack, but since
+they aren’t here now, we need to think about
+how to tell the player through gameplay.
+You could make the title hint at the objective
+– I’ve called this one Bullet Chasers.
+Placement of objects and good use of arrows
+and sound effects can tell the player if something
+is important.
+The bullet blaster is placed very prominently
+here at the beginning and I’ve placed arrows
+telling the player to wait, as well as a sound
+effect to catch their attention.
+The floor never goes away in this level until
+the very end.
+This is on purpose, so the player can’t
+interfere with the bullet at all, plus it
+makes the bullets actions fairly inconsequential,
+other than scrolling offscreen.
+The player needs to follow the bullet through
+an increasingly difficult stage until they
+reach a Yoshi – also prominently displayed,
+with a sound effect as well.
+Now the final challenge.
+A gauntlet of ice and enemies, piranha plants
+that Yoshi can walk on, and the final leap.
+I’ve placed coins to hint at the player
+what to do and when exactly to time their
+jumps.
+The goal is as clear as I felt I could make
+it, and you’re rewarded with some fireworks
+after completing it.
+I actually playtested this level you made,
+Sno, but I actually played it a little differently.
+Near the beginning, you put a goomba and a
+koopa.
+I found this as a natural opportunity to take
+the goomba with me, using him as a weapon.
+However, shortly afterward, we cross this
+sea of spikes.
+I can’t rush ahead, since I have to keep
+the bullet on screen, but now the gooma is
+a ticking time bomb before he wiggles free
+and damages me.
+By the time I reach the end of the spikes,
+I feel anxious--and ready to throw the goomba
+at the first enemy I see.
+And you know what?
+It felt awesome.
+It added a new layer to the already-urgent
+task of timing myself to keep the bullet on
+screen.
+It was really cool, Unintentional Good Design™.
+Hmm...Unintentional Good Design™. New show,
+coming this fall.
+You mean autumn.
+…..what?
+Finally, it’s easy to forget just how different
+each of the Mario Games are.
+For a series that’s often criticized for
+not adding new elements to the formula, Mario’s
+shaken it up quite a bit over the years.
+Super Mario Maker allows you to make levels
+in the style of 4 different Mario Titles:
+Super Mario Bros., Super Mario Bros. 3, Super
+Mario World, and New Super Mario Bros. U.
+Each game has it’s own special power-up:
+Super Mario Bros. gets the amiibo™ Costumes,
+Mario 3 gets the Leaf,
+Mario World gets the Feather,
+and Mario U gets the Propeller Shroom.
+Also, Mario U is the only one to have wall
+jumping.
+Be sure to use these differences to your advantage
+when crafting your level.
+As you can see, there’s a lot that goes
+into designing a stage for a platform game.
+Although there are heaps of levels that make
+me want to pull my hair out, I’ve seen a
+lot of creativity in the game as well.
+People are really thinking outside the box,
+and I really hope we’ll see even more ingenuity
+as more people try their hand at it.
+More than anything else, keep in mind that
+the player wants to have fun. Use that as
+motivation to design a level that you would
+have fun playing as well.
+Difficulty can be exciting and accomplishing
+if it’s done right, you just need to plan
+ahead to make it that way.
+Thanks for watching. Now go make something unique.

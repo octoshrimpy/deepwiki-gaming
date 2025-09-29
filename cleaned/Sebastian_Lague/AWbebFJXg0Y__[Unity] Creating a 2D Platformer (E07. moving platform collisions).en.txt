@@ -1,0 +1,297 @@
+hi everyone welcome to episode 7 So
+today we're going to be continuing our
+work on the moving platforms so the
+first sort of order of business is to
+get our passengers constraining to
+collisions while they're on a moving
+platform um at the moment if I just put
+an obstacle over here you can see it
+just goes straight through it and the
+reason for this of course is quite
+simply that uh we're moving our
+passengers with transform. translate uh
+when in reality we'd really like to be
+moving them with our controller 2D move
+function so
+um before we just go and start replacing
+all of these with controller 2D move we
+need to ask the question do we want to
+move our passengers before or after we
+move the actual platform now to answer
+this question Let's uh look at two
+scenarios quickly say in the first
+scenario the platform is moving down and
+our passenger is standing on top of the
+platform and we move our passenger first
+so we move the passenger down by the
+platform's velocity and it collides with
+the platform and stops moving and then
+next the platform moves down um and
+we've got a gap in between the two so
+obviously that's not correct um so then
+we'd want to move the platform first and
+then the player that makes sense but
+what if the platform is moving up now if
+we move the platform first and say it
+moves a lot in one frame suddenly the
+player is stuck and the player
+essentially falls through the platform
+so the answer to the question is really
+it depends on which direction the
+platform is moving so let's go back into
+our platform controller script and uh
+what we want to do is we no longer want
+to actually move our our passengers in
+in the move passenger method which we're
+going to now rename to something more
+appropriate like calculate passenger
+movement
+and we're going to create a new function
+um let's call this move passengers and
+this is going to take
+enable before move
+platform and what we'll do is we'll call
+that once before we actually move the
+platform so we'll say move
+passengers
+true and once afterwards move passengers
+false
+so instead of moving the passengers here
+we want to actually store the passenger
+movement so that it can be um performed
+inside of the move passenger method so
+let's create a struct for storing all of
+the relevant information we can call
+this uh passenger movement I
+guess and this will contain a public
+transform for the transform of the
+passenger a public Vector three for the
+desired velocity of the
+passenger um we'll want a public bull
+for whether or not our passenger is
+actually standing on the platform um so
+we can just call that I guess standing
+on
+platform and finally a public buol for
+whether or not we must move the
+passenger
+before the platform is moved so let's
+create a
+public Constructor so public passenger
+movement and it will take in each of
+these so transform we can call it
+underscore
+transform Factor 3 underscore
+velocity
+bu underscore standing on platform and
+the last one boore move before
+platform and now we just need to assign
+all of these transform equals underscore
+transform uh velocity equals underscore
+velocity standing on platform equals
+underscore standing on platform and
+lastly move before platform equals
+underscore move before platform all
+right we've got all of them so now let's
+create a list to store all of that in so
+list of Passenger movement can just call
+this our uh passenger movement I guess
+and each time we calculate the passenger
+Movement we want to set passenger
+movement equal to a new list of
+Passenger movement so now we want to
+replace each of these uh transform.
+translates with um adding a new
+passenger movement to the passenger
+movement list so we can say passenger
+movement.
+add new passenger movement and now we
+want to pass in all of the variables so
+for the transform that would be hit.
+transform for the velocity that would be
+a new Vector 3 um with push X and push
+y then we want to know if the passenger
+is standing on the platform now this is
+a vertically moving platform and the way
+we've set it up in the last episode is
+so that if it's moving up will cast Rise
+Up and thus obviously if it if it hits a
+passenger that means that the passenger
+is standing on the platform and if the
+platform is moving down then the rays
+are cast downwards and uh thus if it
+hits a passenger that means the
+passenger is below the platform so for
+this pool here it can be true if the
+direction Y is equal to 1 all right and
+finally do we want the passenger to move
+before or after the platform or if it's
+moving up we obvious Bally want as I
+explained earlier for the passenger to
+move first and the same goes if the
+passenger is below the platform and the
+platform is moving down so in this case
+that will be true all right let's copy
+that and replace this one over here as
+well um of course we need to think about
+these two variables again so uh this is
+a horizontally moving platform so this
+means the passenger is being pushed from
+the side so it's impossible that we're
+standing on the platform so we set that
+to false and we always want this to move
+before um the last one to replace is
+over
+here and in this
+case we've said the passenger is on top
+so uh this can be
+true and this is a horizontally or
+downward moving platform and if it's
+horizontal we don't mind which one goes
+first and uh if it's downward then we
+want the platform to move first so we'll
+set that to false all right so now just
+to test if this works or not lets to a
+rough implementation of our move
+passengers method so let's say for
+each passenger movement which we can
+call passenger in passenger
+movement if passenger dot move before
+platform is equal to before move
+platform
+then let's just say passenger.
+transform. get component of type
+controller
+2D do move with
+the passenger
+dot uh
+velocity all right let's see if that's
+working so upward
+movement still seems to be working let's
+uh shift F to follow and just increase
+the speed downward movement still seems
+to be
+working and as you saw there it collided
+with the uh with the obstacle so that's
+good um let's rotate
+this and put that
+here I'm going to make this move
+sideways let's try that
+cool that
+works and let's try one where it's being
+pushed from the
+side that also works so our
+implementation is basically working um
+there are two concerns the first is that
+we're doing a lot of get component calls
+and as far as optimization goes that's
+not the best thing in the world the
+other thing is that um if we now uh let
+me let me change this to a upward moving
+platform
+form in a number of cases we can no
+longer jump and this is because the
+passenger is being told that it's moving
+upwards so it's detecting collisions
+above it and it doesn't actually know
+that it's standing on something so this
+is where that variable standing on
+platform comes in because uh in our
+controller 2D um in the move method
+we're going to add in a
+bull standing on platform
+and by default we'll set this equal to
+false but um if standing on platform is
+true then we can say collisions. below
+is equal to
+true so now when we move our passengers
+we'll also pass in passenger do standing
+on
+platform and
+now we're once again able to jump
+all right so now for the first issue I
+mentioned with uh reducing the number of
+get component calls what we can do is we
+can create a dictionary so let's create
+a dictionary and we'll take in a
+transform as its key and a controller 2D
+as its value and we can call this our
+passenger
+dictionary and we can just set this
+equal to a new
+dictionary and now what we'll do is when
+we move the passengers we first want to
+check if we already have the passenger
+contained in our dictionary so if
+passenger dictionary do contains
+key passenger.
+transform well rather we want to say if
+it does not contain the the passenger
+then we want to add the passenger to the
+dictionary so passenger dictionary. add
+and the key will be the passenger
+transfer form and the value will be
+passenger. transform. get
+component controller oops controller
+2D and having done that now instead of
+getting the component we can simply say
+passenger
+dictionary with a key of
+passenger.
+transform move so by doing this we're
+ensuring that we only do one get
+component called per passenger okay and
+I've actually just remembered uh two
+other little things that we need to
+quickly address the one
+is uh similar to well very similar to
+the eror that we had before where the
+player was unable to jump uh except this
+time it's if we are being pushed from
+the side that we are unable to jump and
+the reason for this is that if we go
+down to where the horizontal moving
+platforms are being handled you can see
+that the push Y is set to zero which
+means that the passenger is never
+checking below itself and thus is not
+aware that it's actually on the
+ground so if we can just add a small
+downward Force just something like
+negative skin width will do the trick
+then this error should
+disappear okay cool uh the other thing
+is if we have a platform coming down and
+sort of crushing our player from above
+the way we've set it up is that the
+platform will just sort of move through
+the player as if it's in front of it or
+if you wanted you could change the Zed
+value and make it go behind it whatever
+you
+prefer but the point is that when it's
+inside of the player like this then our
+movement on the x- axis becomes a little
+bit uh strange as I'll show here you can
+see I I have immense difficulty moving
+and the reason for this is that in our
+controller 2D method where we're doing
+horizontal Collision checks if we're
+inside of a collision then our hit
+distance is going to be equal to zero
+and then if it's equal to zero where
+we're setting the velocity you can see
+that the velocity will be equal to
+negative skin width multiplied by
+Direction X resulting in a small amount
+of movement in the direction opposite to
+the input so what we'll do is we'll say
+if the hit dot distance is equal to zero
+then we want to to continue in other
+words just skip ahead to the next Ray
+and use that to determine the collisions
+all right so if we play now uh we should
+see that this issue has been resolved
+cool so that's everything for this
+episode and I'll see you in the next one
+cheers

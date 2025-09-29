@@ -1,0 +1,102 @@
+hey guys welcome to my new unity project
+for those of you who've been following
+the zombie game the reason why I've
+stopped that and I started this new game
+instead is just because when I started
+making this on began I didn't have much
+prior experience so the project soon
+became like cluttered and difficult to
+manage so um I was growing tired of
+working with that and I decided to be
+better just to start an entirely new
+game with all the experience that I've
+gotten from the zombie game so this game
+is a merging of two genres the
+first-person shooter genre and also the
+tower defense genre so um how it's gonna
+work is basically run this and this
+fairly small small piece of land and
+there'll be creatures sort of pouring in
+from all sides I haven't decided what
+the creatures are going to be yet they
+could possibly be zombies monsters
+aliens I don't know yet but basically
+there's going to be ten million of them
+obviously not all once but throughout
+the game ten million will come and you
+have to kill them all and you have to do
+so obviously without dying or letting
+them destroy something that is well I
+have not decided yet but yeah so the
+count in the top-left 10 which starts at
+10 million is obviously that and the
+number below that is the amount of
+points or coins that you have so that is
+the currency so you'll you'll be given a
+starting amount to purchase an upgrade
+to
+and there'll be three tables like this
+and you'll be able to upgrade them and
+with your starting funds you'll be able
+to purchase one upgrade and so you could
+choose a crafting bench such as this one
+and here you can press F to go into your
+build options and this takes you into
+the top down sort of the tower defense
+element of this game and here you can
+you can zoom in and out and just
+navigate this piece of land that you
+have and then there'll be a whole list
+of options here you know from fences to
+catapults that sort of stuff mostly wood
+and stone at the beginning so you can
+see here I can just click on the fence
+to UM and to create it and then I can
+hold down shift to snap it if I want to
+put them all in a line and I can rotate
+it and so let me just hop out of this
+mode to show you what this looks like so
+obviously this is just sort of impedes
+enemy movements of any of the creatures
+coming in will either have to break
+through this which will obviously take
+some time or go around it and so you
+know you're probably places like around
+your catapults and stuff to stop them
+from destroying them and then you can
+also build barricades which will be
+slightly more expensive than fences and
+they do pretty much the same thing
+except obviously they'll damage the
+enemies in the process so um you can put
+these down and you can see you've now
+got these barricades okay so the second
+bench you'll be able to create is the
+research bench now um you can press F
+just to go into your research options
+you can see this this menu is quite ugly
+at the moment I'm pretty much waiting
+for the new GUI system to come out
+before I really start making the menus
+look nice
+but yeah this is the basic idea you'll
+have a whole list of your research
+options here and the description of them
+on the side and then a buy option here
+so the first one you can choose is just
+a simple investment option you you know
+you put down sort of starting amount 250
+coins and then every minute you'll
+receive ten coins and then there'll be a
+whole bunch of others and then at the
+bottom they'll be your sort of
+technology upgrade so the first one is
+metalworking and that quite it's
+self-explanatory you know that unlocks
+metals and you'll then be able to build
+new stuff from your crafting table so
+that's what I've done so far thank you
+very much for watching if you have any
+any feedback or suggestions please leave
+that in the comment that'd be greatly
+appreciated good bye

@@ -1,0 +1,218 @@
+It’s no secret that I love Super Mario Maker
+and what it represents in terms of creation
+tools becoming more mainstream.
+The creativity from the community continues
+to impress me both from a design and player
+skill perspective.
+If you haven’t seen the Mario Maker 2 blind
+race from AGDQ a few weeks ago, it’s a must
+watch.
+But as cool as it’s been to witness this
+rise of fanmade creations spreading to the
+masses, I keep coming back to my first experience
+with making custom Mario content.
+Way back in high school I stumbled upon a
+program that let you edit and assemble Super
+Mario World in whatever way you wanted - long
+before Mario Maker, this was the OG:
+Lunar Magic.
+Let’s take a stroll down memory lane.
+The very first gaming content I ever watched
+here on Youtube was Proton Jon’s playthrough
+of Kaizo Mario World (which he mistitled as
+Super Kaizo World, it still says that to this
+day, I love it).
+If you haven’t seen his famous Special Stage
+2 video, you might have at least heard the
+memes that have spawned from it:
+“Move faster Pokey!”.
+Classic.
+Watching this today is a nostalgic jump in
+the time machine to a simpler era, but back
+then when it was new, this was revolutionary!
+I loved Super Mario World as a kid but had
+never seen something so brutal to play (and
+hilarious to watch).
+I had to get my hands on whatever allowed
+for such a chaotic Mario experience.
+With some digging, I downloaded the free program,
+Lunar Magic and also...uh...perfectly legally
+obtained a Mario ROM and emulator, and I was
+off to the races.
+Right away I was stunned at how easily you
+could move and modify the pieces of a typical
+Mario level - in fact it looks surprisingly
+similar to Mario Maker.
+Elements are split into 2 main categories,
+objects and sprites, and you can select them
+from a dropdown menu and right click to insert
+them into your stage.
+You can simply expand or contract lines of
+objects at will, and descriptions perfectly
+tell you what a sprite’s behavior will be,
+like swooping down 5 tiles, moving left to
+right, etc.
+Not only was it intuitive to learn but super
+enjoyable just to drag and drop various enemies
+in my stages as I imagined how Mario could
+get through the obstacles I was setting up.
+I found myself sketching levels in class and
+thinking about new hazards in my free time
+constantly - it was strangely addicting.
+You can even change the color palettes of
+the background, or totally customize the theme
+of your level and its music tracks.
+Where it easily beats out Mario Maker, however,
+is in the overworld menu.
+The entire map is at your disposal, and you
+can adjust what levels lead to where and what
+events happen as you complete stages.
+You can change any and all text, from level
+names to message boxes, and secret exits,
+one of my favorite aspects of Mario World
+are now limitless in their potential.
+For those that have always wanted to make
+your own full Mario game instead of just standalone
+levels, this program is a dream come true.
+Now of course, it does have its limitations.
+Although I said it’s easy to pick up, there
+is definitely more of a learning curve than
+the user-friendly interface of Mario Maker.
+You can’t just put a mushroom on a mole
+to make it bigger, and bullet blasters don’t
+work on their own, you have to also include
+a generator on top of it, but these are less
+of actual road blocks and more just understanding
+how to the logic of the program works.
+Perhaps the most irksome thing for me is that
+you can only place sprites and objects that
+are connected with your specific stages’s
+theme - so only ghost house, underground,
+or forest parts can be in the current area
+at the same time, otherwise they’ll just
+look like a jumbled mess of pixels.
+You can switch up the theme if you go through
+a pipe or door to a new location, but then
+you’re limited to that new set in there
+as well.
+Now there is a mod tool you can install to
+fix this, but more on that in just a minute.
+The last thing that was sort of a headscratcher
+is that you can’t edit boss rooms in Lunar
+Magic, I guess the code for them is too complex,
+it just doesn’t even render.
+But, oddly enough, you do have the ability
+to edit the Lemmy and Wendy boss fights specifically
+because they’re in actual rooms loaded from
+the ROM instead of these weird black special
+areas, lots of interesting little quirks here.
+These downsides certainly made me appreciate
+how effectively Nintendo turned the slog of
+programming a video game into a fun and simple
+activity that even a child could comprehend
+with Super Mario Maker - there’s no doubt
+that will always have wider appeal for the
+average gamer.
+But the thing is, because Lunar Magic is free
+and on personal computers, there’s no possible
+way Nintendo could compete when it comes to
+the modifications and personalization that
+people have come up with.
+Lunar Magic has been out since the turn of
+the millennium but its still thriving to this
+day, and in fact may be more popular than
+ever.
+Over the years, we’ve seen mind boggling
+rom hacks that input their own custom visuals,
+music from other games ported to the Mario
+World soundfont and even different character
+models or bosses to create a completely unique
+experience that’s somehow still in that
+same engine we know and love.
+Lunar Magic’s issues are no match for someone
+with a little coding experience.
+It seems like the limit with this game will
+never be reached, and the best part is, because
+the community releases patches for the original
+rom and not actual roms themselves, it is
+100% legal and there’s nothing Nintendo
+can do about it, despite their desire to shut
+down anything that resembles their IP made
+from fans.
+In fact I’m almost positive this is why
+Mario Maker exists in the first place, they
+realized if they can’t beat ‘em, might
+as well join ‘em and make a few bucks in
+the process.
+SMWcentral.net has become the hub to share
+anything and everything Mario World, from
+full hacks to tons of Lunar Magic resources
+and even message boards to discuss tips and
+tricks.
+When I first discovered this program back
+in high school, I made a rom hack called Mario’s
+Worst Nightmare, and it was terrible.
+There’s barely any coherent level design
+and has lots of editing no-no’s such as
+stacking munchers on top of each other, and
+not having any checkpoints.
+Much like Proton Jon way back in the day,
+I just used savestates and made it as hard
+as I possibly could.
+So now, with a much newer outlook on how to
+create and with more tools than ever at my
+disposal, I’ve decided to rebuild my hack
+with a fresh coat of paint and a lot more
+care and detail.
+The things that I thought would be impossible
+to figure out, like adding in new songs, editing
+the map and title screen or implementing an
+instant-retry system are incredibly easy to
+figure out with the help of tutorial videos
+and simple guides on the website.
+And I’m having that unbridled joy of creating
+something special all over again - there’s
+nothing like it.
+I guess my point is that there’s never been
+a better time to dive into Lunar Magic if
+you haven’t given it a go yourself, or even
+if you have, the resources are constantly
+evolving and improving to make creating that
+much easier.
+And what I think is the coolest part to come
+out of all of this, is the passionate community
+that has spawned around Kaizo Mario specifically,
+the unbelievably hard versions of hacks that
+push our little plumber to the maximum amount
+of pain imaginable.
+It seems like the players have only gotten
+better as games have become increasingly harder
+over the years, and I’ve always had a blast
+watching it, but I decided at the start of
+2020 that I wanted to get good at playing
+them too.
+So I’ve began learning tricks and playing
+through beginner hacks myself, and while I
+still have a long way to go, I am loving how
+much I’ve improved already.
+But I’ll save that story for next time - we’ll
+go through my entire Kaizo Mario journey to
+highlight exactly how much skill it actually
+takes to get through some of these hacks.
+So buckle up, because my hands hurt so much
+you guys its sooo stinkin’ hard.
+If you’ve played a Super Mario World ROM
+hack, which one is your favorite, and why?
+Or if you’re a sane person and just like
+watching other people play them, do you have
+a favorite streamer or let’s player that
+specializes in this stuff?
+Let me know in the comments below, and let’s
+talk about it.
+My only goal today was to show that when you
+combine the imagination of unbelievably creative
+fans and the versatile means to bring that
+vision to life, the result is truly something
+magical.
+I’ll see you guys next time, stay frosty
+my friends.

@@ -1,0 +1,91 @@
+hey stick around I'm going to show you
+how to create a crazy-cool custom cursor
+and I'm done a liberating maybe
+hey everyone my name is art indy and
+this is another Godot game engine
+tutorial and this time I'm showing you
+one of the more useful things that I've
+learned and that is how to marvelously
+mess with the mouse
+actually I'm going to change the order a
+little bit on this one I'm going to show
+you the how to do it first and then show
+you why it can be useful to know after
+you're going to need something that
+you'll be changing the cursor to for
+this example I'm going to be making a
+sprite if you make your own thing be
+sure that it's obvious where the actual
+place you are cooking is if it is cursor
+styled then that will be in the upper
+left hand corner like all the way or in
+the very center of your sprite depending
+on the position of your cursor and if
+you're making crosshairs it should be in
+the center
+can they you're gonna go to your seen
+node and you're gonna add some script
+and just delete all this garbage that
+you don't need on the outsides are there
+and the following bit of code you're
+gonna put in the ready function because
+the ready function is run once just to
+set up the scene and you're gonna put
+input dot set mouse mode feel free to
+use the drop-down auto fill it's very
+useful glide Godot has that set mouse
+mode brackets input for the capital i
+dot mouse mode hidden and you can see
+all the drop-down options right there in
+the auto fill close brackets now the
+mouse is still there it's just invisible
+if this is all you were trying to do
+then congrats you have achieved success
+import your sprite and add it as a child
+node to the scene node open the seam
+node script the one you just created and
+add a process function this type of
+function will run every frame of the
+game rather than just once like the
+ready function inside this function you
+will type the dollar sign this allows
+you to access the attributes of child
+nodes type in the name of the sprite you
+just added dot position because we want
+to change the position of the sprite
+every frame of the game and now we will
+assign the sprite the position of the
+mouse like this the sprites position
+will be equal to whatever the mouse
+position is currently
+be sure to set the correct offset
+depending on if your custom cursor is
+sent a top left-hand corner or if it's
+centered like crosshairs once you have
+that finished you're all done but now
+I'm going to show you some reasons why
+it's useful to learn all of this first
+there's the obvious reason you have a
+custom cursor now and you don't have the
+tackiness of the regular one second this
+line of code is great for debugging for
+example when I was making shadows I
+wanted to make sure it was working and
+see it in action in-game rather than
+adding all the code needed to move
+something around with the arrow keys or
+something I could just add this bit of
+code and quickly be able to move the
+light around with my mouse plus with
+some creativity you can add a lot to
+your game and with this excellent
+entertaining exhibition of Education
+hey thanks so much for watching if you
+enjoyed it you know what to do I love
+feedback so feel free to leave a comment
+or even shoot me an email
+I'll you can take criticism whatever it
+is if there's anything you'd like for me
+to learn so I can make tutorial on it
+please let me know thanks so much and
+I'll see you next time

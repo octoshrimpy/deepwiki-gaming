@@ -1,0 +1,425 @@
+rng or random number generation
+is a topic of contention among gamers
+for some it allows for epic comebacks
+and awesome surprises
+for others it cheapens games reducing
+the amount of agency you as a player
+have
+so how can such a simple idea be used to
+make
+or break a title and what does the heat
+death of the universe have to do with it
+to help me understand that let's take a
+look at an awesome game
+that sees you controlling a ragtag squad
+of heroes as they journey across the
+world fighting an alien menace with the
+help of an omniscient commander
+i'm talking of course about into the
+breach into the breach is a new strategy
+problem game from the creators of ftl
+and it's earned a lot of praise because
+it deals with so-called
+perfect information what does that mean
+well perfect information is having
+complete access to what's going on in
+the game at all times
+it also means that the game has
+deterministic gameplay
+all of your mechs will always do exactly
+what you tell them to do even if that
+means making a mistake
+in into the breach you know when enemies
+are going to spawn what attacks they're
+going to do
+what order things will resolve in yeah
+you get the picture
+essentially there's really little to no
+surprises
+everything you need to know is
+accessible at all times
+this means that into the breach is a
+game with its sole focus
+not on skill or really even strategy but
+on our knowledge of the game systems and
+how best to optimize them
+you've got all the time in the world to
+plan out your moves and with perfect
+information from turn to turn
+there's no real guesswork involved
+however in order to display a complete
+informational picture
+a game needs to be pretty simplistic in
+a great article on rock paper shotgun
+justin mart and matthew davis talk about
+how they had to ditch a lot of otherwise
+interesting mechanics
+because they'd be impossible to convey
+easily ma says
+our requirement that the player has to
+understand what's going on in any
+situation
+restricting our game design options
+considerably this meant ditching
+potentially cool ideas like attacks with
+radial effects
+attack cones and a middle ground between
+projectiles which fly through enemies
+and artillery which fires over adding
+any of these options
+made the game impossible to pass easily
+and led to players making mistakes or
+getting confused about how certain
+interactions worked
+compromising the optimizationable nature
+of the game into the breach
+despite having a lot of options is quite
+mechanically shallow
+the status effects are all very
+straightforward mechs have a small set
+of available actions
+and most if not all weapons are just
+variations on the core
+punch shoot blast trifecta of weapons
+you start the game with
+by introducing more complex mechanics
+and interactions the team would either
+have to obfuscate some information
+or introduce mechanics with random
+elements both of these changes would
+increase the
+informational entropy
+which is significantly less cool than it
+sounds
+entropy as anyone who's done high school
+physics will know
+is the gradual progression of a system
+towards chaos
+informational entropy is an idea
+developed by mathematician claude
+shannon
+who says that the more information there
+is in a system the more random and hard
+to predict it becomes
+let's take the example of say rolling a
+d6
+there's going to be a bit of
+informational entropy in this system
+because there's six possible results
+and it's pretty much impossible to
+predict which face is going to land on
+however six results is easy to get your
+head around
+rolling 10d6 on the other hand has the
+potential for 50 different possible
+totals
+and over 60 million possible
+configurations of die
+there are more things happening in this
+system as such it's harder to predict
+exactly what the result will be
+a higher level of entropy even in
+problem games like into the breach or
+opus magnum
+there's still informational entropy the
+unknown in these games comes in exactly
+how to piece together the information
+you have to get the desired result
+i might have all the ingredients i need
+to make this sword alloy but the hell if
+i know the most optimal way to do so
+and thanks to the three different scores
+opus magnum gives
+there's probably no single best answer
+this of course begs the question
+what is the source of entropy and into
+the breach and does that mean it doesn't
+actually have perfect information
+for all the talk of it being a fair game
+into the breach actually has quite a lot
+of hard to predict or
+outright random mechanics what items are
+available in shops
+where and what kind of bugs are going to
+emerge from the ground and what kind of
+moves the becca gonna make on their next
+turn
+it's impossible to predict or really
+control any of these things
+and they all contribute to the
+informational entropy of into the breach
+but why include these systems at all in
+a game that's trying to be as
+straightforward as possible
+well the game kind of wouldn't work
+without them
+for example if all vec moves and spawns
+were planned out beforehand and didn't
+react to changes in the game state
+it'll be impossible to represent
+visually and trivial to break their
+programming
+the game needs to be able to react on
+the fly to your actions in order for the
+game to be playable
+same with stuff like the time pods if
+they were completely known quantity
+beforehand
+you'd know what was in them where they'd
+land and so there'd be no fun in picking
+them up
+no interesting tactical decisions
+because it'll be so simple to optimize
+the fact that it's partially random
+makes the mechanic interesting
+all games have some degree of
+informational entropy in starcraft
+you're massing marines or morphing
+muters
+but the fog of war prevents you from
+building the exact counter to whatever
+your opponent is doing
+without it a lot of the strategic depth
+would vanish of course
+the biggest source of entropy in
+starcraft as in any competitive game
+is the mystery of whatever's going on
+inside your opponent's head
+same with immersive sims sneaking around
+and messing with systemic mechanics
+wouldn't be any fun if you knew
+precisely how every single part in the
+puzzle box that is each level would
+interact
+games are made entertaining because
+there's stuff we don't know when
+experiencing them
+whether that's the best strategy the
+optimal path or what's waiting for you
+around the corner
+and if you want to get a bit
+philosophical about it the only reason
+why anything is fun is because there's
+things we don't know
+so if all games have entropy or some
+degree of unknowability
+how can we shape that chaos to create a
+unique experience
+well we do that by controlling the
+variance in games
+variance is the scope of possible
+consequences for your actions
+good bad or somewhere in between unlike
+informational entropy which is all about
+how much unknowable material there is in
+a game
+variance is concerned solely with chance
+some game mechanics have negative
+variants
+like catching a pokemon in well pokemon
+either you get the expected result or
+you get a worse one
+in this case failing to catch the little
+bastard there's no potential upside
+goody huts in sibmer's civilization are
+an example of positive variants
+they're always going to contain
+something useful incentivizing early
+exploration
+whilst you might not always get what you
+want you'll never be punished for
+getting one
+there go positive variance into the
+breach
+isn't a 100 mathematically solvable game
+but
+several cool design decisions influence
+the impact that luck has on your
+decision making
+and if anything tip the odds slightly in
+the player's favor
+many roguelike games have randomly
+generated maps and objectives
+but into the breaches maps are actually
+handmade
+this prevents any massively unfavorable
+layouts from dooming your run
+the maps are designed so as to never
+include buildings in a corner shape for
+example
+because if a melee vet got stuck in
+there it'll be nearly impossible to
+dislodge or kill them for most mechs
+without incurring building damage
+speaking of building damage
+there's a chance for buildings to resist
+an attack outright and it's another bit
+of randomness
+but it's a random mechanic with positive
+variants the expected result of an enemy
+attacking a building
+is that it takes damage but there's a
+chance for them not to take any damage
+at all if you're lucky the loop from
+time travel pods works the same way
+you're guaranteed a power core which
+makes them more than worth going after
+but with the extra possibility of a new
+weapon or a pilot to give you a helping
+hand
+there are other safeguards in place to
+reduce variants too
+enemy spawns and attacks are random but
+if they're around 6 or so attacking back
+on the field
+the remaining ones will only move and
+not attack and the number of enemies
+spawns will be reduced
+because of the high degree of control
+you have over the main gameplay loop
+however
+you never feel as if you've cheated or
+lucked out that all of your failures
+were your fault
+and can be learned from high levels of
+variance doesn't have to be a bad thing
+in fact in many ways it can increase the
+depth of a game
+nowhere is this more clear than in
+tactics games like fire emblem
+now anyone who's played these sorts of
+games before has had their fair share of
+[&nbsp;__&nbsp;] moments
+randomized stat boosts meaning
+characters sometimes don't improve when
+they level
+misses on your soldiers the infuriating
+list goes on
+fire emblem is a game with very high
+both positive and negative variants
+take just using a weapon it has a chance
+to hit a chance to crit
+and of course the enemy's counter-attack
+can do either as well that's not
+including the various character-specific
+abilities
+that also activate randomly but
+crucially
+fire emblem lets you use your skill and
+knowledge to control that variance
+you can use weapon counters to improve
+the odds level up your squad then give
+them better gear to improve your results
+and so on unlike into the breach which
+has low levels of informational entropy
+and variance
+fire emblem has high levels of both but
+is still a rewarding tactical experience
+and a much more complex game another
+example is my long time favorite
+x-com where things like cover give you
+massive bonuses to dodge attacks
+incentivizing that you play smart and
+flank enemies or get rid of their
+protection to increase your odds of
+scoring a hit
+of course the enemy is trying to do this
+too leading to an awesome back and forth
+that wouldn't exist without
+percentage-based chances to hear
+sometimes though games have too much
+variance
+and you can really see the effects of
+that in ftl the previous game from the
+creators of into the breach
+now i really like fdl but there is a lot
+of chance in this game
+and not very many ways of avoiding it
+you're guaranteed to encounter random
+effects
+ships and quests as you journey through
+space but there's no real way to predict
+which one you'll get
+or what the randomly determined rewards
+or penalties will be that would be fine
+but there's no real way to influence
+what you get
+with the exception of a few dice rolls
+you can just skip by having the right
+crew or equipment
+in this one run i did i was doing pretty
+well with what is admittedly a really
+bad ship
+but when i ran into this random event
+that led to me getting bored by a bunch
+of angry dudes
+there was nothing my pity little squishy
+zoltans could do to defend themselves
+and my run was over just like that ftl
+is a fun game for sure
+but losses and victories can come out of
+nowhere with little to no real input
+from the player
+this makes the whole experience
+unsatisfying and kind of arbitrary
+feeling
+unfortunately reducing variance isn't a
+quick fix either
+blizzard decided to completely eliminate
+the variance in magic the gathering's
+manner generation system when they made
+hearthstone
+instead of having to draw and play lands
+of a certain colour mana is generated
+automatically
+this certainly makes the game more
+approachable and less random but it
+completely eliminates a lot of the
+nuance of the mechanic
+colours in games like magic the
+gathering and eternal require you to
+commit to them
+and can also be mixed and matched and
+the choice to commit to a colour and
+pick the right lands can make or break a
+deck
+hearthstone classes on the other hand
+are a necessary evil to prevent people
+from picking the best cards in a slot
+because there's no restriction on
+casting them a factor that ultimately
+stems back to blizzard removing the
+variants from their mana system
+looking at all these examples one thing
+is clear unknowable information will
+always exist
+but by letting players manipulate chance
+using their own skill and knowledge
+variance becomes less of a downside into
+the breach is not a game with zero
+chance
+it is not a game with perfect
+information what it is
+is a game with an excellent handle on
+the subtleties of entropy and variance
+by coming to terms with these factors
+and using them to its advantage
+into the breach manages to feel
+completely fair whilst also
+certainly helping the player out and
+it's for this reason
+that i feel completely confident in
+saying that this game is total [&nbsp;__&nbsp;]
+i mean just look at this level how am i
+supposed to do this huh and there's like
+60 million aliens here and i've got
+three dudes
+it's impossible to do it's gonna take a
+million building damage and it's like
+this game doesn't want me to win i mean
+like
+how is this game even remotely felt i
+just i hate it you know i might as well
+play ftl because
+so
+you

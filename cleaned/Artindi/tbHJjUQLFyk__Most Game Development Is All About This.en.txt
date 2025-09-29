@@ -1,0 +1,159 @@
+they say when your game is 90 complete
+you are really only 10 of the way there
+this is super true i've been polishing
+my game for about two months now and
+still have way more to do you might say
+this is a long time but i also had a
+month-long art event in may to host and
+i moved a few weeks ago as well but
+every layer of polish makes void titan
+feel that much better void titan is a
+game where you play as an elite soldier
+tasked with stopping massive rogue
+terraforming machines by collecting and
+crafting the necessary items all while
+staying ahead of a massive death wall
+that is the void titan so not terribly
+complicated though now that i had the
+core gameplay in place i still needed
+some sort of tutorial regardless of
+complexity so i made five training
+levels that must be played in order and
+each will progressively teach you how to
+collect these six types of matter needed
+to craft items in the game this way
+recipes will be unlocked slowly and keep
+the player from feeling overwhelmed with
+information and for those players out
+there who really just don't like
+tutorials i added an option to skip all
+the tutorial levels so you can get right
+into the meat of the game but can always
+return and play them later i'm pretty
+confident the tutorial is balanced and
+instructive because i even had my sister
+who is very much on the noob end of the
+player spectrum because she doesn't play
+any video games at all playtest the
+tutorial and she quickly learned how to
+play the game and gave me a mountain of
+helpful feedback with the dreaded
+tutorial resolved in a satisfying way i
+buckled down and started improving
+everything i could i updated sprites
+added effects lights and actually
+finished drawing and animating the
+player character jarek varon including
+some cool changes to how the matter
+cannon looked and felt no longer
+attached to his back but instead
+floating over his shoulder and sending
+matter wirelessly to his pack i also
+came up with a design for the void titan
+although it is subject to change and i
+added many ease of life features that a
+player is only going to notice if i
+didn't add them such as the ability to
+walk up one block high slopes or click
+and drag functionality for sorting
+recipes kind of funny how there are so
+many things in video games that we don't
+even realize are there but notice as
+soon as the dev forgets to add them then
+i also added just a bit of screen shake
+i also improved all the menus due to the
+game being pixel art i found many of the
+menu items looked really grainy so i
+doubled the sprite size of all the ui
+then halved their size in the engine
+might sound a little confusing but it
+resulted in cleaner lines and clear text
+and i added a tooltip screen that pops
+open if you hover over any ui elements
+in the game it needs some spell checking
+and drafting perhaps some images too but
+i have it in place and working so we'll
+just take an afternoon to get all the
+content in there then with the help of
+my friend robot i've continued to
+improve the terrain generation
+effectively tripling the distance you
+can travel before there is a drop in
+frame rate now it's kind of a shortcut
+but also a good game design choice but i
+plan on having a message pop up if you
+get too far ahead of the void titan the
+idea being that if you are too far ahead
+then you might stray out of its pathway
+making it impossible for you to get back
+in front of it or something like that
+yeah i know it's a 2d world and that
+shouldn't be possible but just pretend
+it's not this way whatever lore friendly
+excuse i give it will force the player
+to remain close enough to the void titan
+that they will always feel the pressure
+of it looming closer and closer the nice
+side effect of this is it would also
+keep the player from getting too far
+ahead to cause any lag but even with
+that i will continue to work on ways to
+reduce lag anyway if you haven't noticed
+i decorated the home space probably my
+favorite improvement because it looks so
+awesome and because it looked so great i
+plan on having all the blocks you can
+build with in your building space
+reflect this cool look to some extent
+and each player will be able to
+customize and personalize all day as
+long as i can afford it of course
+because this is my first commercial game
+i plan on releasing a free public demo
+so i needed to come up with a way to
+provide a feel for the game without
+giving away the whole experience after
+several weeks of brainstorming i settled
+on an alternate mission that changes the
+goal from killing the void titan as fast
+as possible to delay the void titan for
+as long as possible within a time limit
+this way you would still get the thrill
+of being chased down by a massive
+killing wall but wouldn't get the full
+satisfaction of killing it not only
+would this provide a great alternate
+mission for the demo but it expands the
+playable missions in the full game so if
+you enjoy this type of mission you could
+always choose to play it even if you
+have the full game it's just a little
+extra content that i think is well worth
+it anyway i also plan on making some of
+the earnable recipes purchasable in the
+demo but keep most of them available
+only in the full game that combined the
+limited delay mission will provide a
+great space for you to get the feel of
+the game without giving the full game
+and experience away speaking of recipes
+i'm going to be spending the next few
+weeks working on adding as many fun
+recipes as possible as mentioned in the
+last devlog these recipes will hopefully
+change the way a player approaches each
+mission giving them new options to
+explore and something to work towards
+right now i'm planning on making a
+device that will dig very quickly
+straight down to help you get to some of
+that harder to reach matter and perhaps
+some blocks that will auto fill in gaps
+forming a bridge if you have any
+suggestions for cool recipes or
+craftable items for the game as always i
+would love to hear your ideas i'll let
+you know when the steam page goes live
+it's in the works right now but
+otherwise thanks for watching and have a
+beautiful day

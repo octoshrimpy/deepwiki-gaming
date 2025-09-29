@@ -1,0 +1,237 @@
+in this video we're going to have a look
+at creating obstacles and how to make
+things happen when two objects Collide
+also before we jump into the tutorial I
+have a quick update for you guys I'm
+really glad that feedback on this Series
+has been so positive so far I'm having a
+blast making it if you don't follow me
+on social media when you're watching
+this video I'm actually on my first
+vacation for a very very long time
+because of that the recent videos and
+the next ones are all scheduled I really
+tried to fit in all of the blanks while
+I was gone but unfortunately I had to
+skip a video that means that this
+witness day that will be no new video
+however there will of course be another
+how to make a video game this Sunday all
+right enough rambling let's get started
+so if we select our player we can see
+that we currently have a player movement
+script and we could definitely go ahead
+and add our Collis code to this script
+as well but to make things easier to
+understand let's go ahead and create a
+separate script let's hit add component
+and let's call it something like player
+Collis hit new script select C and hit
+create an ad let's double click the
+script to open it up in Visual Studio
+let's delete the two using tags up here
+and both the start and the update method
+so add add code to colliding objects in
+unity is actually really easy to do just
+like start and update Unity has created
+a function with a specific name that is
+called Whenever two objects Collide
+let's write void just as we would do
+with start and update and then write on
+collision enter make sure you to use
+capital letters the same way that I do
+and that you spell this in the right way
+if you do this wrong Unity is not going
+to throw an error it's not going to
+complain in any way but it's just not
+going to be working we can then open and
+close some parentheses and some curly
+brackets this now means that whatever
+code replaced within these two curly
+brackets will be called whenever this
+object collides with something so if we
+save this and go back into Unity we can
+add our player Collision script to
+whatever object we want as long as the
+object has a rigid body and a collider
+we can be sure that this code will be
+called so to test this let's just go
+ahead and throw a debug.log statement
+that says we hit something let's save
+this go into unity and hit play and you
+can see now that right off the gate a
+message displays in our console saying
+that we hit something and you might
+think that's a bit weird because we
+don't currently have any obstacles in
+our scene but you need to detect
+collision between all objects so what we
+actually hit here is the ground so when
+we hit play and our player falls down
+this message is displayed so let's try
+and add an obstacle to our scene we can
+go over here in the hierarchy right
+click go 3D object and then Cube we can
+then reset the transform of this object
+let's move it forward a bit let's put it
+at one on the y- AIS hit F to focus on
+it and we can see that it's standing on
+our ground it's currently totally white
+so let's go into our project panel right
+click go create material and this one is
+going to be our obstacle map we can make
+this a bit darker and we can drag it
+onto our obstacle we can also consider
+turning down the smoothness you will
+notice the preview down here changing
+the higher the smoothness the more light
+will bounce off the surface let's just
+leave that at zero we can now take this
+cube move it forward a bit more and give
+it a scale on the x-axis of about two we
+can rename it to something like obstacle
+and you will notice this right away has
+a box collider so all we need to do is
+add a rigid body as well we can go ahead
+and increase the mass a tiny bit this is
+a bit bigger than the cube so let's set
+it to something like two and that should
+be all the settings we need to configure
+now if we go to our console clear all
+the stuff we have in it and hit play we
+should see that we both collide with the
+ground and the obstacle object however
+we need a way of keeping track of what
+we hit because we don't want this to
+trigger whenever we hit the ground to do
+that we go into our script and we tell
+Unity we want some information about
+what object we hit we can do that by
+inserting a bit of code Within These two
+parentheses let's write Collision this
+lets Unity know that we want to gather
+some information about the collision and
+then we need to give that information a
+name again we can choose any name we
+want here I'm just going to type
+Collision info then down here instead of
+Simply writing we hit something let's
+display what we hid to do that we can
+replace our text with Collision info we
+then use the dot to access different
+parts of this information you can see
+that we can get information about about
+the contact points between the colliders
+stuff like the impact Force sum and
+other handy parameters the most
+important one for us is that we can get
+info about the collider we hit so let's
+write dot collider and again we can type
+Dot and we'll get all of the information
+about that collider here we can access
+the rigid body of our collider the
+material of our collider or just display
+its name so by accessing the collider
+within Collision info and the name
+within the collider we should Now
+display the name of whatever we hit
+let's see if this works in unity let's
+hit play and we should see that it first
+shows ground and then obstacle this
+makes it really easy for us to have
+different stuff happen depending on what
+we hit we could write if Collision info.
+collider do name is equal to obstacle
+and remember to put this within
+quotation marks let's then open and
+close the curly brackets and now
+everything we write Within These two
+curly brackets will only happen if the
+name of the collider that we hid is
+obstacle let's see if that works let's
+write a debug.log statement here saying
+we hit an obstacle again let's save this
+head back into unity and hit play and
+you can see nothing happens when we hit
+the ground but as soon as we collide
+with the obstacle it displays a message
+in our case it actually displayed two
+that's because we had two quick
+collisions with the obstacle it was hard
+to see with the ne R but Unity actually
+detected it however most of the times
+we'll only see one one thing that we
+should correct about this piece of code
+is that checking for an obstacle name is
+not the best way to go about things if
+you create a larger game you can quickly
+have hundreds if not thousands of op
+objects in your scene and searching
+through all of them can be really taxing
+on the computer it also means that if we
+were to go ahead and rename the object
+our code would no longer work a much
+better way to go about things is using
+tags tags can be used to group objects
+together so our case we could Mark all
+of our different obstacles with an
+obstacle tag to do that we go up here
+where it says tag we click untagged and
+you can see the different tags created
+by unity automatically we need to go
+ahead and add a new one hit the plus
+sign to create a new entry and let's
+call this one obstacle we can then
+select our obstacle object and change
+the tag to obstacle then in our code
+instead of checking for the name we'll
+check for tag this is much better
+because it allows us to create a bunch
+of different objects and as long as they
+share the same tag we can configure them
+in any way we want so let's just make
+sure that this is working by hitting
+play and indeed it is of course
+displaying a message in the console
+isn't very exciting what you should
+probably do is add some kind of end
+screen or maybe just restart the those
+are great things to add but it's enough
+for a separate video instead let's make
+sure to disable our players movement
+because right now when we hit the object
+we actually just keep flying instead we
+can simply go in through script and turn
+off our player movement script to do
+that we need to have a reference to a
+player movement script let's go into
+visual studio and before our function
+let's add a variable let's type public
+then the name of our script which is
+player movement and then we need to give
+the variable a name in our case let's
+call it just movement when we now save
+this and go into Unity we can see that
+there's now an empty slot here so by
+simply dragging our player movement
+script into that slot we've now created
+a reference from the player Collision
+script to the player movement script and
+we've called this movement now in our
+code we can replace our debug.log
+statement with movement do enabled and
+we can set this to false again let's
+save hit play and hit an obstacle we can
+now see that our player movement script
+turns off so that was pretty much it for
+this video If you enjoyed it make sure
+to subscribe so you don't miss a future
+episode thanks for watching and I will
+see you in the next video thanks to all
+the awesome people who donated in
+January and especially thanks to Derek
+hkir faal marifi James Kell Hound Robert
+bonam Peter lock and Jason dto if you
+want to become a patron yourself you can
+do so at patreon.com slre thanks a lot
+guys

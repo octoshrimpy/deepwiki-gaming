@@ -1,0 +1,348 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number eight in the how to make a
+2d platformer course I know it's been
+quite a while since the last one but
+I've been I've been working on some
+pretty awesome stuff first off some of
+you might know that I've started a new
+course uh where I teach CP so if you
+want to become really sharp on that uh
+please go ahead and and visit the course
+and and have fun so it's on the screen
+and uh also uh it's going to disappear
+from the screen now because here is the
+all new Braes developer Forum I showed
+it off in the last video also uh in the
+C course uh but I just quickly want to
+show you what's going on so if you go to
+forum. bra.com uh you can join uh now
+and and become uh a part of this uh
+quickly expanding Community there's an
+answer section so if you find anything
+difficult please just go ahead and ask a
+question
+there's plenty of discussions there are
+possibilities for showcasing your work
+and getting feedback and collaboration
+also just recently uh launched a
+resources section so there's plenty of
+cool assets and and place to go uh to
+learn and uh and use in your game and uh
+also the tutorial ideas category if
+there's something you want to suggest to
+me so instead of writing me an email
+this is much better because both I and
+of the other users can answer and other
+people can see the answer too cool so uh
+let's just get started with today's
+video uh as always I've opened up
+unity and uh today we are going to be
+looking at shooting finally we're going
+to do some shooting so um to go ahead
+and get started let's go ahead and uh
+look at the player here so right now you
+can see that he has uh some different
+objects attached to him and uh we we
+going to be focusing on the arm here and
+we're going to put a weapon on so that
+we're going to be doing some array
+casting uh to uh to actually fire uh
+some bullets um which we're not going to
+get really graphical with with yet but
+we're going to lay the
+foundation um so yeah let's just go
+ahead and get started so to do this
+first off we want to get a cool Sprite
+so go to the astronaut Sprite Atlas and
+let's uh expand this let's find the
+pistol and let's just drag it into the
+hierarchy so there it is the pistol uh
+let's censor the transform here if it
+isn't already and you can see it's lying
+right here now we can put that onto the
+arm and we can drag it
+over and position it on the arm here
+something like there looks pretty good I
+think we can live with that maybe just
+pull it down a Time tiny bit there looks
+pretty much perfect and it's of course
+up to you whether or not you want to
+want to have it in front of the arm or
+behind the arm in front of the player
+and all that you can see if we select
+our arm it's on the player sorting layer
+and it's on in layers to and the player
+is zero uh so we've made room for
+weapons actually so we can go ahead and
+select the player here and just type in
+one and so it will be between the arm
+and the player which I find look pretty
+Prett great for
+weapons cool so uh now it will follow
+when we hit play you can see that our
+gun is following our arm around uh and
+that's just what we want uh but what we
+also want to do is create an empty
+object from where we will uh draw out
+the aray cast we will draw out the line
+it's s of the place where we going to
+spawn particles in a later video to make
+cool graphics it's basically just the
+place that we're going to shoot from
+so let's just go ahead and hit
+create uh game object create empty or
+you can just do control shift n and
+let's rename this to um let's do fire
+point and let's drag this under the
+pistol let's reset the transform and now
+let's drag it up here let's try
+0.05 we're going to need a little more
+so let's do 05 8 it's too much 6
+0.056 work works pretty great and now
+let's just drag it over you don't have
+to be all that accurate I just wanted to
+type it in so you could follow along and
+uh and this will will do just fine great
+so uh always make sure that its Z value
+is zero cool so now that we have uh done
+that we can go ahead and create our
+weapon script and that will do stuff
+like mid the ray cast it will probably
+also do some graphics work it will
+handle handle the fire raate and then
+later apply damage to the enemy so uh
+let's go ahead and click on the pistol
+here hit add component and you can see
+I've already made one here so let's just
+go ahead and delete that and that was
+just for testing purposes so let's go
+ahead and click on the pistol hit add
+component new script of course of type c
+and let's call this weapon
+and now when we double click this to
+open it up in mono
+develop we can go ahead and create our
+weapon script
+so uh first off let's declare some
+variables what are we going to need here
+uh well first off we're going to need a
+fire rate so we're going to make a
+public float so we can edit it inside of
+unity called fire rate and we going to
+set this equal to uh Zero by default
+because we both want uh the play to be
+able to hold down the mouse button and
+then it will fire in intervals but we
+also want the player to just um or we
+want some weapons to be uh just single
+burst meaning that you have to click for
+each time for the weapon to Fire and
+instead of making a Boolean that we
+check for called single burst uh we will
+just check that if the fire rate is is
+complete zero uh then it's going to be a
+single burst weapon so this right here
+is going to be single burst then we have
+a uh public float which is going to be
+the damage that our weapon is going to
+do and we're just going to set that to
+10 then we have uh let's
+actually uh yeah let's make that a
+capital D and then uh we want the our
+last public variable which is going to
+be our layer mask and you're going to
+see what we will need this for laser
+later um let's call this not to hit and
+it's basically going to do um it's
+basically going to tell us um what we
+want to hit so uh we when we make this
+variable uh actually let me just go
+ahead and show you so when we save this
+layer mask it's probably not a type that
+you've seen before you can see just like
+we have our fire rate and damage up here
+we also have this this uh layer mask
+variable appear and it's basically just
+a list of all the different layers
+inside of unity where we can check off
+if there's something we don't want our
+laser to head and that definitely is we
+don't want the laser um and I when I say
+laser I mean the raycast to hit our own
+player we only wanted to hit everything
+else so I'm going to go ahead and select
+the player and also we don't want it to
+hit the ignore raycast layer
+where we might put something L later
+it's an automatically generated layer
+where you put all of the stuff that you
+don't want to be hid of course when we
+do this we also make need to make sure
+that when we go into the player and look
+at the layer that the player layer is
+actually selected so and you can go
+ahead and change this for children also
+uh I'm not going to do that because we
+only have colliders uh attached to uh
+the um the player op and not all of the
+child objects so if you don't have this
+layer already you can just of course go
+ahead and add a layer and write it in
+here and then go back and change
+it cool so heading back into the script
+uh we going to need some private
+variables also we going to need a float
+that is going to be called time to
+fire equals zero so we're going to
+default that to
+zero and then we're going to
+uh go ahead and create a
+transform that will store our
+firepoint like this so in the uh start
+function here actually let's make that
+the awake
+function uh which is also sometimes used
+for
+initialization uh we're going to go
+ahead and type
+firepoint equals
+transform. find child so we're simply
+going to search for the firepoint as a
+child of this object you can see that
+our firepoint is a child of pistol so we
+can simply just search for uh the child
+the children of pistol in instead of
+using uh get a game object which will
+search for everything uh so find CH and
+then just input the name which is in our
+case is
+firepoint and then we're going to go
+ahead and just um do something that is
+great to do when ever you're creating
+larger scripts or working multiple
+people together or I mean it's just
+general good practice and we're going to
+go ahead and do what is called a null
+check and that is making an if statement
+like this and then we're going to check
+if the firepoint variable is equal to
+null uh and when is it equal equal to
+null well it's going to be equal to null
+if it didn't find a firepoint and then
+we're going to go ahead and make ourself
+a little error message so we know
+uh so we we know what's going on if uh
+if we get this error instead something
+might just not work in the script and we
+don't know what's going on or it could
+give us some weird error message that we
+don't quite understand instead we're
+going to go ahead and um make sure that
+we we uh we get good errors here so
+we're going to type
+debug.log
+error and inside of this we are going to
+type no fire
+Point what like
+this so freak out
+basically there cool uh and now we know
+what's
+wrong so in the uh let's go ahead and
+make B start with the update function
+here yeah so update is called once per
+frame we know this uh so what we can use
+the update function for here is to
+handle all of the stuff with the fire
+rate so first off let's um make the
+logic if our uh gun is uh burst fire or
+just um what's it it what's it called
+single fire so uh if our gun is single
+fire meaning that if we press the mouse
+button it will only fire
+once we uh are going to check for this
+to say by saying if fire
+rate is equal to zero meaning it's
+single
+burst we will uh then check if we get a
+button down down called fire so we going
+to check if we actually are pressing a
+button so
+input. get button
+down and the button we're going to be
+using is fire one if this is not set up
+on your Unity instance sometimes it's
+just not set up it should be by default
+but things happen so if it's not uh you
+could either go ahead and and set it up
+in the input manager or you can just do
+input. get key down and then use key
+code um and then dot whatever you want
+to fire with that's something I often do
+just to make sure that things will work
+but it is generally better uh to use the
+get button down because you can have
+multiple layouts and it's more flexible
+so we're going to do fire one and uh
+then we're going to open up some curly
+brackets and inside of those we're
+simply going to call a shoot function
+which we're going to uh do in a second
+so we are just going to call our shoot
+logic there um then we're going to have
+uh another uh or a an elf statement so
+if our fire rate is not equal to zero
+then we want to uh check uh for button
+input and uh then shoot with intervals
+so that's what we're going to do so if
+it's not single burst it's automatic and
+uh we do this by first checking if we're
+holding down the button so we're
+checking get button and not get button
+down and we're going to do the same
+button so fire
+one but we're also going to
+check if time do time
+is larger than the time to
+fire okay so uh this might be a little
+bit hard to understand but I will
+explain it in a sec let's just first
+write out the code and then I will
+explain it so the time to
+fire is going to be equal
+to time.
+time +
+one divided by fire
+rate and then we're going to
+shoot cool oops space too much
+there awesome so uh oh that's a colon
+okay so what are we doing here well we
+are um first checking is it a uh single
+fire weapon if it's single burst we're
+just going to check if we we get a
+button down and then simply shoot if
+it's not single burst we're going to
+check if we holding down the button so
+we're going to check for the button call
+and then we going to also check if the
+time. time is bigger than time to fire
+so the time to fire variable we're using
+uh as basically um the place in time
+where we are going to have our next shot
+and we are setting this uh by doing this
+so we are setting the time to fire to be
+equal to the current time plus the fire
+rate or one divided by fire rate but
+that's so we can make it a rate and not
+a um a delay it's that you don't even
+need to think about that just know that
+this is how it's done so um that's all
+we're doing we're saying that the next
+time you're going to fire is going to be
+the time plus the rate uh or plus the
+delay uh and then we're going to wait
+and when the time is past that delay uh
+meaning the next time to fire we're
+going to shoot so that's basically it
+for that and now we can go ahead and
+make our actual shooting uh function

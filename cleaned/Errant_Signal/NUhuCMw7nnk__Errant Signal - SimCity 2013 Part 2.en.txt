@@ -1,0 +1,304 @@
+last time we talked we sort of broke
+down why Sim City 2013 maybe doesn't
+work so well from a game systems
+perspective how the game tried to do a
+lot of things but none of it with any
+real success or sense of focus this time
+we're going to talk about how Sim City
+2013 approaches its subject what does
+Sim City 2013 think of City what does it
+do with this big simulation it's built
+well before we dig into Sim City 2013
+maybe it would be beneficial to see how
+another game tackles the same material
+City skylines uses the traditional Sim
+City residential commercial industrial
+model where jobs workers and produced
+Goods all push and pull on one another
+but where Sim City was fascinated
+primarily with how those raw forces
+Drive City growth skylines takes that
+model and uses it as a basis for
+examining cities is defined by both
+their physicality and their public
+policies more than Sim City and
+certainly more than Sim City 2013 the
+cities and skylines exist in a physical
+space the flow of water determines where
+you want to dump your sewage or pull
+your water out from you need to make
+decisions about what directions to
+expand your city in power and water are
+assumed to only extend so far requiring
+investment in extending utilities for
+longdistance expansions and bodies of
+water and mountains Force players to
+build around them cities aren't just a
+big jumble of boxy roads and buildings
+that create aggregate demand they're an
+organism that grows to fit F its
+environment and its resources it's sort
+of weird actually Sim City 2013 focused
+a lot on agent traversal of space even
+if it was done in kind of a fakey way
+but City skylines focuses on how cities
+take up space how the landscape and
+relative position of things really shape
+cities over time how they grow around
+their environments and as a result
+skylines feels much more representative
+of actual cities you can see it in the
+sort of cities that The Game generates
+they feel much more iterative and lend
+themselves to having new development and
+wrap around old in a way that's organic
+and then there are the districts the
+ability to further Define a city
+spatially to DeMark areas as individual
+chunks of a greater ho and for each
+district you can set different policies
+tax rates and More in City skylines
+cities are defined as much by the
+legislature as by the space they inhabit
+they exist physically but they also
+exist in policy the sort of policies
+that drive life expectancy your crime
+rates quality of life and more where
+olders some City Games examine how
+demand for jobs labor and goods Drive
+growth skylines looks at how the process
+of growth is controlled by physical
+space and legislative action it's a
+subtle difference but it feels like the
+game has carved out its own little niche
+in the city simulator Pantheon and I
+bring up skylines as a point of
+comparison because it underscores just
+how disconnected Sim City 2013 is from
+almost anything I just mentioned it's
+shocking how much space doesn't really
+matter in Sim City interesting
+topography isn't built around or adapted
+into your layout so much as it simply
+takes up real estate in an already small
+plot of land in skylines expansions to
+your city feel like they're earned
+because it costs a fair bit of money to
+build a bridge across a river and expand
+your city and its Utilities in that
+direction you're committed to Growing
+that way and it's a decision not easily
+undone but because of sim City's limited
+size its cities never feel like that
+there's never a sense of risky expansion
+that costs a lot of money but grants
+access to new areas or room to grow a
+new really the cramp layout leads to
+cities built entirely on tightly knit
+grids to maximize City usage more or
+less immediately a layout that makes
+very little sense for anything other
+than dense urban populations it's like
+you start city planning for a major city
+before you're even a suburb both games
+problematically fetishize growth and
+treat it as both inevitable and
+desirable but it's only Sim City that
+seems completely disinterested in small
+towns skylines has room for farm towns
+and Rural Lumber Villages Sim City is
+designed to orient players towards
+metropolises asking them to contribute
+to big great works projects feeding
+Regional demand into local city growth
+encouraging city block style Road
+layouts even at the earliest stages of
+your city and offering no Farms or
+engaging small City mechanics if Sim
+City has anything to say about cities
+part of that message is clearly that
+bigger is better meanwhile the public
+policy that drives much of the Nuance in
+City skylines simply doesn't exist in
+Sim City it doesn't worry about public
+policy at all really just tax rates
+there aren't any other legislative
+policies to speak of you can't adjust
+funding levels for individual
+departments and you can't enact social
+policies to shape life in your city it's
+not interested in stretching the RCI
+model in any particularly New Direction
+it's not interested in how resources
+actually get distributed in cities the
+agents nodes paths model is too abstract
+to reflect utilities and too broken to
+reflect anything else and it's not even
+like the game operates from some
+presumed set of public policies that are
+enacted everywhere policies are simply a
+non- entity so it's not really a city
+management game more of a city growth
+planning game that gives you very little
+room to expand and expect you to jump
+straight into building Mega City 1 so if
+it isn't about the growth patterns or
+legislation or physicality or
+administration of a city what is this
+game doing why does this simulator exist
+and thinking about it I realized it's
+not really trying to be about the city
+or its management at all it's about the
+content Sim City 2013 is a Content
+delivery service that sounds a little
+weird but it's not that out there the
+idea of a game as content delivery
+service isn't new games like rockband
+Guitar Hero popularize the idea that a
+game can exist primarily to sell or
+experience specific content later
+Ubisoft would take that idea and merge
+it with an open world resulting in a
+large series of games that are mostly
+just laundry lists of content to defeat
+collect or unlock and facilitating that
+is basically the job that the gameplay
+in Sim City has been given to do the
+content it delivers can be buildings and
+specializations that are unlocked slowly
+as you reach Milestones the content can
+be ads like the Nissan Leaf charging
+stations or the Red Cross sponsored
+disaster Rec recovery units it can be
+the pre-built maps that offer desert
+scenes or Pacific Islands or Midwestern
+Plains it can be expansions like the
+cities of tomorro DLC it can even be
+quests and little gameplay segments the
+game just has all this stuff it wants
+you to experience and the city building
+system is really just a means of serving
+it all to you and I know that sounds
+kind of vague I mean City skylines also
+offers up unlocks as you progress
+through population levels isn't that
+also a Content delivery system and yeah
+I guess it kind of is but the game self
+in City skylines doesn't feel like it
+exists just to give you content like
+here's an example City skylines offers
+you ordinances that give you the option
+to say distribute smoke detectors for
+free it reduces the risk of fire to your
+city overall but the upkeep is 5 cents
+per building it suggests the sort of
+cost benefit analysis do you think your
+City's Fire Department can handle it if
+a fire breaks out is the cost of your
+city's Revenue worth the risk of life or
+damage to property maybe you could get
+away with a fire detector policy in just
+the districts that further from
+firehouses it's a mechanic that engages
+the player and gets them thinking about
+how cities work and how ordinances like
+that may impact their own lives in
+contrast Sim City offers you a challenge
+hey dude we're going to light off some
+fireworks and it might start a bunch of
+fires are you okay with that and then
+you accept the challenge and then you
+defeat it and you get a reward of money
+that lets you plop down more buildings
+and make progress towards other unlocks
+and other goals it gamifies City
+Management in ways that don't just feel
+artificial but also motivate you
+primarily through extrinsic rewards one
+game offers an examination of how minor
+policy changes can have a big systemic
+impact on human life the other asks you
+to play a mini game for a prize that
+just unlocks more mini games and Min
+systems it's not interested in the game
+so much as the prize it's not interested
+in the how so much as the what this
+emphasis on delivering content
+regardless of the form it takes along
+with the game's General lack of focus
+also explains the weird tone issues the
+game has Sim City has always had a sense
+of humor but 20 13 borders on the
+outright goofy the core game was more or
+less a vanilla City Sim worried about
+education and utilities and other
+comparatively dry subjects but pretty
+much all of the DLC was weird Sim City
+2013 tried to suggest that airships were
+a rational way to commute to work it has
+superhero DLC that lets you send a
+superhero for a cost to do the work of
+medical professionals firemen and police
+and yes I realize that these characters
+originated in Sim City 4 but they feel
+no less awkward here it's a city ulator
+whose Soul expansion lets you build
+cyberpunk dystopias powered by magical
+gel it's a game that lets city planners
+build local amusement parks really they
+seem to be following the Sims model of
+content a base game that offers a sort
+of middle-of the road clean but
+Whimsical aesthetic then a whole host of
+DLC that stretches the premise off into
+weird places which I guess isn't the
+worst thing but there's a reason it
+works for The Sims and it doesn't work
+here The Sims is a game about people and
+the stories their lives generate you
+start from a generic template of
+possible stories mostly about what goes
+on in their home and DLC moves them out
+into a wide variety of new optional
+stories you can tell about pets or day
+jobs even if they get a little
+weird Sim City is not really a story
+generation engine it never was you can
+express yourself as you build your city
+but the core of the game has always been
+that RCI model and balancing growth with
+the utilities and Social Service
+obligations that come with it and
+instead of engaging with that model and
+selling DLC that enhances that system
+they used it as a platform to push wacky
+content that lets you tell your own
+story in a game that was never about
+telling stories to begin with when I
+first went to look at Sim City I thought
+it was going to be loaded with
+assumptions about City management and
+what success means when building a city
+and I guess it is loaded with those
+sorts of assumptions but they're all
+shallow or thoughtless the longer I
+looked the more I realized it didn't
+have much to say about cities at all
+this could have been a gardening Sim or
+a theme park tycoon game and functioned
+more or less the same way and that's
+really where City skylines and Sim City
+2013 differ skylines found a fresh angle
+to tackle City management from even if
+it's strongly rooted in the Sim City
+tradition Sim City 2013 found a way to
+take that tradition and turn it into a
+platform ultimately I don't think it's a
+coincidence that the follow-up to Sim
+City 2013 was the free-to-play Sim City
+build it even if it was made by
+different developers the Farmville
+approach to games is The Logical
+conclusion of games where core systems
+don't matter so much much as serving the
+player's content

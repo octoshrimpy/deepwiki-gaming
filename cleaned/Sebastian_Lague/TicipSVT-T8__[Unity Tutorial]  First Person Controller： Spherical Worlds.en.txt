@@ -1,0 +1,687 @@
+hey guys a number of you have expressed
+some interest in the first person
+controller from this little piggy uh
+which could sort of navigate a spherical
+world so yeah that's what we're going to
+be looking at today um first of all if
+you wish there is a little package in
+the description which you can import
+into Unity it's basically just the uh
+the model that Daniel created for this
+little piggy and um you could just as
+well use a u unity's default sphere or
+something but but um yeah this is far
+more pleasing to look
+at here we go so um the first thing
+we're going to do before we actually
+work on the player controller is just to
+set up a system whereby uh objects in
+the scene will be uh sort of pulled
+towards the center of the planet so
+let's just create a folder for our
+scripts to keep things nice and
+tidy and I'm going to create two c
+scripts one called something like
+gravity attractor and this script will
+be applied to the planet and it will
+basically be responsible for pulling all
+the gravity objects in um so that's the
+other script that we're going to create
+uh let's call it gravity body this will
+be applied to every object that we want
+to be influenced by the uh by the
+gravity attractor so let's go ahead and
+apply the gravity attractor script to
+the Planet object and I'm going to open
+this up in mono
+devel and uh let's first of all create a
+public float gravity just so that we can
+easily set how powerful the gravity is
+and I'm going to set this by default to
+something like ne10 um just somewhere
+around there and uh now let's create a
+public void um we can call this a trct
+and this method is going to be called by
+each uh gravity body in the scene um and
+each gravity body will pass in its own
+transform so we'll create a parameter
+for that transform
+body and uh what we want to do first of
+all is to orient the body so that its up
+AIS is looking at the center of the
+planet um and then we want to apply some
+downwards Force to the body's rigid body
+so the easiest way for us to orient the
+body correctly is using a method called
+curnan from to rotation which basically
+takes in two directions the body's
+current uh Direction and the direction
+that we wanted to face so let's first
+set the direction that we wanted to face
+uh Vector 3 we can call it um Target
+Direction and um that's the the target
+direction is basically the direction
+between the body and the center of the
+Planet that's that's uh that's the
+direction that we wanted to face so we
+can get a direction between two objects
+just by subtracting their positions so
+Open brackets um body do position minus
+uh transform. position oops that's
+transform with a small T transform.
+position um transform being just the uh
+the transform that the script is
+attached to which should be your uh
+planet
+and um now we just want to normalize
+this there we go so that um it's uh it
+stays it's always the same length uh cuz
+it's just a direction and now the
+current uh direction is the body's up
+Direction so we can set that let's just
+say Vector 3 um
+body up is equal to body do up all right
+now we can set the body's
+rotation body do rotation equals
+to cian Dot and we'll use this method I
+was talking about from to rotation pass
+in the current uh uh direction of the
+body the body's up
+Direction and the target
+Direction which we've already
+set and now um so this this method is is
+supplying the rotation that needs to
+occur to go from body up to Target
+Direction and we want to add this to the
+body's current rotation and the way we
+do that with a quarian is just by
+multiplying the uh the current rotation
+so we just
+multiply this Quan by the body's current
+rotation now all that's left to do in
+this uh class is to apply some downwards
+Force to the object uh to simulate the
+gravity so we can just say body
+rigid body do add
+Force um the direction we want the force
+to be in is the target
+Direction and uh we can just multiply
+this direction by our
+gravity all right now let's go back into
+unity and open up the gravity body
+script um the gravity body must always
+have a rigid body attached to it um so
+let's
+just say here require component type of
+rigid body this means that whenever we
+add this uh this script to an object a
+rigid body will automatically be added
+along with it and um we won't be able to
+remove the the rigid body ever because
+it's required by the
+script all right so in the awake method
+which is just like
+start um
+let us
+say we need to get a reference to the
+gravity attractor script so um let's
+create a field for that gravity
+attractor we can just call it the
+planet and um we're going to give the
+planet a tag we'll probably just call it
+planet um so that we can find it from
+within this gravity body script we can
+say uh Planet equals game object do find
+game object with tag
+planet do get
+component and the type of component is
+gravity
+attract there we go so now we've got a
+reference to our planet um we also want
+to set two things about our uh about our
+object's rigid body since in the gravity
+attractor script um the body's rotation
+and uh and gravity is all being uh
+calculated here so we want to First say
+rigid body dot use gravity equals false
+we've got our own custom gravity and
+rigid body do
+constraints is equal to rigid
+body
+constraints do freeze rotation so we
+don't want the rigid body to do its own
+rotation because we're rotating it
+manually here and we don't want it to do
+its own gravity cuz we we're simulating
+gravity here as
+well all right now let's create another
+method void fixed
+update text update is like the update
+method um except it gets called multiple
+times per frame to always be called it a
+constant rate and it's basically the
+method that you should do all your rigid
+body physics calculations in so um in
+here all we're going to say is planet do
+attract and we're going to pass in our
+own trans
+form all right let's test this out um we
+can create maybe a capsule as a good
+shape for our player and uh let's just
+move this so that it's positioned above
+the surface of our planet you can add
+the gravity body and you can see we've
+got a rigid body added
+automatically um just to point out one
+can of course disable use gravity here
+and freeze the rotation here that's all
+that we're doing from script um
+it's just that we might as well do it
+automatically rather than have to worry
+about it every time all right let us no
+let us not run it yet first we need to
+remember to add the planet tag I've
+already got it set up here um but
+basically just I'm sure you you guys
+know this go to tag uh create a tag
+called planet and of course remember to
+actually apply it to your planet with
+the gravity attractive script attached
+so let's run now and see if everything
+works seems to be working this uh
+dropped down nicely let's put it
+somewhere else maybe over here see if it
+still
+works yep that's working nicely we can
+uh fling it around a
+bit oops what have I
+done I think I flung it a bit
+hard but yeah you can see it's uh it's
+working
+nicely okay I'm having to backtrack a
+little bit because my mic started
+emitting uh strange staticy noises but
+anyway what we're going to do now is um
+create the actual first person
+controller part of this so um first of
+all let's make the main camera a child
+of our capsule let's actually name the
+capsule
+player um and set its position just
+to roughly
+head height and make sure its rotation
+is all zeroed out as well so um if
+you've never really made or worked with
+a firsters controller before um
+basically how it works is our our whole
+player capsule is going to be rotating
+like this with uh the uh Mouse X input
+and the main camera will rotate on its X
+AIS for the vertical or Y Mouse
+input um okay so let's create a cop
+script we can call it something like
+first person
+controller and let's attach that to our
+player and open it
+up all
+right
+um okay I don't know why I deleted those
+methods actually want them um I'm just
+quickly rewrite them all right
+so the the first thing that that I want
+to create is just two public floats um
+for our mouse sensitivity so we'll have
+a mouse sensitivity X and I'll set that
+to maybe 250 by
+default and also a mouse sensitivity
+Y and um now since we're going to be
+rotating the camera we also need a
+reference to the camera so we can just
+say
+transform uh let's call it camera t for
+transform um and in the start method we
+can just get we can set the uh set the
+reference to that camera just uh camera
+T is equal to camera main. transform so
+camera do main just finds whichever
+camera in the scene has got the main
+camera tag applied to it all right so
+now in the update method we can rotate
+our little capsule around transform
+form.
+rotate uh Vector 3. up multiplied by our
+input our X Mouse input which is set up
+in the input section of unity uh by
+default so we can just say input. get
+axis uh Mouse
+X and we multiply this by time. Delta
+time all right so that should be oh hold
+on I also want to multiply by my mouse
+sensitivity all right so now we should
+be able to uh rotate this guy around we
+just can't look up or down yet so um
+with the up or down we obviously want to
+have some constraints so that we can't
+sort of look around
+360° um I found that sort of uh - 60 to
+60 Works quite well that you can find
+your own values for clamping the uh the
+look rotation as well so um since we
+want to clamp this value we're going to
+just uh store it in a float we can call
+it maybe uh vertical look
+rotation and
+um vertical look rotation we will
+increase so plus
+equals
+uh the
+Mouse oops get access the um vertical
+Mouse movement each
+frame uh Mouse
+y multiply it also by time. Delta time
+and let's not forget our mouse
+sensitivity
+y all right now we want to clamp this so
+we can just say vertical look rotation
+is equal to and we can use the handy
+math f. clamp function we pass in the
+current value vertical look rotation our
+minimum value which we can set as -60
+and
+60 um all right and now we can just say
+camera
+t. local ular angles don't forget we
+want it to be rotating around its local
+x-axis and uh we can say that's equal to
+Vector 3. left which just specifies that
+we're working with the
+x-axis um
+and we'll multiply that by the vertical
+look
+rotation and that's
+all um let's see that that's working
+quickly and it is we can look around we
+can look up but we can't look that far
+up and we can look down but not that far
+down all right perfect so the next thing
+to do is allow our character to move
+around now um
+since we're moving a rigid body here
+we're going to be moving it with um
+rigid body. move position like I said
+before we want to do our
+Vector 3 we can call this move
+amount and we'll calculate our move
+amount in the update method we can say
+move amount is equal
+to um
+actually let's not do that let's let's
+create a vector 3 first called move
+Direction um move D for short and this
+can be equal to a new Vector 3
+um and we can get first of all our
+input. get access
+row
+horizontal so um this is just by default
+the a d or left and right key and uh I'm
+using get access R if you just say get
+access then um it will do its own
+default smoothing if you get get access
+raw it will just return the raw values
+so either negative - 1 0 or 1 and I'm
+getting the ru because I want to do my
+own smoothing rather than let Unity
+handle it so for y That's zero and for Z
+input. get axis R once again this time
+on the vertical
+axis all right and um let's normalize
+this once again so that it's the uh
+always the same length so for example if
+we're holding down left and up at the
+same time
+um we're not moving further each frame
+than than we normally would be able
+to now let's create a vector three for
+our Target move amount and we can set
+this to our move Direction multiplied by
+our move speed so let's create a public
+float for our move speed public float
+let's call it walk speed I'm not
+actually going to do running in this
+tutorial I'm sure you can figure out how
+to do it basically just create another
+FL for run speed check if uh if the Run
+key is down and if it is multiply by the
+Run speed over here instead of the walks
+speed um
+now we want to uh smooth our move amount
+Vector that we created over here towards
+Target move amount and to do the
+smoothing I am going to use Vector 3.
+smooth damp so we can say move amount is
+equal to Vector 3 do smooth damp and
+this takes in the current Vector so we
+pass in move amount it takes in the
+Target Vector Target move
+amount it takes in a reference to a
+vector 3 for the current velocity um so
+we have to create a vector three for
+that um we can call this
+smooth maybe Smooth Move
+velocity um so we're not going to
+actually modify this the um what the ref
+uh the ref key does is it allows the
+method to actually modify this value
+that we have over here
+um so it's using that to calculate how
+much uh to smooth each frame and now
+last of all we've got the smooth time so
+uh the lower this value is the faster
+it's going to smooth um so we can set it
+to something like maybe 0.15
+we don't want to set it too high because
+then our movement's going to feel really
+slippery um so you can just experiment
+with that value see what feels good and
+now um in fixed update all we need to
+say is rigid body do move
+position and
+um we first need to get our current
+position and we want to add to that the
+amount that we're going to move so rigid
+body do position plus move amount okay
+now one thing we've got to be careful of
+is move position is working in World
+space
+so we want our we want our character to
+move um oops I didn't mean to open that
+we want our character to move if we say
+um for example hold down the up key and
+we want to move forwards we don't want
+our character just keep moving like this
+um as it
+rotates we um we want it to move forward
+on its own local axis rather than uh
+forward on its Global axis so we need to
+um I can never find one develop we need
+to change this Vector from World space
+into local space so how we do that is
+actually very simple we say transform do
+transform
+Direction and we pass in move
+and that
+will uh change it from World space to
+local space and now we multiply this by
+time dot fix Delta time since we're in
+fixed
+update and there we go let's see if we
+can walk around
+now um I am
+currently not at all able to walk around
+let's see what the problem is
+um we're getting our move
+Direction horizontal and vertical we're
+normalizing it we're setting oh our walk
+speed is zero all right um we can set
+that by default to eight maybe uh since
+this is a public
+float uh changing it in the script is
+not actually going to change anything
+it's still nauy in the inspector so I'll
+set that to eight over here as
+well and yep now we can walk around okay
+this is more like a very fast Trot so
+let's uh turn that down a bit maybe
+six okay it's still going along at quite
+a speed um maybe four is more sedate
+yeah okay that's that's a nice casual
+stroll well it's actually still quite
+fast but anyway I'm happy with that um
+now the last thing that I want to cover
+in this tutorial is
+jumping
+so that's not too difficult the only
+problem is we need to know when we're
+actually touching the ground um we'll
+worry about that in a moment though
+let's first get our
+input um so we can say if
+input. get button
+down jump and once again jump is already
+set up in Unity by default I think it's
+assigned to the space key so um when we
+press jump we basically want to say uh
+rigid body
+dot add
+force and the force that we want to add
+is in our own up Direction our local up
+multiplied by we'll create a field for
+jump force in just a moment um let's go
+over here public float jump
+Force
+um add Force you usually need to give it
+quite a high number if you're just uh
+setting it once rather than multiple
+times in fixed update I should just say
+to prevent any confusion the reason
+we're um
+we're adding Force to the rigid body in
+update here rather than as I keep saying
+dual your physics in fixed update it's
+because we're just adding it once when
+you press the jump key um if we were
+adding it over multiple frames we'd use
+fixed update so jump Force let's set it
+to
+220 and
+um all right
+so at the moment you'll just be able to
+keep pressing jump um since we're not
+even checking if we're on the ground we
+can
+just okay and we should start coming
+down any moment now there we
+go all right
+so we need some way to check if we're
+actually touching the ground and only
+allow the player to jump if you are so
+we're going to do this using uh a ray
+cast so let's create a bull over here
+grounded so if grounded is
+true and say if
+grounded then add
+Force okay and each frame we can just
+set uh we can set grounded equal to
+false so we'll just reset at each frame
+and over here we'll do our check to see
+if we are in fact touching the ground so
+we're going to need a ray um we can just
+call it Ray equal a new
+aray and uh Ray takes in two vectors An
+Origin and a Direction so for the origin
+we can just get our transform. position
+and for our
+Direction uh transform dot is there
+transform dot down now there isn't so
+we'll use transform dot up only negative
+transformed up
+um now we're probably also going to need
+a oops I didn't add a semicolon we're
+also going to need a raycast hit we can
+just call that hit all right now let's
+do our actual raycasting actually um
+let's also create a public layer
+mask and we can call this Collision mask
+because
+um actually let's call this rather to be
+more precise our grounded mask so these
+are all the layers that uh if I rast
+here it's an object in this layer then
+we're going to assume that we're
+standing on something and uh thus we'll
+be able to jump off from
+it okay so
+if uh
+physics.
+rast we pass in our array and we say out
+hit um let me just mention that uh ref
+and out do basically the same thing as I
+explained earlier uh ref is allowing the
+method um smooth damp to actually modify
+this value that we have here um usually
+when you pass a a variable into a method
+and the the method uses that variable it
+it creates its own sort of um local copy
+of the variable and doesn't actually
+modify its value but if you use the ref
+or the out keyword then uh it will
+actually be changing that variable's
+value so what's the difference between
+out and ref um I'm not super clued up
+about this actually but I believe that
+out um doesn't require the variable to
+be initialized so if we're using ref
+here we'd have to say this is equal to
+something um and just in case you're
+wondering you might think well uh smooth
+move velocity we we haven't set it equal
+to anything here either but um if you
+set variables outside of a method they
+are automatically initialize to zero so
+this will be by default equal to Vector
+3.0
+um anyway quick random lesson I hope
+that's
+correct um all right so out hit and what
+else do we want we want our layer
+mask
+um what did we call that we called it
+our grounded
+mask grounded mask and uh a distance
+okay now I should just be a bit careful
+in explaining this um we are currently
+using a capsule for our player so when
+we say transform position um it's
+getting the center by default of the of
+the capsule so um if you're rather using
+a character model that you've created
+yourself or downloaded or whatever um
+the origin probably is going to be at
+the base of the of the character and
+you'll have to have moved up the capsule
+collider um along its Center y or
+something like that um if that is the
+case and your origin is at the base then
+uh your ray obviously can be a lot
+shorter than if we're going from the
+center here since we're going from the
+center um our height of the capsule
+collider is two so um the uh the sort of
+distance from the center to the bottom
+is of course half of that half of two is
+one so um we're going to do one plus a
+little bit just to make sure that uh
+we're always hitting the ground even if
+uh we're standing on a slope or
+something like that so um if your origin
+is at the base basically
+just use a tiny little distance like um
+maybe
+0.1 um but since we're using the capsule
+collider for our distance we'll say one
+and to make it clear we'll say one plus
+tiny little distance something like
+0.1 all right
+um
+so we can basically inside of this just
+say grounded equals
+true
+uh so
+yeah I guess actually we we don't need
+this rast hit we don't need to check
+like tags or anything but um we might as
+well just leave this here because if if
+you continue work on this controller and
+want to do some more advanced stuff like
+uh say playing audio when you're work uh
+playing different audio when you're
+working on different surfaces you could
+use this to check the uh the tag of the
+surface you're on to uh to see whether
+you whether you're walking on grass or
+rocks or whatever um so yeah let's use
+useful to anyway even if it's not
+entirely necessary at the moment um
+we're getting errors errors what's wrong
+physics. Ray cast Ray out hit grounded
+mask and distance have I got variables
+in the wrong order here or what's
+wrong
+um let me just see physics. rast Tak
+stuff in what order takes
+array uh we can just toggle through
+these
+this is the one that I want to use Ray
+okay so the distance comes before the
+grounded mask yes yes that's right
+oops the distance becomes before the
+grounded mask all
+right um and I ass to delete
+that okay let's see if everything's
+working now
+no more errors of course that doesn't
+mean everything is going to work but
+let's give it a
+try okay so we can walk around you can
+see we've got some beautiful smoothing
+here courtesy of smooth damp and uh can
+we
+jump we can't jump oh
+no ah but that's because can you guess
+why do you know why it's because um our
+layer mask our grounded mask is
+currently set to nothing so let's create
+a layer for
+the ground
+mesh add
+layer we can call this the
+ground and let's apply it to the
+ground
+um we might as well just uh go ahead and
+apply uh I don't want to create a a
+layer specifically for tables so we can
+just call this maybe something like
+collision
+and add the Collision layer to that and
+on our
+player set the grounded mask to both
+ground and
+collisions and now let's see if it
+works all right we can jump we can't
+jump multiple times in the air um let's
+jump around let me find that table I
+want to jump on that table
+I seem to be getting further and further
+away from it hold
+on I think I'm heading in the right
+direction now am I yes there we go it's
+up on the
+table and we can still jump on the table
+so um yeah everything seems to be
+working nicely and uh yeah I mean with a
+with a character controller you
+obviously want to keep optimizing it and
+adding little improvements but just for
+a nice bace that works on a spherical
+world I think that is sufficient so yeah
+let me know if there's U anything else
+you want me to to sort of um if you want
+me to continue with any aspect of this
+of this tutorial but um for now I think
+that'll do and uh also feel free to
+leave any requests for other tutorials
+you'd like to see uh in the description
+not in the description in the comments
+please um yeah all right thank you very
+much for watching hope you've learned
+something and sh

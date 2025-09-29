@@ -1,0 +1,585 @@
+welcome to the fifth episode of this
+character creation Series so uh today at
+last we're going to be animating our
+little character um if you haven't been
+following along with the other parts and
+are just interested in this animation
+episode you can download the uh starting
+file from the description but um in any
+case we've got a lot of work ahead of us
+so let's get
+started all right so we're going to
+begin by blocking in the sort of basic
+movement of the legs
+and uh while we're doing this having the
+arms in view can be a little bit
+annoying so I'm actually going to go
+into edit mode on the mesh and I'll just
+go to face mode with control tab just
+press C to ring up this little selection
+tool I'm just going to select the
+arms and uh can just select the Hat as
+well just by hovering over and pressing
+L press p and just say separate by
+selection and then if I go into object
+mode and just select uh this whole bit
+can just press H to hide that and I'll
+do a similar thing in pose mode on the
+actual rig just hide all of these bones
+that were're not going to be working
+with for now just select them and press
+h and now we've got a nice sort of
+simplified uh view of our character and
+you can just split the window by
+dragging up there in the top right
+corner going to turn this into a dope
+sheet window and I'm going to change the
+type to an action editor create a new
+action and I'm just going to call this
+walk uncore for uh
+blocking this is our blocking phase and
+uh Al just going to press this little f
+sign over here which just uh saves this
+uh this action so that it never gets
+deleted I'm going to zoom in a
+bit all right also going to change the
+uh the little active keying set here to
+location and
+rotation and now we can begin
+making our first pose so we're going to
+start with the contact uh pose so uh
+just want to drag out the leg the foot
+is basically just going to be uh the
+heel will just sort of be hitting the
+ground
+now can drag the other leg out use this
+little foot control burone to just roll
+it up uh onto the ball of the
+foot something like
+that and from front
+view I'm going to rotate the foot out
+just a little bit on the Zed AIS I'm
+actually going to uh see exactly how
+much I'm rotating it um I might just
+press 7 yeah I'll rotate at 7° and for
+the other foot I'll rotate that -
+7° and you can also just bring them in a
+little bit closer on the
+x-axis um unless you want to sort of
+very of mat a walk style but uh
+otherwise the feet are usually not that
+far apart in a
+walk um let's
+see I think what I'm going to do is I'm
+going to go onto this uh this chest bone
+here and uh in the bone properties I'm
+just going to turn off inherit rotation
+so now when I move this uh can get this
+sort of effect um because while you're
+walking it tends to be that as this sort
+of as the hips rotate the sort of upper
+body the Upp half of the body sort of
+counteracts that rotation
+um all right so let's see if I go into
+top view I think we can just have this
+uh this rotated a little bit just
+towards the leg that is currently uh
+striking the
+ground and we can also just rotate it a
+little bit like that and have the chest
+sort of counteracting that rotation all
+right so that is
+probably just about done for our first
+pose um I'll maybe just uh rotate um the
+whole sort of torso just a little bit
+forwards we can select everything with a
+and press I to insert a key frame all
+right so we want to skip ahead to frame
+nine um we're going to be doing a 16
+frame walk
+cycle um so we start on frame one and we
+end on frame
+17 so 9 is just the frame right in the
+middle of those two and it's what we
+refer to as our passing position and uh
+for this pose we're just going to reset
+the rotation of that leg it's going to
+be right in the center
+here and
+uh this foot is just going to sort of be
+passing
+and the whole body is slightly higher up
+just uh since I reset the rotation on
+this foot I'm going to want to go r z in
+7°
+again and bring this rotation slightly
+back
+now um the whole sort of weight of the
+body sort of shifts over uh the sort of
+leg that's supporting the entire weight
+of the body at the moment but um what
+also happens is the Torso starts to
+rotate
+um just to sort of give some sort of
+force to this leg that's uh that's
+currently swinging
+here and the rotation starts to go over
+onto the other side of the body so we
+can just slowly bring that across like
+that and the chest already starting to
+counteract the
+rotation all right can press I insert
+the key
+frame we can just press um control C
+over the viewport to copy this pose and
+you want to go to frame 17 and just
+press shift control
+V to paste in a reversed pose just press
+I so now we have something like this um
+what I do want to do is just select
+everything and press t uh while hovering
+over the dope sheet view and I want to
+change the interpolation to constant
+which just means that uh we're not going
+to see any sort of tweening at the
+moment um it's only going to change the
+frame once it actually hits the key
+frame and it's just a sort of nicer mode
+to work in uh when you're just sort of
+trying to block out your animation and
+you're not worrying about all the sort
+of little in between steps so now what
+we're going to want to do is fill in the
+uh the two in between poses uh over here
+and over here so uh this is the down
+pose and it's the sort of lowest that
+the body ever gets and over here is
+going to be the Upp pose which is the
+highest the body ever gets so let's
+start with the down pose um the foot
+will be completely down on the
+ground can uh bring the whole body down
+a
+bit just get my foot rotation
+back um this will be sort of starting to
+slide
+over I'll be rotating this way slightly
+all right and uh as for the back
+leg um this will be just about sort of
+ready to leave the
+ground just something like that we can
+insert that key
+frame and now we want to go to frame
+13 and as I said this is the highest
+pose uh we're got to to swing this foot
+along this foot is just sort of swung
+past here this foot is going back and uh
+we're going to bring it up a little bit
+already on the ball of the
+foot and try bring the whole body up a
+little bit higher
+okay at this point we're
+um wanting to rotate a little bit over
+this uh leg that's
+passing we don't want this leg to be uh
+completely straight otherwise we get the
+sort of uh knee pop um so we'll just
+raise this up a tiny bit more and let's
+insert that key frame and see what this
+is looking
+like all right to get a better idea of
+it let's just fill in the other key
+frames for the other half of the uh
+cycle so we'll just be copying these
+essentially um I'll
+just select all of these just excluding
+this first uh sort of column of frames
+just shift d duplicate those stick a
+chair starting on frame 21 we just just
+uh select everything crl C shift contrl
+V just press I to insert the reverse
+pose just go through all of them and uh
+do
+that okay so we're ending on frame 33
+over here so we just want to set our end
+frame to
+32 and now we can see it being played
+through I'll just hide the bones quickly
+okay not bad um just going to bring my
+bones
+back uh let's
+see one thing I would
+like is that
+um at this point here when the foot is
+sort of hitting the ground
+um I want the toes to be just sort of
+pointing up slightly so I'll just insert
+that I'll press contrl + C and just
+shift contrl V to do the same thing on
+this uh first
+and uh end pose oops shift control+
+V all
+right and uh maybe here is the sort of
+as the foot is passing
+we can just get a bit of sort of uh
+fluidity just by making the toes Bend
+back slightly just insert a key frame
+there maybe they're still bent a little
+bit over
+here do the same for this
+foot all right
+yeah just gives it a little bit more
+life I
+find okay so that's looking good um let
+us see if we can put the arms in now um
+so I'll just press alt H to unhide all
+of these bones go to object mode alt H
+to bring the arms back and I'll select
+this uh little object here shift right
+click to select the body and press
+control J to join them up again and now
+it's important that we go into edit mode
+and just select everything and press W
+and remove doubles so just all merge
+nicely together
+again and okay it's looking funny with
+the arms just sticking out like that um
+but we'll fix that now
+so once again I'm going to cut out a bit
+of the mesh um I want to just cut out
+the left arm just so I'm only working
+with one arm at a time I'll just cut out
+the Hat as well not sure why it's just
+bothersome hide
+that and uh I'm going to select all the
+bones and I'll just deselect these two
+arm bones and maybe the one hand bone
+and this sort of torso hip bone here and
+I'll hide everything
+else and now starting on frame one so
+this leg is forward so we want the arm
+to be bending backwards
+um just make it a little bit closer to
+the
+body have it quite straight um we don't
+want to put it too far out back um the
+arm doesn't rarely go that far it
+doesn't sort of swing that far back in
+in a
+walk unless it's a sort of you know
+particularly angry walk or something
+maybe also have this um uh sort of going
+swinging slightly
+back can insert that key
+frame and uh let's go to this passing
+position over
+here just swing it down by the
+side insert the key
+frame and we can go to the other contact
+position and
+and something like this
+perhaps
+insert um I'm going to turn this also
+into uh into constant interpolation just
+by selecting all the key frames and
+saying
+constant all
+right now if we go into this in between
+frame here
+um we can press shift e and we've got
+this breakdown slider um which sort of
+interpolates between the two key frames
+just so we can get an idea of sort of
+maybe put it at
+like uh somewhere around
+40% and insert that key
+frame just so it sort of starts swinging
+more slowly and then uh accelerates
+same thing
+here now um as it starts swinging
+back going to swing this back slightly
+but I'm going to make this continue to
+go up and the Hand sort of continue to
+go up with
+it insert there
+and now it needs to swing back I'll just
+copy this pose over
+here and I'll press shift d and just
+paste all these uh key frames in here
+all right let's have a look at
+this I'm going to switch these arm uh
+arm frames back into uh beia
+interpolation for a
+moment yeah that's already looking
+pretty good
+um I think for this sort of upmost Swing
+of the arm here on the contact position
+just want to rotate it in a little
+bit just a bit in front of the
+body and set that key
+frame okay it's going to need some
+tweaking now that we've done that
+yes it's looking okay from the side view
+where uh from front view it looks very
+weird so we can just maybe have it start
+swinging in a little bit
+earlier and that looks much better
+okay I'm going to select everything
+press T go back into constant mode and
+I'm going to try get my other arm back
+now if I can press alt H to show all of
+the other bones alt H in object mode and
+just do the same thing to join these
+together control J W remove doubles in
+object uh in edit
+mode and
+now we want to go ahead and um
+H what's the best way to do this let's
+select
+only these arm bones just ignore all of
+the finger bones um and press shift H to
+only have those
+selected and
+now we can just select uh this whole arm
+here can press contrl C shift control V
+to copy the pose onto this arm here then
+we'll select everything I to insert the
+key frame on the other arm it basically
+just go through all of these frames
+uh just repeating that process
+all right so we have them all now of
+course our arm swing is uh if I just
+change this to constant on all of them
+arm swing is a little bit funny having
+both of the arms swinging uh the same
+direction but um we'll fix that
+now so the way we're going to do that
+let's just select uh this left side or
+well it's actually his right side um
+select all of the key frames uh
+pertaining to that to that right side
+and let's find our Central uh pose the
+sort of one on frame 17 just press G and
+drag all of these key frames along uh
+just to offset it by half of the
+cycle and then um
+and we can select these frames
+here and I'm we going to press shift d
+to duplicate
+them and uh put them at the end here and
+you can select these sort of extraneous
+ones and just press X to
+delete and now it should all be lined
+up okay that's looking good and press Al
+h to stop the animation alt H to unhide
+everything and uh let's just have one
+last look at
+this you know I guess the one thing that
+we could do is just um stop these thumbs
+from sticking out so
+unnaturally I'll just rotate them down a
+little
+bit something like that
+okay and uh because I haven't inserted
+any key frames for uh any of these bones
+yet I just have to insert one frame just
+on the first uh on the first frame and
+uh they'll stay in that pose
+all right so we're finished with the
+blocking phase so what I'm going to do
+is uh I'm going to press this little two
+over here and let's going to create a
+copy so now we can call this walk
+uncore polish maybe um so now we'll work
+on this we should also press F on this
+um and if we ever want to go back to our
+blocking phase if we say screw up our
+polish phase can revert back to our
+blocking phase uh very easily all right
+so on to walk polish going to select
+everything press T
+and choose beier
+interpolation and don't worry if
+everything looks a little bit weird
+um this is actually not looking that
+that bad from the outset but um
+definitely a lot of tweaking that needs
+to be
+done okay so probably the first thing to
+look at uh are the
+feet once the heel sort of strikes the
+ground really doesn't take that long for
+the feet to um sort of come
+flat uh maybe one or two frames at most
+really I'm going to go two frames from
+the contact position just press alt
+R and uh move this a little bit along
+the y axis also just rotate this that's
+7° again on the Zed
+AIS and it looks like it's not quite on
+the ground
+um yeah I must have been a little bit
+sloppy when I was doing these initial
+frames it's uh not quite actually
+hitting the ground I'll just quickly go
+through and correct
+that
+oops maybe give it a little bit of foot
+roll already just so that it can reach
+the ground
+okay and let's do the same thing for the
+other
+foot two frames after the contact
+position alt
+r -7° on the Z
+axis bring it back a little bit on the y
+AIS and just make sure it's actually
+touching the ground properly
+okay that's looking better um this
+little toe animation I did is really
+looking completely ridiculous actually
+so let's get rid of that or at least
+make it much more subtle um so just
+reset the rotation and just do it a tiny
+bit and just
+um Shifty duplicate that over to the
+end and uh maybe press crl + C go to
+this Frame 17 shift contrl V and insert
+a key frame for the other foot as
+well let's see how that's
+looking much more
+respectable I'm worried about what's
+happening to the leg Yeah we've got a
+tiny little knee pop over here um you
+can see that it just overextends a
+little bit too much just for one or two
+frames so let's see where is that that
+is on frame nine guess it starts on sort
+of frame
+10 yeah sort of present for frame 10 and
+11 and then it's okay so uh for frame 10
+and 11 just increase the foot roll
+slightly you can see just so that it's
+not got that complete rigidity to the
+leg
+just give it a little bit more actually
+frame 11 same
+story okay let's do the same thing for
+the other
+leg just bring it up slightly
+all right let's have a look at
+that all right that's looking much
+smoother
+now um let's see what else do we want to
+do these arms are maybe coming to a bit
+of an Abrupt halt at the uh at the back
+end of the
+Swing um
+maybe what we can do is just make the
+contact pose um just have a bit more
+swing
+back something like
+that and I'll just copy that to the
+end contrl
+C frame 17 and shift contrl
+V and insert the key
+frames okay so
+now for these frames here we
+uh want to make the
+transition less harsh
+now um
+it's looking better um just need to make
+the same changes on the other
+side so I made it so that this um
+passing position here has still got a
+slight rotation of the forearm um
+because it's just snapping back a little
+bit too
+fast press control 3 go over to the
+other
+side ease it out a little bit
+yeah that's looking pretty
+nice I think maybe one change that I'd
+like to have is just where this foot
+leaves the ground is not so good maybe
+um this back foot
+so maybe we'll have on this down pose um
+let's
+see got to reset that
+rotation and have something like this
+rather with the whole foot actually
+rotated oops I forgot to set a key frame
+for
+that yeah I think it is better like
+that um we just have to manually keep
+these toes from going through the
+ground all right let's do the same thing
+for the other
+foot so
+here instead of having the foot
+roll can just have it something like
+that okay once again we going to have
+to keep these toes on the ground
+okay so that's looking pretty good for
+half an hour's work um it's maybe still
+a little bit rough around the edges but
+uh really not looking too bad I think to
+finish off let us make him walk along a
+path that's always cool to do let me
+just show my amateure again I'm going to
+once again create a copy and instead of
+walk polish this will just be called
+walk sort of the Walk final if you want
+um press F once again let's go into the
+nla
+editor and just click this little button
+over here press n and uh find repeat
+just set that to some big number like 50
+and we'll set our end frame another big
+number doesn't really matter matter so
+now I'll just keep uh
+looping and in object mode press shift C
+to Center the cursor shift a and let's
+add in a path curve just go from the top
+rotate this
+90° and
+uh we can just drag this out all these
+little
+vertices maybe let's make a little curve
+almost circular
+path something like
+that so we can make him follow the path
+just by uh selecting the Armature in
+object mode shift right click select the
+path contrl p and we can just say path
+constraint click
+that and uh let's see if we go on to
+the Armature here um we can just say
+animate path
+all right he's now following the
+path but his rotation is uh not
+correct let's see what we can do to fix
+that um see if we click follow curve
+that should help and I'll just invert
+the Y
+AIS all right so now he's following the
+path nicely he's going much too fast of
+course so we just go into the curve
+properties uh we can set the frame time
+the sort of end frame so maybe make that
+350 let's see how that
+looks yeah that's probably just about
+right it's a bit of a slow walk I'll
+maybe change this down to
+300 shift space you go to full screen
+mode just maybe uh hide the ameter here
+all right well I think it's looking
+pretty satisfactory um I think we can be
+pleased with what we've accomplished in
+the past half hour so um if you have any
+questions uh just leave a comment
+likewise if you have any suggestions for
+a a future video um I'm always open to
+suggestions of course and uh yeah hope
+you enjoyed and learned something and
+I'll see you next time cheers

@@ -1,0 +1,44 @@
+what's up guys welcome to update
+6 uh this is quite an important update
+because we have game
+play pretty pretty crappy game play but
+um it's gameplay nonetheless you know so
+it's sort of got a foundation now just
+got to build on it uh from here so yeah
+as you can see we' got zombies spawning
+in uh and at the bottom you can see
+there is a a round counter and zombies
+remaining you saw that zombie there just
+walked right through that uh through
+that box so at the moment the zombies
+just walk straight towards you and just
+ignore everything in their way so
+obviously I'll have to work on some PA
+finding things like that but uh this is
+a good start I
+think as you can see they've got a rag
+do death animation
+system and uh so yeah the the death
+animation is different every
+time
+as the uh the rounds increase they do
+get uh gradually faster and more uh get
+more
+health
+uh you might have noticed there that uh
+in the in the HUD on the top left
+um the there's a little bug in the in
+the ammo oh and there you saw I just got
+hit and uh and died so it it shows your
+round survived your zombies killed your
+time played uh the points obtain is uh
+it's not been implemented into the game
+yet
+so can't uh can't see that yeah this is
+the uh the zombie attack animation at
+the moment if you're fast enough once it
+starts the attack you can dodge it if
+you uh if you jump out of the way like
+you can see
+here so that's uh that's the game so far
+thanks for watching cheers

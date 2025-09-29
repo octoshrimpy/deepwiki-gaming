@@ -1,0 +1,285 @@
+hello and welcome to episode 3 so uh it
+should be very useful to know where
+exactly collisions are recurring whether
+they're below our character or above it
+to the left to the right so what we're
+going to do is go into our controller
+script and we're going to create a
+little public
+struct called something like Collision
+info and this is basically going to have
+a whole bunch of public
+pools and uh I'm going to call them
+things like above
+below left and right and I'm also going
+to make a public void called reset in
+which we can uh just reset all of these
+Bulls to false so um can just say above
+equals false actually instead of doing
+this all individually I'll say above is
+equal to
+below is equal to
+false and just on a new line I'll do
+left equals right equals
+false um now let's make a public
+reference to our Collision
+info uh Collision info can just call it
+something like
+collisions
+and in the move method at the
+top um we want to call collisions.
+reset so we've got a blank slate each
+time and then in the horizontal and
+vertical collisions we'll set the
+appropriate variable to true so uh in
+horizontal for example if hit if we've
+collided with something then we want to
+set it depending on the direction so
+let's do it like this let's say
+collisions do left is equal to just one
+equal sign is equal to direction do
+Direction
+X now two equal signs
+um1 so if we've hit something and we're
+going left then collisions. left will be
+equal to true and same story with
+collisions. right only this time it's of
+course if Direction X is equal to
+1 and we can do a similar thing in our
+vertical
+collisions can say collisions do
+above actually let's make this below
+just to be consistent Direct y =
+-1 and above if Direction Y is equal to
+1 all right so now in the player script
+to combat this uh problem I was
+demonstrating earlier where uh we sort
+of accumulate gravity as we're uh
+standing on the ground um we can
+say if
+controller oops I missed out the O if
+controller do uh Collision
+do above or controller.
+collisions do
+below then we want to reset our velocity
+on the Y AIS so we'll say velocity doy =
+0 now you can see
+that when we're on the ground we're no
+longer accumulating gravity and if we
+step off the edge we now fall off at a
+rather more sedate Pace all right so
+what I want to look at now is
+jumping so let's say if input. get key
+down um I'm going to use the space bar
+to jump so if the space bar is
+pressed and if there is a
+collision below the player in other
+words it's standing on
+something
+then um we can say velocity doy is equal
+to jump
+velocity and let's create that jump
+velocity
+variable um float jump
+velocity is equal to let's pick a random
+number how about
+eight okay so let's have a look at what
+we've done so I'm going to press the
+space bar and we are jumping indeed so
+that's good news um the problem with
+these two variables though the gravity
+and the jump velocity is they're not
+very intuitive I mean we've got these
+values -2 and 8 but it's it's difficult
+to imagine what that really means and uh
+so what we'd really like is to not
+assign anything directly to these
+variables but to rather have two other
+variables namely the jump
+height and uh time time to jump
+Apex and we'd assign values to
+these and that would determine what
+gravity and jump velocity are set to and
+the nice thing about these values is
+they're far more intuitive I mean we can
+think how high do we want our character
+be able to jump let's say four units and
+how long do we want the character to
+take to reach the highest point in uh in
+his or her jump and uh that's also
+fairly intuitive we could say maybe
+rough
+4 over a second so uh hopefully you'll
+agree that these two variables are far
+sort of more friendly to to play with
+than the sort of rather abstract gravity
+and jump velocity variables so what we
+need to do now is to figure out how to
+take this information and translate it
+into that so we're going to look at some
+equations all right so just to reiterate
+now that we've got it all nicely up on
+the screen here um jump height and time
+to jump Apex are our two known values
+and we're solving for gravity and jump
+velocity now perhaps the best way to
+think about this is uh imagine we're at
+the top of our jump the Apex of our jump
+and uh so we're no longer moving up and
+we're not yet moving down so our initial
+velocity is equal to zero now think of
+it in reverse as we come back to the
+ground we can treat gravity as our
+acceleration and uh jump velocity will
+be our final velocity the velocity that
+we have when we finally hit the earth
+now if you've done any physics you might
+be familiar with this kinematic equation
+which says that the change in movement
+is equal to the initial velocity
+multiplied by time plus acceleration
+multiplied time squar /
+2 now uh if we replace those values with
+our own variables Delta movement becomes
+jump height initial velocity multiplied
+by time can be left out since as we
+discussed our initial velocity in this
+case is equal to zero acceleration
+becomes gravity and time becomes the
+time to the jump
+Apex and now we're trying to solve for
+Gravity so let's look at how we can
+rearrange this equation so that we've
+got gravity on the left and everything
+else on the right so the first step
+would probably be to multiply both sides
+by two so now we've got 2 * jump height
+is equal to Gra gravity time time to
+jump Apex s
+and now we could divide both sides by
+gravity and we get 2 * jump height over
+gravity is equal to time to jump Apex
+squ now if we divide one by the whole
+equation to get the reciprocal we get
+gravity over 2 * jump height is equal to
+1 over time to jump AP x^2 and now we
+can simply multiply both sides by 2 *
+jump height and we've isolated the
+unknown gravity is equal to 2 * jump
+height over time to jump Apex
+squ all right so now to calculate jump
+velocity we can use another equation
+which says that the final velocity is
+equal to the initial velocity plus
+acceleration multiplied by
+time and since by now we've worked out
+gravity which is
+acceleration um we can simply say that
+jump velocity is equal to gravity
+multiplied by time to jump Apex once
+again we leave out initial velocity
+because that is equal to
+zero all right that's the end of my
+little math lecture um let us now
+implement this into our player class so
+in the start method we can say gravity
+is equal to
+two times jump height divided by time to
+jump Apex squ so let's say math F do
+power of time to jump Apex and we're
+raising it to the power two all
+right and uh we actually want our
+gravity to be negative so I'm going to
+tack on a negative sign over there and
+uh for the jump
+velocity as we discovered this is equal
+to gravity multiplied by the time to
+jump
+Apex and uh since gravity is now
+negative we just want to say uh math f.
+absolute value of gravity to make sure
+that it's we're using the positive
+version of it and just for interest sake
+let's do a little print out of
+gravity and uh the jump velocity
+and uh let's make these values public so
+that we can mess around with them in the
+inspector and uh now if we go
+here and press
+play can see that with the uh default
+values of four for jump height and
+point4 for time to jump Apex it's given
+us a gravity of -50 and a jump velocity
+of 20
+all right so that looks pretty
+cool uh I want to mess around a bit say
+I have a jump height of eight and time
+to jump Apex is say 1
+second interesting let me make that uh
+6 so anyway hopefully you can see why we
+went through all of that um these really
+are much more intuitive values to to
+play with to get the sort of uh jumping
+and gravity feeling good in the game
+okay let me just change this back to
+something more reasonable um let's say
+3.5
+and4 maybe uh let's see how that
+looks yeah that looks pretty nice um I
+want to just add some
+smoothing to our X movement so that it's
+not so abrupt the change in Direction so
+in our playscript instead of directly
+setting velocity. x equal to input. x *
+move speed we can create a float
+Target velocity
+X and uh now we can say velocity dox is
+equal to mathf do smooth damp and we
+pass in our current velocity which is
+velocity dox and our Target velocity
+which of course is Target velocity X
+then we need a reference to a float
+containing the velocity of the actual
+smooth function so uh up here we can
+just create a um little float which we
+can
+call um velocity X
+smoothing and we just leave that alone
+we never assigned to that that's uh
+handled by the smooth damp function so
+we just say
+ref velocity X smoothing and now it
+wants a float for the smooth time which
+is basically how long it will take to uh
+go from the current velocity to the
+Target velocity now uh for now I'll just
+say 0.1 but um what we're actually going
+to do is create two floats the one will
+be acceleration
+time um let's say
+airborne and the other will be
+acceleration
+time
+grounded all right so for the Airborne
+um we probably want to change direction
+a little bit slower when we're in the
+air so that could be equal to say 0. 2
+and this one might be equal to .1
+um now we can replace this uh value here
+with a statement which is controller do
+collisions. Below in other words we're
+grounded if that's the case then we'll
+use acceleration time grounded otherwise
+we'll use acceleration time
+Airborne all right so let's have a look
+at how that looks in
+practice so we've got some
+acceleration you can see we're uh
+smoothly slowing down and when we're in
+the air that whole process happens a
+little bit
+slower all right cool um I'm going to
+end this episode so that I can upload it
+hopefully before I go to bed and I will
+see you in episode 4
+goodbye

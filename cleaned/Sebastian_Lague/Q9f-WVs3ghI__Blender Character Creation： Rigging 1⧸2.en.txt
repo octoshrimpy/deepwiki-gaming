@@ -1,0 +1,430 @@
+welcome to the third part of this
+character creation Series so in this
+part we're going to be finally rigging
+our little character uh first thing I
+want to do is get rid of this UV window
+I'm just going to right click on the
+split here and say join area and I also
+want to drag the character up just so
+that he's standing nicely on the sort of
+base of the scene I can just press shift
+C to make sure the curse is centered
+shift Control Alt C and just say origin
+to 3D cursor so that the origin is now
+centered nicely uh at the base as well
+um let's press shift a and add in a
+single bone Armature I'm just going to
+drag this up we can see that it's
+currently being hidden by the mesh so if
+we just go into the Armature display
+properties we can turn on
+x-ray and uh that's much better so in
+edit mode on the on the amature we can
+just uh go into side view drag this up
+to sort of about the chest where the
+chest starts drag this up to the neck
+give him a little neck bone as well and
+uh then drag this all way up to the top
+of the head just something like that and
+uh let's left click just to
+um position the cursor sort of around
+the shoulder shift a to add in a bone
+and we can drag this down to the elbow
+position this from side view as
+well and extrude this out to the base of
+the hand just always uh going into side
+view afterwards to position it
+again we'll drag this out with the
+handbone
+and two bones for the
+fingers and now just to help us position
+the thumb cuz that's a bit tricky um
+let's go into edit mode on the actual
+mesh and ALT right click to select all
+the loops around there and press shift s
+cursor to selected to Center the cursor
+between those uh selected vertices now
+if we go back into edit mode on the
+Armature we can just press shift a to
+add in a bone over there and you can
+just try position this at the sort of
+first joint here of the thumb and then
+extrude it out again to the tip of the
+thumb just something like that looks
+pretty
+good um let's add in some leg bones so
+I'll just left click over here by the
+legs and drag this bone down to the knee
+also positioning this from side view
+drag this down to the base of the foot
+give it a little foot bone and a toe
+bone as
+well just something simple like
+that and uh I quickly want to select
+these two bones and just say sx0 just to
+make sure these are perfectly straight
+down and uh now these are all of our
+main bones um we're going to have lots
+more controlling bones uh and we also
+need to do a hat bone later on but uh
+let's not worry about that now so what
+we should worry about now is the rather
+laborious process of naming all the
+bones so um this really is quite
+important let's go ahead call this
+head this here is the what have I got
+selected I want to select the
+neck uh we can call this chest this is
+maybe the
+uh
+torso um the most important part is when
+you start naming the bones that are
+actually going to be mirrored over onto
+the other side
+um here we're going to keep the naming
+Convention of upper arm. L for left arm
+arm so just call the bone whatever you
+want I would call this lower arm but
+just always have a DOT capital L at the
+end um which is going to make it much
+easier when we flip the bones over to
+call this hand.
+L uh maybe fingers
+o1l fingers
+O2L thumb
+1l and and thumb
+O2L and we're not finished yet we've got
+the upper
+leg the lower
+leg the
+foot and
+lastly the
+toes all right so with that done
+um let us see we can go once we're in
+object mode we can press control tab to
+switch into pose mode and you can see if
+we move this torso bone around um the
+legs and the arms are currently
+completely detached so let's fix it
+we'll just select the legs and the arms
+and then shift right click to select
+this torso bone and press contrl P
+actually hold on I'm making a mistake we
+want to select just this bone and uh
+contrl P to parent that with an offset
+to the Torso bone and the arms we want
+to parent with an offset to this chest
+bone over here all right so now they're
+following it around
+nicely um let's add in some inverse
+kinematics for our leg so uh I'm just
+going to in edit mode select this uh
+little joint over here and just press e
+to extrude a bone out along the Y AIS
+very importantly now select this bone
+press alt p and say clear parent
+otherwise everything is going to go
+absolutely
+Haywire
+um this bone is a controlling bone it
+doesn't actually directly affect the
+mesh it just controls other bones so we
+want to turn off deform in the bone
+properties over here and let's call this
+leg
+i.l and uh we're going to go into pose
+mode and we're going to have this ik
+bone selected then we're going to shift
+right click to select the lower leg bone
+and then we're going to press shift I to
+add an ik to the active bone you can see
+the active bone turns yellow cuz it's
+now got an ik constraint which we can
+find in the bone constraints Tab and
+here we want to change the chain length
+to two and immediately you can see that
+now using this little ik
+bone we can move the leg around
+realistically so that's very handy for
+animating um what we want to do to fix
+this weird thing that's going on here is
+add in what's called a pole Target so we
+can just
+uh grab grab this joint over here this
+knee joint and just extrude a bone out
+along the y- AIS select it and once
+again clear the parent and we'll just
+drag it out a little way along the y-
+AIS and let's call this the leg pole
+Target DOL and this two is not a
+deformation Bon bone so we'll unclick
+that and now back on this uh bone
+constraints tab we can find this pull
+Target Field and we want to use a bone
+from the Armature and the bone is called
+pull
+Target all right so immediately we can
+see that uh this has gone a little bit
+haywi it's all rotated funny um first
+thing I want to do before we fix that is
+to select all of our bones press crln
+and we're going to recalculate the RO
+along the X the Y and the Zed axis so
+just go through each of those crl n
+xaxis y AIS and Z AIS and now you can
+see um all right so it's rotated 90° in
+the other direction now we can just use
+this pole angle in the bone constraints
+set this to 90 or whatever you need to
+set it to to make it completely
+straight and now this is working nicely
+you can see from front view we can use
+this a little pole Target to aim the
+knee so that's all very
+nice having done that let's uh make a
+new bone which uh starts from the heel
+here and this is actually going to be
+our leg control bone so um we're not
+going to use this little bone over here
+this is uh this is actually going to be
+controlled by our leg control bone so an
+edit mode let's add in a new bone and I
+want to position it so that it's
+completely straight along here so um
+let's just press period or uh full stop
+whatever you want to call it to change
+our rotation to around the 3D cursor and
+we can just press R and 90 to rotate it
+down like that and before I forget let's
+press comma to change our uh Pivot Point
+back to to the normal setting and we can
+just drag this out something like that
+and let's call this um leg control.
+L and this too is not a deformation bone
+so we'll uncheck that and now we want to
+parent this ik bone to this leg control
+bone so contrl P keep
+offset and now you can see that we can
+control the leg with this with this bone
+now nicely here um the one problem is
+that the foot is currently rotating with
+the leg which is um very annoying when
+you're trying to animate things so what
+we want to do is just change the parent
+of the
+foot to this bone here keep offset and
+now you can see the the foot remains
+flat and we can rotate it easily with
+this foot control
+bone okay but um that's not problem
+solved that introduces a new problem
+which is uh the foot now
+detaches from the the uh from the leg
+which is absolutely
+horrifying so there is a way we can fix
+this we are go into pose mode and we
+first select our lower leg bone then we
+shift right click to select our foot
+bone and now we press shift contrl C to
+add constraint with targets and we say
+uh copy location all right immediately
+our foot jumps up to the top there
+um so let's select our foot and go into
+the bone constraints
+Tab and we want to change the copy
+location to not go from the head of the
+bone but to actually go from the tail of
+the bone so we just drag the slider all
+the way across to one and now you can
+see that the control bones will become
+detached but that's fine but the actual
+foot bones uh that will be controlling
+the mesh do not come detached from the
+leg
+all right so that's good progress but um
+one other control we want to add in for
+the foot to make uh animating easier is
+a foot roll bone which will allow us to
+sort of roll the foot up um like that
+onto the sort of uh ball of the foot
+which we use a lot of course in things
+like uh walk cycles and Run cycles um
+so things are going to get a little bit
+messy here so just pay attention I I'll
+try to go quite slowly um we're going to
+select these two bones we're going to
+press shift d to duplicate them um in
+fact before I do that I'll just press
+command Zed to undo that this is going
+to be a lot easier to see if I change
+the bone display type to bbone and uh
+I'll go into the object properties here
+and just change this to wire the uh the
+draw type okay so now I'll go again uh
+in edit mode shift d to duplicate these
+two bones and I'll press alt s just to
+um sorry Control Alt s to scale these up
+and maybe I'll scale these two down a
+bit so um just remember the two new
+bones that we've created these are the
+big ones and neither of these are
+defamation bones we can just unclick
+that and uh this bone over here we can
+remove the copy location constraint it's
+not meant to have that
+and let's call this bone our foot roll
+DOL uh just turn off defamation it seems
+that you can't uh turn off multiple
+bones defamation at the same time which
+is pretty annoying
+um but okay something to to keep in mind
+you have to do it
+individually um so this is our foot
+roll. L and this is our toes control DOL
+and now we want to take our toes control
+and we want to parent it with offset to
+the leg
+control all right and we want to now
+take this bone this foot roll bone and
+you can see if we rotate in pose mode
+it's currently rotating from here we
+want it to rotate from over here at its
+tail so all we need to do is in edit
+mode just rotate it around
+180° now you can see it's rotating from
+where we wanted to and now in edit mode
+we want to select our ik bone we want to
+shift right click to select our foot
+roll bone contrl p and we can make them
+uh we can parent them and just say
+parent connected now you can see that
+this foot roll bone is rotating the foot
+and it's pivoting from the correct
+position but um our foot is still not
+behaving how we wanted to uh we want
+this to keep aiming down at the uh at
+the toes control bone so we'll use a
+another ik we'll uh select the toes
+control shift right click the toes and
+press shift ey once again to add in an
+ik and everything goes completely crazy
+but don't worry we can fix that we just
+go into the bone constraints we change
+uh the chain length up to one and we
+turn off use tail all right so now as we
+rotate this you can see the the uh foot
+keeps pointing downwards
+um we just want this foot bone not to
+rotate so we can just add in one final
+constraint we select our toes control
+bone and then our toes bone shift contrl
+C and we add in a copy rotation
+constraint so now at last everything is
+working nicely we've got this nice foot
+roll
+um this is moving around uh remember the
+the control bones do become attach uh
+detached but that's not a problem as
+long as our actual mesh bones don't
+become
+detached
+um and let me select everything um and
+if we move the uh the Torso bone down
+the foot behaves um very nicely just
+staying flat on the
+ground so that's all wonderful um what I
+want to do now is just hide all these
+extraneous bones that we don't actually
+control so uh that would be the ik bone
+um this bone here the the uh the foot
+control and the toe control we don't uh
+we don't actually manipulate those
+directly so we can just select those and
+press h to hide them and now we've just
+got our control bones here that we're
+actually
+manipulating all right so with that uh
+sort of mess all cleared up I'm going to
+go back and change the view to good
+octahedral display which I slightly
+prefer over bbone and uh going to change
+the draw type back to
+solid um let's quickly just position
+this from front view at the center of
+the foot and I think one thing that I
+forgot to do is uh yeah I forgot to
+parent the thumb to the hand so let's
+quickly go ahead and do that um in this
+tutorial I'm not going to be setting up
+an ik system for the arms just because I
+find that when I'm animating the arms I
+so rarely actually want to use ik so if
+you do want to go ahead and set that up
+then it's really just exactly the same
+thing that we did for the legs you know
+up to the point where we started doing
+all of that crazy foot stuff so you just
+create a ik bone add an ik constraint to
+the lower arm set the chain length to
+two create a pole Target all of that
+stuff um should be easy enough so now
+we're ready to mirror our bones over
+onto the other side so let us go into
+edit mode and just select all these
+bones B that we want to mirror and uh
+let us press shift C to Center our
+cursor and then we're going to press
+period or full stop to change the pivot
+point to around the 3D cursor and we're
+going to press shift d to duplicate all
+of these bones we can just right click
+to cancel the transform and then we're
+going to flip them over on the x-axis by
+scaling them to neg1 so we press s to
+scale X for the xaxis and negative -1 to
+flip them over
+and then we just press enter to
+confirm now before we do anything else
+let's go on this Armature button over
+here and just say flip names and uh
+because we were wise enough to uh keep a
+consistent naming convention withl
+throughout you can see that blender has
+now uh very nicely changed them all to R
+for the right hand side so we don't have
+to go ahead and rename everything so
+that's wonderful um at this point we
+should be ready to actually um to
+actually parent our mesh to these bones
+so I'm going to save in case for some
+reason everything goes horribly wrong um
+now we can just select our mesh shift
+right click to select our amateure and
+press contrl p and we're going to parent
+with automatic weights click there all
+right so now in pose mode on the bones
+we can hold on press comma first to
+change the pivot back now we can rotate
+these around and see how it's behaving
+so you can see yeah that's that's not
+optimal we're going to have to do some
+custom weight painting but um yeah it's
+got the basic
+idea this is moving around we can see
+the hairs becoming detached there going
+to have to fix that um let's look at the
+legs all right
+um we've got a problem where
+the legs are sort of showing through the
+uh through the clothing there
+um the bending of the foot is
+not quite
+perfect and of course we still need to
+add in a bone for the hat but we'll do
+that later on okay this part is actually
+getting quite long I'm going to split
+this into two parts um so in the next
+part we'll look at adding in the Hat and
+uh fixing up all these problems that
+we've just seen all right thanks very
+much for watching cheers

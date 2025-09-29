@@ -1,0 +1,277 @@
+hi everyone welcome to episode 7 so uh
+at the end of the last episode we saw
+that it's not necessarily guaranteed
+that from any given room you can get to
+any other room in the map so our task in
+this video is going to be ensuring the
+sort of complete connectivity between
+the
+rooms so let us go into the map
+generator script and I'm going to go all
+the way to the bottom to get to the room
+class and uh what we're going to want to
+do is to be able to Define one room as
+being the main room which all of the
+other rooms must be able to access
+either directly or through other rooms
+so I think it makes the most sense to
+define the main room as the room with
+the largest size so uh we want to be
+able to sort our rooms our list of rooms
+by size so a list has got a sort method
+and the way that sort method works is it
+looks for the
+interface I comparable which we're going
+to implement here and it's of type room
+and when we use the I comparable
+interface we need to implement a
+method which returns an integer called
+compare to and uh this takes in a room
+which we can call the other room and
+what we want to do is we want to compare
+the other room's room size to our own
+room size so we can say
+return other room. room size. compare to
+since integers have their own uh compare
+to Method um and we want to compare it
+to our own room
+size all right so now if we just go up
+to um to the process map method before
+we call connect closest rooms let's say
+surviving rooms. sort and and uh let's
+do a quick test let's say for each room
+R in surviving rooms and let's just
+print R
+do room size and if we've done
+everything correctly when we run
+this the room size should be in
+descending order and it is 900 412 352
+308 and so forth ending at 50 so um our
+rooms are being sorted correctly now so
+let's go back down to the room class and
+let's create a public pool can call it
+is accessible from main
+room and let's also create another
+public pool to say whether or not this
+is in fact the main
+room and uh if we go back to the process
+map method I'm doing a lot of back and
+forth today um we can delete this for
+each that was of course just for testing
+um um now since it's sorted from largest
+to smallest we can get the first one
+which will be the largest and say is
+main room equals true and since it is
+the main room of course we want to also
+set is accessible from main room equal
+to true all right once again back down
+to our room class and uh let us
+create a uh a public void
+set
+accessible from main
+room so when we connect two rooms um if
+one of them is accessible from the main
+room then we want to set the other one
+uh equal of course to accessible from
+main room as well as all of that room's
+connected rooms so we start by saying if
+it's not already accessible from the
+main room then we want to set is
+accessible from main room equal to true
+and then we want to go through each of
+the
+rooms which we can go connected room in
+the connected rooms list and we want to
+set them in turn to be accessible from
+the main room all right so in the
+connect rooms method what we'll do is
+we'll say if room a is accessible from
+the main room then we'll call room B do
+set accessible from main
+room otherwise if room B is accessible
+from the main room then we'll call room
+a do set accessible from main room so in
+this way it should update the
+accessibility of all the connected rooms
+when two rooms are
+connected all right so going up to our
+connect closest rooms method uh we're
+going to make a few changes the first
+being an added parameter a Bo force
+accessability from main room and by
+default this will be equal to false and
+what we're going to do is after we've
+run this method um it will say if not
+force accessibility from main room then
+it's going to call the method again um
+so we'll call connect closest rooms and
+it'll pass in all of the rooms and this
+time it will force the accessibility
+from main room so what that means is
+that any rooms that are still not
+connected to the main room will uh be
+forced to find a connection so at the
+top over here we're going to create two
+lists of rooms so list room first is
+going to be called room list a is equal
+to a new list of rooms and the second is
+going to be called room list B and this
+is also equal to a new list of rooms so
+um if we are forcing the accessibility
+from main room then what we're going to
+do is we're going to do a little for
+each Loop through all of the rooms so
+for each room room in all
+rooms then uh if the room is accessible
+from the main room then we're going to
+add it to room list B so room list b.
+add
+room
+otherwise room list a will get that room
+so essentially we'll be trying to
+connect all the rooms in list a which
+aren't accessible from the main room to
+any of the rooms in list B all of which
+are accessible from the main
+room now
+um if we're not forcing the
+accessibility from main room then uh we
+want it to be as it is currently where
+um we're going through all of the rooms
+in both of the loops so we'll just say
+room list a is equal to all rooms and
+room list B is also equal to all rooms
+and in our for each Loop we'll change
+all rooms to room list a and room list
+B all right so let's continue to make
+some changes um the first one is that if
+we are not forcing accessibility so
+we'll say if
+not force accessibility only then will
+we set possible connection found equal
+to false meaning that we've found a
+connection and we're now ready to find
+the next one now the reason that we're
+doing this only when we're not forcing
+accessibility from the main room is very
+important to understand and it's also a
+little bit confusing so I've drawn some
+diagrams all right so in the first case
+where Force accessibility from main room
+is equal to false um we're going through
+each of the rooms we start with room a
+and we look at the distance to room B to
+room C and to room D and we find that
+the closest connection is to room B so
+we make that connection then we move on
+to room B and we see that's it's already
+connected to room a so we go ahead to
+room C and uh we compare the distance to
+room a to room B to room D and we find
+that his closest connection is to room D
+so we make that connection and finally
+of course we go to room D and we see
+that's already got a connection so we
+say we're finished now here we can see
+the problem which we observed in that uh
+not all the rooms are connected so we do
+the next iteration with Force
+accessibility from main room equal to
+true now if we were to do basically the
+same thing that we did in the previous
+iteration and start with room a and
+compare its distance to all the other
+rooms which are accessible from the main
+room we'd compared the distance from a
+to c and from a to d and and we'd find
+that the connection from a to c is the
+best one and so we'd connect it and then
+we'd be done everything's connected but
+the problem of course is that it would
+be better to connect room B to room C
+and have a connected to C through b so
+what we do instead is we don't create
+the connection from room a to room C
+immediately as we would when we're not
+forcing the accessibility but we rather
+look at the other rooms first so in this
+case the only other room which isn't
+already connected to the main room is
+room B so we look at the distance from B
+to C and from B to D and we find that
+the shortest distance is from B to C and
+uh so now our overall shortest distance
+is from B to C so we create that
+connection instead of the one from a to
+c and then having done that we call the
+entire method again to uh see if there
+are any more connections to create and
+in this case everything's connected so
+we end the method
+okay so hopefully it's now completely
+clear why we are not resetting the
+possible connection found when we are
+forcing accessibility from the main room
+since then we still are in the process
+of considering all the other rooms
+before we actually make the
+connection all right so with all of that
+in mind it should also then make sense
+that uh this create passage method that
+we're calling for um for each of the
+room A's we only want to occur if we are
+not forcing accessibility from the main
+room and uh we only want to create the
+passage when we are forcing
+accessibility from the main room
+actually outside of both Loops so that
+um we have considered all of our options
+first so over here we'll uh let me
+actually just copy this we'll say if
+possible connection found
+and is forcing accessibility from main
+room then we create the passage and then
+we have to call the entire method again
+as I was saying to uh look for any more
+connections that need to be made so um
+we'll we can just copy this here connect
+closest rooms all rooms
+true okay so there are just a few more
+quick changes to make before we can try
+this out um the first thing to consider
+is this block of code here where we're
+saying if room a is connected to room B
+then uh we're going to break and go to
+the Next Room a now this made sense
+before because if room a had a
+connection then it didn't need another
+connection so we'd just skip ahead to
+the next room but now that rooms can
+have multiple connections we need to
+remove that and what we'll instead say
+is if we're not forcing accessibility
+from the main room then only in that
+case do we want to skip the room if it's
+already got a connection so we can say
+if room a do connected rooms. count is
+greater than zero in other words this
+room already has a connection then we
+can just say continue to skip to the
+Next Room the only thing that remains to
+be done is over here where we're saying
+if room a is equal to room B then
+obviously we don't need to uh find a
+connection between the same room so
+we're skipping to the next room um
+another case where we'd want to skip is
+if room a is already connected to room
+B Okay cool so with all that done let's
+go into unity and press play and we
+should now see that all of our rooms are
+nicely connected up with uh no region
+being isolated from another so bit of a
+shorter episode today but in the next
+episode we'll be looking at carving out
+actual passageways to replace these
+little green debug lines until then
+cheers

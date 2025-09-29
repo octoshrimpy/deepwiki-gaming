@@ -1,0 +1,716 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+this video on creating a multiplayer FPS
+in unity today we're going to be
+creating a Reload system for our game so
+uh whenever we run out of bullets we
+will force a Reload upon the user and
+we'll probably also add a shortcut which
+is probably going to be the r key uh for
+reloading immediately so we'll have a
+Max bullet count we'll count down to
+zero and then we'll have some kind of
+Animation in there that plays while we
+reloading that will be displayed all
+clients pretty easy stuff to do but it's
+going to be a lot of fun so let's just
+Del right into it so as you can see I'm
+here in unity and what I want to begin
+with is just kind of sketch out the
+logic so if we find the script that is
+responsible for shooting which is our
+player shoot script and double click
+that and remember this script sits on
+the player object itself and is enabled
+for all of our different clients so this
+code um will be called for all the
+clients and in here you can see that we
+uh do some updating and we do some
+firing and uh most importantly down here
+is the shoot method where we check if we
+are the local player and if we are well
+then we want to go ahead and shoot we
+want to fire out a rast and uh do all of
+that stuff with um damage and finding
+the player we've hit and all that stuff
+so let's go ahead and add some more code
+onto this and really what I want to
+begin with is having some kind of idea
+of how many bullets we have left and so
+far all information about our weapon is
+stored inside of the player weapon class
+and this is handled by the weapon
+manager so let's go ahead and just open
+up these two scripts you can see our
+weapon manager takes care of um
+switching between weapons and currently
+we only have a primary weapon that we
+have enabled all the time I've promised
+you guys to do weapon switching and I
+definitely will I'm just holding it back
+a tiny bit because I have some stuff
+that I want to do first and because I
+want to have some cool uh models ready
+for you so you have something to switch
+between but don't worry I know that you
+guys want to see that and I definitely
+want to do it as well so it's on the
+road map but for now um in here we have
+a primary weapon and we have a reference
+to the weapon that we currently have
+equipped called our current weapon and
+that weapon is basically just this data
+so let's just go ahead and add some new
+data fields here let's make a public uh
+integer which is going to be our Max
+bullets and this is just going to be
+defaulted to something like 20 and then
+we can have an hide an inspector here
+because we don't want want to show this
+and make it editable in the inspector
+which is our current amount of bullets
+so we can just call this one bullets and
+what I really want to do here is add
+onto this a Constructor so a class
+Constructor that will set some variables
+whenever this class is instantiated so
+we'll create a public player weapon here
+and this is how we create a Constructor
+and this basically allows us to just set
+bullets equal to Max bullets whenever
+this class is used so um that's that's
+awesome and then we can go into our uh
+player shoot script here and we can use
+the fact that we already have a
+reference to our current um weapon so um
+we declare that up here you can see we
+said our current weapon equal to the
+weapon manager. getet current weapon so
+we'll use this reference down here and
+we'll simply say that if current weapon
+do bullets is less than or equal to zero
+meaning we've run out of bullets U well
+then we want to return out of the this
+because we don't want to call off the
+rest code or the remaining code and we
+can maybe do a debug.log statement here
+saying um out of
+bullets so and this is where we'll
+probably false a Reload so this is where
+we'll call some method that we'll have
+sit on the weapon manager in order to
+reload the weapon and what we'll also
+need to do is U remember that whenever
+we shoot we want to subtract our current
+bullet amount so we'll say current
+weapon. bullet
+minus minus so we'll just want to
+subtract one each time we shoot uh cool
+so this should actually work and uh
+let's just add a bit of information here
+let's just do a debug theck up here
+stating the current amount of bullets we
+have right before shooting so we could
+also do it down here as well uh but
+let's just do it here for actually I
+want to do it uh after we just shot so
+uh let's just do a debug. log saying
+remaining bullets and then we'll do plus
+current weapon do
+bullets awesome so let's save that and
+let's try to see if this is working in
+unity already so let's hit play and host
+a
+game and host a game come on Unity
+please don't freeze on me so we can
+create a room here and you can see that
+if I just switch into the
+console and do some shooting you can see
+it says remaining bullets 19 18 17 and
+we just keep going until it hits zero
+and now it says out of bullets and I
+can't shoot anymore notice there's no
+shooting
+animation awesome so what we really just
+need to do is add some functionality for
+actually now reloading the weapon and
+then re-enabling ourselves to shoot
+because this is based on the current
+amount of bullets we don't even need to
+need to do any kind of checking in here
+we just uh need to know our amount of
+bullets and when that's replenished we
+can begin shooting again so inside of
+our weapon manager let's add a new
+function and this is just going to be a
+public void
+reload and inste it's not going to take
+in any arguments and what we want to do
+here is basically keep track of whether
+or not we are already reloading because
+we only want to call this once and we
+only want to do a Reload once we don't
+want him to uh replay his animation and
+things will look weird or restart the
+reload in middle of another reload and
+stuff like that we just want to go
+through a full reload and that's it and
+this way uh we do that easily by just
+adding a private pool up here called is
+reloading and setting that to false by
+default and then in here we just say if
+we are already reloading so if is
+reloading um we just return and in case
+we are not we can go ahead and do a
+bunch of code what I want to do is just
+set is reloading equal to true and when
+we're done doing all of our code we'll
+set it back to false and you might think
+isn't this kind of dumb to do because um
+it's going to execute this function
+really quickly and there's not going to
+be any code running in between these two
+things and you're totally right about
+that except we are going to just in a
+moment move this code into an A A co-
+rotin or an iron numerator as we
+referred to them in Ser Unity but they
+are still code routines and we're going
+to be delaying this code so we're going
+to be setting up a wait for seconds call
+that is going to wait exactly let's say
+1 second until his reloading is done
+and will be set to false and that is why
+we have to keep track of where we are uh
+in terms of the reload stage so um we
+said is re reloading to uh true and then
+we can just go current not current
+Graphics current weapon do
+bullets do bullets equals current weapon
+not current Graphics Jesus Christ
+current weapon. Max bullets there we go
+and now now we've reset our amount of
+bullets and we should be able to shoot
+again and again right now this is an
+immediate effect but we should be able
+to see this working already inside of
+unity it's just going to skip a single
+frame and then it's going to reload
+however it won't do that until we
+actually call the function so inside of
+our player shoot instead of saying out
+of bullets we're just going to go in
+here and say um uh weapon
+manager do
+reload awesome and now all we really
+need to do is maybe notify ourselves
+that this is happening so let's just go
+in here and throw a debug. log statement
+saying uh debug.log uh
+reloading and let's just do two dots
+here because it's it's something we're
+waiting to finish so uh let's hit a uh
+hit play now and host a game and let's
+go through this and you can see it says
+remaining bullets and all that and when
+we reach zero it's and then click it's
+going to say reloading Dot dott got and
+we can now shoot again and if I just
+hold down the trigger here you can see
+that it very quickly reloads you might
+not even be able to notice it on the
+camera the reloading is almost
+instantaneous so what we'll do here is
+of course add some kind of delay to this
+and that's why we'll use a cotin so
+let's go up here let's say using system.
+collections collections which we need to
+do every time we want to use a Coe then
+we go down here and we create a private
+I enumerator and we call this one reload
+cotin I don't it's not we need to
+distinguish between this reload and the
+private one here you can call it
+whatever you want I'm just going to tell
+myself this is a co- rotine uh and we
+need to use it that way you can do
+whatever you want with the naming here
+and um yeah everything else is good so
+now we just need to move all of this uh
+code here inside of the co routine so
+reload Co routine here it's going to say
+reloading and is going to set this and
+then before we change the amount of
+bullets we want to wait so we're going
+to do a yield
+return new wait for seconds and the
+amount of seconds we could set to
+something fixed say 1 second or we could
+have it be dependent on the weapon so
+some weapons might reload really fast
+such as a pistol where just SWAT swap
+out the magazine or some weapons might
+take a while say a light machine gun uh
+when you need to do all kinds of
+reloading um action so what we'll do is
+we'll go inside of our player weapon and
+we'll add this as another field so let's
+just create a and actually I want it
+here let's just create create a public
+float which is going to be our reload
+time and it's going to say let's just
+set it at one by default and let's put
+that in here so now we just go current
+weapon do reload
+time cool so this should actually all
+ready work for the delay all we need to
+do now is call this Co routine so we go
+start Co routine and we put in the
+reload Co routine and remember this is a
+function so we need the parentheses so
+now let's save this and we should again
+see this working inside of unity so
+let's H play now uh let's create a new
+Ram test and we should see if I just
+hold down my mouse now that it actually
+does a 1second pause before continuing
+each time it reloads cool but we don't
+currently have any kind of visual rep
+representation of what is going on and
+since we haven't added any sound to the
+game it can be kind of hard to un notice
+so what we'll do is create right now
+just a simple animation but you can be
+at as Advan with this as you want to and
+have this be called on all of our
+different clients so we want to call it
+on the local one which we're doing right
+now with this function here this is only
+called on the local player and then
+we'll have it be called on all of the
+other clients as well where we do this
+kind of reload animation so let's begin
+by creating the animation and let's then
+move on to actually calling it uh in
+here so um in order to create this
+animation let's set up a simple little
+system here so let's go into our main
+level one and let's take our prefabs and
+find our actually our players out here
+so let's drag our player in here and
+that should switch up our camera here
+let's find our camera our weapon holder
+and let's set our sci-fi automatic as a
+child object of that so now let's focus
+on this and let's reset the transform
+component so now we can see that this is
+set to 0 0 0 and 0 0 0 on both the
+position and the rotation and uh the
+weapon holder here is offset in uh some
+kind of way that enable us to do that so
+now we can select our sci-fi automatic
+and we can add a simple little animation
+to this so let's go under animation and
+let's hit um and you can see right now
+that this is actually relative to not
+our um sci-fi automatic but to another
+animation component that we have in here
+and you can see we might be able to see
+my cat kind of going crazy with some
+wires here on the desk so I'm just going
+to um put him down on the ground so um
+you can see that this is currently um
+using our animator that sits on the
+player himself so let's go under a
+Sci-Fi automatic and let's create a
+separate animator here so let's go
+animator create one there let's also
+create a animator controller so we'll
+have to go in here and I've already
+created a folder here called animation
+and one called weapons undo that you can
+just go ahead and create those folders
+by right clicking create folder and
+let's create now an animator controller
+here and this is just going to be well
+for now we can call it our sci-fi
+automatic but we might just have the uh
+or use the same animations for all of
+our different weapons we'll see it
+depends on what weapons we decide to add
+some some weapons might be really
+similar and some might need separate
+animation but for now let's just call it
+the Sci-Fi automatic and you can see now
+that uh if we reference this if we
+reference this uh here drag in our
+sci-fi
+automatic there you can see that we can
+create some new animations to begin
+animating sci-fi automatic create an
+animation clip so we're going to do that
+so let's sayit create and let's go under
+weapons and let's call this one the idle
+animation and of course we'll have to
+create some kind of idle and this can be
+really really simple you can just leave
+it in here just uh add some key frames
+for the
+position just like this and you might
+want to add some for the rotation as
+well there you go and you can just
+delete these so we only have our base
+key frames so our Precision is at zero
+and our rotation is at zero and you can
+definitely just leave that in here but
+what I kind of wanted to try is just
+animating this idle a tiny tiny bit
+let's just try moving forwards let's say
+a pretty big amount let's say um 1.5 and
+then dragging it up a tiny bit to
+something like uh
+0.05 is going to be fine I
+think and then going back to the
+animation or to the key frame that we
+had before so let's put that at four
+let's right click or not at four at
+three uh I've messed something up here
+so actually let's put this at two and
+this at four let's try that let's right
+click and hit flat and let's try and
+play
+this so that's a that might be a bit too
+slow or it might be really nice it
+depends on your game it just adds this
+kind of subtle breathing and you might
+be thinking well we're playing as a
+robot does he really need to breathe and
+no he does definitely not you can just
+leave this out I just wanted to try it
+in here so uh now let's hit create new
+clip and create a Reload animation as
+well so let's call this one reload and
+this of course needs to be a bit fancier
+and when I say fancy I mean ridiculously
+simple but you can create these
+animations inside of a blender or Maya
+or 3ds Max and you can import them in
+here or you could export your gun to be
+sort of modular split into parts and
+really do a nice animation inside of
+unity that's totally up to you I'm just
+going to do something really simple here
+for the sake of the video and then at a
+later Point again I want to show you
+some really cool weapons that you can
+add to your game so uh for now let's
+just take this here and let's um move it
+down and I actually want to move it down
+quite a
+bit and let's also tilt it
+forwards let's tilt it kind of to the
+side
+something like that something that very
+clearly says this weapon is currently
+not able to be used just kind of moving
+it out of the frame and you know notice
+that this looks super weird and that's
+because we're currently only viewing
+this from our default camera this camera
+right here uh but what we have is a
+weapon camera that when we're in the
+game displace the weapon with another
+kind of F and which is positioned a bit
+differently so things are going to look
+much nicer but I actually think that is
+kind of all we need to do for a Reload
+animation so let's go to reload here and
+what I want to do is not actually
+include the transition here I just want
+to remove the original key frames and
+just move these to the very start of the
+animation and then we'll have the
+blending between the two animations
+occur from unity's automatic blending in
+the mechanis system so this is kind of
+just two different states that we're
+blending between and we don't have any
+kind of Animation in here
+um yeah so one thing that I might want
+to do of course is just um maybe make
+this 1 second long so we'll just add the
+same key frames here and we have this
+static thing going on and we can always
+change this if it doesn't look good so
+now that we have these two animations I
+just want to go and take our SciFi
+automatic move it away from our player
+and hit apply because we've added some
+new components here let's now delete it
+and let's also delete our player what
+we'll then do is go into our animator
+and double click on our sci-fi automatic
+and you can see that currently our Idol
+animation will play by default that's
+totally fine then we want to go and make
+a transition from that onto our reload
+and let's also make a transition back
+again and another cat is joining in
+there we go so I'm turning into an old
+cat lady here it's not too good I I
+think pretty much all my videos have a
+cat in them lately so um yeah so we want
+to transition to a animation whenever
+we're reloading and in order to do this
+let's add a parameter up here and let's
+do a trigger so this is just an ability
+to or this is a parameter that you can
+uh edit inside of unity you can just say
+set trigger and then the name of the
+parameter and that means that the
+animation will play instantly and that
+the trigger here unlike a bullion will
+be set back as soon as uh the animation
+has started then we can also go up here
+and actually that's the only parameter
+we need so then we can find our
+animation from the idle to the reload
+and we can add a new condition which is
+going to be you can see here the reload
+so once that's triggered it's going to
+switch from the idle to the reload and
+we don't want this to have any exit time
+we want to be able to do this
+immediately then on our way back we
+don't want any condition so if nothing
+has changed we just want to play the
+reload animation and then transition
+back to the idle so um yeah what we can
+do then is um animate this inside of our
+script so we just have to trigger these
+animations now all we need to edit is
+this parameter but let's just see if
+this is working inside of the game first
+so let's find our lobby and let's hit
+play and let's create some kind of game
+in here and what I'll do is just hit
+Escape here and you can see that our
+idle animation is currently playing and
+I actually really like it in here it
+just adds a tiny bit of um animation
+feel uh to the player
+making everything look a bit less static
+but I mean some games prefer just having
+the weapons really really fixed uh
+Counter Strike is an example of a game
+which has almost no weapons way it has a
+bit of weapons way but mostly when
+you're
+walking uh so yeah and you can of course
+uh add different animations here you can
+add a walk animation if that's something
+you wanted to do using the exact same
+system uh now I've opened up a world of
+possibilities for you hopefully you can
+just uh go crazy with this kind of stuff
+so um yeah what I want to do is just
+select our player select our camera our
+weapon holder and our sci-fi automatic
+and we can now see in here our animator
+and if we switch this over to fill the
+inspector instead and move things over
+if I now hit reload it's going to play
+that animation and we can go into our
+game View and see what that looks like
+so a very very simple reload animation
+here um but it just
+works so that's really cool so let's now
+do this through a script instead of
+manually through the editor so all we
+need to do is go into our visual studio
+uh into Visual Studio into our weapon
+manager script and we need to actually
+call this on not only the local client
+but on all clients and so we need to go
+through first a command which is called
+on the server the server will then call
+an RPC on all of the different clients
+so we'll have a command here which is
+going to be a command command or a void
+command uh
+reload let's call this on reload so we
+can have all kind of different stuff
+happening here whenever we're reloading
+because this is not actually taking care
+of any reloading we do that locally we
+just want stuff mainly with Graphics to
+happen when we reload and um we just
+want to call an RPC here so let's do
+RPC uh on
+reload call that and then we mark this
+here as a client
+RPC and let's do avoid um RPC on
+reload there we go and then we can add
+some functionality in here we also want
+to make sure to call this so uh this is
+going to happen right after we begin
+reloading
+and yeah so in here what we can then do
+is uh get the um animator component
+which sits on our current current
+Graphics object the current Graphics is
+the weapon object with all of our
+Graphics so we do current graphics.
+getet component of type animator
+animator and we might want to check if
+this is null so let's store it in a
+temporary variable or animator here uh
+let's store this in something called
+anim and let's just say that if anim is
+not equal to null U well then we want to
+play some animation so let's do anim do
+set trigger and the trigger um we called
+it
+reload so that should handle everything
+for us and we should basically now be
+able to test this in the game so let's
+just Begin by testing this um on the
+local client here and then let's do a
+build right after if things are working
+to test it on the other clients as well
+so let's it create room here let's hold
+down the trigger and once we reach zero
+it's going to reload and it's going to
+pop back in awesome that is working so
+smoothly let's also just before we test
+this on um the on other clients by
+making a build uh let's also add the
+ability to force a Reload so let's just
+go into our player shoot here and we can
+maybe add this into our update here so
+you can see um we don't want to be able
+to do this if we're passed and um if
+we're not well that is true and that is
+true so we can maybe just add this
+before the actual shooting take takes
+place I think that should be
+fine let's just do that so we're just
+going to go in here and say if uh
+current actually just if input. getet
+key down and the key that we want to
+check for here is key
+code key
+code.
+R and we can just say reload so we can
+do current weapon
+dot uh uh not current weapon weapon
+manager.
+reload and one thing you might want to
+do here is just set the bullets equal to
+zero temporarily because now we're
+reloading and in case the player is
+shooting we don't want that to go
+through you could also expose the
+variable here this um is reloading we
+could just make this public and that
+would allow us to use that variable
+instead which is probably more uh stable
+so that just go in here and say uh well
+we want to reload here and then we want
+to
+return and uh we only want to shoot in
+case we're not reloading so we're just
+going to go in here and say if um we're
+not the local player and we're not
+locate uh reloading so and weapon
+manager do um is
+reloading is uh false now we go so that
+should make sure that we don't shoot
+when we force a Reload and everything
+else seems pretty good one thing we can
+do in here is maybe just check if our
+magazine is already full because if it
+is it's kind of weird to do a Reload
+anyway so let's just say if we get this
+key down actually let's wrap this in a
+separative statement so let's say if um
+current weapon dot bullets are less than
+our current weapon. Max bullets so if we
+have shot and use some bullets in some
+way
+then we want to be able to call this
+stuff in
+here awesome and instead of using input.
+kit key down key code R we could use the
+default uh or the build-in unity um uh
+input system so let's go project
+settings input and let's see what we
+have here if there's already a Reload in
+here there might be that's actually not
+um but that's fine we can make one
+ourselves so let's just duplicate this
+array element and instead of fire now
+it's going to be reload and it's going
+to take in as a positive button it's
+going to take in actually this is
+currently set up to
+use uh this is actually fine I believe
+this is all fine
+good isn't it I think it is yeah this is
+fine so our positive button here is
+going to be the R button and I believe
+you can just do that and let's figure
+out if you can I always get confused
+with unity's uh input system let's say
+now input do uh get button down and then
+we um use the reload reload
+button and that should do the trick so
+now we can uh close that down let's go
+in here and hit play Let's create a new
+room test and nothing should happen now
+when I press R if I fire a bullet and
+press R it reloads and it's back
+up awesome so uh one thing that you
+might want to do is display this on the
+UI in some way I'll go ahead and hit
+build here while I'm talking and we'll
+definitely I hope at least to do that in
+a video to come if it's something that
+you really want to see let me know and
+I'll prioritize it I also want to
+display our health at some point so it
+could be a good um kind of video to uh
+do some UI work displaying the health
+and displaying U the bullets and maybe
+also some cues as to what which buttons
+does uh uh what um yeah I think it would
+be good to work bit on the UI so let's
+now host a game here let's hit play uh
+let's again just call this test let's
+join it over here and of course this is
+going to take a few uh seconds but that
+is fine because I believe that this is
+going to work um so now you can see if I
+jump down here and uh hit reload it just
+reloads and it works on all of the
+different clients it re uh works as well
+if I run out of bullets and we can see
+the same thing happening here except
+that is kind of hard to see so let's
+just move over Unity here and let's run
+them in
+parallel and I we have to focus in on
+the guy there and you can see now that
+when I reload it works there as
+well awesome so that was pretty much all
+that I wanted to show for this video I
+hope you enjoyed it let me know if you
+want to see uh some UI work next and if
+you want to see some weapon switching I
+definitely want to do it so thanks for
+watching and I will see you in the next
+video thanks all the awesome patreon
+supporters who donated in October and a
+special thanks to Sultan elative FAL
+marifi and James Kell Hound become a
+supporter at patreon.com Brees

@@ -1,0 +1,243 @@
+hello and welcome to part 7 of this
+platform as towel series the first thing
+we're gonna do in this video is I didn't
+support for sideways moving platforms in
+the future I will add support for them
+to go up and down but at the moment
+making them go up and keeping the player
+on them is a touch difficult with the
+system that I'm using but I'll figure it
+out don't worry for now create a c-sharp
+script called platform moving platform
+whatever you like open it up and we're
+going to keep this very simple for the
+moment we're just gonna have a public
+float that keeps track of the speed set
+that - maybe - by default and in the
+update method we'll just we'll translate
+our object to the right by that speed
+value and of course for x time to Delta
+time okay now if we just add in a cube
+and we can call this platform and I'm
+gonna crater low material for it and
+just assign that quickly and give it a
+different color maybe some sort of blue
+and make sure that it's in line with the
+ground sits but the Zed to zero and drag
+this out a little bit and of course we
+also need to attach our platform script
+and set the layer to collisions so now
+if we play the game it should move and
+we can drag the speed the speed value in
+the inspector here to change
+well speed and direction so at the
+moment if we were to jump onto this
+oops I missed it we'll just carry on
+without us and eventually will fall off
+so to change that we need to go into the
+player physics and we're going to keep
+track of what it is that we're standing
+on so to do that we'll create a private
+transform and we can call this platform
+and we also want to know by whether
+vector three what the position of the
+platform was last frame so we're gonna
+say platform position old and we're
+gonna create one more thing another
+vector three Delta platform position or
+pause let's leave it at that
+so that's how much the platform's
+position has changed since the last
+frame now I just want to do a bit of
+tidying up here so this whole block here
+check collisions left and right I want
+to be able to enclose that all into one
+line so I'm gonna say hashtag region
+oops
+region I just call this side where is
+collisions or horizontal collisions
+whatever you prefer
+and at the end hashtag end region and
+now we can just close it nicely like
+that and I'm going to do the same thing
+with the vertical collisions region the
+vertical collisions okay
+now in this vertical collisions block
+over here we have this line if physics
+dot raycast yada yada yada in here we're
+going to say that the current platform
+is equal to hit transform so that's just
+saying that whatever we're standing on
+at the moment
+that's our platform and she'll Chris a
+else
+if we're not standing on anything then
+our platform is null okay so we can just
+about closed it up one more thing that
+we need to do is over here just where
+we've set the platform to hit our
+transform we're going to say that the
+platform position old is equal to
+platform position now we can close it
+and just above it we're going to just
+say if if we're standing on something if
+we have a platform then the Delta
+position so the change in position of
+the platform is equal to the platform's
+current position so just platform drop
+position and we're going to subtract
+from it the the platform position
+old so now we're also going to say that
+if we don't have a platform then the
+Delta platform position is equal to 0 so
+vector 3.0 now when we're applying our
+final transformation over here we can
+say Delta X plus Delta platform position
+X and that should all work we just go
+into unity and I'll jump onto this
+platform we're now moving along with it
+and we can change the speed and we stay
+on it and we can jump and in that case
+we no longer move with the with the
+platform
+sir that's moving platforms for now as I
+said in the beginning don't go up or
+down yet but that's coming no I'm gonna
+hide this platform done with that part
+and we're going to add in the ability to
+respawn so in the prefabs you might if
+you've been following along have a saw
+blade oh I don't want to change its
+scale on it change its position and if
+you run into the sword blade your player
+should die but currently there's no
+means to get back into the game now so
+I'm going to go into the project
+settings into the input and add in
+another input and call this respawn and
+what I actually want to do in my case
+it's go see miss choose what do you want
+the input to be like for your game but I
+want my jump to actually be the UP
+button and the attention of positive
+button I'll have W and Phenom would have
+respawn to be triggered when the
+spacebar is pressed so what's handling
+the player spawning in the beginning is
+the game manager so we want to have a
+update method in in the game manager and
+we want to spawn the player if the if
+the respawn button is pressed so if
+input get buttoned down
+respawn now there is a problem with this
+and that's just that if we walk along
+and press the respawn button now we have
+an army of clones and that's not quite
+what we want want you to only be able to
+respawn if you're actually dead so the
+way we're going to do this is we're
+going to keep track of the current
+player so we'll have a private transform
+order to make the game object actually
+private game object current player and
+when the player is spawned we're going
+to say current player is equal to and
+we're going to take this instantiate
+code out of the camera dot set target
+and we're going to put it here so the
+current player is equal to this and
+we're going to say camera dot set target
+current player
+transform okay now we have a nice
+reference to the old owner I actually
+think we can just delete that line now
+no at least that bit of the line now we
+have a reference to the current player
+and we can say if not current player
+which is the same as saying if the
+current player is equal to null then we
+can spawn the player and one thing that
+I want to add in support for now is
+checkpoints so when when we call this
+born player method we go to make it so
+that you have to pass in a vector3 spawn
+location or spawn position and it will
+spawn it at this spawn position so in
+the beginning when we say spawn player
+will spawn the player just set vector
+3.0
+and for now we'll do exactly the same
+here but later on we'll be able to
+change this to our checkpoint location
+so now oops
+what's wrong
+okay my bad I couldn't take that line
+out I guess I put it there originally
+for a reason
+now I'm mashing the respawn button but
+I'm not responding and if I die I can
+respawn so that's working exactly how we
+want it now we're going to disable the
+soul blade and we're going to go into
+just some general fixes a few things
+that aren't working quite how I want
+them to for example if you're standing
+still and you press down you perform
+this stupid little slide animation
+whereas that should of course only work
+when you've got some sort of momentum
+going and the other thing is that when
+you're sliding you can still jump which
+is not feasible of course so let's go
+into the player controller and we're
+going to add in a private float and we
+can call this something like you say
+initiate slide threshold and I wanted to
+that you have to be what you have to be
+moving just over the walk speed to be
+able to to be able to slide so the walk
+speed is eight in my case so I'll set it
+to nine and now if we just find the
+input yeah here we have a comment saying
+slide input I'll say if the current
+speed but of course we want the absolute
+value of the current speed math F not
+absolute because it if you're moving
+left then it could be negative so if
+math F ABS is absurd current
+current speed is greater than the
+threshold value the initiates light
+threshold then we can slide otherwise we
+can't and to rectify the jumping issue
+let's just create a private blue stop
+sliding so how I want this to work is
+that if you're sliding and you press
+spacebar for jump which I've actually
+just changed to aqua W so I get confused
+about that and if you press up then
+you'll get up as opposed to jumping so
+and you jump in push over here I'll say
+if sliding then stop sliding equals true
+else if all of this then you can jump as
+normal and in the slide logic over here
+we'll say if the current speed is less
+than 0.25 then you get up automatically
+Oh double straight-line thing is or if
+stop sliding is true then get up and of
+course in here we want to say stop
+sliding is false otherwise we'd never be
+able to slide again so now let's have a
+look at this when we slide can press up
+just to get up immediately so we can
+edit carry out as usual and what was the
+other thing that I changed yeah if
+you're standing still you can't slide if
+you're walking
+we still can't slide but if you're
+running then you're very welcome to
+slide
+so that is it for part seven please
+leave a comment saying what you'd like
+to see in part 8 of course platforms
+going up something that will be added
+and yeah until then just

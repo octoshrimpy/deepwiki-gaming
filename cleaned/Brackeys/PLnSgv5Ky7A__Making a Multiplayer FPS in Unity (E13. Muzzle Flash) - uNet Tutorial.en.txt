@@ -1,0 +1,953 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+this video on making a multiplayer FPS
+in unity today we are going to be adding
+the first shooting Graphics to our game
+so we'll be adding a muscle flash that
+will display at the end of the barrel of
+our gun each time we shoot and that's
+going to be a very cool looking particle
+system and we'll also be adding a hit
+effect uh so that we have some Sparks
+bouncing off the wall and some smoke
+coming uh from the place that we hid uh
+in thing so that's going to look super
+cool we are not going to be adding any
+Bullet Hole decals or uh any uh bullet
+Trails if that's something you also want
+to see uh leave a comment in the
+description or visit the brais form to
+let me know um it's not something that
+I'm going to add uh today because it's
+too much for one video and also I think
+we have a lot of gameplay elements that
+we still need to add so I don't want to
+spend too much time working on uh kind
+of details if you want so I think these
+two are pretty uh important the M muscle
+Flash and the hit effect because they
+make the gun feel real and it gives some
+visual feedback on the fact that you're
+actually shooting and what you're
+hitting uh but uh that's what we're
+going to be doing today again if you
+want to see more let me know uh so with
+without further Ado let's dig right into
+unity and I pretty much haven't touched
+this project uh since we left it the
+last time where we created our weapon
+manager and that's something that we are
+going to be editing just a bit in this
+video uh to allow for uh sying this
+stuff over the network so uh the first
+thing that I want to do is kind of uh
+make actually a muscle flash um with a
+bunch of particle systems that we can uh
+play and stop playing whenever we want
+the muscle flash to begin and end uh and
+it's pretty much only going to be
+displayed um or the particle systems are
+only going to be emitting one single
+frame at a time uh so we are going to
+set that up and as a base for this I'm
+going to go and assets and then particle
+systems again this is imported by right
+clicking import package and then
+choosing particle systems and then going
+to go under prefabs and select the flare
+this is a super cool looking uh particle
+system if we just reset the transform
+here and drag it up you can see what it
+looks like and you can see that this
+smoke is also right now going um kind of
+in the wrong direction but we'll have a
+look at changing this let's do that
+right now actually so this is going to
+act as the base of our muscle Flash and
+uh the first thing I want to do is
+delete the spares we are not going to be
+using those in our muscle Flash and also
+go ahead and rotate this smoke uh 90° I
+think along 90 along the X nope uh maybe
+90 along the Y that's not it that's the
+Z so let's try that that's okay so we
+need to rotate it 90° along the Z there
+we go and so this should be working cool
+and uh this is set to 90 okay so that's
+why so uh the uh that one needs to be
+zero and we need to change the flare
+here to zero there and now we can rotate
+the smoke okay so zero out the flare
+zero out the smoke and then we should be
+able to do uh 90 on the X here there we
+go that was why I was confused and uh
+let's try and bring in our gun graphic
+uh so we can kind of see what this looks
+like in relation to our gun because you
+often go ahead and create some cool
+looking particles and then they're huge
+compared to what you need so always have
+some kind of a reference when uh dealing
+with particles so this is our sci-fi
+automatic
+prefab and uh let's just drag this over
+here let's uh go in and find an empty
+object here uh or create an Mt object
+and we are going to call this the uh
+Fire Point and that's just going to sit
+right at the end of our Barrel so let's
+go over here and drag that up and drag
+that
+in right there is going to be the fire
+point and maybe just a bit out from the
+gun uh cool and then we can take our
+flare and let's drag that under the fire
+point and let's rename this to muscle
+Flash and uh we have the smoke prefab
+there good so whenever we stop and
+simulate or pause this particle effect
+it's also going to do the same to the
+smoke that's the cool thing about rested
+or in nested particle systems in unity
+so that gives us kind of a lot of
+freedom and uh what I want to do here is
+I want change the uh duration to one and
+do the same thing with the smoke and
+then I want to uh under emission instead
+of having it this at a fixed rate I'm
+going to do uh a burst instead so down
+here on the bursts uh let's set that
+between one and one so you can see what
+that looks like and with the smoke again
+no rate but instead a burst between one
+and um we could maybe do two here to
+randomize the smoke just a bit so you
+can see now it looks like a muscle flash
+we also want to of course reset the
+transform on the muscle flash here um
+and again the smoke is going off in the
+wrong direction uh so
+let's oh that needed to be zero okay so
+that's perfect so now it's going
+straight up and you will notice there's
+also a negative gra uh gravity modifier
+on the smoke here so that's super cool
+so if you wanted to kind of give it a
+bit of direction you could tilt it over
+just a tad so it will shoot a bit
+outwards and then go up I think that's
+actually even better so let's do
+that cool so uh now that we have that
+set up we can maybe change the size of
+some of these elements just a bit so I
+think this flare itself here is a bit
+too large so let's do a start size
+between .3 and 6 and also the lifetime
+to 0.05 we want that to be very short so
+you can see it's only one short burst
+there and um we want we don't want this
+to play on a wake that's very important
+the simulation space we want that to be
+local because this is only displayed
+very quickly and therefore we want it to
+snap to the barrel however on our smoke
+we want the simulation space to be
+Global or world so that when we move
+around the smoke just doesn't just uh
+follow the gun it will stay where it was
+uh created so the simulation SP space
+need to needs to be world and um we can
+go in here and maybe um bump down the
+size a bit so instead of having this
+random between two curves let's make it
+random between two constants uh and
+let's do that between 0.5 and one maybe
+that's maybe a bit too uh small so we
+can try 7
+and2 that looks pretty cool but again we
+kind of need to see this in game I also
+think the lifetime is way too long so
+let's do one instead you can see it
+disappears much quicker and I think we
+are kind of getting there so uh this
+needs to be a subtle effect we don't
+want anything huge uh so actually point
+7 and one I think is going to do and um
+yeah I think that was all the settings I
+wanted to change maybe uh let's make
+this just a bit more transparent so
+let's go under the start color and just
+make that a bit more opaque cool so I
+think this is a really good base to work
+off and let's just go ahead and hit
+apply on this prefab so the next thing I
+want to do is actually implement this
+muscle Flash in game uh so to do that
+let's add a new component and this is
+going to call be called weapon graphics
+and it's going to sit on our sci-fi
+automatic Graphics so simply going to
+sit on the well the weapon graphics and
+the cool thing here is we can have a
+script that is separate from everything
+else that stores references to prefabs
+uh for graphics we want to spawn in so
+that we can have different hit effects
+and different muscle flashes for
+different weapons and it can also store
+local references in uh the hierarchy
+over here uh to stuff like the muscle
+flash which we want to enable and
+disable so it's much better than
+searching through the weapon to find
+something this way we can position
+things uh on the object and this object
+and this component here will know what
+is going on so uh in here we simply want
+for now just two variables we want a uh
+public particle system and this is going
+to be the muscle
+Flash and we also want a public
+um and this is going to be a game object
+and that's going to be our hit effect uh
+or impact effect of whatever you want to
+call it and uh it's going to be a prefab
+so we're going to put that in there and
+we haven't created this yet that's for
+later use and that's pretty much all I
+want to do here it just makes sense to
+group it this way so let's head back
+into unity and see these two variables
+appear and let's just fill out the
+muscle flash uh when we are still on
+that so let's do that and hit apply and
+now we can actually go ahead and delete
+this uh weapon from the scene we are not
+going to be needing it right
+now next up let's open our weapon
+manager in visual studi you can see I
+have it here and uh you can see that we
+currently have a reference to our
+current weapon that's something that we
+keep track of what is the current weapon
+we have equipped well I kind of want to
+do the same but with the weapon Graphics
+so we can very easily access uh the gra
+uh the graphical elements of our weapon
+and uh I'm also going to be creating
+this uh getter just like we can get the
+current weapon uh which we are utilizing
+in our shoot script we also want to be
+able to get the current Graphics so
+let's just keep track of that in here
+and in order to do that let's go in and
+say uh
+private
+um weapon graphicss
+current
+graphics and then we want a getter here
+so we want to make a public weapon
+Graphics get current Graphics or weapon
+Graphics whatever you want to do and
+that's going to return the current
+graphics and uh under the equip weapon
+this is where we want to store this
+reference so uh you can see here that we
+set up a weapon instance and we set the
+current weapon up here well after having
+created having created this instance we
+want to look for the weapon Graphics
+component on that instance so we'll go
+uh weapon or current Graphics equals get
+component of type weapon
+graphics and we want to get this
+component from the weapon instance here
+so we spawn in a um some weapon Graphics
+we spawn in a weapon and we search on
+that weapon for the component weapon
+graphics and we put that into our
+current graphics and that's all we are
+doing here and because we have no
+assurance that the weapon we're using
+actually has this component we should uh
+do a check here in case we forgot to add
+it so let's check if current Graphics is
+equal to null well then we want to freak
+out then we want to debug.log
+error uh no weapon Graphics
+component on
+the weapon
+object there we go and we could also
+print out the name of the
+weapon which we're going to do so plus
+uh weapon
+ins. name there we go so that's uh just
+good practice to do it this way uh the
+next thing is if you notice down here we
+check if we are the local player and um
+if we are well then we want to change
+the layer of our weapon we also want to
+do this with our muscle Flash and I'm
+going to show you why uh so if we just
+go under our prefabs here and find the
+Sci-Fi automatic and bring it in here
+and let's just make the uh muscle flash
+here uh play on a wake let's just do
+that and again it's set to Loop here so
+this is what we should be seeing as soon
+as we spawn it in let's just try this
+for a second and let's disable that gun
+what we will see now when we hit play
+and we go in under land host is that the
+uh particle system is playing just fine
+but it's not aligned with our gun and
+that's kind of weird Behavior you might
+think because if we go into the
+scene it's right there it's completely
+aligned with the gun it's actually
+looking really really great and the
+reason why is because we are setting our
+weapon to uh be rendered using a
+different camera remember that's what we
+set up the last time time we have the
+normal camera which renders everything
+else and we have the weapon camber
+camera which renders the weapon and this
+is positioned positioned differently
+it's positioned further out and it also
+has a different field of view than the
+normal camera and this allows us to
+control how the weapon looks in here um
+but that means that if we are drawing
+the muscle flash with the other camera
+they are going to be
+unaligned so we need to make sure that
+when we spawn this sci-fi automatic gun
+in that the uh layer it's assigned to is
+weapon and that all of the children of
+that object's
+layer is also weapon and currently they
+are not you can see that only the root
+object only the uh Parent Game object
+has the layer weapon assigned all of the
+others are just set to default so that
+means we need to Loop through all of the
+children and all of the children's
+children to make sure to set the layer
+correctly and we've actually done this
+before remember in an earlier video we
+created a recursive method to do this so
+I thought that since we are using these
+recursive methods more often than I
+thought we would and since it's also a
+good idea to kind of group together
+reusable code that we should go ahead
+and create a new C script called util
+which is short for utility and in here
+we'll have different very general
+methods that are not part of any
+particular function in the game but just
+have some useful um generic methods for
+doing stuff like setting the layer of
+all game objects in hierarchy so let's
+do that let's do exactly that so we have
+this public class util and it's not
+going to be a mono Behavior Uh but it is
+going to be using Unity engine and what
+we are going to do here is we're going
+to make a public
+static void called set layer
+recursively here so we'll change it on
+all objects and uh it's called a
+recursive method because it's
+self-referring and uh therefore it will
+Branch out to uh process all different
+things uh so let's first off take in a
+game object and this is going to be the
+object we want to um uh change the layer
+of and we also going to have a uh
+integer which is going to be the new
+layer index so that's going to be our
+new layer and the first thing that we
+want to do is because this is a very
+general method we want to make sure that
+obj is not equal to null so if that is
+we want to Simply return um if it's not
+equal to null well then we want to set
+obj do
+layer equal to the new layer it's that
+symbol so now we've changed it for the
+current object then then we want to Loop
+through all of the children to this
+object so we want to say for each
+transform child uh and let's do an
+underscore child here child in um
+opj
+transform so this is going to go through
+all of the different different transform
+all of the different children in the
+object and for each of those we want to
+check if underscore child is equal to
+null again we want to make sure that we
+don't get any null references if it is
+we want to Simply continue to the next
+child that will skip this iteration if
+it's not meaning if we've actually found
+a child here uh we want to set layer
+recursively and put in child. game
+object and put in the new layer so what
+we're doing here is We're looping
+through all of the children and we are
+calling the same method we're calling
+this method again so that will jump up
+here now the object is going to be the
+child of the previous object and it's
+going to be the same layer we're going
+to set the layer of that child and we're
+going to Loop through all of the
+children of that child and that means
+that it will go through and keep on
+doing this till All Children of Children
+of Children of Children however many
+there might be have been set to this
+layer so that is the super cool thing
+about this recursive method so now if we
+go ahead and find our um weapon manager
+here
+instead of calling weapon ins or setting
+weapon ins. layer we want to Now call
+util do set layer recursively and you
+can see I can just do this without a
+reference because I marked it as static
+and we can set uh the game object we
+want to change is uh changes weapon in
+and uh the layer is going to be layer
+mask. name to layer and the name of the
+the layer was something like weapon
+layer name there we go so that's just a
+variable we have up here so that should
+set all of the objects and when we now
+go ahead and hit play and hopefully we
+get no compiler errors looks like we
+don't you can see that the game object
+or the muscle flash is now correctly
+aligned with our game object you can see
+just how cool that actually
+look good uh so now that we have that
+set up we can go ahead and delete this
+sci-fi automatic we're not going to be
+using that or actually
+that's s me let's just uh turn off Lu
+and let's turn off play on awake and
+also turn off looping on this and make
+sure play on awake is also turned off
+there let's set apply on that and now we
+can go ahead and delete that we'll bring
+it in
+later so we can go under our weapon
+manager and just make sure everything
+here looks good which it does and then
+we can go into our weapon shoot script
+and I actually want to change our uh
+player shoot script quite a bit because
+currently uh in our code in our update
+method here we are simply checking for
+input and if we get some input put we're
+shooting but what I want to do in here
+is I want to differentiate between what
+happens if we a local player and if we
+are not a local player more specific
+more
+specifically if we're a local player I
+want to I want to call a command that
+will um then call a method that is
+handled on all player shoot scripts uh
+or on the player shoot scripts of this
+game object but on all clients that will
+uh then display this muscle flash but in
+order to do this I need the player shoot
+script of this game object to be enabled
+on all clients and currently we are only
+uh enabling this player shoot script on
+the local player and we're doing that
+using the player setup remember we added
+it up here if we go under player setup
+we have the player shoot script right
+here as one of the components to disable
+so that's what I want to delete delete
+that array element just right click it
+delete the array element right click it
+again and it will remove it from the
+list here and then I want to go down
+into the player shoot and add in some
+conditionals myself so the start method
+we want this to be done no matter if we
+are the local player or not that doesn't
+matter in our update method uh we want
+to set the current web weon again that
+doesn't matter we want that to be done
+for all and then we are calling these
+different uh different shoot methods and
+if we go and look at the shoot method
+and this is again going to be called for
+all clients um we are actually um doing
+some aray casting here and this is
+something I want to only do if we are
+the local player so I can add in an if
+statement here saying if we are not the
+local player so exclamation mark is
+local player well then we want to return
+then we don't want to do all of this
+down here but if we are then we want to
+do the actual
+shooting this allows us to add some
+stuff uh to this object uh so uh which
+will be called for all others that are
+not the local player so let me uh give
+you an example here basically what I
+want to do is I want to create a command
+again remember a command is a function
+that is executed only on the server uh
+so let's make a command here and uh this
+is going to be a uh void it's going to
+say CMD on uh shoot and this is going to
+be called every time we shoot no matter
+if we hit matter if we hit something or
+not this function is going to be called
+and uh we are of course going to uh be
+doing that here and again I want to this
+to be below this if statement because we
+only want to call this command from one
+place and that is if we are the local
+player this way uh the uh local player
+will will be in charge of when he shoots
+not all of the other clients that's a
+much much better way so we'll do
+that
+and yeah so if we are the local player
+we want to call the command on shoot and
+then in here we can put some
+functionality for what we want to happen
+when we shoot such as calling a method
+on all clients that will display a
+muscle flash so let's do that so
+remember when we want to call a method
+on all of the different clients we use
+what is called a client RPC so when we
+mark this it means we can go from the
+server to all clients so uh we put in a
+void here and this is going to be called
+RPC do uh muscle flash or do uh shoot
+effect here and we don't want this to
+take in any arguments and this here can
+refer to different stuff up here it can
+refer to variables so what we want to do
+here is we want to uh change the value
+of our muscle flash so we have this
+command on shoot and we want that to
+call the RPC do shoot effect and I think
+it's time to comment some of this out
+so uh we are shooting comma uh call the
+on shoot method on the
+server this here is called on the server
+when a player
+shoots is called on all
+clients
+um um is called on all clients when we
+need need to do a shoot
+effect and yeah that should be
+good uh let me think here for a moment
+good so the first thing that we could
+sort of do here is just try and enable
+our muscle flash uh just to see if this
+is going through and uh in order to do
+that we need a reference to that muscle
+Flash and again we have that reference
+in the weapon graphics and we have a
+reference in the weapon Graphics in the
+weapon manager so if we just go into our
+player shoot just as we are uh getting
+the current Weapon by calling current
+weapon equals weapon manager. getet
+current weapon every frame we can do the
+same with the graphics so in here we'll
+simply say um we'll simply have a
+private actually instead of uh doing
+that every frame here let's just uh down
+here say
+current uh or let's say weapon
+manager. get current
+Graphics do muscle flash. playay that is
+going to play uh the particle system
+muscle flash that we have set up so this
+is kind of a long and um maybe Ted some
+way to do it but it's going to get the
+job done and it's going to work just
+fine so let's try this out now it should
+happen that when we uh shoot The mle
+Flash gets enabled it's not going to get
+disabled again but it is going to play
+so let's try and to play here and let's
+select land host and let's try and click
+and again it does get enabled and you
+can actually
+see that it hm it's actually working
+just fine I did think that I was going
+to go ahead and or going to need to
+disable it but since the particle system
+only emits and bursts that's actually
+not something we want so that's awesome
+I thought that we would have to go in
+here and create an uh I numerator uh
+that we call from here a co-routine that
+would uh play the particle system then
+weigh uh a frame yield return zero and
+then stop the particle system but since
+the particle system is so
+short Unity does it for us of okay so
+unit is awesome as always so let's just
+stick with this and again if if it
+becomes a problem will uh do what I
+talked about whoops sorry accidentally
+SWA desktops there good so now that we
+have that done uh what we can do is uh
+just see if this works on the network so
+let's test this out so let's hop into
+Unity let's build this uh player here
+simply control b or command B if you're
+on the Mac let's see if this works so
+I'll just drag this over here and wait
+wait for Unity to build the lighting
+there we go hit play let's join here as
+an host and let's join here as a client
+and you can see here that when I press
+this it's indeed networked and also make
+sure that when you're pressing uh uh or
+when you're firing here that the other
+player doesn't fire it doesn't look like
+it and you're not going to be able to
+see that this but I'll drag the uh other
+one over to the other screen and just
+make sure that this is working and
+indeed it is so just um take my word for
+that and that's awesome so next up let's
+do some bullet impact effects and those
+look so cool uh when they're implemented
+properly so uh what we're going to be
+doing is actually really simple most of
+the scripting for this tutorial is
+actually over uh but we are going to be
+creating the particles first so let's go
+under standard assets particle system
+script or um prefabs and find the flare
+I think this is a great um actually base
+for a um impact effect as well
+especially with the awesome spikes here
+they are going to look super cool in the
+game uh so again let's reset this
+transform drag it up let's take the
+smoke now and uh if we just think about
+this for a second um so first off we
+want this to be again emitted in a very
+short burst so let's
+uh keep looping on for now because we
+want to see what this B burst looks like
+but let's uh change the duration to one
+and do the same here and the same here
+and then we can go under our flare here
+let's rename this to um hit particles or
+hit effect or whatever uh let's go and
+do emission and change the rate from
+zero to burst between one and
+one that looks good uh let's take this
+smoke here and again go to Mission zero
+let's change the burst here to be
+between um 1 and three maybe uh let's
+take the Sparks go to Mission zero and
+let's make those go between uh zero and
+uh four
+maybe something like that looks pretty
+cool and uh what we can then do is maybe
+drag this over to a wall just so we can
+see what it looks like if it's on on a
+cube uh there we go let's track that
+oops we only dro the Sparks there I want
+to take the entire particle effect and
+drag
+over and see what's what this looks like
+um so it's kind of hard to Sender in on
+right
+now so the first thing that I kind of
+want to figure out
+here is uh how this is oriented so okay
+this is being weird let's just reset the
+transform and zoom in on the effect
+there we go and let's just see we hit
+say we hit the floor here uh well in
+that case I want this Z here to be U
+pointing upward so I'm going to rotate
+90ga 90 oh netive 90 on the X and then
+we want our smoke to go upwards so we'll
+take our smoke here and let Let's uh
+zero that there we go so we hit down and
+the smoke go goes up and if we uh take a
+look at that that looks just
+fine then next up we'll find our Sparks
+and again we want to zero that out and
+they are currently being emitted if we
+go and open up shape here in a sphere
+instead I want those to be emitted in a
+hemisphere which is a half sphere so
+they will not jump in towards the wall
+they will only jump
+outwards and that looks very cool
+actually let's also take the smoke and
+make that a bit smaller and change the
+lifetime so let's set a lifetime of
+maybe 2
+seconds that's more than plenty uh let's
+do one I think one is a bit more
+manageable it really depends on the size
+of the gun that you want def effect uh
+to cover uh the spaes the lifetime here
+is going to be two that's fine and for
+the hit particles uh the lifetime should
+be very short so
+05 uh the start size of those I think 04
+and8 maybe uh we want the start size of
+the smoke to be uh some again random
+between two constants and we want that
+to be between uh let's
+say one and 2.5 or maybe one and two
+that looks super cool and I think
+actually the size of the Sparks are
+pretty good uh we could maybe do 02
+there yeah I like that quite a lot so a
+very subtle but cool looking effect what
+I will also do is go ahead and uh
+actually uh create an empty game object
+which we will reset the transform of uh
+and we'll call this one hit particles
+and then we'll call this one one uh
+let's just do flare and we'll take all
+of these put them on hit particles we'll
+take those and drag out here and reset
+the prefab instance that's just fine uh
+and then we can find the prefab here and
+delete uh or not delete anything let's
+just find the prefab and let's take the
+hit particles and drag in here uh so
+that we have this object with three
+different particles in it and this way
+we can take our flare here which is too
+large I think it should be 2 and four
+instead maybe something like that we can
+take that and we can drag it out a bit
+and that will make sure that it doesn't
+clip through the ground you can see if I
+drag it down here you can see it's
+current uh it does this ugly clipping on
+the ground if we just drag it out just a
+bit something like this it's going to
+look a lot better and no one will really
+notice so um that's going to make the
+effect a lot cooler and uh let's just I
+think we should just try this out so
+let's H apply on those hit particles and
+let's save that and uh let's then find
+our uh our prefabs sci-fi automatic and
+drag in the hit particles under the hit
+effect
+prefab and uh that is good and then we
+need to spawn it in through code so
+let's open Visual Studio and just as we
+call the command on on shoot we also
+want to have a command on hit so let's
+just go ahead and make that and uh we
+can just have that down here we going to
+have a
+command void CMD on
+hit and this is going to take in some
+parameters for first off a vector 3 for
+the hit position and then a vector three
+for the normal uh of the uh surface that
+we hit and again a normal is a vector 3
+that points straight out from the
+surface so it's orthogonal on the
+surface meaning that there's a 90° angle
+between the vector that points uh out
+from the surface and the surface itself
+so yeah uh and then we want to um Call
+of course an RPC so let's just duplicate
+this RPC right here and this one is
+going to be called RPC do hit effect or
+impact effect or whatever you want to do
+and uh what we want to do in here we'll
+figure out in a second and this is also
+going to take in a vector 3 position and
+a vector 3
+normal uh cool and inside of our Command
+on hit we'll simply call RPC uh do hit
+effect with the position and the normal
+data there we go and uh then uh down
+here we only want this to be called if
+we hit something and that is within this
+if statement so if uh this raycast
+returns true we've hit something and uh
+and if that is true we want to call
+command on hit and we want to enter in
+hit. point the point that our raycast
+hit and hit. normal it will simply
+return the normal coordinates of that uh
+or the normal Vector of that surface so
+uh good it will call that and um we can
+just
+common this out we hit
+something
+call the on hit method on the
+server and
+here uh is called on the server
+when when we hit
+something takes in the hit
+point and um the normal of the
+surface cool and here is called on all
+clients
+um here we can spawn in cool
+effects good uh so and that's that's
+exactly what we're going to do we're
+going to
+instantiate and and then we are going to
+do weapon uh weapon
+manager. get current
+Graphics
+dot
+um hit effect prefab there we go and we
+want it to be instantiated at position
+and the rotation is going to be
+Quan do look rotation and then that
+takes in uh the uh Vector so uh this
+will transform a direction to look in
+into a quan which is what Unity uses for
+rotation so that will take in the normal
+surface and that will make sure that our
+um our effects are spawned looking
+directly out from the surface so let's
+say we hit our Cube here right on the
+wall it's not going to be looking that
+way or uh along the wall it's going to
+be looking straight out in an arrow so
+uh that's going to look super cool good
+so now that we have that set up and
+we're
+instantiating instantiating it in uh
+let's also just store a quick reference
+to the instantiated object so that we
+can delete it after let's say a second
+so we don't clutter up our scene with
+unnecessary object
+so uh let's store a um
+hit effect reference and we want that to
+be a game object so we also need to cast
+it and then down here here we simply say
+destroy hit effect and we want to
+destroy that after 2 seconds this way we
+get the effect plenty of time uh to play
+uh to finish so that looks super cool
+and I think this should be working now
+keep in mind that you are spending quite
+a lot of resources on instantiating in a
+hit effect especially if you have some
+kind of machine gun and a lot of people
+are shooting at the same
+time uh if that starts to bother you uh
+performance wise uh you should look into
+object pulling there are plenty of good
+tutorials on this on the internet I
+might do one myself at some point but uh
+you should definitely be covered it's a
+more effective way to kind of spawn in
+objects so uh you should check that out
+again object pooling like swimming pool
+good uh so now that we have that let's
+uh save that close that and first off
+try this off uh
+locally and we can see that it's working
+but it's also uh the the effects are
+also looping and I actually don't think
+they're oriented correctly oh I might be
+wrong about that
+actually let's just uh try and hit
+something here and pause that let's find
+our hit particles here and there are
+actually oriented correctly it looks
+like no they are
+not these Sparks here should be pointing
+outward
+the smoke should be pointing out woods
+and the flare yeah I was correct about
+that okay so let's go ahead and find our
+prefab here and fix those spks so let's
+find our hit
+particles so when this hit particles uh
+this hit particle here is U pointing
+upwards meaning it has a netive x well
+then we want our flare to reset there so
+that should be pointing upwards we want
+this to be reset so that should be
+pointing upwards and we want our Sparks
+to be reset so though those are pointing
+upwards and also we need to make sure
+that we disable looping play on awake
+should be true though we also want to
+disable looping here and we we can just
+make the simulation space local because
+the it's not going to be moving at any
+time so let's just SP spare ourselves
+the calculations and let's apply that
+delete that and let's just try this
+again should look a lot better there we
+go so this looks super cool just a very
+tiny impact effect with a lot of uh
+Sparks and uh some smoke and I think
+that looks really cool you will also see
+in a moment when we test this out on the
+multiplayer that it also works when we
+hitting Bots or each other or the
+players so let's try and build
+this and wait for it to build here and
+I'm going to it's going to open up here
+and let's wait for Unity to calculate uh
+the light in once again there we go uh
+let's just save that and let's try and
+hit play here bring this over let's
+select land host on this one and land
+client on this one and you can see here
+that others other players can
+see this impact effect as well so it's
+synced over the network and you can see
+uh because of my uh lack of network uh
+ping here or um delay that it's actually
+going really quickly
+it's very responsive and we can also
+shoot each other and that actually looks
+super cool so look here can shoot each
+other in the
+face so and now I can't because this
+guy's respawning and you can see there
+he became responsive again so that just
+looks super awesome and I think you
+should go ahead and have a lot of fun
+with that uh also if you are having
+performance issues and you've tried out
+object pulling uh these Dynamic uh
+Sparks which jump off everything in the
+environment uh those are kind of taxing
+they require lot of physics calculations
+so maybe spawn fewer of those in or
+maybe make them uh non bouncy meaning
+that they shouldn't collide with the
+environment so uh that was basically all
+I wanted to show you for this video I
+hope you enjoyed it and I'll see you in
+the next
+one oh

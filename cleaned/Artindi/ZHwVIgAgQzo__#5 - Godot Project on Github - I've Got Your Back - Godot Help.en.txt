@@ -1,0 +1,137 @@
+hey everyone my name is art indy and
+this is a really quick tutorial on how
+to set up a Godot project in github this
+was a request by Mathis he was wanting
+to know how to do this he sent her a
+question on my discord server which feel
+free to join self plug real quick there
+but he was wanting to know how to set
+this up I view I use github myself on
+the video game I'm making so that way I
+can coordinate efforts with another
+person that work on the same stuff as
+well as have version control in case we
+really mess up really bad so I'm going
+to show you how to do that real quick
+I'm gonna try to do it in one cut but I
+would recommend definitely looking up
+other tutorials on how to use github or
+just get hubber resources because I'm
+really showing you the basics on setting
+up a gonna do a project in github and
+there's a whole lot more to get up than
+that so first thing you want to do is
+definitely to set up a an account with
+github otherwise you won't really be
+able to do very much and also download
+the github desktop and this will just
+make it a whole lot easier to to push
+and pull the the different versions that
+you create and different add-ons I guess
+I don't even know the right verb egde to
+use but so do all that first once you
+create an account you're gonna see
+something like this and I have to do is
+hit the new button and it will create a
+new repository once you've hit the new
+button just create your repository name
+I'm gonna call this one
+get a tutorial okay and then you can add
+a description you can put whatever you
+want here literally in this case and
+then just create your repository you
+know read through these things add what
+you want what you don't want this is the
+location for where it is on github and
+what you want to do is upload an
+existing file we haven't actually
+created the file yet because we want it
+to be a github file so or not get a file
+Godot file so in Godot just create a new
+project name it what you want I'm gonna
+name it the same thing github to tour if
+I could spell tutorial and let's see
+this is where it's going to be located
+in your filesystem and you can leave
+that how it
+is just like that so create the folder
+and create and edit so all we needed to
+do is really just to create that folder
+so we don't even need to do anything in
+here yet so now that we've created the
+folder upload an existing file and won't
+be able to just pop it in here here it
+is alrighty I have it ready to go
+look how prepared I am I've only filmed
+this like four times trying to get it
+right
+so we can add notes if we want but we're
+just going to commit the changes and
+once that's done we have it here now a
+version of it I suppose now on the
+website so now we want a version that we
+can change and update so we're gonna
+clone and download we can't use the same
+one that we made but this is where you
+want github desktop so clone and
+download open github desktop here's the
+location on the website and here's the
+location that it will be on your
+computer for when you make changes and
+want that to update on the website so
+we're gonna clone that now okay and
+there's no changes we've just barely
+created it but here's the issue that you
+might run into so this is not that same
+location in fact we don't even need this
+anymore
+so we're going to delete it we just
+created it simply do have a file to
+upload it to github and I'm sure there's
+even other ways to do this I don't even
+know if this is the best way but hey it
+works for me so we're gonna get rid of
+that and we're going to scan for a new
+project to go into the github folder and
+there is the one that we actually want
+select current folder voila so now if we
+were to change something in here in the
+correct file path correct location let's
+make a new scene we're gonna just save
+that real quick so now we've made a
+change we've added a new a new scene to
+the do the thing let's close it we don't
+even need to have it open anymore here
+we see we've added some more stuff we've
+changed a couple things so we can add a
+summary and these are required to commit
+it so let's say
+new soon added and we can add a
+description of what we did but I'm going
+to skip that commit to master push to
+origin all right so now here on this
+thing we can't see anything because we
+got to refresh it but once we do new
+scene added so we've added a new scene
+and if we were to open this let's say
+someone else added the new scene we
+could just hit this button and it will
+it will reclone or take the whatever
+things have been added on and there's a
+whole lot more to github than just that
+like I said after this tutorial I would
+go watch a whole bunch of other
+tutorials on other things that github
+does because there's a lot more to it
+than just that thank you so much for
+that for the suggestion of a video
+tutorial if anybody else has any
+tutorials that they're hoping people
+would make like really specific ones or
+just other things feel free to to you
+know ask me if if I'll make them and
+usually I do like I really try to do
+what I can help you guys out I really
+tried to have your back so thank you so
+much for watching and have a beautiful
+day

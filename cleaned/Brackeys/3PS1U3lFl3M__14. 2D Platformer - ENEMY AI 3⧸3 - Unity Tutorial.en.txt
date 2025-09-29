@@ -1,0 +1,331 @@
+Thanks for tuning in at
+brack I think that was Basically The
+Hardest Part Of wrapping Your Head Around
+this So what we are going to do
+here is We gna create a coroutine so we
+are going to write start coroutine and
+we gna call a function in here that we
+gna write in just a sec and this
+function is going to could be called update
+path because we want to Sometimes update
+our path let's say that our player moves
+we want Our Enemies to update their path
+depending on the place We've moved
+to but what we don't want to do is do
+this every single time we draw a frame
+because that will just Oh that was just
+unnecessarily clut the CPU and it's gna
+be really annoying because do
+this let tce every
+second what we can do with this is we
+can create
+an enumerator function that will
+update path foros so We are gna create a
+new i enumerator
+in New meray Tor Why is this not showing
+up am I doing something wrong we gna
+call this update
+path It's not gna take any arguments and
+inside of this here why I enumerator I
+enumerated not working Oh Is this part
+of system stck collections
+using system
+collections
+Yes need the System
+collections
+Sorry under the update
+fet
+of searching insert a
+player Search here by the way if you
+create a to do Mark like this actually
+wr out to do with capital and then a
+colon Mano develop Will Know and you can
+actually Go through all of you to do
+points If I go View I
+tasks shift you can see
+list Sometimes Better but it works now
+We can simp return and we just want to
+return Nothing But because this is
+anator we have to type in some kind of
+Value Type in
+f We have a Target and we we want to
+update the Path we can start a new path
+so uh
+we can say
+seer dot Start path and we can basically
+do all the same as we did up here som
+simp copy that down there that's
+basically the same thing we want to do I
+just wanted to update the Path the
+instant that the start function was was
+called cool
+actually what I want to do I know I keep
+on regretting everything I do here but I
+think
+del handle in
+the Yes no make to do it up here I don't
+know how Quickly This will be It might [Music
+]
+be
+amount of y return new Wait
+Seconds put in the update delay and
+update
+rate of course One div by update
+rate
+like increase update rate small
+that and then we can call this function
+Again g Loop We g Start routine update
+path with no Argument just g basically
+Call every so and so Seconds That's
+Awesome We actually have quite a bit of
+our code done now We only need one more
+function it is the largest function that
+we have left but now going to actually
+some moving so let's collapse Start
+Let's collapse our update path and on
+path complete if you haven turned
+collapsing off i recommend you do it in
+the mono develop settings it makes
+writing code much more organized and
+Simply to to view the code and then we are
+going to create a Void and we gna call
+this fixed update and this is important
+that you call it exactly fixed update
+and fixed update is
+forame update as the
+SU that isome forys
+cations using
+physic
+not
+cyck
+here and then we are going to Maybe insert
+some kind of look function here another
+to do in here where we can write
+Always Look at player This is that
+you want some enemies to do probably not this
+one because we con constructed him
+this way to kind of always be fling with
+at this angle but some enemies like
+Maybe missiles you probably want to
+point Towards The Player something we
+put in later
+video great what we can then do is check
+if our path is equ n because if we don't
+have a path We basically just want to
+return Here we don't have anything to
+move after then we canck if Current
+waypoint is greater than or equal to
+path Vector path count just wr after me
+for
+now then if path is Ended we going to return
+There is no reason to chase the
+Path that
+end and then if it's not We g debug logout
+end of path reached
+period
+semicolon Going to set equ
+and we going What we doing here is
+We basically saying that if we reached
+our
+finals
+vector as aray and we are Simply
+checking if we the Current that we are
+Biger than equal to the total amount of
+way points in that list array I should
+say and if it is it means that we
+reached The End so if the Path has Al been set to have
+ended We are going to
+Simply return and if it hasn't We gna
+debug out that we have reached end and
+then set to
+and then return cool
+and then what we can do is we can
+down here s
+path ISS
+path is Ended equal to false so if
+we don't get this Code Block We Simply
+going to set that end equals
+false Now we want to check the direction
+to the next way because need of Order Tove body
+also I'm going to Select the
+curent
+time Okay Yes so moving Along Quickly so
+we want to find the direction to our
+next waypoint and The Way We do this
+first off let make a comment direction
+to the next way point
+very nice then we gna do Vector 3 Dear
+This is gna store our Direction
+then we input our path do Vector path remember
+this is the list of waypoints
+We input the index of our current
+waypoint to get the way point that we
+are currently Chasing We are then gna
+subtract our transform
+position This is going to give us the
+Direction so if you have one position
+which is this is going to return us This
+is going to return us the position of the
+way
+and that curent we are going to get a
+Dire super awesome when working with
+vectors and and
+these is
+Tri Oh I don't remember this working
+with these three dimensional numbers if
+you subtract the two going to get the
+Direction Between The Two And what we
+can do with this We can WP this in
+parentheses and then we can say dot
+normalized to get the normalized Vector
+Meaning that the Vector that this will
+in has a total length of one That's
+pretty mathematical if you don't know
+much about vectors
+Please just write it out as I've
+Done here I don't really have time to go in
+to all of the math behind this but
+just know that this is an awesome way to
+get the Direction from one place to
+another
+then we can Simply multiply our
+Direction with our speed and we are
+going to finally multiply that with time
+fixed Delta time
+there
+and
+cool notice that this is fix Delta Time
+not Delta time because we are doing it in
+the fixed update function so that will give
+us a speed that is a second Bound
+Bound not Bound to the update steps in
+fixed update
+cool what we want to do now is
+actually move the Ai because now We have
+a Direction We Made sure that our path
+is correct and we have a Target and we
+update the Target and everything Now we
+Simply have to move in the correct
+Direction and this is ridiculously simple
+you are probably gna laugh
+because this is the simplest of all Even
+though you should think that this would
+actually Be kind of he So this is where
+we move the Ai and we are Simply going to
+write RB to get our rig body do add
+Force buuse we want to add some kind of
+force to it and then we gna give it the
+Direction which is Dear and the force
+mode which we selected in the beginning
+som the called f mode
+semicolon now our rigid body will move
+in the Direction of the next waypoint
+and then down here
+if we are close enough to the next way
+Point and if we are We want toed to
+Follow the next way point We tock if
+Vector 3 distance We give it point a and
+point B point a is going to be position and
+point b is going to be the Vector path
+and then import our current waypoint So
+the waypoint We are
+currently Chasing curent way point
+here and we check if that distance let
+St this in a separate variable just to make
+this cleaner shouldn't We so we make
+this here
+a
+float equals that and then we Simply
+check if D is less than and then we give
+it our next way point distance that we
+defined if it is
+then we want to increment cur we want
+to shift our Focus to the next way and
+then at the end of the function but good practice
+because what we want to
+do cool that was it that was The Script
+If you made this fared You are
+a hardcore coder very impressed If you
+made it through all of this boring
+coding and I hope that you will Enjoy
+The End result as much as I will Let's
+hit save on this H back into Unity Let's
+hope we don't get any er we do but
+that's okay we can Quickly fix a return
+keyword must be followed by any exion
+Yes so in here we are in the fixed
+update Simply delete the fse there only
+need inside of the the enumerator not in
+a Void We don't want to return anything
+there and that cleared up the errors Now
+let's Select our Alien spaceship make
+sure our enemy Ai Script is added in
+here make sure We add our player as the Target
+because we don't have any Target
+searching yet the update rate is going to be
+fine at two the speed I think I'm gna leave
+that at 300 set the force mode to
+force and in the beginning and the
+next way point distance Let's Just try
+at three
+now When We hit play
+hopefully It's going to search for a
+player and try to hit so now We have a
+you will notice a couple of things first
+off He is kind of Drunk in his steering
+he not too accurate That's a very easy
+fix no coding required And also Right
+Now he mov through the obstacles we want
+to do two things here first off you can
+change the mass in order to make him
+less drunk s to say but what we want to do
+instead is bumb up what is called the
+linear drag This will make sure that his
+position is not as floaty It's awesome
+for missiles to have a low linear drag
+but this guy actually knows what He's
+doing so maybe a linear drag of two is
+better then I'm gonna Bump up the speed
+to about
+and I also g put him at a fixed angle so
+if he Bumps into something he not gna
+rotate Again That's not something you
+want with a missile That's fine that it
+rotates but with this We want a fixed
+angle and then on the add component what
+we can do is Simply add in a Collider so
+physics 2D and I'm gna give him a Circle Collider
+which we can just
+adjust it actually looks pretty good and what
+we can do now is Simply hit play
+and enjoy the End result you can see
+you have GM turned on here and if we uncap
+the sec Script you can actually
+see him drawing a Path to us can see how
+accurately this system actually works
+and just how nice does update every
+single frame updates more than plenty
+frequently right now so I'm seeing speed
+a bit higher I think I'm g Go all
+the way up to a000
+that's that's a bit Nicer and now
+We actually have a cool moving enemy in
+our game so that was basically it for
+this part of the enemy
+Ai
+course tutorial I should
+say Excuse me I Hope you enjoyed this
+and Congratulations for making it this
+far I know an AI can be hard to wrap Your
+Head Around in the beginning but if you
+made it to this point You pretty good to
+go so I think that in the next following
+videos We are probably going to expand
+on this to Maybe make some shooting
+enemies Maybe make them take damage um
+Maybe make them rotate toward The Player
+There's plenty of stuff to do so but
+this was the Absolute core and yeah
+Thanks for watching and I'll see you in
+the next
+video

@@ -1,0 +1,637 @@
+welcome to procedural cave Generation
+episode 4 So today we're going to be
+taking our 2D mesh and adding in a third
+dimension by extruding out some
+walls so in order to do this we need to
+devise a way of determining whether an
+edge is an outline Edge so say we pick a
+Vertex we can now see which triangles
+this vertex belongs to so in the case of
+this one highlighted in white here it
+belongs to triangles a b and c now let's
+pick a connected vertex to form an edge
+and if we look at the triangle that this
+new vertex belongs to we can see that
+the two vertices have two triangles in
+common now we can clearly see that this
+is not an outline Edge so let's pick a
+different vertex to actually form an
+outline Edge this time and here we can
+see that the two vertices have only one
+triangle in common and so we arrive at
+our definition for an outline Edge which
+is two vertices which share exactly one
+triangle now I made a small oversight in
+the previous episode in thinking that uh
+it doesn't really matter with which
+vertex we start when we're adding our
+triangles as long as we sort of go in a
+clockwise order but uh in fact when
+we're doing our outlines we need the
+outline Edge to always be going in the
+same direction so for example in this
+triangle the outline Edge would be the
+edge between vertex a and vertex C so if
+we were to start with vertex C and add
+the Triangle C A then uh the direction
+of that outline Edge is from C to a
+whereas if we start with vertex a and go
+a b c now the direction of that outline
+Edge is from a to
+c all right so to start off with let's
+go into our mesh generator script and uh
+just fix up these uh first three cases
+over here case one case two and case
+four uh which I made a little bit of a
+mistake on last episode so instead of
+going from Center bottom to bottom left
+to Center left we're going to start
+start at Center left and go to Center
+bottom and finally end up at bottom left
+in case two we're going to go from
+bottom
+right to center
+bottom to center right and in case four
+we're going to go from top
+right to center
+right to center top all right and if we
+run the script our rendering should all
+still be fine just make sure on that um
+but now our outline directions are
+consistent all right so the last thing
+that I want to do before we actually
+begin generating our walls is to be able
+to specify some border of wall tiles
+that just goes all around our generated
+map so in order to do this let's go into
+our map generator script and just
+below uh the the part where we've
+smoothed the map in the generate map
+method let's create an INT to hold our
+border size which I'll set equal to say
+five and then we can create a 2d integer
+array called our boarded
+map this will be equal to a new 2D
+interray and for the X size we can have
+width plus border size * 2 because we
+want the Border size on both the left
+and right side
+and
+height
+plus border size time
+2 now we want to Loop through our
+boarded map and set everything equal to
+the map that we've just generated except
+of course for the border which we want
+to set equal to one uh which is our wall
+tile so let's do a little for Loop I'll
+just copy this for Loop over here to
+save time paste it in so we obiously
+want to Loop through all of the elements
+in our boarded map so we'll say x less
+than boarded map. get length
+zero and boarded map. getlength
+1 all right so now let us check if our X
+is greater than or equal to border
+size um and X is less than width Plus
+border size that means that in our loop
+our x value is currently uh inside of
+the map um it's it's not in any of the
+borders and we can do the same check for
+the Y AIS Y is greater than or equal to
+border size and Y is less
+than um less than height plus border
+size then we want to set our boarded
+map equal to the map in that position
+which should be x minus border size and
+Y minus border
+size all right and
+uh if we're not inside the actual map
+and we're inside our boarded area then
+we'll set boarded map simply equal to
+one
+all right and finally when we call Mesh
+generator. generate mesh we'll instead
+pass in our bordered
+map and now we should
+see that we have a nice little border
+around our map and we
+can obviously change that size um I
+could make this equal to
+10 and the border unsurprisingly is
+bigger um for the for the wall
+generation to work we just need to set
+it equal to at least one okay so let's
+head back to our mesh generator script
+and uh going to scroll down let's let's
+delete this onra gizmos method we're not
+going to need that
+anymore and uh instead I'm going to
+create a struct called
+triangle uh which is just going to hold
+three public
+integers a Vertex index a
+and as you may have guessed the next two
+are going to be vertex index B and
+vertex index C and we can create a
+Constructor and that will take in three
+integers integer a integer B and integer
+C and we can quickly assign these vertex
+index a is equal to
+a index B is Al to B and C is equal to C
+all right now as I was uh demonstrating
+at the beginning of the video given a
+certain vertex we need to be able to
+tell which triangles that vertex belongs
+to so we are going to create a
+dictionary which we do by simply typing
+dictionary now uh dictionary takes in
+two things it takes in a key and a value
+and uh so basically how it will work is
+we'll pass in and an integer for our key
+which will be our vertex index and the
+value that we'll get out will be a list
+of all the triangles that that vertex is
+a part of
+so we tell it that we want an in integer
+as our key and for our value we want a
+list of
+triangles all right just close that off
+and we can call this our
+triangle dictionary and just set this
+equal to a new dictionary just like
+that all right so now let's go down to
+our create triangles method and let's
+create a new triangle called something
+like
+triangle
+and we'll pass in avertex index b.
+vertex index and c. vertex
+index now let's also create a new method
+to uh help us
+adding a triangle to our
+dictionary and this can takeen and int
+uh for the vertex index that we want to
+use as the key let's just call that
+vertex index key and a
+triangle for the triangle to which that
+vertex index
+belongs all right now what we first want
+to do is to check if the triangle
+dictionary already contains that vertex
+index as a key and if it does then we
+will just add this triangle to the list
+of triangles already containing vertex
+index otherwise um we'll have to create
+a new list of triangles so we do this by
+saying if the triangle dictionary
+contains key vertex index
+key
+then triangle
+dictionary with a key of vertex index
+key
+so this accesses the list of triangles
+to which we want to add our new
+triangle all right um
+otherwise we want to create a new list
+of triangles you can call just triangle
+list and to that
+list we want to add triangle
+and finally we want to get our triangle
+dictionary and we want to
+add um vertex index key as the key and
+triangle list as the list of
+triangles all right so now in the create
+triangle method after we've created this
+triangle we're going to want to call add
+triangle to dictionary three
+times um the first time it will be with
+triangle do vertex index a is the key
+and we pass in
+Triangle and uh the next time with
+vertex index B and the next time with
+vertex index
+C all right so let's see if uh using the
+information we've now stored in Triangle
+dictionary we can create a method Bo um
+is outline Edge that will tell us given
+two vertex in
+vertex a and vertex B whether the edge
+formed by these two vertices is an
+outline Edge or not so once again as I
+explained in the beginning of the video
+the way we'll be doing this is by
+getting a list of all the triangles to
+which vertex a belongs and we'll see how
+many of those triangles contain vertex B
+and if vertex a and vertex B only share
+one common triangle that means that it
+is an outline Edge so to start off with
+we'll get the list of triangles that
+vertex a belongs to and we can call this
+triangles containing vertex a and we get
+this by saying triangle
+dictionary with a key of vertex
+a and uh now let's create an integer
+shared triangle count
+which starts at
+zero and we can Loop
+through um we can say 4 in IAL z i less
+than triangles containing vertex a do
+count
+i++ and now what we'd like is to have a
+easy way of determining if our triangle
+contains a certain vertex index so let's
+create a
+public bu inside of our triangle struct
+called contains which takes in an
+integer vertex
+index and we want to see if vertex index
+is equal to either index a index b or
+index C so we can just
+return vertex index is equal to vertex
+index a or it's equal
+to vertex index b or it's equal to
+vertex index C all right so now we can
+say if
+triangles containing
+vertex
+a
+contains vertex
+B
+then we want to increase our shared
+triangle count by
+one and if the shared triangle count is
+is greater than
+one then we just want to
+break and at the end of the method we
+can say return shared triangle count is
+equal to one so if there's only one
+shared triangle it will return true
+otherwise it will return
+false all right so the next thing we
+want to do is to create a method which
+given an outline vertex can find a
+connected vertex which forms the outline
+Edge so we want this method to return an
+integer for the index of the vertex that
+we're trying to find and we can call
+this method get
+connected outline
+vertex and we'll pass
+in the vertex
+index so we want to get a list of all
+the triangles containing the vertex
+index which we can obviously do using
+our dictionary so we say list
+triangle triangles con
+whoops
+containing
+vertex is equal to Triangle
+dictionary with vertex index is the key
+and we want to Loop through each of
+these triangles so we'll do another for
+Loop 4 in i = 0 I less than triangles
+containing vertex do
+count
+i++ here we can say that our triangle is
+equal to triangles concerning vertex I
+and what we want to do now is to look at
+each of the vertices in this triangle so
+that would be vertex index a b and c and
+we'll pass that vertex along with this
+vertex index into the is outline Edge to
+check if those two vertices form an
+outline Edge and if they do we'll return
+that that index
+so there are three vertices in a
+triangle so we'll say 4 in J = not J
+Less Than
+j++ and we can say int vertex B is equal
+to Triangle J now um at the moment
+triangle J doesn't actually mean
+anything but it would be very useful if
+we could access the vertices of our
+triangle like an array so we can do this
+using an indexer so what we'll do is
+we'll create a
+uh we'll create an integer array of
+vertices in our triangle struct and in
+the Constructor we'll say um vertices is
+equal
+to a a new integer array with a size of
+three and we'll say
+vertices
+0 is equal to
+a and vertices
+1 is equal to
+B and vertices 2 is equal to
+C and now we create our indexer which
+looks like this we say what we wanted to
+return set be a public integer and then
+we say this followed by square
+brackets into
+I and now we can say get and we can
+return
+vertices
+I and that means that we can now access
+our vertices from our triangle like an
+array all right so now what we want to
+do is we want to say
+if is outline Edge passing in vertex
+index and vertex
+B if it is an outline Edge then we will
+return vertex
+B and if at the end of this we haven't
+found any connected vertex that forms an
+outline Edge then we'll just return
+-1 now obviously since each of these
+triangles actually contains vertex index
+that means that at some point vertex B
+is going to be set equal to vertex index
+and we don't want to check outline edge
+with vertex index and vertex index um
+since that's nonsensical so before we
+check what an outline Edge we'll just
+make sure that vertex B is not
+equal to vertex index
+and if it's not then we can
+proceed okay so let's go up to the top
+of our script and we want to create a
+variable in which we can store our
+outlines so we know that there could
+easily be multiple outlines so it's
+going to need to be a list and we want
+to store each outline as a list of
+vertices so it seems to make the most
+sense to create a list of integer lists
+to store all of our outlines all right
+and we can just set this equal to a new
+list of integer lists um we also know
+that we're going to be looking at a lot
+of vertices so as an optimization we
+want to make sure that once we've
+checked a Vertex we never actually check
+it again um so we're going to create a
+hash
+set of integers called checked
+vertices checked
+vertices this is equal to a new hash set
+of
+integers um and the reason we use a hash
+set instead of say just an ordinary list
+is just because it's much quicker to do
+contain checks on a hash set than it is
+to do them on a list all right so let's
+go down to where we're keeping all of
+our outline methods and let's create a
+void called something like calculate
+mesh
+outlines and what this is going to do is
+it's going to go through every single
+vertex in the map and it's going to
+check if that is an outline vertex and
+if it is then it's going to follow that
+outline all the way around until it uh
+sort of meets up with itself again and
+it will then add that to the outlines
+list so for INT vertex index equals
+0 vertex index less than
+um vertices do
+count vertex index
+Plus+ we can now say uh
+if
+not check vertices do
+contains vertex
+index
+then int new outline vertex
+is equal
+to get connected outline vertex of this
+vertex
+index and uh if one does exist in other
+words if the new outline vertex is not
+equal to -1 remember we return -1 if we
+couldn't find a connected outline vertex
+so if it's not equal to -1 then we're
+going to add add the vertex index to the
+checked vertices hashset so add vertex
+index and we can create a list of
+integers for our new
+outline and we can say new outline do
+add vertex
+index now next we will add this new
+outline list to our list of outlines so
+outlines do
+add new
+outline and then we're going to call a
+method that we haven't created yet
+called follow outline and we'll give it
+our new outline vertex and we also want
+to tell it the index of the outline that
+we're currently busy with so that will
+be outlines do count minus1
+and finally um having followed the
+entire outline and uh adding all of the
+vertices to the outline list we want to
+at the end say
+outlines outlines do count
+minus1 do add our original vertex index
+to go all the way around to the starting
+vertex now this's followup outline
+method is pretty straightforward um
+let's create it quickly void follow
+outline oops follow outline it takes in
+an integer for the vertex index and an
+integer for the outline
+index and the first thing we want to do
+is we want to add the vertex index to
+our list of outlines so we can say
+outlines um outline index
+do add the vertex
+index and then so that we never check
+the same vertex index again we'll add it
+also to the checked vertices hashset so
+add vertex
+index then we want to create an integer
+for our next vertex Index this will be
+equal to get connected outline
+vertex pass in vertex
+index and if the next vertex index is
+not equal to -1 then and we will
+continue following the
+outline uh there's not meant to be an s
+on the end there we'll continue
+following the outline um and we'll pass
+in the next vertex
+index and the outline
+index okay so that's the follow outline
+method finished um we should now have
+all of the information we need in order
+to actually create our wool mesh but
+before we go ahead and do that uh there
+are two optimizations I quickly want to
+make the first is in the get connected
+outline vertex
+method um we're saying don't bother to
+check if it's an outline Edge if vertex
+B is equal to vertex index we can also
+say
+and not
+checked vertices do
+contains vertex
+B uh that's the one optimization the
+second is in the triangulate Square
+method um with case 15 uh where all four
+points of the square are active um that
+means that all surrounding nodes are
+walls um in other
+words none of these vertices listed here
+uh can be outline vertices so we can
+just go straight ahead and add these to
+the check vertices hashset so check
+vertic es. add square. toop
+left. vertex
+index and I'll just copy and paste this
+uh so that I've got four copies can say
+square. top right Square do bottom
+right and square do bottom left all
+right so with that done we can go to our
+generate mesh method and at the top
+let's start off by
+um saying outlines do clear and checked
+vertices do
+clear so that we um reset these two
+variables each time we generate a new
+mesh and then at the bottom we can say
+uh create wall
+mesh and let's create this void method
+create w
+uh in here we're going to want to create
+a list of vector
+3s for our wall
+vertices as well as a list of
+integers for our wall
+triangles and then we're also going to
+want to create a mesh or wall mesh equal
+to a new
+mesh and finally let's create a float
+for our Wall height which I'll just set
+equal to say five for
+now then we're going to want to go
+through every outline in our outlines
+list so we can say for
+each integer
+list outline in
+outlines now we want to Loop through
+each vertex in that outline so we'll
+have a for Loop in IAL 0 I less than um
+outline do
+count minus one and the reason we do
+minus one here will become apparent in a
+few moments um
+i++ all right so now we want to start
+off by creating an integer called our
+start index which is equal to the number
+of items that we have in our wall
+vertices so wall vertices do
+count and then we'll add four vertices
+to the wall vertices array the top left
+top right bottom left and bottom right
+vertices which will sort of make up the
+little sort of section of the wall that
+we're working on so we'll say wall
+vertices do
+add vertices to get the uh the position
+of
+outline
+I and we can call this the left
+vertex and uh let me just copy
+this then for the right vertex this will
+be outline I + 1 and there's the reason
+why we go to minus one because we want
+to get the next one here so if we went
+all the way up to outline. count we'd
+get a out of bounds
+error um and now let's copy these two to
+get
+uh bottom left and bottom right so these
+are the bottom vertices of our wall so
+here we'd want to
+subtract Vector 3. up multiplied by Wall
+height and the same thing here minus
+Vector 3. up multiplied by Wall
+height and now we need to assign these
+indices to our wall triangle list uh in
+the correct order so um since the walls
+will be viewed from inside uh instead of
+winding them clockwise we'll wind them
+anticlockwise so uh we can say wall
+triangles do
+add we'll say start index so let's say
+we start with the left uh vertex so it'
+be start index plus Z of course um plus
+Z isn't really doing anything I'm just
+uh writing that to make it
+clear um then we could go to the bottom
+left which would be 0 1 2 so plus
+two and we then want to go to the bottom
+right which would be+ three all right so
+that's our first triangle and then we
+want to add our second triangle which we
+could start at uh and so we started at
+bottom right which is plus three we
+could then go to
+um to top right + one and then we could
+end off at uh top left which is plus
+0 all right so now at the end of that we
+just need to say uh wall mesh dot
+vertices is equal to W vertices and we
+need to convert that to an array so we
+say to
+array and uh wall mesh. triangles is
+equal to wall triangles. 2
+array and
+uh having done that we want to actually
+assign this wall mesh to an actual mesh
+filter um so let's create a
+public mesh filter which we going to
+call our
+walls and over here we'll say walls.
+mesh is equal to the wall
+mesh and at the top of create wall mesh
+we first of course going to want to call
+that method calculate mesh
+outlines okay so let's see if this is
+working we're going to want to create an
+empty child under the map generator
+which we can call our wall
+and let's add a mesh filter and a mesh
+renderer component to
+this and let's uh create a new material
+call this the
+walls and let's make this a slightly
+different color like
+that and we can apply this to the
+materials of our wall mesh
+renderer and we can drag this onto the
+walls mesh filter now let's save in case
+everything crashes and press
+play Okay so we've got some nice walls
+being generated
+um I'm just a bit concerned though if we
+generate now a new map yeah as you can
+see uh things go completely crazy um I
+think what I forgot to do was uh over
+here when we clear the checked vertices
+and the outlines we also need to clear
+our triangle dictionary so we can just
+say triangle dictionary.
+clear all right now if we go back and
+run this
+again you can see we can generate walls
+for any
+map all right so that brings this rather
+long and complicated episode to a close
+um if you have any questions don't
+hesitate to leave a comment and uh until
+next video cheers

@@ -1,0 +1,714 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number eight on making a
+multiplayer FPS in unity in today's
+video we're going to have a look at
+respawning our player whenever his
+health amount reaches zero today we're
+just going to lay the basic mechanics
+out there and then later we can have a
+look at making it look really awesome uh
+so today's all uh going to be about
+coding this functionality and syncing it
+over the network so before we get
+started I of course want to say that if
+you have any questions go to farm.
+bra.com and if you want to support uh me
+and making these videos well then you
+can do so at
+bre.com donate any support is greatly
+appreciated so that's basically all I
+want to plug and now we can just open up
+unity and get started so the first thing
+that we want to do here is go to the
+player object and I just want to fix a
+quick bug from an A previous video which
+is that that our mask here stating what
+we can actually hit when we shoot is
+currently set to everything and the
+point of this is that it should actually
+filter out our local player so I want to
+remove that from the list we were lucky
+that this actually worked because we
+were shooting Rays from inside the
+collider and therefore you need weren't
+reising uh the hits but this should be
+way more stable if you should decide to
+move the collider or whatever so great
+and we can just save that so now now we
+can go ahead and open up this player
+script in Visual Studio or mono
+developer whatever you're using and uh
+remember the player script hosts this uh
+uh current health variable and it's a
+sync V meaning that the uh state of this
+variable will be synced across all
+connected
+clients and uh it also has this take
+damage method but this is just an
+ordinary method so how is it called well
+if we open up a player shoot script we
+uh which is only enabled on local
+clients that's the player setup that
+takes care of that you can see here that
+uh if we get a button uh then it calls
+this uh shoot method on the
+client and uh this simply checks if um
+what we hit was the player and all that
+and if it was it calls a u method on the
+server saying that a player was shot and
+you can see this is marked as a command
+in order to uh make Unity understand
+that this was on the server and uh you
+can say that uh throws a debug.log here
+that will only be shown on the host of
+course and uh it finds the player and
+calls the take damage method so the take
+damage is only currently called on the
+server or at least by the
+server uh but the state of the variable
+is synced to all of the
+um objects using the sync VAR but I kind
+of want to change this because we want
+to have other methods in or have other
+functionality inside the take damage
+method method such as uh checking if
+we've died or not and if we have calling
+a method that um actually displays this
+and we want to do that on all clients
+not only the server and therefore I want
+to change this from an ordinary method
+into what is called an RPC call and uh
+client rpcs are used to U make sure that
+a method is called on all different
+clients so that's really cool and let's
+try and do this uh in code
+so it's actually really easy just as we
+able to mark a method as uh a command by
+Sting writing command here we can write
+it Mark it as an RPC call by simply
+writing client RPC and now as soon as
+this take damage method is called it
+will make sure to do so on all uh
+computers connected to the
+network and uh just as we have to uh
+prefix it with a CMD here we now have to
+prefix it with the RPC so it's now
+called RPC take damage and inside of
+visual studio if you want to change the
+name of all references you can just
+press control r r and uh then we can say
+RPC take damage and hit enter and uh now
+we can see in the player shoot here that
+it's uh changed it there also so that's
+just a handy shortcut you can of course
+go ahead and do that uh yourself that's
+called
+refracturing uh what we we can do now is
+introduce um
+a uh Boolean which will say whether or
+not the player is currently alive uh or
+is whether or not he's dead so let's
+make a private bull under score is dead
+and we'll default that to
+false then we'll make an accessor for
+this so a public bull a property here is
+dead and uh we want to have both a
+getter and a Setter but I want the uh
+Setter to be protected so get here will
+return uh underscore is dead so anything
+um that has a reference to the instance
+can check if it's dead but the setter
+here I don't want to just write set I
+want to write protected set and this
+makes sure that only uh the player class
+or uh um classes that derive from the
+player class
+uh are able to actually change this
+variable so this will say is dead equals
+value cool and uh now we can
+sync oops we can sync this is that
+variable so we'll just mark this as a
+sync VAR and of course this is the exact
+same as saying public um B is De and
+then simply doing get protected set
+like this but when you write it out like
+this you cannot Mark uh a property as a
+sync VAR uh so that's why we have to do
+the other thing
+there cool and uh now down here in the
+RPC take damage we can basically check
+that will we only want to take damage if
+uh we are not dead so if is
+dead well then we just want to
+return good and then down here we can
+check if current health is less than or
+equal to zero so if we've indeed uh died
+well then we want to call some kind of D
+method uh awesome so that's the very
+Foundation of how we will handle
+checking whether or not we've died and
+uh now we can make this private
+void die uh because I want this to only
+be called through the take damage method
+uh so if you want the player to
+instantly diable then we'll just damage
+him by a very large amount and in here
+we'll set is that equal to
+true and uh then we want to
+disable uh some components on the uh
+player object um this will make sure
+that he cannot uh move anymore he cannot
+be uh collided with and uh maybe we'll
+also disable some renderers in that uh
+this is not going to look very cool
+right now because we're not going to be
+changing uh settings on the rigid body
+or or instantiating uh particles or um
+anything like that um we're just going
+to make this functional for now and uh
+then we'll throw a debug.log statement
+uh saying that transform.
+name is dead like that that should be
+dramatic enough and uh then we want to
+call some kind of uh respawn method so
+call
+respawn method
+so we kind of just have to fill in uh
+these holes now and uh I think we can
+pretty much just go ahead and do that um
+so yeah why not okay so let's first have
+a look at uh disabling uh the components
+here
+um so basically how I want to uh kind of
+sketch this out is I um had this idea
+that we would have an array of behaviors
+of components uh so we can simply drag
+them in in the inspector what we want to
+disable whenever the player
+dies and uh then uh at the very
+beginning of the game we'll check which
+of these components are enabled on the
+client uh because some components might
+be enabled for the local host or the
+local player but not for other
+instances um and therefore we need to
+check what which components are enabled
+and store that whether or not they were
+enabled in a Boolean array and then when
+we respawn we simply go through all of
+the components that we disabled and set
+them equal to the uh corresponding
+Boolean uh in the Boolean array so if
+that sounds very way vague uh that's
+fine uh we're just going to sketch it
+out here so uh first off I want to make
+a serialized field because I do want
+this to be private and uh that's simply
+going to be a behavior array and uh
+disable on death is what I'm going to
+call this and uh then we'll make a
+private
+bow uh array here called was enabled so
+you can see here that for any given
+index we are going to have a component
+and whether or not it was originally uh
+enabled uh then we are also going to
+change this from an awake function into
+something else but we'll have a look at
+that in a second uh
+so actually let's let do let's do this
+now so uh we want to change this into a
+uh setup method and instead of having
+this called through the start of the
+awake uh we want to have this called
+whenever the player setup is ready
+because um whenever we are checking
+whether or not a component is enabled we
+need to do that after we've uh enabled
+or disabled components in the player
+setup script and therefore um we could
+put a um a um yield wait for a certain
+amount of second statement in here and
+uh that would time it up but I think it
+would be better to Simply um tie these
+together and have the player setup uh
+call a setup method on the player here
+so uh we're going to make this a public
+void called
+setup and uh for now it's simply going
+to call the this uh set defaults method
+uh but I want to go through here and set
+the was enabled equal to a new Boolean
+array and uh the uh length of this is
+going to be the disabled on death arrays
+length here so those are going to be the
+same and then we can simply Loop through
+this by the way if you uh write four and
+then hit tab oops four and then hit tab
+here uh twice
+that will allow you to Simply use a
+template for the for statement so I want
+in this to be I and I want this to be uh
+was enabled do
+length and then enter and there you go
+so that's a very easy way of uh creating
+four statements and then we simply say
+was enabled to the I increment equals
+disable on death I do enabled so we just
+Loop through uh all of the different
+components and store whether or not
+they're enabled in this Boolean array
+and because we are not going to be
+reordering any of these arrays we can do
+it uh just like this uh if we were going
+to reorder stuff we might uh need to
+have a dictionary in here or something
+else but this is going to work just
+fine uh and then we go on to uh setting
+the defaults here and uh I'm going to
+want to have a look at the uh defaults
+uh method
+so in here we of course want to set is
+De equal to
+false we're also going to want to say
+four uh and again we can use this
+shortcut here so in I equals z and then
+disable on death. length so we want to
+Loop through that and uh we simply want
+to say that disable on death
+2i do enabled equals was enabled
+again the I um uh position here so here
+we uh doing the exact opposite of what
+we just did we are saying that uh we
+want to Loop through all of the uh
+components and uh we want to set the
+enable State equal to whether or not
+they were originally
+disabled or
+enabled uh so we are basically just uh
+reversing the uh process there uh I also
+want to have a special case is for the
+collider because it turns out uh Unity
+has defined this idea of behaviors you
+can see up here that uh this is a
+network Behavior a network Behavior
+derives from mono Behavior which deres
+from behavior and a behavior is just a
+component as stated by unity that can be
+disabled or
+enabled however how however um unities
+colliders can both be enabled and
+disabled but they are not actually
+derived from Behavior they are just
+derived from component which behavior
+also derives from but uh components
+cannot be enabled or disabled but
+colliders can so we cannot actually
+store a collider in this Behavior array
+and therefore I just want to create a
+special case sort of say for this
+collider and I want to make sure that if
+we don't have a Collider well then it's
+just going to ignore it so we're going
+to say here collider call equals get
+component uh of type collider and this
+will work of course with any collider
+and then we check if collider is not
+equal to null so if we actually have a
+collider well then we want to enable it
+here so enabled equals true and this is
+of course going to work for our instance
+and most instances if you have a
+collider and only a single one sitting
+on the game up object where the player
+is this is going to work if you have
+multiple colliders or don't want it to
+be enabled from the side or anything
+like that then you're going to have to
+write some more code but this should
+give you an idea of how to do that you
+can create a similar array using uh
+colliders instead of behaviors and do
+the exact same
+thing cool so that should set our
+default uh just right so now in the uh
+die method we can go Ahad and loop
+through these and disable them so for
+and again I'll use this shortcut here
+oops uh and this is going to be I and
+the length here is going to be disable
+on death. length once again cool and uh
+then we can simply say that uh this are
+uh able on
+death the E element do enabled equals
+false simply Loop through all of them
+and disable them and then we again going
+to kind of copy this down
+here simply going to get the collider
+component check whether or not it's null
+and if it's not null well then we want
+to disable
+it awesome and uh we write out the
+debug.log statement and now we are
+actually ready to uh call the respawn
+method uh because right now it should
+actually be working uh however once we
+die we don't
+respawn um but that's fine I mean so uh
+let's try and set this up first first so
+uh let's just make sure that we actually
+call this a setup method so if we go
+into our player setup script you can see
+here that in the uh start uh function we
+check whether or not we're a local
+player disable some components assign a
+remote layer uh do some stuff with the
+scene camera which we are later going to
+move out of this because it doesn't
+quite belong and uh well then down here
+once all of that is uh finished we're
+actually ready to call the method and
+you can see that we already require the
+component uh with type player so we're
+basically able to just make the
+assumption that it's there and say get
+component
+player.
+setup if I'm actually able to type this
+out I just got a new keyboard so uh bear
+with me here all right so uh now we are
+calling that method everything seems
+good whenever you have to do with
+networking and making sure that all of
+these uh things are calling each other
+on the right cines and all that it
+requires a lot of debugging so if this
+actually works I will be the happiest
+person on Earth so uh let's just go
+ahead and make room for uh two
+components here and uh the first one is
+going to be the uh player controller to
+make sure that we won't move so if we
+just completely disable our Play Input
+uh but then of course we'll stop moving
+uh the second one here is going to be
+the um player shoot script there we go
+and it will automatically disable the
+collider and I think that should pretty
+much be it I mean you can go ahead and
+drag in stuff like the network transform
+and all of that but I don't think it's
+going to be necessary um this should
+disable the most necessary
+components
+um all right and I'll also go ahead and
+leave the max Health at 100 but I think
+I want to just make our weapon a bit
+more effective here so instead of a
+damage of uh 10 let's do a damage of
+cool and uh yeah so in order to actually
+try this out we could go ahead and just
+build it all the time and uh then start
+shooting players but I'm going to show
+you a very quick way to just um check it
+this is actually working so in our
+update
+method we are just going to check if we
+are the local player and if we are not
+local player well then we're going to
+return we just want this to call on the
+local player for now and then here we're
+simply going to
+check if we get a key down with the key
+code or and the key we're going to check
+for is the K kill for kill k key for
+kill and then we want to call the RPC
+take
+damage there we go this is going to uh
+oops and of course we need need to give
+it a huge amount here so just a BN of
+nines there so now we can simply press
+the K key and uh that will simulate us
+being shut uh so if we go in here under
+the land host hit K you can see that I'm
+unable to move now if we go under the
+player object here player controller is
+disabled player shoot is dis is disabled
+um if we go in here up here and uh
+change this to
+debug we should be able to see that um
+is dead is now true and our current
+health is uh something a huge negative
+number here um and you can also inspect
+the disable on uh death here and there
+was enabled so you can see that both
+player controller and player uh shoot
+was was enabled at the very beginning
+and that's true because this is the
+Local Host so of course they were
+enabled but if other player or if we
+viewed a um connected
+clients uh uh instance of this player
+these would be false both of them so
+that's why we have to have this in here
+so now we can uh jump out of debug mode
+again and uh I think we are ready to
+code the actual respawning now so in
+order to do this
+uh what we want to do here is uh here we
+want to call a respawn method and uh
+we'll do this by using an i enumerator
+because we want to wait a certain amount
+of seconds and therefore they are really
+smart and uh we've done this
+before uh at least in other videos so if
+you haven't done it here uh this is how
+you do it so up here we want to be using
+system.
+collections and uh don't ask me why
+that's just something that we're going
+to do
+then down here we can make an i
+enumerator and this is a method like any
+other this is a return type just like
+writing void uh but it just looks very
+scary but in reality it's very easy to
+use I will call this respawn and it's
+not going to take in any uh arguments
+here and uh we're just going to mark
+that as private not that it uh matters
+and uh then we're going to write and
+right after me yield return new wait 4
+seconds and this is uh with all
+caps and uh then we want to wait a
+certain amount of seconds for now we're
+just going to wait 3
+seconds and then we want to start the
+respawning so we are going to set our
+default values then we're going to f
+find a uh start point that we want to
+spawn at uh so we're going to set uh
+create a transform start Point here and
+that's going to find the network manager
+do Singleton which is the instance of
+the network manager in our Cene and we
+should maybe do some checking here
+whether or not it's actually there and
+all that but let's just go ahead and do
+uh write this out so Singleton Dot and
+then get start position and that will
+return one of the spawn points in the
+registered in the network manager uh so
+now we can simply say that
+transform.position
+equals start Point uh do uh position
+actually I'm going to rename this to
+spawn point I think that's more clean
+and again look here I I use the uh
+double uh control r r in need in order
+to uh rename all the
+variables and then we want to set
+transform. rotation equal to spawn
+point. rotation also so that should
+actually respawn our player and now all
+we need to do up here is call it so you
+might go ahead and do respawn like this
+uh but that's not actually valid what we
+need to do instead is we need to call
+the start Co
+routine and for some reason that's
+bugging out so the start Co routine and
+uh then in here we put the respawn
+method so that's what we want to start
+and then a colon and there we go so that
+should basically be all and uh this
+should be working now so let's just test
+it out H play
+here select host
+uh let's just move out here kill
+ourselves so now we can move you can see
+it says player one is dead and there we
+go we respond uh so let's just uh make a
+debug.log statement in the respond to so
+uh down here we'll say
+debug.log
+uh player
+respond uh we'll give it the name too so
+transformame plus
+respond
+great um and the last thing here is um
+respawn time is a pretty important value
+for pretty much any FPS and therefore
+hardcoding it in here would be kind of
+stupid especially if you wanted to later
+say let the players control how long
+it's going to take to respond so let's
+instead create a class that will store
+important settings uh settings for our
+match so let's define
+a new class
+here create cop script called match
+settings I we'll just double click that
+reload all here and it's not going to be
+using whe neither Unity engine or system
+dock Collections and it's not going to
+derive from anything uh for now it's
+actually only going to store a public
+float
+spawn uh or respawn
+delay respawn time uh and we are just
+going to set that equal
+to 3 seconds for now the only thing that
+I want to do here is I want to mark this
+as a system. serializable and that will
+allow us to um use it correctly and it
+will allow us to make sure uh to change
+uh these values inside of the unity
+inspector when we embedd it into another
+class which we're going to do now so
+we're going to open up the game manager
+and this is going to host uh or this is
+going to have a variable uh storing the
+match settings uh for now we've just
+used this for registering the player
+here so kind of keeping track of
+different players and uh we are going to
+be using the game manager for multiple
+stuff but in order to not clutter this
+uh completely and have a very long
+script I'm just going to quickly Define
+a region here so if you you rise write
+uh hashtag region and then you write the
+name of the region and this is just
+um player tracking or player registering
+or whatever you want to do I'm just
+going to call this player tracking and
+then down here we want to end the
+region then we can actually here
+collapse
+that and that's really cool so now we
+have this collapsible uh kind of uh part
+of the script uh and that makes it uh
+very uh easy to uh kind of get an
+overview of your scripts I do this all
+the time when I write uh longer scripts
+because sometimes it's just useful to
+have a lot of functionality in one place
+and uh then regions pretty much save my
+life without those um getting an
+overview of what you're doing would be
+so difficult so now we can kind of
+create the other part of the game
+manager here and it's going to start uh
+store a public match
+settings and uh it's just going to be
+called match settings here and we're
+going to be configuring this in the
+inspector so I don't want to set it
+equal to something and uh of course uh
+the game manager here um there only
+exists one in this seen seen at any
+given time and therefore it would be uh
+kind of um a good idea to uh turn this
+into somewhat of a Singleton pattern uh
+so a single til pattern um I don't think
+I've talked about this yet but it
+basically allows us to only have one
+instance of uh something running at any
+time and we're going not going to have
+any control uh on this but we are going
+to store a static reference to that
+instance
+so if that sounds very weird to you uh
+don't worry it's super easy to set up
+the uh Singleton ideer this is going to
+be a very very uh cheatsy uh easy way of
+doing a Singleton uh but it's actually
+going to work just fine so um we're
+going to Define this uh public static
+game manager variable and this is going
+to be the instance uh some call it
+Singleton as you saw uh here the network
+manager calls it Singleton network
+manager that's Singleton uh others just
+uh do ins
+um yeah I've seen a lot of different
+stuff here but I like instance it's very
+clean I think and it describes what it
+does uh and then inside of the uh AWG
+method
+here we simply set instance equal
+to
+this and we can check if there's another
+another uh object in the scene so if uh
+instance is not equal to null that means
+that something else has set this uh up
+before us and that means that we have
+another game manager in the scene so we
+want to write out an error here saying
+dork. log error
+um more than
+one game
+manager in scene
+and if
+not well then we can set the instance
+variable
+here
+good so uh that will make sure that we
+can always very easily get a reference
+to the game manager without it without
+having to do uh game object. find or
+anything like that uh so when we now
+head into our uh player script we can go
+up here and uh even create a reference
+to this up here um if we want to do that
+that might even be stupid I think it's
+even too too much to do that instead we
+simply going to go down uh into the
+respawn method here and then we are
+going to say game manager do instance do
+match settings do respond
+time there we go so it's simply going to
+uh find the uh game manager that we have
+in our scene access the match settings
+access the respond time
+value and that should be all
+hopefully uh so now I think we can just
+uh comment out this uh update method
+here uh that was just for testing so uh
+there we go comment that out uh by the
+way in order to comment out actually
+they changed that shortcut yeah I don't
+know no but uh you can comment out a lot
+of stuff by making a multi-line comment
+like that if you want
+to oops
+all right so let's save that and uh
+let's try just clearing out the console
+here there we go let's try building this
+there we go and uh whenever we build the
+player we have to wait for uny to update
+the lighting here and it is done so now
+like that so we can uh maybe maybe make
+this the host and connect this as a
+client and uh I'm just going to go down
+here and I'm going to shoot our
+host you can see it says he he's dead
+and he responds and you can see it's
+it's very jittery and the reason why is
+that um uh it up it tries to smooth his
+position um when he's teleported to the
+right spawn point but we're not going to
+be worrying about this because well
+frankly we don't have anything to show
+that he's currently Dead uh that's in a
+later video and you can see he can now
+move around again so we can uh shoot
+this guy it says he's dead you can see
+he can't move we respawn and now we can
+move again so that's basically it for
+respawning and this should uh work uh
+pretty well yep so that's all for this
+video I hope you enjoyed it and I'll see
+you in the next one

@@ -1,0 +1,611 @@
+hi everyone I've unfortunately allowed
+this project to become a little bit
+messy so I'd like to spend some time
+just straightening things out a bit now
+my main concern at the moment is with
+the map generator class because this is
+currently doing three completely
+different tasks first of all it's
+allowing us to preview the map in the
+editor then secondly it's got all these
+methods for requesting map and mesh data
+on separate threads and thirdly it is
+generating the map data by uh fetching
+the noise map and then applying a
+falloff
+map so ultimately I'd like to move each
+of these tasks into their own class and
+then get rid of the map generator class
+now I can't do all of this in just this
+one episode but I'd like to make a start
+by moving the generation of the map data
+from the map generator class into a new
+class called the height map
+generator now if we look at this map
+data object it's this struck down here
+which currently just contains a 2d float
+array called the height map now this
+isn't RAR the height map because later
+on uh in the mesh
+generator we're still applying the
+height curve and the height multiplier
+to get the final height value so it
+doesn't really make sense to do that
+here I'd rather have that done in the
+height map generator class and have the
+height that the mesh generator is given
+be the actual final height so I'm going
+to rename map data to be uh height map
+since that's just a more accurate
+definition for what it is and I'm going
+to rename this 2D float to Simply values
+and I'll rename that in the Constructor
+as well and this is going to have two
+additional
+uh read only float values A Min
+value and
+a max
+value all right and these can just be
+added to the Constructor as well float
+Min value float max
+value and then we'll of course assign
+these so this do Min value is equal is
+equal to the given Min value and the St
+Max value of course equal to the given
+max value all right I'm now going to cut
+the height map out of the map generator
+file and in unity I'm going to create a
+new cop script called the height map
+generator and I will open that up so
+this will be a public static class so it
+won't inherit from monor
+behavior and just at the bottom of the
+file here I'm going to paste in the
+height map struct now the height map
+generator class is going to have a
+public static method returning a height
+map object and I'll call this generate
+height
+map and this can take in an integer for
+the width and height of the height map
+and then it's also going to take in an
+object called height map
+settings and I'll simply call that
+settings
+now I want this height map settings
+object to contain the variables for the
+noise settings so those are things like
+the octaves the Lacon arity persistence
+and so forth and then it should also
+contain the falloff settings which
+currently is just a single Bol which is
+whether or not to use fall off and then
+also things like the height multiplier
+and the height
+curve so I'm going to go over here into
+the data script and I'm going to take
+this noise data class and rename it to
+height map
+settings so this is going to contain not
+just the noise variables but it's also
+going to steal some of the variables
+from the terrain data scriptable object
+in particular the use falloff the mesh
+height multiplier and the mesh height
+curve and then should also grab these
+Min height and Max height accesses so
+I'll just cut those all out of there and
+paste these into the height map
+settings and can get rid of uniform
+scale
+here all right and I'm going to rename
+mesh height multiplier to
+Simply height multiplier since it's no
+longer got anything to do with the mesh
+rally and then I'll also rename mesh
+height curve to Simply height
+curve now just to organize this a little
+bit better I'd like to take all of these
+noise settings and and put them in their
+own noise settings class so I'm just
+going to cut those out and then here
+we'll have a noise settings object
+called the noise settings which should
+of course be
+public and then in the noise file down
+at the bottom here I'll create a public
+noise settings
+class and just paste all of these
+variables in here and this should be
+serializable so it can show up in the
+inspector and just like to rename noise
+scale to scale the noise seems a bit
+redundant since it's part of the noise
+settings after
+all uh and then I'll just quickly give
+these some default values so I'll give
+scale value of 50 octave
+six persistence maybe
+6 and two for larity all right I'd also
+then like to have a public method called
+validate values
+and this method is just going to make
+sure that all of these values are within
+a valid range in particular scale
+octaves and lacunarity must all be
+greater than
+zero so I'll start by saying scale is
+equal to math f.
+Max uh passing in scale and some small
+value close to zero like 0 01
+perhaps so the max function will just
+choose whichever is greatest so if scale
+is less than 0.01 then the value of
+scale will be set to
+0.01 and can do the same thing with
+octaves I'll set this equal to math f.
+Max of octaves and one so it has to be
+at least one and same thing with lacity
+math f. Max between the lacharity value
+and one and just make sure that
+persistence is between 0 and one so
+persistence is equal to mathf do clamp1
+passing in
+persistence okay so
+now the generate noise map method is
+going to instead of all of these
+different variables it will just take in
+a single noise settings variable called
+settings now of course we have to add
+settings dot in front of uh each of
+these variables to access them so
+settings Dot and I'll just copy that so
+this can go a little bit
+faster work through each of
+these uh this is now happening in the
+validate values method so we can remove
+that and then over here settings. octave
+settings. scale persistence larity and
+finally the normalize
+mode now I do want to add one last
+argument here a vector to sample
+Center and when we're adding the offset
+here I'm going to add sample Center dox
+and here I will subtract sample Center
+doy and that isn't really anything new
+it's just that uh in the map generator
+when we were generating the noise map
+the sample Center was being passed in
+here and we were adding that on to the
+offset so instead of doing it like that
+it will now just be a separate argument
+okay just while we're here there are two
+quick things I also want to do first of
+all I want to remove this else here and
+make these two separate if statements
+because as someone pointed out the first
+noise height that we generate is going
+to be both the max height and the Min
+height so we should be able to set both
+of these values the other thing is that
+if our normalize mode is set to Global
+then we can actually do this
+normalization inside of the main Loop
+Loop and we only have to Loop through
+all of the values again if we're using
+the local
+normalization so I'm going to put this
+if statement over
+here all right and Surround all of that
+and then I'll cut these two lines out so
+that's the global normalization let me
+just fix the indents
+here all
+right so I'll paste those in here and we
+of course only want to do this if the
+settings. normaliz mode is equal to
+normaliz mode.
+Global all
+right can now save this and let's head
+back to height map settings so in the on
+validate we'll no longer be doing this
+here we'll simply call noise settings do
+validate
+values and then let's save this and Save
+the terrain data and head back to our
+height map
+generator so the first step in creating
+a height map is to generate the noise
+map so we're also going to need to know
+the sample Center here so that we can
+pass that into the generate noise map
+method and we'll now create a 2d float
+array called the values is going to be
+equal to noise dot generate noise map
+passing in width and
+height and then we we want to pass in
+settings do noise settings as well as
+the sample
+Center all right we'll now want to Loop
+through all of those values so 4 into
+IAL 0 I less than width and then a
+nested Loop for INT J equal 0 J less
+than the
+height now we will eventually be
+applying the falloff map in here but I'm
+actually going to just ignore the
+falloff map for the moment
+and we'll be reimplementing that when we
+do some cool stuff with falloff maps in
+a later episode for now we can say
+values with an index of I comma J gets
+multiplied by
+settings. height curve evaluated at the
+height value so at values I comma
+J and we then want to multiply this as
+well by settings. height
+multiplier now it's important to
+remember that this generate height map
+method may be called simultaneously from
+different threads and the reason this
+could be a problem is that the animation
+curve has some optimizations which cause
+it to give incorrect values if accessed
+simultaneously this is why in the mesh
+generator when we're given the height
+curve over here we actually created a
+local copy of it to be used so we'll do
+the same thing over here we'll create
+animation curve and I'll call this the
+height curve uncore thread safe is equal
+to a new animation curve passing in
+settings. height curve.
+Keys all right and we'll use this one
+instead over
+here all right now to create our height
+map we also need to know the Min and Max
+values so let's keep track of those I'll
+create a
+float Min value which starts off at the
+maximum possible value and a float max
+value which starts off at the minimum
+possible
+value we can then say that if the value
+at index I comma
+J is greater than the max value
+then I'm going to set the max value
+equal to that
+value and if values I comma J is less
+than the Min value I will set Min value
+equal to that value all right so at the
+end of this we can return a new height
+map object passing in our values array
+our Min value and our max value
+all right now since we stole most of the
+terrain data's variables and put them in
+height map settings this terrain data
+scriptable object is looking a little
+bit bare uh and not very useful however
+it would be nice to have a single place
+to store settings for our mesh so I'm
+going to rename this to mesh oh let me
+turn off my caps lock mesh
+settings yes want to overwrite the file
+all right so I'm going to rename uniform
+scale to mesh
+scale and then this is also going to
+have variables to control the chunk size
+of the
+mesh so that means that we're going to
+be grabbing all of these uh integers
+from the mesh generator those will now
+be stored nicely in our mesh settings so
+that's the number of supported levels of
+detail and the number of uh supported
+chunk sizes and the actual supported
+chunk sizes
+themselves then from the map
+generator uh going to take
+these uh two variables here the chunk
+size index and flat-shaded chunks size
+index and those will be stored in mesh
+settings as well we can remove the mesh
+generator from there since uh the these
+variables are now stored right over
+here and then also going to want this
+map chunk size accessor that should be
+stored in mesh
+settings so you can see here we're
+returning an element from the supported
+chunk sizes array and then subtracting
+one from that I'm going to rewrite this
+a little bit more compactly uh so on a
+single line I can just write return an
+element from the supported chunk sizes
+array and then the index depends on
+whether or not we're using flat shading
+so we can have a Turner operator if use
+flat shading then want to get the uh
+flat shaded chunk size index otherwise
+just the regular chunk size
+index all right and then subtract one
+from that and semicolon so since the
+three values here are the same as the
+first three values here uh I'm just
+using this array for both of them so I
+can just delete that array
+actually uh now I want to rename this uh
+to just give it a slightly more
+informative name we'll call it the
+number of vertices per line and then
+just add a comment here to elaborate on
+that it's specifically the number of
+vertices per line of a mesh uh rendered
+at the highest resolution so of a mesh
+rendered uh with a level of detail equal
+to zero and I also want to note that
+this number is going to include the two
+extra vertices that we create uh just
+for calculating the normals but those
+two vertices aren't actually included in
+the final mesh so I'm just going to
+write here
+includes the two extra
+vertices that are
+excluded from final
+mesh but used for calculating
+normals now previously we weren't
+including those in our count so I'm
+going to add two onto here to make it
+not minus one but +
+one all right I think it would then also
+be helpful to have a public float
+accessor called mesh World size so we
+know just how much space the mesh takes
+up so can
+return the number of vertices per line
+now we want to subtract one from that
+because you can imagine if we've got say
+a mesh with three vertices and these are
+spaced evenly so there's one unit
+between these two and one unit between
+these two then the width of this is just
+two three vertices width of two so we
+subtract one but then we also want to
+subtract two for the vertices that
+aren't included in the mesh since those
+don't affect the size obviously so we
+end up subtracting three and then
+multiplying this by the mesh scale
+okay so to now get this all working
+let's head into the mesh
+generator and I'm going to
+remove height multiplier and height
+curve from the arguments here also going
+to remove flat
+shading and I'm going to add a mesh
+settings object called mesh
+settings now you might wonder why level
+of detail isn't a part of the mesh
+settings
+and the reason for this is that while
+technically we are generating a new mesh
+for each different level of detail uh
+conceptually I like to think of it as
+not different meshes but rather the same
+mesh rendered at different
+resolutions so I think it makes sense to
+say that those different meshes all use
+the same mesh settings object since
+conceptually they're actually the same
+mesh and then this level of detail is
+just applied to say which resolution we
+want to render it at I hope that makes
+some sort of convoluted sense anyway uh
+okay now we can remove the height curve
+from here
+and uh when we're getting the height
+this is no longer doing any of this
+height curve. evaluate or multiplying by
+the height
+multiplier uh use flat shading is stored
+in mesh
+settings so let's say mesh settings
+Dot and then uh to get the vertex
+position we also now want to multiply L
+by the mesh scale now I don't want to
+multiply the height by the mesh scale
+since we have this independent height
+multiplier I only want to multiply along
+the X and the Z
+AIS so I'll just multiply here by mesh
+settings do scale and then going off the
+line a bit here but over here once again
+mesh
+settings do mesh scale
+okay so that's everything for the mesh
+generator you can save that and I'll
+head into the map generator where we've
+got quite a lot of Errors uh first of
+all I want to come down here and just
+delete the entire generate map data
+method we no longer have a use for
+that then also since we changed the map
+data to instead be called height map I
+want to rename all of these variables uh
+that are called map data to height map
+and similarly all these things like map
+data thread should be height map thread
+so I'm just going to do a find and
+replace all searching for map data with
+a lowercase M and replacing with height
+map I'll just replace all of those and
+then for the method names I'll use
+capital map data and replace this with
+capital height map replace all five of
+those okay let's now
+uh go up to the top here and the height
+map settings shouldn't be called noise
+data it should be renamed to well height
+map
+settings and the mesh settings variable
+should be called mesh
+settings okay now working through all of
+these Min height and Max height are
+stored now in the uh height map
+settings and
+by the way this should actually be in a
+start method not an awake method I just
+found there was some error uh when it
+gets set too early in certain
+cases uh then over here this is once
+again height map settings. minheight
+height height map settings. Max height
+uh generate height map this is in the
+height map generator
+class and for the width that will be
+mesh settings do number of vertices per
+line
+and same for the height number verts per
+line and then we want to pass in the
+height map settings so just pass in our
+height map settings object and the
+sample center for the preview uh we've
+just been using Vector
+2.0 all right now we need to fix the
+generate terrain mesh uh parameters here
+we no longer are passing in any of that
+we're instead passing in a mesh settings
+object and can remove the use flat
+shading from the there then the size of
+the falloff map we want to create is
+mesh settings do number of vertices per
+line and over here uh let me just copy
+this and paste that in
+there except instead of vector 2.0 we'll
+use the given sample
+Center and then over here once again
+just correct the terrain mesh uh
+parameters so pass in mesh settings and
+remove the flat
+shading all right so I think that's all
+the errors for the map generator
+class uh might have a few more coming
+from elsewhere uh so in the endless
+terrain we can see it's trying to get
+this chunk size from the map
+generator now this chunk size we use for
+things like uh determining the number of
+chunks visible in the view distance and
+we divide Max view Distance by the chunk
+size now uh previously chunk size wasn't
+including the uh what was then called
+the uniform scale what is now the mesh
+scale so this wasn't actually completely
+accurate so this time around we're going
+to account for that going to make float
+I'm going to rename chunk size to mesh
+World
+size all right this will be equal to map
+generator dot mesh settings Dot uh mesh
+World
+size now this change does mean we have
+to change a few other things uh first of
+all when we get our viewer position
+we're no longer going to divide that by
+the mesh scale and then coming down into
+the terrain chunk
+Constructor uh the size that it's taking
+in will now be a float for the mesh
+World
+size all right now this position
+variable uh I want to rename that to
+sample Center since this is the point uh
+where we're sampling the
+noise and this should not be affected by
+the mesh scale so I'm going to divide
+this by uh map generator do mesh
+settings do mesh
+scale all right then I'm going to just
+move this line up here I'm going to make
+this a vector to
+position equal to coordinate multiplied
+by mesh World
+size and the bounds will be centered at
+this
+position and then when we want to set
+the mesh objects transform position
+we'll just set this equal to a new
+Vector
+3 at positionx 0o on the y- axis and
+then position doy for the Zed AIS and
+finally we no longer need to set the
+scale of our mesh object since the mesh
+scale is being actually baked into the
+mesh all right so we can save this and
+let's see if there are any other errors
+uh so over here the number of supported
+levels of detail is stored in mesh
+settings so save that and here that's
+just the same
+thing and then before I forget uh in the
+mesh generator I made a mistake here
+when multiplying by the mesh scale uh
+need to just enclose all of this in
+parentheses so it all gets multiplied by
+that and same thing here for the
+xaxis like
+so okay so I'll save that go into unity
+and that should be all the errors sorted
+out so now I'm just going to go onto the
+terrain assets you can see these have uh
+lost their connection so I'm just going
+to delete
+those and I'll recreate them here so New
+Height map settings and a new mesh
+settings and let me just assign these to
+the map generator so that's the height
+map and the mesh
+settings and let me just give this some
+sort of height curve add a key over
+there just something like that I
+guess and set the height multiplier to
+maybe 50 or
+so all right I'll change the mesh scale
+down to one and bring the chunks side
+up okay so uh let's clear this and see
+what happens if we
+generate all right and the texture seems
+to have been lost so I'll just update
+that I also want to uh set the noise
+settings to Global here all right let me
+put this on auto
+update okay I'm just going to toy with
+this a little bit more
+and uh maybe just change the noise
+settings here perhaps bring the
+persistence down a
+bit something like that all right so on
+the map generator uh I'm going to
+quickly test the different levels of
+detail just make sure that that's
+working all right and then on the
+endless terrain script I'm just going to
+uh turn these settings down a
+bit 200 and say 400 and I'll make my
+viewer object just this viewer here I'm
+going to disable the rigid body for a
+moment and before I hit play I'm going
+to close this profiler window that I
+have open because uh there's a bug
+sometimes where having that open crashes
+Unity so uh going to press play now and
+that's generated the map and if I grab
+the viewer object and move that around
+it should correctly uh spawn in the
+terrain chunks
+so that is everything for this first
+part of the refactoring uh there's still
+a fair amount I want to do but I will
+save that for another episode until then
+cheers

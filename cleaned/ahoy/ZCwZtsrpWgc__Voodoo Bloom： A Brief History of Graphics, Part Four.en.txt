@@ -1,0 +1,199 @@
+three-dimensional games were clearly the
+future but traditional computer
+architecture was not designed to
+fit early accelerator cards like 3D fx's
+Voodoo unlocked CPU rendering limits and
+saw a bloom in the potential of 3D
+gaming faster frame rates higher
+resolutions better graphics than ever
+before like so many visual firsts the
+earliest Hardware assistance for 3D
+games can be found in the
+arcades 2D tricks were old ha by the
+late 80s and so the 3D Tech provided by
+Namco system 21 polygonizer was a
+no-brainer it powered games like winning
+run and was the first arcade board
+specifically designed to accelerate
+polygonal 3D
+Graphics others followed suit and in the
+arms race at the arcades Hardware 3D
+Graphics would become the deao attract
+mode
+similar Hardware assistance found its
+way into the home consoles too the super
+n's superfx chipset was a late Comer to
+the fourth gen and provided faster
+polygon rendering by the fifth
+generation a graphical co-processor was
+a must polygons were hot and the
+hardware had to
+match once 3D cards reached the PC
+market they quickly became a musthave
+accessory for gaming and the modular
+nature of PCS has helped them to
+establish unchallenged graphical
+dominance
+since games like doom and Quake pushed
+sales of powerful 486 and Pentium class
+CPUs and when paired with a dedicated
+GPU not much could touch the PC's
+power it was firstperson shooters that
+garnered the most attention for their
+graphics with games like GL Quake
+getting early support for 3D
+acceleration by 1998 the first wave of
+Shooters designed to take advantage of
+such Hardware started to roll out and
+the first unreal was certainly a head
+turner in its
+day with a silky smooth frame rate
+colored lighting detailed textures and
+level geometry unreal and its engine
+would quickly become associated with
+Cutting Edge
+Graphics its technology would go on to
+power many other games more than just an
+impressive looking demo unreal would
+prove to be a powerful and portable
+platform It software Tech behind Quake
+would see similar reuse powering games
+like halflife amongst many
+others by the end of the Millennium the
+popularity of 3D accelerator cards was
+such that Quake 3 Arena abandoned its
+support for software rendering
+entirely any PC Gamer without a 3D card
+at this point was left playing
+Solitaire FPS was the dominant genre
+during this explosion of 3D acceleration
+and this wouldn't change much in the
+future the early 2000s brought with it a
+wave of follow-up titles to the emerging
+franchises from the previous decade and
+in each instance they brought an
+expectation of superior
+visuals sequels are also expected to
+raise the bar in terms of gameplay and
+so some had quite a reputation to live
+up
+to halflife 2 was praised for its
+overarching style combining
+state-of-the-art graphics with a bleak
+aesthetic and impressive if overeager
+demonst rtion of its physics
+capabilities similarly It software had
+quite a task ahead when they stepped up
+to produce a sequel to the legendary
+doom doom 3 saw a radical departure from
+the brighter Graphics of the original
+with the game fully embracing very dark
+environments the dim lighting did help
+ratchet up the atmosphere however and
+your Reliance on a flashlight to carve
+out a narrow cone of vision made for
+some tense moments during monstrous
+encounters
+it was a departure from the original
+both in style and substance a tech
+focused game which embraced New
+Generation features unified lighting and
+shadowing and a detailed world with more
+complex
+animations however amidst all this new
+technology some techniques turned stale
+over here it seems that the popularity
+of World War II Shooters during this
+time left a lasting impression the
+gritty Brown Hues these games use became
+quite the trend for for a while with
+developers desaturating colors as part
+of an effort towards
+realism the origin of the style can be
+traced to Quake with its subdued tones
+imparting a Gothic industrial charm but
+an aversion to bright colors would later
+permeate games across all
+genres the minimalistic approach of
+Shadow of the Colossus was reflected in
+its pallet Choice with subdued tones
+complementing the game's restrained
+style other uses are less fitting the
+dull yellow tones of Need for Speed Most
+Wanted are consistent throughout giving
+the game a certain unified look but
+crushing the Colma in the
+process although the excessive use of
+brown has abated slightly in recent
+years it does still crop up doones are a
+good fit for post-apocalyptic settings
+after
+all brown was but one trademark of this
+era and it was a common counterpart to
+another blinding effect in bloom
+bright objects bleed into their
+surroundings as though viewed through a
+cinematic lens smeared with Vaseline the
+effect intended to make bright objects
+appear
+brighter one of the first games to make
+use of this style was Eco with its soft
+lighting reinforcing a naturalistic
+style the technique became more popular
+in the wake of monoliths Tron 2.0 the
+neonik glow A fitting addition to
+emulate the original film's
+visuals the techniques they used were
+detailed in an article and since then
+the effect has found its way into many
+other
+titles overdone Bloom is a common
+criticism levied at games of this era it
+can be a convincing effect when subtle
+but when presented with a novel tool
+developers are not always known for
+their
+restraint more recently the effect has
+been toned down and can help an
+otherwise flatl looking scene by
+simulating the higher dynamic range of
+natural light
+or by adding a touch of cyberpunk
+inspired neon
+flare while dull tones and cinematic
+effects are both intended to inject
+realism into games some took a more
+stylized approach
+instead cell shading is the deliberate
+use of flat color and ined outlines to
+give 3D images a cartoon-like
+appearance early titles like Jet Set
+Radio embraced the style and catapulted
+it into prominence yeah and it served as
+a Pleasant reminder that not every game
+has to grudgingly adhere to
+reality the style can be divisive
+however the Legend of Zelda The Wind
+Waker visuals are striking but the game
+sales are overshadowed by the much more
+successful Ocarina of Time a fact
+sometimes attributed to the cartoon
+style it marks a deliberate shift in
+Focus towards a more cohesive aesthetic
+instead of
+photorealism this was a departure from a
+time when every new game game was
+expected to make a major Leap Forward in
+visuals an important realization as
+video game budgets spiral ever
+upwards the middle of the millennial
+decade ushered in the start of the
+seventh console generation and marks our
+arrival in a contemporary
+era 3D technology was mature and
+Hardware more powerful than ever so
+where do we go from
+here join me in the final part of the
+series for the past present and future
+of video game
+Graphics until then F Well

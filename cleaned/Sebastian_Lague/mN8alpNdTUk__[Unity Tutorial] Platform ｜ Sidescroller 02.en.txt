@@ -1,0 +1,286 @@
+hi guys so in the first part of the
+tutorial series we set up this little
+player guy who could uh jump around and
+be constrained by collisions above and
+below him so uh in this part we're just
+going to be making um him be constrained
+by collisions to the left and right of
+him and also uh making the camera follow
+him around and then in the next part
+we're going to be adding in a proper
+character with animations and that sort
+of thing so uh let's go into Mon develop
+and uh before we start on the left and
+right collisions there are a few
+improvements that I want to make um to
+this up and down collisions that we set
+up the last time so the first thing is
+just that
+um over here we're adding the Skins
+width variable regardless of whether the
+player is moving up or down we actually
+want to add or subtract it based on the
+direction
+so we're going to subtract it multipli
+by the
+direction and the other thing is over
+here where we've set the length of the
+ray to be the same as the amount being
+moved in the y direction I also want to
+add the Skins width variable over there
+just to make sure that um it never
+glitches through the ground or something
+like that so now let's copy this whole
+block of code code and we can reuse this
+for the left and right
+collisions okay so first thing we need
+to do is just change all the instances
+of Delta y to Delta X so just press
+command F and uh replace with Delta Rex
+and we can just replace each of these
+here and now um we want to change uh
+where the ray is being cast from so for
+the y direction we want that to be at
+the Players y direction plus the center
+of the collider
+doy minus the
+sizey / 2 of the collider so that we'll
+put it right at the bottom and then
+we'll be adding size. y/ 2 multiplied I
+so that it will start off at the bottom
+then at the center and then at the
+top okay and then uh for the X
+Direction um we want this to be at the
+Players X
+position plus the center of the collider
+X plus the size. x/ 2 of the collider
+multiplied by the direction so that will
+just put the um put the Ray at the left
+or right edge of the collider based on
+the direction
+okay and now another thing we want to
+change is here where we've set up the
+array over here we have the direction of
+the
+Ray and uh for the
+x value we want to have the direction
+and for the Y value we'll just put in
+zero and uh since this grounded equals
+False only pertains to the vertical
+collisions we can just delete that
+now let's go into Unity where is Unity
+over
+here and uh we can just create a little
+block to test
+with and let's see if this is working
+and it is you can see the player is
+being constrained to the collisions over
+here so um the only problem that you
+might notice is that if you slide into
+it and then you immediately try and move
+away it appears as if the player is
+actually sticking to the
+cube and the reason for that is just
+that um if you look over here you can
+see we've got the sort of um natural
+sliding that occurs but the acceleration
+is not being reset when you uh when you
+hit into the block so you're not
+immediately moving away when you um when
+you try change direction which give this
+sort of um sticky feeling which isn't
+good good so uh the way we're going to
+stop that is we're going to create
+a variable here next to the grounded and
+we can just call this something like
+movement
+stopped um and
+now where the grounded variables were
+being set we're going to say here
+similarly movement stopped equals false
+and then if there was a collision
+movement stopped equals true so that's
+just inside this uh raycast block and
+now going into the player controller we
+will
+um we'll have a statement um like if
+player physics. grounded is true we'll
+say uh if player physics. movement
+stopped then we can just say that the
+target speed is equal to zero and the
+current speed is equal to zero so that
+will reset all
+acceleration but uh make sure that this
+comes before we have this whole
+um block of code doing the input because
+you don't want to never be able to start
+again once you collide with something so
+uh let me just verify that this is
+working
+correctly and it is you can see you can
+instantly change direction after
+colliding with
+something okay so that's all our
+collisions done for the time being um
+let's move on to making the camera track
+the player so uh we're going to create
+two new scripts here actually the one's
+going to be called um game
+manager and I'll explain what that's all
+about in a
+moment and uh the other
+one is going to be game camera
+and we're going to assign both of these
+to the main
+camera uh yes you can
+save okay so what the game manager is
+going to do is it's going to handle a
+whole bunch of stuff but for now it's
+just going to worry about instantiating
+the player when it spawns so um later on
+we also do stuff like um check points
+and all that sort of thing um but for
+now it's just going to have one method a
+private void called spawn
+player and uh in its start method the
+spawn player method is going to be
+called and it's going to have a public
+game
+object
+player and over here it's going to say
+instantiate
+player at uh can just say Vector
+3.0 at well
+Quan do identity which just means zero
+rotation and uh
+now we're going to create a prefabs
+folder and in here we're going to drag
+our player
+object and now we're going to safely
+delete our player cuz it's storage
+here and uh in the main camera we're
+going to drag this prefab object onto
+the player so now at the beginning the
+player should be
+instantiated and
+uh now the game
+camera is uh is going to have
+a public
+void called set
+Target and this is going to take in a
+transform
+T and it's also going to have a private
+transform called
+Target and what we're going to do in the
+game manager is uh we're also going to
+have a reference to this game camera
+script
+let's call that Cam and in the start
+method we're going to be getting a
+reference to that game camera so cam is
+equal to get component because they're
+onun the same
+object uh of type game
+camera okay and
+now we want the player to be the
+camera's Target so we're going to
+say cam. set Target
+and we want to pass in this object that
+we're instantiating the
+player except it takes in a transform so
+here we're going to say as game
+object we going to put all of that in
+Brackets as game object do
+transform okay now we can go into the
+game camera and in the set Target we can
+just say Target is equal to T
+okay simple as that now we want to have
+a void late
+update so um late update is kind of the
+same as the update method except that it
+happens after all the update methods so
+we just want to make sure that the
+follow code only gets executed once the
+play is moved that's why we're putting
+it in late
+update okay so the first thing we want
+to consider is that um in some cases the
+target might actually not have a value
+assigned to it for example if the player
+dies then this would become null so we
+want to make sure we don't get a null
+reference exception thrown so we're
+going to say if Target which is the same
+thing as saying if Target is
+um not equal to null basically but we
+can leave all of that out we can just
+say if
+Target um
+then we want to uh increment the
+camera's position towards the target's
+position so um we're going to go into
+the player controller and we're just
+going to copy this whole block of code
+that we set up in the first part called
+increment towards cuz that's exactly
+what we want the camera to
+do um and
+now we can just say
+um float X is equal
+to um increment towards so we're
+starting at the camera's current X
+position so transform. position.
+X and we want to increment towards the
+targets y I mean sorry the target's X
+position Target do position
+dox and for the acceleration we can just
+have a track speed which we have to set
+up so over here we can just say a
+private float track speed um you can
+make that public if you like to mess
+around with uh things in the inspector I
+prefer to change it uh in the code but
+that's all up to personal preference um
+and you can just set this to something
+like 10 you can mess around with that
+value um and now exactly the same thing
+for y we just replace all these X's with
+y's
+and now we can say transform. position
+is equal to a new Vector 3 and for the X
+X and for the y y and for the Zed well
+we don't actually want the camera to
+move at all in the Zed Direction so
+we'll just say transform.position do Z
+so it just stays at its own Zed
+Direction okay let's see how that's work
+working okay so we're getting a null
+reference exception
+here that is fine we must just see what
+the cause of that
+is
+so oh okay so simply our order of events
+here we said spawn the player and then
+we to told the code what camera is
+actually equal to so obviously we want
+to set that first and then spawn the
+play player okay that was just a little
+oversight on my part sorry about
+that and
+now okay so it looks like we've got the
+uh wrong values mapped here so uh let's
+quickly jump into the game
+camera and see um yeah so it's
+incrementing towards the target.
+position. X so I just missed one out
+there just change that to Y and uh now I
+believe everything should finally be
+working hooray that is working as I want
+it so um yeah that is everything that's
+going to be covered in this part um next
+part we will as I said just do some cool
+stuff with the animations and that sort
+of thing start getting this looking uh
+less prototype and more like a uh like a
+proper game so uh yeah until then cheers
+he

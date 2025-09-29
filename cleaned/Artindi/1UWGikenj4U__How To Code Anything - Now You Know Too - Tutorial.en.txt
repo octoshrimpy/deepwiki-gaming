@@ -1,0 +1,129 @@
+stick around this video is for beginners
+to coding but can hopefully be
+beneficial to all hey everyone my name
+is art indy and this is a video on how
+to code anything this will work with any
+object-oriented programming language and
+some of the things mentioned here are
+habits that anyone wanting to learn to
+code for any reason will be wise to pick
+up there's a common misconception that
+programmers know everything there is to
+know about whatever coding language they
+are using this is only true for people
+who have been using the same language
+such as C or C++ for 30 plus years I
+mentioned these two because they are
+some of the only ones that have actually
+been around for that long the truth is
+most people learn a few basic concepts
+and structural elements that are common
+in every object-oriented programming
+language and then after that use
+references to make sure that they have
+the syntax right but we will talk about
+syntax later some of these basic
+concepts that you will want to learn
+include the following variables boolean
+logic if statements switch statements
+while loops for loops functions and
+classes and possibly others now if you
+were to learn about each of these and
+what they do then you'd be set for most
+of your basic coding needs I'm not going
+to explain them here but there are
+thousands of resources online that you
+can use to teach yourself everything you
+need to know about each of these coding
+concepts many times over
+the next thing to understand is that if
+you have learned one object-oriented
+programming language you have basically
+learn them all this is not to say that
+languages are interchangeable different
+languages are geared towards different
+things however once you have learned one
+it is pretty easy to learn any of them
+because the basic concept I've listed
+will be found in all of them syntax is
+like the grammar for each programming
+language for example here's an if
+statement one of the concepts I listed
+above in C++ and here's one in
+JavaScript and one more in Gd script the
+language used in the Godot game engine
+you can see they are very similar with
+just slight differences between them the
+proper way to write an if statement in
+one language will be different in
+another in order to know what the proper
+syntax is for any given language you
+used to have to use an old invention
+called the book these days you can still
+use a book I do sometimes they still
+make them but for about 15 plus years we
+have had a new invention called the
+Internet that grants us much faster
+access to answers on syntax than ever
+before official documentation websites
+forums tutorials and other resources are
+microseconds away now let me give you an
+example of everything I've talked about
+so far I learned most my coding basics
+through a few classes in college or as
+Europeans like to call it university I
+learned these coding basics in C++ and I
+now realize I could have self-taught
+these things with a little bit of
+dedication online when I decided I was
+going to try to make some games in the
+Godot game engine an engine that uses a
+language called GT script I started
+watching and reading everything I could
+find on the engine and that language
+like a lot I stopped existing for a few
+weeks while everything I did was focused
+on learning more about Godot and its
+language the language was easy because I
+already had the knowledge of the basic
+concepts of programming and anytime I
+needed to implement one of them like an
+if statement I would simply go to google
+and type in how do I make an if
+statement in GB script or Godot and a
+few clicks later boom found it so if
+you're wanting to learn how to code for
+whatever reason learn these basic coding
+concepts first the ones I have listed
+here it doesn't matter a whole lot which
+language you learn them in and it is in
+fact possible to learn about them in the
+context of no language in particular
+although I imagine that could be a
+little harder if you pick a language
+stick to that one until you have the
+basics down and my biggest tip is to
+just start because there is no better
+way to learn than by doing and then
+never stop learning and teaching
+yourself in the future I may try to make
+videos covering some of these basic
+coding concepts and I would do that in
+the context of no language in particular
+but rather just go over the logic of
+each concept if that is something you'd
+be interested in please let me know and
+if enough people care and then I will
+definitely try to do that as for the
+method that you might take to code
+anything I would say
+thank you for watching as always and if
+you disagree with anything that I put up
+there or you have any further tips that
+you might add to what I've said go ahead
+and put those in the comment section set
+and everybody can benefit from that
+thank you again for watching and if you
+want to see more you know what to do I
+hope you have a beautiful day and
+afternoon and other stuff

@@ -1,0 +1,33 @@
+here is a one minute overview of all the
+things that make up a common 3D game AET
+the shape of our model is called the mes
+it's the actual geometry or polygons
+that make up the object we can easily
+assign a color to a mesh but if we want
+to texture it by painting with multiple
+colors we need to make a UV map a UV map
+is a 2d representation of our mesh each
+point on the map refers to a point on
+the mesh this is called unwrapping and
+you can think of it like peeling an
+orange and then laying the peel out flat
+texturing is most commonly done by
+painting directly onto the mesh the
+three 3D program then uses the UV map to
+apply this to the texture the result is
+a 2D image that can be overlaid onto the
+model next we create materials to
+simulate the surface properties is our
+model rough like wood or smooth and
+shiny like metal these properties might
+vary over the surface so we create
+textures for them as well now some
+assets such as characters need to bend
+and animate this is done using a rig
+that defines the movable bones each bone
+is mapped to a specific part of the mesh
+so that when it moves the mesh comes
+with it which looks funny when it's done
+wrong finally a game AET can have
+animation data such as animations that
+move the bones of the character

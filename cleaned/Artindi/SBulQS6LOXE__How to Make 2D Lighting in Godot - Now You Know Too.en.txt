@@ -1,0 +1,77 @@
+Hey stick around I'm going to show you
+one of the ways to make 2d lighting and
+you know or go down depending on if you
+care about proper pronunciation
+hey everyone my name is art indy and
+this is a tutorial on how to make 2d
+lighting in Godot
+I think the better question is why not
+to do lights here's a scene from a game
+I'm making without lights and here's
+with lights 2d lights in the game can
+add so much depth and make it feel very
+atmospheric plus lights are totally
+scriptable I mean check this out I made
+this light bulb my mouse and just like
+that I have a flashlight this first part
+is the hardest part which means overall
+it's really not that bad all you need is
+a good image editor such as Prieta
+Photoshop or even paint for this example
+I'm gonna be using a spring because I'm
+going to be making a sprite plus I just
+really like pixel art it makes the
+images Green evil so if you want a
+smoother look I would suggest using
+frita or Photoshop now you can make the
+shape of your light any shape you want
+just make sure that the source of your
+light is white and it fades outwards to
+black or in other words white is higher
+intensity and black is lower intensity
+that varies in between you cannot use
+any other colors for this part but if
+you want to change the color later
+you can change that in Godot as soon as
+you're finished with that and go ahead
+and save it in a convenient spot and the
+hardest part is over it's all downhill
+from here
+upload your sprite into the assets of
+your game
+actually I forgot something if you do
+have a 2d pixel art sprite be sure to
+report that with the correct settings
+now what you're gonna want to do is
+click on your scene then you're gonna
+want to select the node you want to add
+your light to then you'll want to click
+on the add node button then you're gonna
+want to look up the light 2d note and
+double click that to add that to your
+scene right away you'll see that the
+light - do you know it requires a
+texture so just select the node and then
+drag and drop the sprite you just
+created into the texture field and
+you're done actually we're not quite
+done there's still a couple more things
+we need to do this is the fun part
+once you've positioned your light where
+you want it I put my little sprite then
+you could just adjust the parameters
+until you have the way you like you can
+change the color the energy or how
+bright it shines which z indexes it can
+affect its position as well as its
+rotation and a scale and now you
+actually are done hey now you know -
+thank you so much for watching that and
+if you enjoyed it you know what to do
+otherwise if you have any comments
+questions or suggestions please put them
+down below if there's a tutorial that
+you like me to make please let me know
+and allow it - or 4 weeks for shipping
+and handling thank you so much and I'll
+see you next time

@@ -1,0 +1,449 @@
+hi everyone when wanting to quickly
+Place many objects into a scene a fairly
+common time-saving technique is to just
+let the physics system run wild for a
+couple of seconds and save the result
+with the new physics. simulate function
+in unity 2017 we can easily set up a
+tool to help us do this a little bit
+more efficiently so the script will be
+creating will allow us to simulate and
+reset the position of our chosen objects
+and we'll also be able to uh specify a
+force say in a particular direction and
+simulate
+that or let me do this 90° and then
+they'll shoot off in that direction or
+we can even randomize the force angle so
+that it gets scattered all over the
+place that's the basic idea so let's
+begin I have a simple scene set up here
+in unity with a basic terrain mesh with
+a mesh collider attached well if you
+just want to use a default plane for
+testing that will work as well and then
+I've got a couple of Cubes some red some
+blue with box colliders and rigid bodies
+attached so I'm then going to create a
+new C script called physics
+simulation and I'll also create an empty
+game
+object with the same
+name and I'll attach the script to that
+object and open the script
+up this is going to have a public method
+called run simulation
+and inside here we want to make a bunch
+of calls to physics. simulate which
+takes in the time step so we can just
+pass in time. fixed Delta time now we
+don't know how many times we're going to
+need to call this for all of our objects
+to come to rest so for now let's just
+create a public inch Max iterations
+which I'll set to something big like a
+thousand and we can just run a loop from
+zero to Max iterations and call simulate
+inside of that
+Loop now before we can take manual
+control of the physics we have to turn
+off auto simulate so we can say physics.
+Autos simulation is equal to
+false and we'll set that back to True
+once we finish simulating with physics.
+Autos simulation equals true now this
+should already work we just need some
+way to call the Run simulation method
+from inside the
+editor so I'm going to add a context
+menu attribute
+here and once we've done that can save
+and go into
+unity and on the physics simulation
+object we can just go over to the gear
+icon of the physics simulation script
+and the Run simulation command should be
+there so if we click on that we'll see
+all of the objects have fallen into
+place now most of the time we're not
+going to need nearly a thousand
+iterations for all of the objects to
+settle so going back into the script
+let's break out of this Loop early if
+all of the rigid bodies in the scene are
+sleeping so we'll first need an array of
+all of the rigid bodies so I'll create
+rigid body array called simulated bodies
+and we can set this using find objects
+of
+type rigid
+body all right and then I'm going to add
+using the system. link namespace up at
+the top
+here and this will let me say if
+simulated bodies. all so I'm going to
+define a condition here and if all of
+the simulated bodies meet that condition
+then the all method will return true
+so I'll start by defining a variable RB
+for rigid body and then using the Lambda
+operator I can create my condition rigid
+body
+dot is
+sleeping so only if all of the rigid
+bodies in the array are sleeping will
+this return true and in that case we can
+just break out of the loop now just as a
+matter of Interest let's print out the
+value of I at that point so we can see
+how many iterations it is taking so I'll
+go back into
+unity and all right all of these are on
+the ground already so I'll just raise
+them up again and then come over here
+and run the
+simulation and we can see in this case
+it took 101 iterations for all of the
+bodies to come to
+rest now we do of course still need the
+max iterations CU you can imagine if one
+of the rid bodies were to fall off the
+edge uh then it would never go to sleep
+in which case we don't want to have a
+infinite Loop so we still need to keep
+that Max iterations termination
+condition as a sort of safety
+net all right I'm quickly going to uh
+find that Red Cube that I dropped off
+the edge of the world and just bring
+that back up
+here all right now I'd quite like to
+have the ability to once I've run a
+simulation to actually reset it in case
+I'm not happy with that
+simulation so let's go back into the
+script and in here I'm going to define a
+new structure called simulated
+body and this is going to hold a public
+readon rigid body just called rigid
+body and then it will also have a readon
+vector 3 for the original position
+a
+readon
+quan for the original
+rotation and a readon transform for the
+transform
+component all right and I'll press
+command I to generate a Constructor this
+is going to just take in a rigid body in
+the Constructor and then it will go
+through and Set uh transform equal to
+rigid body dot transform
+and original position will be equal to
+rigid body do
+position and original rotation will be
+rigid body do
+rotation all right so this simulated
+bodies array is not going to be an array
+of rigid bodies anymore but rather an
+array of simulated bodies so of course
+we can't set this equal to find objects
+of type rigid body
+anymore but once again link comes to the
+rescue so we can just say do
+select and I'll create my rigid body
+variable followed by a fat arrow and
+I'll be creating a new simulated body
+passing in the rigid
+body and then we just need to convert
+this to an
+array now we have an error in this line
+because uh RB now refers to a simulated
+body and simulated bodies don't have an
+is sleep in method so let me rename this
+to body and then I can just say body do
+rigid body do is
+sleeping I'll then move the Declaration
+of this array to outside of the
+method like so so that we
+can uh have access to it in this new
+method called reset all
+bodies so this is going to
+say if the simulated bodies array is not
+null then Loop through all of the
+simulated bodies so for each simulated
+body body in the simulated bodies
+array we're going to call body.
+reset and that will be a method inside
+of the simulated body structure so I'll
+create public void
+reset and this is just going to say
+transform. position is equal to the
+original
+position and transform. rotation is
+equal to the original
+rotation a quick note from the future as
+it were uh the rigid body's velocity and
+angular velocity needs to be reset to
+Vector 3.0 inside of the reset method so
+I'll be adding that at the end of the
+video but if you're following along I
+recommend that you just go ahead and add
+that now uh the code is on screen just
+if rigid body not equal to null then set
+both of those things to Vector 3.0 if
+you're wondering why rigid body might be
+null uh it won't at this point but in a
+few minutes you'll see that we will be
+destroying rigid bodies in certain cases
+and so hence the check all right back to
+the
+present so now in order to call this
+reset all bodies method let's add a
+another context menu
+attribute just call that
+reset and now if we save that let's
+quickly try this out so I'll grab all of
+the cubes move them up and then I'll ask
+it to run the
+simulation and okay I don't like the
+configuration so I will reset and that
+seems to have worked and then I can just
+quickly move some of these around and
+try the simulation
+again okay now imagine that these red
+cubes are the objects which we're trying
+to place and these blue cubes are just
+other rigid bodies in our scene which we
+don't want to be affected by the
+simulation so we need some way to tell
+which is which so I think it makes sense
+for the physics simulation to only work
+on its child objects so if we want to
+place the red cubes
+we'll just put these all as children of
+the physics
+simulation and let's go now into the
+script to set that
+up so when we're running physics.
+simulate there's no way to tell it which
+rigid bodies to simulate and which to
+leave alone it's just going to simulate
+the entire physics
+environment so the only thing we can do
+is simulate everything and then call
+reset on the ones which are not child
+objects
+so I'm going to add a public readon only
+bu called is child to the simulated body
+struct and this will be set inside of
+the
+Constructor so bull is
+child and can then say this do is child
+is equal to the given is child
+value and when we're creating the new
+simulated bodies up here uh we can pass
+in rigid body. transform do isch child
+of this
+transform all right then once we finish
+simulating we can Loop through each
+simulated body in the simulated bod's
+array and we can say if that
+body is not a child so let me preface
+that with an exclamation mark If body do
+isild is not true then we're going to
+say body do
+reset now just coming back to this
+condition over here we're saying we can
+break out of the loop only if all of the
+rigid bodies are
+sleeping but we don't care about the
+bodies which are not children because
+they're not going to keep their
+simulated position anyway so we can just
+say or Not body do is
+child so the logic is now we can break
+out of the loop as long as all of the
+bodies which are children are sleeping
+all right so let's save this and go into
+unity and once this is finished
+compiling we can go run simulation and
+only the red cubes have been
+placed okay now you can imagine that for
+some of the objects that we're placing
+we might want them to have a rigid body
+and collider attached because uh we want
+them to actually respond to physics
+during the game but for some the objects
+we might only be adding the rigid body
+and collider for this placement process
+and then we might want to remove those
+components afterwards because they're
+just static elements in the game world
+so as an added convenience at the start
+of the physics simulation we can just
+look through each of the children and
+for any which don't already have a rigid
+body and box collider attached we can
+automatically add one and at the end of
+the simulation just remove those
+autogenerated
+components so inside of the script I'm
+going to create a list of rigid bodies
+I'll call this the generated rigid
+bodies and likewise I'll create a list
+of
+colliders called the generated
+colliders and then somewhere down here
+I'm going to have a method called
+autogenerate components
+and this is going to start by saying
+generated rigid bodies is equal to new
+list of rigid bodies and generated
+colliders is equal to a new list of
+colliders and then it's going to Loop
+through each of the child transforms of
+this
+transform and it's going to say if that
+child does not
+have a rigid body component
+then we can add one with child. game
+object. add component of type rigid
+body and we can add that autogenerated
+component to the generated rigid bodies
+list just by enclosing all of this
+in generated rigid
+bodies. add like so
+and I'm going to copy this and just
+paste it and replace rigid body with
+collider and generated rigid bodies with
+generated colliders and instead of
+adding a rigid body here we'll be adding
+a box collider as the default type of
+collider and then we just want a method
+to
+remove autogenerated components
+so here we can Loop through each rigid
+body in the generated rigid
+bodies and to remove it we'll make a
+call to destroy immediate and pass in
+that rigid
+body and then I'll just copy paste this
+for each
+collider call that c in the generated
+colliders all right we of course want
+to call autogenerate components at the
+very start of the simulation and at the
+end uh we'll call remove autogenerated
+components all right so I'll save this
+and go into unity and on the third Cube
+I'm going to remove the rigid body and
+the Box collider and on the second I'll
+just remove the rigid body and on the
+first I'll leave the Box collider in
+rigid body so hopefully the simulation
+will work correctly and the components
+on each of the objects at the end of the
+simulation should be the same as it is
+now so if we run the
+simulation all of the objects have been
+correctly placed on the
+ground and our first Cube still has its
+two components the second Cube has just
+the Box collider and the third Cube has
+neither box collider nor rigid body so
+success all right the next thing I'd
+like to do is allow the user to specify
+a force that will be applied to each of
+these objects at the start of the
+simulation uh just so that you can get
+some more interesting results so opening
+up the script once more I'll create a
+public Vector 2 and I'll call this Force
+minmax so the x-axis will be the Min
+force and the y- axis will be the max
+force and we'll choose a random value
+between that and let's also create a
+public float I'll call this the force
+angle in
+degrees so that will just be the angle
+around the Y AIS that will be applying
+the force
+in and then over here at the start of
+the simulation we can go for each
+simulated body
+in the simulated bodies
+array if that body is a
+child then we'll want to generate a
+random Force amount I'll set that equal
+to random. range between force minmax
+dox and force minmax
+doy and then Vector
+3 Force Direction
+it's going to be a new Vector 3 and
+because angles increase clockwise around
+the y- axis in unity we'll have math f.
+sign of the force angle and we of course
+need to multiply this by degrees to
+radians and then on the Z AIS it'll be
+math f. cosine of force angle in degrees
+multiplied by degrees to radians
+we can then say body. rigid body do add
+force force Direction multiplied by
+random Force
+amount and I'll set the Force mode to
+impulse now we might want to be able to
+randomize this Force Direction so let's
+make a little bull here public bull
+randomize Force
+angle and over here we can say Force
+angle is equal to and if we're
+randomizing the force
+angle then we will get a random do range
+between 0 and
+360 otherwise we will use the supplied
+Force angle in degrees and let's
+actually just go and multiply this all
+here by math F do degrees to
+radians and then
+we can replace all of this in here with
+Force
+angle okay now something that I forgot
+earlier is that in this reset method
+Beyond resetting the position and
+rotation of the transform we also need
+to reset the velocity and angular
+velocity of the rigid body so let's
+first check that the rigid body is not
+null remember that since we've got all
+that autogenerating and Auto moving of
+components going on uh the rigid body
+might be null at this point so we must
+check and if it's not null we'll say
+rigid body do velocity is equal to
+Vector 3.0 and rigid body. angular
+velocity is also equal to Vector
+3.0 all right so we can now save this
+and go into unity and to test out this
+new Force stuff I'm going to hide the
+terrain I think this will be uh better
+just on a
+regular
+plane I'll reset that and scale it out a
+bit and I'm going to include the blue
+cubes in the physics simulation
+now and let's do this random force
+between say 10 and
+15 and let's try run that all right so
+they get scattered down there I'll
+reset and let's change this to
+90° so when we run this should get
+scattered down in this direction so that
+seems to be working nicely and we can
+try randomizing the force angle so I'll
+run it this time and it get scattered
+all over the place so that is quite nice
+and that is
+also everything that we'll be doing for
+the moment so uh until next time uh
+cheers

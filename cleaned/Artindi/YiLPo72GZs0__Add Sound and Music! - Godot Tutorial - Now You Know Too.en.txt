@@ -1,0 +1,52 @@
+hey everyone my name is rtindy this
+one's going to be a short one today but
+i'm going to show you how to add sound
+to your games in godot
+first thing you need to do is get a
+sound you can download one or make one
+yourself whatever you want
+i'm picking to do a wav file because
+reasons
+i don't know next thing you do is add
+one of these three nodes to the node
+that you want to have make the sound the
+audio stream player
+the 2d and 3d will make the sound sound
+realistic as you move closer to it it
+will
+increase in volume otherwise this one
+just plays the sound in the background
+at the same volume regardless really
+great for music and things like that
+then i have to do is take your sound
+click and drag it into the stream
+field there's a lot of cool buttons and
+knobs all very self-explanatory this is
+only one that might be a little tricky
+as you move this it will determine how
+close you have to be to the sound in
+order to hear it
+so i'm gonna put it at about here and
+show you how that works
+and here's a little bit of helpful code
+for you this line of code will play
+the audio and this one will help it
+repeat so if the audio ever stops
+playing
+then play it again you want this if you
+try to play the audio in your
+process function because otherwise
+you'll play the audio once a frame and
+that just doesn't work
+usually you just don't hear anything i
+know this was a short one but hopefully
+it was helpful to anybody trying to add
+sound or music to their video games
+thank you so much for watching if you
+have any questions or concerns or
+suggestions or whatever then just i
+don't know let me
+let me know we'll chat all right we'll
+chat
+we'll be buds bye have a
+have a beautiful day i'll see ya

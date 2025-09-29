@@ -1,0 +1,539 @@
+this video is brought to you by Aron
+meta thank you so much for donating if
+you want to support Brees yourself you
+can go to patreon.com Brees thanks for
+tuning in at
+braies hello everyone and welcome to
+this video on creating a tower defense
+game in unity today we'll be finishing
+off our laser Beamer by actually making
+it damage and slow our opponents in the
+process we'll also clean up our cat a
+bit separating out some of the enemy
+movement from some of the uh stats and
+dying and that kind of stuff so um yeah
+a much needed video let's just dig right
+into it so as you can see I'm here in
+unity and what I want to begin with is
+just remove this laser Beamer from our
+scene and then we'll only spawn it
+through our shop because there's really
+no reason for it to sit there cool and
+then what we'll do is we'll find the
+preap down here and we'll have a look at
+how it's composed so we have the turret
+here and this is where we handle all of
+our shooting so let's double click that
+open it up and basically what we want to
+do is just add another variable onto the
+p that is exclusive to our laser here so
+Under The Hitter use laser this is where
+we'll go ahead and make a new float and
+we're going to make it a public float
+and actually let's make it an integer I
+don't think we need that much control
+and let's make this our damage over time
+and whatever this is set to is the
+amount of damage that the enemy will
+receive each second it's hit by our lers
+so by default let's just set it to
+something like uh set it to something
+like 30 and that means that each second
+our laser will be damaged by uh 30 hit
+points uh or our laser will damage our
+enemy by 30 hit points great and then we
+can go down here and uh inside of our
+update Loop you can see we call a laser
+each frame and then we can go down here
+to where we do all of that stuff
+lasering and uh we could either add it
+to the top or to the bottom um this is
+all of the graphic stuff and then down
+here we could damage actually I think
+I'm going to do this before all of the
+graphic stuff because it is the most
+important p uh important part uh is
+actually damaging the enemy so uh what
+we could do here is just simply go
+Target and our target has a component
+called enemy so we could go get
+component of type enemy and then we can
+do dot take damage and we could input
+some amount in our case we want to input
+our damage over time and then multiply
+that by time. Delta time in order to
+cancel out uh any differences that might
+be between one computer's frame rate and
+another computer's frame rate and this
+will also make sure that this is per
+second and not per
+frame uh so cool so this should actually
+work however our take damage method
+currently is only used to receiving an
+integer and because we are damaging the
+enemy a tiny bit each frame um we can't
+really deal in integers we might damage
+him by 05 one frame frame or whatever
+depending on the damage over time and
+depending on the frame rate so let's go
+ah and just modify our take damage and
+this is super easy we just need to find
+our enemy script double click it and
+instead of having a um public integer
+Health here we'll make that into a float
+gives us more control and then down here
+we can make this into a float as well so
+we'll take the amount as a float um and
+that's all we need to do and we should
+actually see this working now so if we
+go in here hit play and uh scroll over
+and spawn one of these guys in you can
+see that if we wait I'm going pause the
+game here and select our enemy and you
+can see he's currently on 14 Health here
+and if we just keep going you can see it
+quickly decreases and then he dies so um
+that is indeed already working however
+there are a few uh issues with this the
+first one is that um currently we are
+getting the component of our Target
+every single frame and that's a super
+taxing operation especially if you have
+a really complex object so what we're
+going to do instead is cache this into a
+variable much like we have a variable up
+here containing our Target we'll create
+another one one which is going to be of
+type enemy containing our Target enemy
+or just call it enemy the enemy
+component of our Target and we are not
+going to default that to anything but we
+are going to set this instead inside of
+this if statement here so where we
+update our Target search for for the
+nearest enemy U we get the nearest enemy
+and we set Target equal to the nearest
+enemy. transform and um what we then do
+is simply say that we want our um Target
+enemy to be equal to the nearest enemy.
+get component of type enemy so basically
+the same thing that we did uh down here
+U but we're just making sure that we
+only do this when we actually update our
+uh Target and that is a lot less than
+every frame
+cool so um then we can just replace this
+piece of code here with our Target enemy
+and things should still work just fine
+so the next thing that we want to do is
+add some slowing to our enemy and before
+we actually do that I want to separate
+out some of the code because if we
+currently have a look at our enemy
+script I find it's a bit more
+complicated than it necessarily need to
+be because we have speed variable we
+have a health variable then we have some
+U value which is uh the uh enemy worth
+and I'm actually going to go in here and
+replace that with worth and in order to
+um rename something and uh substitute
+the name all other places as well you
+can just do controlr R in visual studio
+and uh you could also go right click and
+I believe it's called rename here in
+some programs it's called refractor or
+you could of course just write a new
+thing and then place it all the other
+places that it appears so now it's
+called with there and um then we have a
+death effect and that these things all
+make sense this is stuff Central to the
+enemy it's things that describe the
+enemy speed Health worth and how it
+looks when it dies and then we get to
+the Target and the wavepoint index and
+this is something that's very specific
+to movement so what I want to do is take
+stuff like this and move it into a
+separate script just to kind of make our
+whole code easily uh easier to read and
+more modular so we'll go inside uh and
+find our in enemy prefab here and let's
+create a new component called well enemy
+movement and let's make this a new
+script and create an ad and let's double
+click that to open it up in Visual
+Studio as well and uh reload all there
+and uh let's just remove all of the
+default stuff in here and let's paste
+some stuff from here so let's select the
+start method and these two variables
+because that's all movement code let's
+hit crl X to cut it out and then let's
+paste it inside of our enemy movement
+and we have more to go then the take
+damage method again specific to
+describing the enemy and changing the
+health around the same thing with uh
+dying and then we have our update and
+everything we do inside of the update is
+movement related we get a direction we
+translate it we also find the distance
+to the next point and stuff like that
+and getting the next Waypoint and ending
+the path all of this is specific to
+movement so let's take all of this code
+as well and simply cut that out contr X
+or command X if you're on the Mac and
+let
+then copy that in here
+instead and this should work right off
+the bat except for one thing and that is
+our speed variable because that uh speed
+right here that we're using to determine
+well how far we want to move each frame
+um that actually sits still inside of
+our enemy and we could of course go
+ahead and move our speed inside of our
+enemy movement but then we wouldn't have
+a central place for all of the stuff
+that we want to change about our enemy
+and I think it's a good play uh good
+have a place you could call it enemy
+stats or just enemy um with all of the
+characteristics of your enemy and then
+have other components connect to that
+enemy in order to get information about
+speed and health and stuff like that so
+let's just sync up our enemy movement to
+the enemy um
+script so in order to do this we'll
+first required it as a component so
+we'll say our enemy movement won't work
+unless we have a component of type enemy
+that sits on the object that will just
+ensure that and then we'll also make a
+um reference to this a private variable
+called enemy and we'll just call this
+one enemy with a non capital E there and
+in the start method we'll set enemy
+equal to get component of type enemy so
+now we find the enemy on our object and
+we call it enemy and then we can simply
+instead of going sped we can go enemy
+dosp speeed and it's it's actually that
+easy to do
+awesome so I believe that's all we
+needed to do here so uh the next thing
+that we could do and and let's just test
+out if this is working here so you can
+see we have enemy movement but it has no
+attributes we we have all of our
+attributes in here and uh they should
+link up nicely so that when we now hit
+play and wait for an enemy to spawn uh
+it it works just as before and what this
+allows us to do now is if we go inside
+of our turret we have our Target enemy
+and we can go in here and add a new
+function say we want to Target enemy do
+slow and then we want to give it some
+slow Factor say 0.5 meaning that we will
+um uh cut the uh speed in half we could
+also do.3 meaning that it should um only
+have 30% speed um or you could turn it
+around and say that a 30% slow which
+means it will have 70% speed you can do
+whatever you want there um uh let's
+actually do uh some kind of percentage
+so uh the U number that we input will be
+the amount that we want to slow so um in
+order to do this let's make this into a
+variable first of all so let's make a
+public float here and this is going to
+be our slow percent or percentage and
+we're going to set that equal to
+something like um maybe 05 is going to
+be just fine um for now um it might be
+quite a heavy slow U but we're not going
+to have it so that um turrets if you
+have multiple turrets on one target uh
+that um it will stack back uh we're just
+going to set this as a limit so even
+though we have two turrets on the same
+Target it's still just going to be half
+the normal speed um so let's uh do that
+and let's go down here and let's just
+call the function wi away and then we'll
+go in and create that so we'll have some
+method called slow and we'll put inside
+of that our slow percentage or actually
+I'm going to do slow uh amount and that
+is going to be a value between Zer and
+one zero between meaning that we won't
+slow at all and one meaning that we will
+um completely um remove um the speed so
+we'll just make the enemy
+stop uh so yeah and then we'll add this
+function in here and we can use pretty
+much uh this uh way of writing the
+method as inspiration so this is also
+going to be public because we will call
+it outside the class it's going to be a
+void because we don't want to return
+anything it's going to be called slow
+and it's going to take in some kind of
+amount or percentage or whatever you
+want to call it I'm just going to call
+this one percentage and um percentage is
+a bit misleading because it's a value
+between zero and one and not in the
+hundreds um but that's all right we
+don't need to get too technical uh with
+this and then we can say um here we
+simply want to set
+speed equal to and now comes the problem
+because what do we really want to write
+here do we want to say that we want to
+multiply speed by the one minus the
+percentage here so this would mean that
+our new speed would be equal to our old
+speed and then multiplied with and we
+would have to do this multiplied with
+one minus our percentage so in case we
+want to slow by um 30% we would
+write3 and that means that we want our
+speed to be 70% of the original speed so
+-.3 is equal to 7 and speed * 7 would be
+70% of our speed so that this makes
+sense however if we do this every
+frame our speed will keep on uh our
+speed will keep decreasing because we'll
+do that every frame we'll Reduce by 30%
+every single frame and then eventually
+we are going to gradually uh go on
+towards zero it's never going to reach
+zero but it's going to get really close
+and slow up really quickly so instead we
+want this idea of a um start Speed some
+base speed that we work off um and use
+as a baseline so on this speed here we
+actually going to keep that and then
+we're also going to have a public float
+which is going to be our start Speed and
+we're going to set this equal to 10 by
+default as well and we can now remove
+this here because we don't want our
+speed to be equal to anything we want
+that to start off at the start Speed and
+then be modified as we go and then we
+can go in here and create a void start
+and inside of this start method is where
+we want to set speed equal to start
+Speed so when we start the game our
+speed variable becomes start Speed and
+then down here we want to set speed
+equal to start Speed and because start
+Speed is never modified uh we can do
+this every frame no problem so U there
+we go so that should actually modify our
+speed however a few problems again will
+arise so if we have a look inside of
+unity here you can see now that our
+enemy has a start Speed but the speed
+still shows up and that's annoying
+because we don't want to be able to
+modify this it's not going to have any
+effect you can see as soon as I start uh
+the game here and then find an enemy
+that is actually spawned in here we go
+so we'll select this enemy here you can
+see that the speed is just set to the
+same as the start Speed it doesn't
+matter um so what we'll do uh about this
+um is um we'll simply move this this
+speed here from the inspector we still
+want it to be public because we want it
+to be accessible from within our enemy
+movement but we don't want it to show up
+so we use a tag here called hide in
+inspector and writing this right before
+any variable simply means that it will
+not show up so it says here makes a
+variable not show up in the inspector
+but be serialized so there we
+go um cool so that is all the
+functionality we are going to need here
+and you will notice that if we go in
+here now and create one of these and
+make him shoot you can see that it
+actually slows the opponent however um
+however if we were
+to uh put him a bit further away here
+maybe um here it slows and you will see
+that when he gets out of range he's
+still slowed so we need some way of
+canceling this back out and the way that
+we are going to do this is we're going
+to utilize um um how Unity calls update
+Loops because currently our Target here
+um is calling the laser function inside
+of the update Loop and the uh laser
+function then slows the target enemy and
+we go in here and that changes our speed
+then in our enemy movement the update
+Loop is called and that means that we
+will use that speed to actually move
+what we could then do is just in here
+change the speed variable back so we
+could say enemy. speeed
+equals
+enemy enemy do start
+Speed there we go so we've now reset our
+speed and that's going to be fine
+because it means that if our turet is no
+longer slowing us we've just reset our
+variable but if it's still slowing us
+well then it's just going to call this
+again and slow it again it's going to go
+in and change the speed and then it's
+going to use the speed to move and then
+reset it again so we have this um uh
+loop here where One update changes the
+speed One update uses it and then resets
+it and unless the other one is called
+again fine it's just reset and if it
+does well then we just go in a
+cycle and um that's because uh the way
+that Unity handles these update
+functions is that it calls all of the
+awake functions then it calls all of the
+start functions and there's a whole uh
+hierarchy to this and all of the update
+functions are called um not at the same
+time but just after one another and um
+you might say well what what happens
+then if our enemy movement is called
+before our enemy thing here but well
+that isn't actually necessarily a
+problem uh because that just means that
+we will call this code and enemy speed
+will be the normal speed and then it's
+going to reset it and then the other
+thing here is going to be called so the
+next time that this is called the speed
+will have changed so that will just
+offset by a single frame which is
+definitely not noticeable but if we
+wanted to get rid of that I will show
+you how you can do that in just a second
+but for now let me just demonstrate that
+this should in fact be working so uh if
+we now go in here and place a guy and
+that is not going to work because he's
+going to kill the enemy before uh we can
+do anything about it so let's just Place
+one here you can see it slows the enemy
+and then he speeds right up again so um
+it already works just the way we wanted
+to and this is going to work with all of
+the different turrets no many uh no
+matter how many turrets we have so uh we
+could go ahead here and Place multiple
+of these in there and let's just do that
+by allowing ourselves to start with a
+bit more money so let's just start with
+a lot of money here hit play and um we
+can go in here and we can uh put some of
+these guys down and you can see right
+now they will damage the enemies a lot
+but as and the amount of enemies spawn
+increases you will see how they easily
+just switch between targets here you can
+see that's the first one then it slows
+the second one and um that this should
+just be working so um what we can then
+do is is uh is maybe a better practice
+than just uh having the movement be
+offset by a single frame would be to go
+in and ensure in some way that uh the
+enemy uh script here is called before
+the enemy movement and a way we can do
+this and of course Unity supports this
+is we go under edit then project
+settings and go under what is called the
+script execution order and normally I
+tell um beginners not to mess around
+with this because normally you can get
+around this um by writing different code
+and in this case you could do that as
+well you could have some kind of um for
+example a list of all of the different
+debuffs that you want to put on your
+turret and then or on your enemy and
+turrets can then register a debuff and
+then unregister it when it stops
+shooting and then uh the enemy will just
+be responsible for going through all the
+Deep Buffs and adding them on each frame
+and that's maybe a more solid way to do
+it but I think it's definitely overkill
+for what we doing because we only want
+one type of debuff um but what you can
+do here is you can go ahead and add a
+new script so we're going to add our
+enemy movement and iCloud still demands
+uh of me to um purchase something and uh
+you can see here it add scripts to the
+custom order and drag them to reorder so
+in our case here the default time is
+when all of the different scripts will
+be uh executed and we can go ahead and
+put a small delay on our enemy movement
+and that means that all of our scripts
+will execute along with the Enemy script
+that changes um and our turet script
+that uh changes our speed and then when
+they're done exactly 100 milliseconds
+after we are going to execute the enemy
+movement so this just allows us to put
+an order if we wanted this to execute
+before we could simply drag it up there
+and it's now executed negative 100 um so
+that means 100 milliseconds before the
+default time and we could actually go in
+here and be explicit about it as well so
+we could go in here and put our enemy
+before there and do that uh but I think
+this is going to work just fine so if
+you hit apply on that you won't see any
+real noticeable
+difference but the uh scripts are now
+executing in the uh proper Manu here so
+you can just see that working
+there awesome so I'm actually really
+happy with what we've done with the
+lasers here and they are just so much
+fun to play around with and this was
+pretty much all I wanted to show um for
+this video if you have suggestions as to
+what you want to see next definitely
+leave them in a comment I want to do
+some uh something about ending the game
+we also have to look at game ballots at
+some point and I also kind of want to
+expand on uh the different types of
+enemies that we're able to spawn and how
+they increase in our difficulty as the
+game goes on so uh thanks for watching
+that was all for this video and I will
+see you in the next one thank you so
+much to all of the awesome people who
+donated in September and a special
+thanks to Aon meta Robert R James Kell
+Hound Kim rugos B andand dang and vixi
+and P thank you so much for donating you
+guys are awesome if you want to support
+breis yourself you can go to patreon.com
+breis

@@ -1,0 +1,134 @@
+say we have a line passing through two
+points A and B and then we also have a
+third Point C somewhere over here in
+this video we'll be ding an efficient
+way of calculating the shortest distance
+between point C and the line and we'll
+also be seeing how to figure out if two
+points are on the same side of the line
+we start with the crucial idea that the
+point on line AB that is closest to
+point C let's call it Point D forms a
+line segment with Point C that is
+perpendicular to line AB so our first
+step is to calculate a vector that is
+perpendicular to AB let's begin though
+by first calculating the vector AB
+itself which obviously is just a vector
+that points in the direction from A to B
+and which has a length equal to the
+distance between those two points so on
+the x-axis this is BX - a x and on the y
+axis it's b y - A Y I'll Now call the
+perpendicular Vector p and we can
+calculate this easily since it's X
+component is just the Y component of
+vector a multiplied by -1 so that's b y
++ a y while its y component is simply
+the X component of vector AB so BX -
+ax now depending on which component we
+make negative we'll get either this
+perpendicular vector or this one as it
+turns out we really don't care which one
+it is it doesn't need to be the one that
+points towards Point C or anything so
+I'll just pick the first
+one I'm now going to calculate the
+vector AC which of course is just CX - A
+XA c y - A Y I'll then label the angle
+between AC and CD as
+Theta now in a right angle triangle such
+as the triangle ACD that we have over
+here we know from trigonometry that the
+cosine of theta is equal to the adjacent
+side divided by the hypoten this enables
+us to write cosine Theta is equal to CD
+over length AC
+we're trying to solve for the length of
+CD though so let's rearrange this to CD
+is equal to the length of vector AC
+multiplied by the cosine of theta now
+just to clarify when I write CD I'm
+essentially referring to the length of
+the line segment CD but of course
+technically length is always a positive
+value while here depending on the value
+of theta CD could be negative I'll be
+coming back to this later so just keep
+that in mind for the
+moment I'm now going to draw the vector
+a see up here so we can see that it also
+forms the angle Theta with Vector
+P we'll now be taking the dotproduct of
+these two vectors hopefully you're
+familiar with the dot product uh it has
+two forms the first tells us that AC dop
+is equal to the length of AC multiplied
+by the length of P multiplied by the
+cosine of the angle between them the
+second form tells us that AC dop is also
+equal to the X component of AC AC
+multiplied by the X component of p plus
+the Y component of AC multiplied by the
+Y component of
+P now if you're not familiar with the
+dot product you might want to look up a
+proof for this because certainly for me
+at least it's not at all obvious that
+these two equations are
+equivalent anyway if you're satisfied
+that they are then we can continue so
+notice that the right side of our
+equation for CD is very similar to the
+right side of the first equation for AC
+do p in fact if we multiply both sides
+of our equation for CD by length P we
+get that CD * length p is equal to the
+dot product of AC and P so we can now
+just substitute in the other form of the
+dot product which is easier to calculate
+in this
+case let's now isolate CD by dividing
+both sides of the equation by length P
+we can then substitute in the
+calculations for the different
+components of the vectors so the
+component of AC becomes CX - a x the X
+component of P becomes b y + a y and so
+on all we have to do now is calculate
+the length of P which is just done using
+the Pythagorean theorem &lt; TK of x^2 +
+y^2 now remember how I said that CD
+could be negative depending on the value
+for Theta well if we want the actual
+positive length we of course simply take
+the absolute value of the
+result now this equation gives us the
+shortest distance between a point C and
+the line passing through points A and B
+so that concludes the main part of this
+video but there are two further things I
+want to
+mention first of all it's sometimes the
+case that we have multiple points and we
+don't care about their actual distances
+from the line we only want to sort them
+based on how far away they are if this
+is the case we can of course do the
+computation a lot more efficiently by
+leaving out the square root
+term secondly if we want to figure out
+on which side of the line a point lies
+we can use the same equation without the
+square root term but instead of taking
+the absolute value we take the sign of
+the result this will give us positive
+one if a point lies on one side of the
+line negative 1 if it lies on the other
+side and zero if it lies exactly on the
+line so of course if we want to figure
+out if two points are on the same side
+of the line we can just compute this
+value for both of them and check if it's
+the same all right that is everything
+for this video cheers

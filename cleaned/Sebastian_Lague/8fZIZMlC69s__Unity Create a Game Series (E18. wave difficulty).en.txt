@@ -1,0 +1,338 @@
+hi everyone welcome to episode 18 so at
+the moment with our spawner class uh the
+only thing that we can actually do to
+Define each wave is how many enemies
+there are and the time between the
+spawns so I'd like to add in a few more
+variables to that little wave class uh
+just so we can sort of play with the
+difficulty of each wave so let's for
+example add in a public
+float uh so we can control the move
+speed of the enemies um perhaps also an
+integer called called hits to Kill
+player so that will determine their
+damage um can have a public float for
+the enemy's health and maybe also just a
+color so we can make the enemies of the
+different waves be different colors uh
+just add some variation just call that
+variable skin color perhaps um then I'd
+like the the final wave of the game to
+just be a sort of survive as long as you
+can wave so just infinite enemies so I'm
+going to add a public bull to the top
+here called
+infinite and then uh in the update
+method where we're actually calling the
+spawn enemy cortin we can say that we
+spawn if the enemy's remaining to spawn
+is greater than not or if uh if the
+current wave is infinite so we can say
+or current wave do infinite then it
+doesn't matter how many enemies there
+are remaining to spawn CU it's infinite
+okay so now we want to go down to where
+we're actually instantiating the the
+enemy and uh we want to sort of call a
+method on the enemy and give it all of
+those characteristics that we Define
+such as the move speed Health whatever
+um so we can say spawned enemy Dot and
+we'll call a method that we'll create in
+a moment um just going to say set
+characteristics and we can pass in all
+of those things so current wave do move
+speed current wave do hits to Kill
+player and likewise for the enemy health
+and the skin
+color okay so now we actually want to go
+onto the enemy and create that set
+characteristics method so let's do that
+public void set
+characteristics takes in a bunch of
+arguments first of all the float move
+speed then hits to Kill
+player enemy health and lastly the skin
+color okay so over here we're getting
+our nav mesh agent component storing it
+in a variable called Pathfinder so we
+can just say Pathfinder do speed is
+equal to move speed and then um we want
+to use the hits to Kill player to
+determine how much damage our enemy
+deals per hit so if we want to kill the
+player in say five hits we'd have to
+divide the player's Health by five to
+get the damage that we'll inflict so
+let's uh first of all say if we have a
+Target in other words we've found the
+target entity which is our player then
+we can say that our damage variable is
+equal to Target entity dot uh however
+much health it starts with divided by
+the number of hits required to kill the
+player um and I'm just going to round
+this up to the closest integer with math
+f. seal like
+so okay then we can set our starting
+Health variable our own starting Health
+to the enemy
+health and finally we want to set the
+skin color so let's just cut these two
+lines uh out of the start method paste
+them down here so we first get the
+material from the renderer
+component then we can set that material
+so skin material do color is equal to
+the skin color that we defined all right
+now one thing to be aware of is that uh
+this set characteristics method is
+actually going to be called before the
+start method is called uh so in other
+words the Pathfinder is going to not
+have been assigned yet so we actually
+want to create an awake
+method so the awake method will be
+called as soon as the enemy is
+instantiated even before this set
+characteristics method is
+called uh so for this reason it's often
+good to have things like your get
+components in the awake method instead
+of the start method so that you can
+guarantee that all of those things have
+been assigned to when you need them so
+let's move over some of this stuff into
+the awake method um so I'm just going to
+copy all of this and then we'll sort of
+sort out the things we want in the awake
+method and the things we want in the
+start method so in awake I do definitely
+want uh to set the Pathfinder and we can
+search for the player and when we find
+the player we'll set has Target equals
+to True uh just to mark that we found it
+um don't need to set the current state
+yet uh both of these things we can do in
+the start method and we won't start this
+co- routine
+yet so let's
+remove the things that we're already
+doing in the awake method from the start
+method so that's all of this
+stuff um
+okay and instead of searching for the
+player again we can just query if it was
+found in the awake method okay so things
+are just basically a little bit better
+organized now um so let's save that and
+go into unity and we should see a couple
+more variables pop up here um so what I
+want to do now is just to go ahead and
+create say five different maps and then
+sort of set up the waves for those
+different Maps so I'm going to go over
+to the map generator object and before I
+begin setting up these different Maps uh
+I'd like to like to just add in a sort
+of backing tile to the to the floor um
+so that we're not just seeing the sort
+of Sky Box behind it um so I'm going to
+duplicate the navesh floor just call
+that map floor perhaps and change the
+cast Shadows From Shadows only to off so
+we can actually see that being
+rendered and let's make a new material
+for it I'll call it something like um
+ground
+backing make that a solid
+black right and don't want it
+interfering with our tiles of course so
+we can just move it down a tiny bit on
+the Y AIS uh since it's rotated 90° it's
+the y- axis not the Zed axis so
+say1 maybe and uh I guess this can sort
+of act as our floor now so we no longer
+need to have the floor box collider on
+the map object so I'll just copy that
+and then remove it and we can also
+remove the floor layer from the map
+object and add it instead to the map
+floor
+all right added and I will paste in that
+box collider component and just reset it
+okay so uh we of course want this sort
+of automatically resizing to fit the map
+um for now I'm just going to set it to
+one one
+one and for this box collider we want it
+to have a tiny bit of height um so say
+0.1 on the Z axis
+all right so let's go into the map
+generator
+script and over here like we have a
+transform variable for the nav mesh
+floor let's also create a transform
+variable for the map floor all right and
+we'll no longer have this line where
+we're setting the Box collider for the
+floor um we'll just go down to the
+bottom instead and here we're setting
+the n floor scale we'll also set the map
+floor scale so map floor. local
+scale is equal to and uh it'll be
+a what will that be um in fact let me
+just go back
+quickly I shouldn't have been so quick
+to delete this cuz that is the exact
+Vector three that I want all right go
+down now map floor. local scale is equal
+to
+that um except we need to change the Zed
+axis to the y- axis since it's rotated
+90° so just like that will be
+good um so if we just let that
+regenerate ah I need to assign the map
+floor first of course just over there
+generate map and we've now got this sort
+of Black backing which just looks uh
+slightly more stylish all right so let's
+let's get to creating these different
+map
+so I want five different Maps I'll set
+the maps array size to five and I'm
+going to just work backwards through all
+of these so starting with a map index of
+four Let's uh let's make this map say uh
+sort of cuz this is going to be the
+infinite round so maybe it can just be
+really big and sort of quite sparely
+populated with obstacles um so I'll make
+that a really low obstacle
+percent
+and for the map size just as big as can
+fit on the screen so say
+by 12 maybe 21 by 12
+um okay still too many obstacles I think
+I can maybe just play with the seed a
+bit get a configuration I like yeah
+that's quite nice um I think I may want
+to increase the tile out line percent a
+tiny bit I'm not
+sure something like that maybe okay
+um so that one is set up let's go to map
+index 3 and I'm just going to let the
+rest of this run in Fast Forward mode
+don't have anything particularly
+interesting to say at this juncture just
+messing around with different colors
+different map
+sizes and yeah just
+getting some interesting variation to
+the levels okay so I've got my five Maps
+set up here's map one map two map three
+map four and map five uh so the next
+thing I'd like to do is set up the
+corresponding waves let's go to the spaw
+object and create five different waves
+and uh obviously most of these values
+we're going to have to change through
+play testing um to get sort of good
+difficulty curve but let's guess some
+values for now
+say we start off with 40
+enemies and time between spawns can
+be I don't know s they can move at a
+speed of 2.2 take five hits to kill the
+player and have a health of one maybe
+make them
+a greenish
+color then next wave ramp the enemy
+count up to
+okay say something like that and then
+the last one is of course infinite just
+so this doesn't get confusing I'll set
+the enemy count to -1 so that's
+obviously not a valid uh entry so then
+we know that it's infinite uh time
+between spawns want them to spawn pretty
+fast maybe
+4 uh for the move speed maybe make
+that
+four
+takes one hit to kill the player and
+also one hit to kill okay and I'll leave
+them at the sort of dark color all right
+so let's save that and uh I'd like to
+add in a way that we can sort of um
+while we're playing Just quickly skip
+through levels uh just for play testing
+purposes so let's go into the spawner
+class and in the update method um let
+let's actually add a bull here public
+bull at the top can call this
+developer mode so if we are
+in developer mode
+then if we press say
+the
+um maybe the return
+key then we want to skip ahead to the
+next wave so we can call next wave um
+but before we call it we're going to
+have to destroy all of the enemies that
+are in the current wave wave and we're
+also going to want to stop the spawn
+enemy co- routine so it any enemy any
+enemies that are currently being spawned
+sort of cancel so we can say stop Co
+routine and we can give it the name
+spawn
+enemy um so here we we're starting the
+cotin we should actually be calling this
+with the name as a string like so uh
+because for some reason you can only
+stop co- routines that have been called
+in this manner
+um okay so having stopped that we want
+to destroy all of the enemies currently
+alive so let's say for
+each
+enemy um just call it enemy
+in find all the objects of type enemy in
+the
+scene
+um we can say game object. destroy
+enemy. game object all right let's try
+that out
+so we hop into Unity press
+play we've got all these green enemies
+spawning in and they're nice and
+slow then let's press
+return and oh I'm not in Dev mode oops
+let's go spawner turn on developer mode
+and now that should work so press return
+and we hop into the next
+level hit it again and again and again
+let's let's just try out this this last
+level um yeah so I think maybe I'd like
+to turn up their acceleration a bit so
+that they don't start off so slowly and
+maybe also increase that turn speed so
+that they can navigate around obstacles
+more quickly so I'm just going to go
+onto the enemy
+prefab and here for the um for the
+angular speed which is a turning speed
+I'll set that up to
+720 and for the acceleration maybe set
+set to 20 okay so save and let's uh just
+fast forward to that last round
+again yeah this looks nice and intense
+um it's maybe still a bit too easy for
+the last round um but yeah we'll do some
+some play testing and balancing at some
+later point and uh get that all sorted
+out but for now uh that's a enough for
+this episode um thanks for watching and
+I'll see you in the next one cheers

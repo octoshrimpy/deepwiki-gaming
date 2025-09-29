@@ -1,0 +1,751 @@
+Resident Evil is a series that's evolved
+and changed more than almost any other.
+From creeping survival horror to intense
+action to everything in between, rarely
+does a franchise change throughout its
+life to this degree, while maintaining a
+numbered succession of games, no less.
+To fully understand how each title in
+the series has diverged from the last,
+why, where, and to what extent, I'm
+going to be looking at the design of
+every main entry in the franchise,
+cataloging its level structure and core
+gameplay, so we can come to an
+understanding as to what makes each game
+so different or so similar, and where it
+may go in the future now that the series
+has made yet another U-turn with seven.
+Follow me as we look at each title from
+starting point to finish line. Join me
+on the road to the rocket launcher.
+In the mid '9s, with 3D becoming more
+prevalent in gaming, Capcom producer
+Tokuro Fujiwara felt that technology had
+reached a point where it was feasible to
+create a more believable horror title
+than in years prior. He wanted to take
+another stab at the spooky style of
+Sweet Home, a primitive looking horror
+role-playing movie tying game he
+directed for the Nintendo Famicom in
+'89. Getting Shinji Makami to direct, a
+man at the time known for his work on
+Capcom Disney games like Goof Troop of
+all things, the game was put into
+production. Resident Evil or Biohazard
+as it's known in Japan is about a
+special unit of police officers called
+stars who stumble upon a zombie-infested
+mansion. They were just on the hunt for
+whoever was behind some grizzly
+cannibalistic murders. Take a guess as
+to who was responsible for those.
+In Resident Evil, the player must
+navigate the mansion and eventually
+surrounding grounds to not just find a
+way out, but also to uncover who's to
+blame for these experiments gone wrong
+on the loose. Spoiler, it's a shadowy
+organization and somebody in your team
+is a traitor. Excuse me while I get the
+basics out of the way. We're going to be
+digging deeper in a minute, but it's
+important that we're all on the same
+page before I start deep diving. The
+camera in Resident Evil switches between
+fixed points in a room depending on
+where the player is standing. Because no
+shots in the environment move, the
+game's background is able to be
+pre-rendered for higher detail at lower
+hardware resource cost, which means
+you're essentially looking at a world
+composed of still images. This allows
+the developers, though, to have complete
+control over what the player can see,
+which lends itself perfectly to creepy
+monsters hiding behind corners or having
+the player hear the unnerving sound and
+wailing of creatures that you can't
+actually see yet. To accommodate the
+constant change in view, the game
+adopted the control style now commonly
+referred to as tank controls, in which a
+character will always move forward when
+up is pressed on the controller,
+regardless of where up may be relative
+to the camera angle. Most other 3D games
+opt towards movement relative to the
+camera rather than the player character.
+Resident Evil takes the opposite
+approach so that when the player holds
+forward and the camera changes position
+mid-run, the player character will
+continue moving in the same direction
+because each movement button is locked
+in relation to the protagonist
+perspective and not the cameras. This
+can get momentarily confusing when say
+the player character is facing the
+camera because in this instance what's
+down for the player is forward for the
+character and what's left for the player
+is actually right for the character. So
+instead of holding down and left here to
+escape this boulder, the correct move is
+to hold up and right cuz that's how the
+character would need to move. Honestly
+though, this system isn't as bad as its
+detractors might make you believe today.
+It works in tandem with the camera
+angles to try and make for the least
+disorientating experience possible
+because without this style of movement,
+the player would have to readjust the
+direction of their inputs after every
+camera angle change if movement was
+relative to the camera. When it comes to
+gunplay, you can't move and shoot. So
+combat is dependent on you finding a
+decent vantage point to let a rip and
+then moving out of the way once the
+enemy gets too close for comfort. Apply
+the same principle to bosses only they
+hit harder but are bigger targets and
+therefore even more satisfying to unload
+on. Crunchy PS1 bullet effects aside
+though there isn't all that much to the
+boss fights. They're all pretty simple
+and easy to take down. But I'll give
+them a pass since aiming and movement is
+trying to be more in service of the way
+world traversal is set up rather than
+for one-on-one epic encounters. But of
+course movement isn't the only thing
+that matters here. Navigating the game
+world is made tense and thrilling in
+Resident Evil thanks to a combination of
+various factors. Low ammo, inventory
+space, and limited saves. To start,
+let's take a look at that first one.
+Ammo in the game isn't a bountiful
+resource, and enemies can take over half
+a clip to take down. This means you have
+to pick wisely when to confront an enemy
+and when to circumvent them. Knowing you
+might have to backtrack through an area,
+you may want to eliminate foes in often
+traversed halls and passages to
+alleviate travel. since enemies can deal
+a lot of damage simply by grabbing you.
+But taking out too many optional enemies
+may leave you dry when it's time to take
+out the obligatory bosses or when
+trapped in a situation you're really
+going to need that ammo in. When you
+shoot an enemy, there's a good chance
+they'll be staggered at some point
+before dying. A good opportunity to run
+past, but now that you've wasted some
+ammo on him, is it perhaps worth wasting
+some more to take him out for good?
+Since you know he'll be back up the next
+time you come through. Planning routes
+based on where you've eliminated the
+most foes is key to conserving your
+health and ammo, which you may not even
+have on hand most of the time, thanks to
+tight inventory space. Resident Evil
+forces you to navigate the environment
+with a very finite amount of spaces for
+items. A single weapon and stash of ammo
+will take up two spots, and any health
+item will take up another. If you're
+playing as Chris, that's already half
+your inventory. Items like keys and
+other knick-knacks needed to progress
+will also fill up space. You can drop
+items off at special boxes, but outside
+of those, you're forced to choose wisely
+what to carry with you. Go without
+health and items and have more room for
+ammo and weapons. Maybe replace your
+ammo stash with a health item in case
+things go south. These decisions are
+made all the harder as you make your way
+in and out of hazardous areas. It also
+contextualizes really well the feeling
+of being in a horror scenario. Keep
+packing health items everywhere you go,
+clinging to them like a security
+blanket. Well, you're going to pay for
+that with less inventory space, having
+less room to manage items, and
+ultimately making it more cumbersome to
+progress through the game. You're
+punished for that decision with longer
+tres back to the item box so you can
+work around that space you may insist on
+using for these kind of comfort items. A
+pansy attachment to heels and surplus
+ammo is therefore penalized. You know,
+it's like in the movies, the guy
+clinging to his guns and ammo at all
+times probably won't have the ingenuity
+to get out alive. You're rewarded for
+smart, resourceful play. Finally,
+there's the save system. Resident Evil
+has you collecting ink ribbons of which
+there's a finite amount to save at one
+of seven typewriters. Die and you'll
+only be able to keep playing again from
+a previous save. Making saves a limited
+resource is fundamental to just how
+tense Resident Evil can be. On this
+playthrough playing as Chris, I was far
+too cautious and saved too often,
+leading to a point where I was low on
+health with no healing items in the
+current area. I had last saved a good
+while ago, so surviving at this time
+became a real nerve-wracking affair. I
+was overly careful during this dangerous
+period and noticed myself spending way
+more ammo on weaker enemies to ensure my
+survival until I finally progressed far
+enough to find some health items and ink
+ribbons to save again. And yes, even
+these ink ribbons will take up space in
+your inventory if you choose to carry
+them with you. But since only two
+typewriters in the game and not next to
+item boxes, this is usually not totally
+aggravating. This system of course means
+that if you bumble things up, you can
+get yourself into a situation where
+progressing further in the game is made
+almost impossible. If you save with low
+health and run out of saves and are
+unable to get to a point with curative
+items and further ink ribbons, but
+technically Resident Evil is built in a
+way to be completely beatable without
+taking any damage. So, as hard as you
+may make it for yourself, you can get
+out of any situation. Plus, if you
+really think you've boned yourself, the
+game is short enough to where restarting
+isn't the daunting task it would
+probably be in some 20-hour game. But
+anyway, this is all stuff you're likely
+already aware of if you've played
+Resident Evil. What I was more
+interested in figuring out with this
+revisit is how the game was structured
+and how the designers decided to pace
+out the experience. Though the
+experience you have with Resident Evil
+is kind of dictated slightly by which of
+the two playable characters you pick.
+Your choice resulting in a slightly
+different campaign. For the following
+part of the analysis, we're going to be
+taking a look at the first campaign
+where you play as Chris Redfield. Back
+here before he was the mother effing
+fist of the Northstar. At the beginning,
+the mansion can seem overly daunting. So
+many doors are locked and zombies are
+crawling around everywhere. But the game
+actually lets you unlock a significant
+amount of rooms from the get- go.
+Immediately, if you head to the west
+wing safe room, you can get the sword
+key, which opens three doors. Likewise,
+in the east side safe room, you can get
+the herbicide, which if used on this
+plant will net you the armor key, which
+opens six doors. That's nine extra rooms
+you can gain access to almost
+immediately. And by getting those two
+keys, you're forced to enter the two
+mansion safe rooms, becoming acquainted
+with them right off the bat. Not bad,
+huh? Before things really open up, you
+have a good grasp of where the safe
+areas are. From here, your main task is
+to find four emblems that will net you
+access to the outside of the mansion.
+The sword key will allow access to the
+gallery where the star crest hides after
+a simple puzzle. And the armor key will
+let you into the armor room where you
+can solve another puzzle to acquire the
+sunrest. The wind crest is even
+obtainable without acquiring any keys.
+Simply knock this statue off the dining
+room second floor to get the blue jewel
+and input it into this tiger statue to
+get the emblem. The only emblem that
+requires significant effort is the moon
+crest. To get this emblem, you'll need
+to get the sword key and use that to
+access the music room and get the music
+notes, which your newly found friend
+Rebecca, who's in the room you get the
+sword key, can then play to open a
+secret passage. Then you have to swap
+this shield in the dining room with this
+gold shield in the music room, which I
+didn't include on my chart because,
+well, it's such a straightforward linear
+set of events, and there's no reason to
+pick the shield up until the music room
+is open. But, okay, I'll put it in just
+for you. Once you swap these shields
+around, you'll get the shield key, which
+opens only one door. Here you fight the
+first boss, Yorn the giant snake, and
+finally get the moon crest. Aside from a
+few steps to acquire the moon crest,
+this all looks fairly straightforward,
+doesn't it? Here's the thing. The
+difference between this and say a
+Metroid or Zelda game where you have a
+fairly good idea of what you need to get
+a certain amount of to beat the game
+from early on. Resident Evil isn't
+forthcoming with which items are
+immediately needed next to progress. So,
+at the start here, you may be forgiven
+for thinking that your immediate goal is
+to get all the mansion keys since there
+are a few doors with a helmet emblem
+that are also locked. But the helmet key
+is unacquirable until you get the four
+crests. There's no way of knowing this
+straight off the bat. You need to figure
+things out for yourself. This will also
+be the case after you have the helmet
+key, at which point another two special
+types of emblems, will become the next
+things you need to obtain to unlock the
+final area. Amidst all these rooms with
+keys, both literal and of the elaborate
+emblem crest variety, you'll of course
+come across optional rooms that may only
+contain health items, ammo, or other
+important tools such as the shotgun,
+which can be acquired during this crest
+hunt by finding the broken shotgun in a
+room locked behind an armor key door and
+replacing it with a real shotgun in an
+area accessible after getting the sword
+key to avoid a devilish collapsing
+ceiling trap. I made that sound way more
+complicated than it is. Basically, get
+the sword key, get the armor key, you
+can get the shotgun. Also of note is the
+fact that when replaying Chris's
+campaign, only following the critical
+path to see how fast I could do it, I
+didn't come across any shotgun ammo
+outside of the room with yawn for the
+entire first mansion visit. So checking
+extra rooms is really essential to make
+full use of your arsenal. This first
+mansion visit, though, is honestly the
+most complex the level design really
+gets. The item boxes are universal, so
+you can put an item in one box, then
+take it out another on the other side of
+the level. So, you'll be strategizing
+which items you can afford to leave in
+the two boxes located on either side of
+the map to then maybe retrieve on the
+other side if you go over there. Then,
+of course, you pack only the essentials
+on the trip from one side to another.
+All of this while trying to see what
+each room contains without getting
+eaten. It's a fun maze to navigate, and
+all the mechanics mentioned before shine
+through here. But once you get the
+crests and gain access to the cramped
+guard house outside, the game becomes
+more about smaller bite-sized areas that
+can be chewed up and solved before being
+thrown away. To make things easier in
+this video series, I'm going to refer to
+these different areas on the map as
+zones. While you can leave a zone like
+the guard house at any time and go back
+to older areas, the zone itself is
+basically self-contained and can be
+completed to retrieve a key item there
+without backtracking out of it to a
+previous map. As you can see, the
+purpose of this guard house area is to
+acquire the helmet key that will let us
+explore the remaining rooms in the
+mansion. To do this, you get a few
+little keys that let you get another key
+that let you use a book to access a
+giant plant boss. because you know it of
+course get yourself out of that tangle
+and you can pick up the helmet key. I
+guess this is a good time to bring up
+the fact that Resident Evil offers a
+sort of discrete multiplechoice system
+that can dictate which side characters
+survive and even if you get the true
+final boss depending on whether you told
+Rebecca back when you meet her at the
+start if she should come along or not
+will change whether or not she will show
+up to help in the guard house and
+trigger this little side event where you
+must brew a special rootkilling liquid
+called the Vjolt to free Chris from the
+plant. If you're on a route where she
+doesn't show up, though, Chris has to
+fight the plant without her
+intervention. There are other little
+differences that trigger optional events
+as well, like another scenario where
+again you play as Rebecca to get Chris
+some serum to heal him if he's poisoned
+by the snake in that earlier boss fight.
+These small little choices litter the
+game, and it's fun to know you have
+different outcomes to achieve if you
+choose to replay. For example, along the
+way, you can collect three discs that
+must be used on three different
+computers to unlock a cell hiding away
+Jill Valentine, your partner at the end
+of the game. I'd like to bring up every
+outcome possible, but we'd probably need
+a video just for that. The main thing
+you need to know is that keeping Rebecca
+alive will trigger the final boss, so
+just keep that one in mind. It may sound
+surprising now, but choices and
+alternate endings were actually a pretty
+commonplace element in Resident Evil for
+a while. Bet your ass they'll probably
+come up again at some point during this
+video series, right? So, once you have
+the helmet key, you can return to the
+mansion to open up any remaining rooms.
+This is a cathartic feeling. You'll
+already be acquainted with the mansion
+at this point. So returning to clean out
+those last few spots is satisfying.
+Though to keep you on your toes, the
+game introduces a new enemy roaming the
+corridors. The hunters, which are faster
+and deadlier than normal zombies. You
+can use the helmet key to get the red
+jewel, which grants access to the
+python, a powerful revolver. And
+speaking of python-like creatures, the
+helmet key will open a door to another
+fight with Yorn, after which you'll find
+the battery, an item crucial for
+entering the underground near the guard
+house. It's interesting to point out
+that while Resident Evil is mostly koi
+about giving you hints about where an
+item needs to be used, there are a
+couple of examples in the second half
+where the game starts going really easy
+on you. Like how when getting the helmet
+key after beating the plant boss, which
+is called plant 42, by the way, if that
+makes a difference, Wesker will show up
+and be all like, "Uh, check those last
+rooms out in the mansion."
+Chris, there are a lot of locked rooms
+in that house. Check them out one more
+time.
+Even though you just got a mansion key,
+so I think the next course of action was
+pretty obvious. And then there's that
+little battery. The battery is one of
+the only objects in the game where the
+player character will in fact remind you
+of what it's for since it can be very
+easy to miss the secret passageway
+located down in the courtyard that it
+grants access to. Just seems a bit
+jarring that it's at this stage where
+the devs started getting worried that
+you may not know where to go next. Where
+the player needs to go next is the lab,
+which requires another two special
+emblems to access. The eagle medal can
+be acquired straight away upon returning
+to the mansion with the helmet key. But
+the wolf medal is at the end of the
+underground. A pretty linear succession
+of caves which culminates in a fight
+with a giant spider. Because again, of
+course, hopefully you picked up the
+eagle medal before coming down here.
+Because if you didn't, it's quite the
+trick to go through the caves again back
+to the mansion. It seems odd that the
+lab entrance wasn't perhaps located in
+an area that could also be accessed via
+the mansion again. They placed another
+zone kind of on its own, secluded from
+other areas. Finally, the lab is another
+self-contained level. Find some
+passwords, get a key and activate the
+power for the lift to the final boss,
+the tyrant's location, and if you want
+to save Jail, put those discs in the
+computers hidden throughout the lab.
+Rebecca can die in a few one-off
+instances, depending on a few choices
+you make here and there. But keep her
+alive until after defeating Tyrant, and
+you'll be treated to a self-destruct
+countdown leading into another second
+fight with Tyrant. It's here the
+cowardly helicopter pilot from the
+beginning who stranded you redeems
+himself by dropping the rocket launcher.
+The final item. fire this baby to end
+the game.
+Of course, that's only one side of the
+coin. You can also play an alternate
+campaign as Chris's partner, Jill
+Valentine, with different cutscenes and
+story choices. But most interestingly, a
+multitude of item changes that make for
+a radically easier game. For starters,
+Jill's mode lacks the sword key.
+Instead, Barry Burton, who only appears
+in Jules's mode, gives her, the master
+of unlocking, a lockpick, which allows
+her to open the doors that were locked
+with the sword key in Chris's campaign.
+Not only that, but in Chris's mode,
+there were also small optional keys that
+opened cabinets, usually containing a
+health item or maybe an ink ribbon,
+adding another element to deal with when
+managing inventory, exploring the
+levels, etc. Jill can now open these
+immediately without a key. More
+importantly, the removal of the sword
+key gives Jill access to so much more.
+or at the start of the game, she can
+immediately get the star medallion and
+access to the music room where, thanks
+to her ability to play music, unlike
+Chris, she can quickly go through that
+shield rigomearroll and get the shield
+key for use in accessing the yawn fight.
+But on top of that, now the shotgun can
+be picked up even without the broken
+shotgun originally found behind an armor
+key door. Because if that ceiling trap
+is triggered without the broken shotgun
+to prevent it, Barry will come and save
+Jill, and you'll bear witness to a meme
+of classic proportions. That was too
+close. You were almost a Jill sandwich.
+You're right.
+It'll never be surpassed. Believe it or
+not, Jill can also get a bazooka
+straight away, not present in the Chris
+campaign, which with multiple ammo types
+wipes the floor with any enemy. Oh yeah,
+and of course, Jill also has eight
+inventory slots instead of six.
+Absolutely giving her a tremendous
+advantage. After collecting the crests
+and moving on to the guard house,
+though, the game returns to the same
+structure it had under Chris, except
+you'll no doubt be carrying a crapload
+of weapons and health items thanks to
+your easier time in the mansion,
+resulting in a far more forgiving game
+overall. Jill can also make that Vjolt
+thing herself to [&nbsp;__&nbsp;] Plant 42, which
+Chris couldn't do for some reason
+because he can't figure out 1 + 2
+equations. Not to mention, you can get
+Barry to give you this passcode after
+defeating Yorn for the second time,
+which even offers you a little more
+versatility when making your way through
+the second mansion visit. To put this
+into perspective, I didn't notice until
+I completed Jules's campaign. But I beat
+her mode without firing the revolver a
+single time. All thanks to that bazooka,
+which I had such ample ammo for, I was
+just mowing down regular enemies with it
+in the final level like it was no big
+deal this time. I was literally turning
+away pistol and even shotgun ammo by the
+end, which I would have never done as
+Chris. The easiness of Jill's campaign
+really did take me off guard, though.
+But to be fair, I had just beaten
+Chris's campaign, so the layout of the
+map was fresh in my memory. And that
+ties into another fun element of the
+original Resident Evil, speedrunning.
+This game begs for you to complete it as
+fast as possible, maximizing the
+efficiency of each route you take
+through the mansion, asking you to run
+that risk by not going to save rooms to
+make more time. It's great because you
+get this feeling that you've turned the
+tables on that initial experience of
+being lost and disconcerted in the
+mansion. Attempting a speedrun now makes
+you feel like a master of it, getting in
+and out as swiftly as possible. and the
+game will eventually reward you for this
+with extra unlockables. The only thing
+that doesn't lend itself too well to
+this is the in-game cutscenes which go
+on forever and are unskippable. Do you
+think we could see Tyrant now?
+Barry, you're so optimistic.
+And as you might be aware of already,
+are of questionable quality. For this
+video, I also got the USPSn version so I
+could record off HDMI at 60 Hz, for
+which I was awarded the alternate
+DualShock Edition soundtrack, which for
+the life of me, I don't know why, was
+included as the new OST in this version.
+That is real. That is real music they
+put in a game. But finally, before I go,
+a look at what I took away from the
+structure and design of Resi 1. The
+opening area where you explore the
+mansion for the first time is great. The
+level is set up with a distinct west
+wing and east wing instead of a jumble
+of rooms or something, making it easy to
+orientate yourself and always be able to
+find safety in the empty main hall that
+lies in the middle. Both wings have two
+access points from this main hall, one
+on the ground floor and one on the
+second floor, respectively. This allows
+for a lot of diversity in the approach
+you take from getting from one side of
+the mansion to the other. But after
+getting those first four crests, the
+game devolves into smaller bite-sized
+chunks, those zones, and never quite
+returns to the more complex and open
+environment of the first mansion visit.
+Even though you can go back anywhere at
+any time, there really is no reason to.
+The mansion might as well get closed off
+once you enter the guard house until you
+acquire the helmet key. Even the second
+mansion visit, while satisfying, is
+pretty straightforward. While the first
+mansion visit requires four key items to
+complete in the form of the crests, the
+following visit only needs two and the
+final lab level is just a linear
+succession of collectibles outside of
+the optional computers used to save your
+companion. It would have been
+interesting to see more complex
+environments created after the mansion.
+Or maybe the guard house could have been
+placed closer to the mansion with more
+access points to create a more cohesive
+interconnected environment that could
+have made use of the whole game map at
+once for the entire stretch of the
+title. It's possible that the devs
+simply didn't want things to get
+monotonous or too confusing. As it
+stands, you get a complex opener, a
+smaller, more self-contained exploratory
+level, a return to a previous location
+for further completion, a linear set of
+challenges in the underground, and
+finally one last exploratory section
+before the final boss. But that doesn't
+change the fact that after you complete
+that first mansion visit, the game never
+really quite reaches again that same
+level of spatial complexity and
+satisfying mastery that the initial maze
+of rooms and corridors provided. Anyway,
+what surprised me the most about
+revisiting the first Resident Evil is
+just how solid the experience was. I was
+honestly expecting to go back and run
+into loads of frustrating moments or
+obtuse scenarios that had aged poorly
+and that would end up souring the
+experience to some degree. But outside
+of a few super boring block pushing
+puzzles, the game as a whole felt really
+tight. Voice acting aside, dare I say
+even polished for a 3D title from 96.
+And I'll admit, it did still make me
+jump a couple times. If you're planning
+on picking it up now though, just be
+wary of certain versions, like the US
+original release, which apparently lacks
+the light lock on most other versions of
+the game have. So, be prepared to be
+slightly more frustrated if that's the
+only version you have on hand. Can't
+trust these yanks to not just rent a
+game you can beat in 6 hours. So, got to
+make it hard for them, I guess. But
+yeah, solving the puzzle that is
+Resident Evil's layout is still
+satisfying. Being able to say this over
+20 years removed from the game's
+release, well, it really starts coming
+into focus again. why Resident Evil from
+such humble roots as these was able to
+spawn the huge series it did.
+Next time we'll be taking a look at
+Resident Evil 2. With a new setting and
+surprisingly a new director, it's going
+to be interesting to see where this even
+bigger follow-up diverges from its
+predecessor. I'll see you then.
+Thanks for watching. TGBS is a
+Patreonbacked show. This video series
+specifically was funded thanks to the
+generous backers I have over there. If
+you want to support the continued
+production of this series, please
+consider visiting patreon.com/thegaming
+Britshow. A big thanks to my top
+backers, the TGB legends, who are
+scrolling past you now.
+So, usually this would be where I'd do a
+little joke after the end slate, but um
+YouTube has disabled the annotation
+feature, and any joke I'd want to make
+here would just be covered up by their
+built-in ends slate system. I'm going to
+have to find a new way to be funny
+outside of leaving an Easter egg at the
+end of a video.
+Bummer.

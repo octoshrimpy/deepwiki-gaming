@@ -1,0 +1,591 @@
+hi everyone welcome to episode 24 so
+going to be making a little menu today
+uh nothing terribly fancy but let's make
+a new scene and just save that in the
+scenes folder let call it menu and going
+to create a new UI
+canvas and we just go into 2D mode in
+the scene here and just zoom out so I
+can see the whole
+thing all right so going to set the UI
+scale mode to scale with screen size so
+that when we resize the game window uh
+the UI scales to match that set the
+reference resolution to 1280 by
+720 so uh let's start mocking something
+up um just create
+a text for the title of the
+game just set the font to this open
+sounds
+just let these both to overflow so don't
+have to worry about it um clipping out
+of the bounds and I don't really have a
+title for the game so I'll just call
+this game
+title okay let's just check we resized
+the window that seems to be resizing
+properly so let's make some
+buttons
+um I'd like to go into the text here as
+as well and just set its font and also
+just set the size to best fit give it a
+range of one to
+300 so if I uh scale up this button the
+text should resize to fill
+that okay so we're basically going to
+have three buttons I guess just a uh a
+play and an options and a quit
+button um so just call this one
+play put it at
+zero duplicate that maybe move this one
+down to -60 or maybe a little bit more -
+70 and then the next one will be -
+okay
+options and
+quit text is really going crazy here in
+the game window um but yeah that won't
+happen during a build so it's
+okay I'm just rename these options
+quit Okay so I'm going to make a little
+empty child uh call this the main menu
+and I'll parent these buttons to
+that and I can make another empty child
+to hold the options
+menu and let's just hide the main menu
+quickly so we can work on the options so
+we're going to want to have
+a slider or rather three sliders for the
+volume controls it's a little bit small
+so I'm just going to
+um going to scale this up something like
+that and can just give it a text for a
+little label
+I'll set these both to
+overflow and just ramp up the font size
+a
+bit so this will be our master volume
+control all
+right duplicate
+that so this first one is at - 45 I'll
+just type in minus 80 to move it down 80
+duplicate again and move this one down
+another
+80 okay um I'll just Center these a
+little little bit
+better and let's set the label of this
+one to music
+volume and the next one to sound effects
+volume and I'll just rename my sliders
+as
+well Master music
+sound effects okay so I'm just going to
+parent these sliders to the options menu
+and let's also make some uh some UI
+toggles to set the screen resolution so
+move this over to the right side of the
+screen can maybe uh scale up the little
+image a
+bit and for the label I once again just
+set the
+font set both of these to overflow
+and just turn up the font
+size all right so maybe just make three
+of
+these
+um move it down say
+40 and another 40 so we'll have maybe
+960 x 540 1280 x 720 and 19 uh 1920 x
+180 uh we should maybe have a full
+screen toggle as well so let me make a
+fourth one can move this one down 50
+maybe to just sort of separated a bit
+from the
+rest so I'll call this full
+screen and then these others so this
+one's uh 960 by
+540 then 1280 by 720
+1920 by
+okay
+so let's parent these as
+well I'll just call this
+um screen
+resolution
+01 and the next one
+02 and
+03 and then the full screen toggle
+okay
+so I'm going to set these all off by
+default and I'm going to have these
+three these three resolution toggles be
+part of a toggle group uh which will
+just mean that only one can be selected
+at a time so on the options menu can
+just maybe create here a um a UI toggle
+group
+variable
+and we can just assign
+that to the group of all of these screen
+resolution
+toggles so now if we press play once we
+select one we can only have one select
+at a time and then of course the full
+screen toggle is independent since it's
+not part of that
+group so we're going to need a back
+button so we can get back to the main
+menu if we want so I'll just duplicate
+this quit button bring it over into the
+options menu call that
+back it's much too big for
+a for a back button let me just size
+that down and put it over here and
+change the text to
+back
+um so we're going to need
+a a uh menu script so I'm just going to
+create a a sort of menu manager game
+object put that over
+here and let's make a new C
+script called
+menu just apply that to the menu manager
+and let's open it
+up so we're going to need a bunch of
+methods here um let's start making them
+so we'll need a public void
+play a public void quit
+a public void um to go to the options
+menu want to go back to the main
+menu and then uh we'll need things for
+all of our options
+so uh let's say public
+void set screen
+resolution I'll take in an integer I
+talk about that in a
+moment um and then we'll want three
+methods for each of the volume sliders
+so avoid set master
+volume takes in a float for the
+value I'm just going to quickly copy
+that
+twice so set music and set sound
+effects and and is there anything else
+we need uh yes just the full screen
+thing so public
+void set full
+screen with a bull for whether or not it
+is now full
+screen okay we're also going to want
+references to those two game objects the
+uh main menu object and the options menu
+object let's call this
+main menu
+holder and options menu
+holder okay so let's start filling some
+of these in so when we Press Play We
+want to load the game scene so in unity
+5.3 we're no longer doing the old
+application. load level you can see that
+this is now obsolete it says use scene
+manager instead
+and uh in order to get the scene manager
+I believe we have to actually import it
+so we say using Unity engine. scene
+management and then we get access to the
+scene manager class and we can say load
+scene let's pass in the name of our game
+scene which is just game and to quit I
+think we still use just application.
+quit yeah okay so when we go into the
+option menu we want to hide the main
+menu and show the options menu so we can
+just say main menu holder. set active
+false and options menu holder do set
+active true and obviously that's just
+the other way around for when we go to
+the main menu so set this one to true
+and this one to false okay got to worry
+about the rest of these in a moment
+let's just uh get these set
+up so
+Let's uh let's first add these two
+objects so the main menu holder and the
+options menu holder and let's select our
+four buttons that we have so play
+options quit and then the back
+button and I'm just going to add a
+onclick event to all of
+these I'm just going to lock the
+inspector here so that I can drag in the
+menu manager object to all of them at
+the same
+time and okay I'll
+now unlock it so I'll go through each of
+these individually the play should call
+menu.
+play and options of course calls options
+wherever that is
+um why can't I see it is it at the top
+here oh it's here I had a blind spot
+okay um and then quit and then the back
+button calls menu dot main
+menu okay so now let's worry about these
+three volume sliders so these all have a
+onv value changed event once again I'll
+just lock so I can drag in the menu
+manager unlock go through each of these
+so Master calls menu. setm
+volume Music volume and and sound
+effects volume okay so I'll repeat the
+process with these toggles on value
+changed lock drag in the menu
+manager
+unlock
+and let's go this one is okay actually
+all three of these
+are set screen
+resolution so the reason why this is
+taking in an integer is they'll each be
+passing in their index so the first one
+passes in zero the second one passes in
+one and the third one passes in two and
+then our full screen toggle of course
+just calls the set full
+screen okay and it automatically passes
+in its bull by the way um you can see
+it's it's listed under the dynamic bull
+section okay so let's try this out
+quickly um I will hide the options menu
+and show the main menu we're probably
+going to need to add our scenes to the
+build settings so I'll just say add open
+scene and can drag in the game scene as
+well so now if we Press Play If we go to
+options that should work can click back
+and we can press play to hop into our
+game cool um I'd like to change the
+selection color of the button so it
+shows up a little bit better
+so just select all four of these and uh
+let's set the highlighted color maybe to
+I don't know some sort of blue perhaps
+give that a
+try all right that looks
+nice so we now need to set up the rest
+of these methods so we're going to have
+a public array of Sliders and of toggles
+we going have to import
+the UI namespace from Unity engine do
+UI okay so we can now say public slider
+array volume
+sliders and public
+um public toggle
+array of resolution
+toggles and then let's also have a
+public integer array for for our screen
+widths
+okay so if
+we go back onto the menu
+manager we can add all of our volume
+sliders so first the master then the
+music then the sound effects same thing
+for the resolution toggles
+one two and three and then for the
+screen widths I'll also make that a size
+of three so the first one was
+960 uh then we had 1280 and then
+1920 okay so when
+we get a call to the set screen
+resolution what we're going to do is um
+cuz this gets called both when the
+toggle is turned on and when it's turned
+off so we'll want to say if this toggle
+is the one that's been turned on so so
+if resolution toggles with an index of I
+that's been passed in um is
+on then we can call screen do set
+resolution with a width of screen widths
+I then we need to calculate the Y uh
+from the screen width so we know our
+aspect ratio that's
+uh that's
+16 divided by 9 so to work out the Y
+from the X we'll just have to get the X
+and divide it by the aspect
+ratio and uh then we need to say if it's
+full screen or not so we can just say
+false um graph to cast this to an
+integer so just say int and then enclose
+that all in
+Brackets all
+right then for set full screen um so
+I've noticed as a VI 5.3 at least with
+the Mac builds if you go into full
+screen and you're using anything other
+than the maximum native resolution of
+the monitor uh you get some weird
+results and I don't know if this is
+intended Behavior or if it's something
+that's going to be fixed in one of the
+new releases but for now the behavior
+that we want in order to counter this is
+that when we go into full screen we're
+going to disable all of the resolution
+toggles and we're going to force the
+resolution resolution to be the maximum
+Nate of resolution so we don't get this
+this weird Behavior so I'm going to
+start off by looping through all of the
+toggles so we can say 4 in I equal
+not I less than uh resolution toggles do
+length
+i++ and we want to say resolution
+toggles I dot is
+interactable is equal to not is full
+screen so if it is full screen then all
+of the resolutions will be
+non-interactable all right so then we
+can say if is full screen now we want to
+get the maximum native resolution so we
+can do this by
+saying let's let's first get a array of
+all of the supported resolutions of the
+monitor so we can do this by saying um
+resolution
+array all resolutions is equal to
+screen. resolutions so the maximum one
+is the last one in this array so we can
+then say
+resolution max
+resolution is equal to all resolutions
+with an index of all resolutions do
+length minus
+one okay then we want to say screen do
+set resolution Max resolution. width by
+max
+resolution uh do
+height and for full screen we can say
+true then we want to revert back to
+whatever the last selected screen
+resolution toggle was so we can
+basically call set screen resolution
+remember this will aut automatically set
+the full screen to false so we want to
+call that with the active uh screen
+resolution index so we we're going to
+need to keep track of that index so
+let's just make an INT up here active
+screen res
+index so whenever we set this screen
+resolution we'll say active screen rise
+index equals
+I so we can just call set screen
+resolution with active screen res
+index okay so let's try this out um we
+seem to have a error here so this should
+be not is interactable but just
+interactable the other one is a
+method okay so yeah we can't test this
+out properly in the editor we're going
+to have to create a build um but for now
+let's just check that when we press full
+screen you can see these all deactivate
+and then when we go out of full screen
+uh they activate again okay so let's set
+up our volumes quickly so we'll want to
+say audio manager do instance
+do set
+volume uh we pass in our value and then
+the channel will be Audi manager. AUD
+channelmaster can just copy this for the
+other
+two so in this case it's the music
+channel
+and here it's the sound effect
+Channel okay so this is all set up now
+but uh the one thing we do want to do is
+is we want the uh we want the menu to
+remember the user settings the next time
+the game
+loads so let's uh set up some player
+preferences here so we're going to need
+a start
+method now now let's say that whenever
+we set the screen resolution we save the
+active screen index so we could say
+player prefs dot set int let's call this
+the screen res
+index and we'll pass in the active
+screen res
+index okay so when we set full
+screen
+um we can
+say player prep
+dot set there's no set pool so we'll
+just have to use an integer set
+int full
+screen so if it is full screen we'll
+want to set it to one and if it's not
+full screen we'll set it to zero so we
+can
+say is full
+screen then one otherwise
+zero
+okay and uh remember the audio manager
+is actually going to save the the volume
+settings for
+us um we we just need to
+call player prefs do saave each time we
+set something so that it remembers it so
+let's do that over here as well and I
+think I might not have remembered to do
+that in the audio manager so let me just
+quickly hop over there and check um yeah
+so we must just call player prep. save
+here as
+well all right um now we want to in the
+start method we want to load up all of
+those settings from the player prefs so
+we can
+say active screen rise index is equal
+to player prefs do
+gettint screen res
+index um and we can say bull is full
+screen equals player
+prefs whoops player prefs do get
+in full screen and we need to convert
+that to a bull let's put
+that all in parentheses say that's equal
+to one in which case our Bool is true
+otherwise it's false and then in order
+to get the uh the volumes from the from
+the audio manager um currently they're
+all private so we won't be able to fetch
+them let's make them
+public um I don't want other classes to
+be able to set their values though so
+what we can just do is say get and then
+private set so other classes can get
+their values but not set
+them all right so when we do that we
+can't give it a initial value which
+means that uh passing it in as a default
+value is a bit useless now so we can
+just replace that um with actual numbers
+so say
+um now we
+can say volume sliders Z do value is
+equal to audio manager. instance. master
+volume
+percent and let's do that for the other
+two so volume slide is one is equal to
+Music Volume percent and 2 is equal to
+sound effects volume
+percent okay then we're going to want to
+Loop through all of our resolution
+toggles want I equals not I less
+than toggles do length
+i++ can say resolution toggles
+I Dot is on is equal
+to I
+equals the active screen resolution
+index so when these two are equal that's
+the toggle that we want to be on and
+then we can finally set our full
+screen um so set full screen pass in is
+full
+screen all
+right let's save that go into Unity um
+we're going to want to drag in a audio
+manager let's just quickly save this
+scene and hop over to the game scene
+like to make a prefab out of this audio
+manager
+object so if we go back to our menu we
+can just drag that audio manager prefab
+into the scene um let's see if this is
+working okay so we are getting a warning
+there are two audio listeners in the
+scene Okay so our audio manager has got
+an audio listener so we'll want to
+remove the audio listener from
+the from the main camera and then it
+looks like we're also getting an error
+as well so we're getting a null
+reference exception here cuz there's no
+player in our scene and we're trying to
+find the player so we just need to
+surround this by an if
+statement just say
+if find player is not equal to
+null then we'll set the player transform
+okay let's see if our volume sliders are
+working very
+nice yeah that's cool okay so I'm going
+to quickly make a build to see if all of
+this stuff is working I'm going to go
+into build set settings just going to
+modify the uh player settings a bit I'll
+say default is not full screen set the
+default screen uh width to say 960 and
+the height to
+540 to disable the resolution
+dialogue and I'm also going to disallow
+the full screen switch with command F
+just because then it's not going to go
+through that uh that custom code that we
+wrote I'm also just going to turn off
+the unity splash screen and can just say
+build and
+Run Okay so we've got a little build
+over here and go into the options and
+just fill around with these
+settings okay so when I go into full
+screen that does get
+disabled my volume sliders seem to work
+um just need to see if they're going to
+remember their position so I'll just set
+them up in some configuration I'll turn
+off full screen I go into 960x 540 I'm
+just going to
+quit and uh try opening that
+up so everything has remembered its
+position which is very
+nice let's just try that once more uh
+let's try it in full screen this
+time does go back to full screen okay
+the full screen toggle is not being set
+which uh something I forgot to do uh but
+the rest of the things seem to be
+remembering their states very nicely and
+when we press play we get our little
+game
+here awesome so let's quickly fix that
+resolution I mean the full screen toggle
+not being set so open up mon develop
+let's get a reference to the um in the
+menus script a reference to the full
+screen toggle so public toggle full
+screen
+toggle all
+right H I forgot to save one
+second so let's just assign that um to
+the menu
+manager and
+now instead of actually calling set full
+screen all we need to do is just say
+full screen toggle do is on is equal to
+is full screen because uh that will
+actually call the set full screen method
+for us since uh that's out set up uh one
+last thing I'd like to test is if when
+we press play
+um our audio manager gets carried over
+to the next scene properly and there
+isn't a duplicate let's try that
+out press play and we do we do still
+only have one instance of the audio
+manager so that's nice all right so not
+uh not a particularly stylish menu but
+um very functional so I hope you enjoyed
+and I'll see you in the next episode
+cheers

@@ -1,0 +1,603 @@
+- Ubisoft,
+one of the largest video
+game publishers in the world
+is getting into the Blockchain business.
+And that decision should
+bring with it some scrutiny.
+Because for whatever
+potential it may have,
+Blockchain tech in 2021
+also has a number of gigantic
+environmental question marks.
+Maybe Bitcoin has an
+important role to play
+in our future, who knows?
+But as of right now,
+the mining process for that
+one cryptocurrency alone
+is estimated to be gobbling up
+more energy each year than Pakistan.
+As in the entire country of Pakistan,
+that's 216 million people.
+What?!
+If you think there's no link
+between this stuff and climate change,
+then, well, you're just wrong.
+And I say that as someone
+who purchased 0.0027 of a Bitcoin in 2016,
+and for a good while,
+didn't try to understand that link either,
+because when you have a
+financial incentive not to,
+even when that's just 20 quid,
+well, it does tend to cloud
+your judgement just a bit.
+A Blockchain, to put it very simply,
+is just a collection of data.
+In a way, it's no more complicated
+than an Excel spreadsheet
+with one major difference:
+no one person controls the database.
+If I tell you I'm gonna
+start a new currency
+and keep a record on my computer
+of who has all of the money,
+you might well be a little sceptical.
+And for good reason, power corrupts.
+And trust me, in that particular example,
+I would be corrupted.
+The idea behind a Blockchain then
+is by storing this database on
+everyone's computers at once,
+we can potentially solve
+this issue of trust.
+You probably heard the term
+decentralisation before now.
+Well, that's what we're
+talking about here.
+By having everyone download
+a copy of the Blockchain
+to their machine,
+we can then rely on that entire community
+to verify that their copy is
+the same as everyone else's.
+Of course, a record's no
+good if you can't change it
+and that's where this chain
+of blocks idea comes in.
+As new data is introduced,
+everyone on the network
+tells everyone else
+to update their databases
+and all of these changes get
+bundled into a new block.
+But remember, nothing
+actually gets introduced
+unless the majority of
+users on the network
+find a consensus.
+So, here's an important question.
+How do we stop bad faith actors
+from hijacking this system
+with a billion votes
+that could then introduce
+fake data into the Blockchain?
+Well, most block chains
+in widespread use today,
+including the two big
+ones, Bitcoin and Ethereum,
+use a process called proof of work,
+which may sound harmless enough,
+but it's that very idea which
+leads to setups like this one.
+Let's use Bitcoin as our example.
+Every 10 minutes,
+everyone who's plugged into its network
+gets entered into what
+is effectively a lottery
+in which they're given
+an extremely difficult
+calculation to complete.
+The result of these calculations
+is sort of meaningless
+other than the simple fact
+that by completing them,
+you can prove that you've put in the work,
+or more accurately,
+used a tonne of computing
+power and electricity to do so.
+Eventually just one of these
+users will be asked to validate
+the most recent transactions
+and they are given some
+Bitcoin as a prize.
+By ensuring that this process
+is hugely energy intensive and randomised,
+the Bitcoin network is able
+to protect itself from attack,
+which is great for cryptocurrency security
+and absolutely f*cking
+terrible for the planet.
+Because let's just think about it,
+if you're a Bitcoin mining business,
+where are you going to
+want to set up shop?
+Well, there were a number of factors,
+but one of them undoubtedly
+is the price of electricity.
+And according to a study by researchers
+at the University of Cambridge,
+61% of the energy used to mine
+cryptocurrencies in this way
+comes from non-renewable sources,
+like coal, natural gas and oil.
+These numbers are based largely
+on survey questionnaires
+that have been filled
+out by people working
+in the crypto mining
+business, I should add,
+which raises a few eyebrows.
+But even if they're spot on,
+that's an enormous amount
+of dirty energy being used.
+Now, some people will argue
+that we don't actually know
+how much of that non-renewable
+energy being consumed
+is surplus electricity that
+was already being generated
+or gas that would have been wasted
+if it weren't for crypto
+miners finding a use for it.
+But honestly, I think that
+might be your money talking.
+Perhaps you also bought
+0.0027 of a Bitcoin in 2016,
+perhaps it was a little
+bit more than that.
+Because really, that kind
+of nickel-and-diming debate
+would be a lot more fun to have
+if we weren't right now looking
+down the barrel at perhaps
+the single largest threat to
+human existence ever.
+As it stands,
+the world's biggest
+Blockchains are designed to use
+an enormous amount of energy,
+and the majority of theat energy
+is not coming from renewable sources.
+Until that sentence stops being true,
+any billion dollar corporation
+looking to spice up its next earnings call
+with some exciting Blockchain news
+better also be prepared
+to answer some questions
+on its role in an ongoing global
+environmental emergency.
+Which finally brings us
+back around to video games.
+Like a big tanker full of crude oil,
+let's talk about Ubisoft.
+Over the last four years,
+Ubisoft has been dipping
+its large triple A toes
+into the world of cryptocurrencies,
+Blockchain, and
+non-fungible tokens or NFTs
+via a startup programme it runs,
+called the Ubisoft Entrepreneurs Lab.
+If you're working on some
+kind of emerging tech
+that you think Ubisoft
+will be interested in,
+you can apply to join this programme.
+And if successful,
+they'll set you up in
+either Paris or Singapore,
+providing at the very least mentorship,
+but also in some cases,
+direct partnerships and
+financial investment.
+It's one hell of a gig if you can get it.
+And of the 25 startups
+Ubisoft has selected so far,
+12 of them, almost
+half, have been selected
+because they're working
+on Blockchain projects.
+Some of these are games
+in which you buy and sell
+collectibles with other players,
+but there's also a company
+looking to reinvent the
+cloud using Blockchain.
+And one that's just straight up
+a cryptocurrency marketplace.
+- [Crowd] Yeah!
+- In fact, these days Ubisoft even employs
+its own Blockchain initiative director.
+- We strongly believe that
+Blockchain is a huge thing.
+Something that will change
+the gaming industry.
+- Ubisoft is by no means the
+first video games company
+to say something like this, by the way.
+You've probably already
+heard of CryptoKitties,
+which came out in 2017
+and had players collecting
+and breeding virtual cats,
+which could then be bought
+and sold using Ethereum.
+Atari now has its own cryptocurrency
+and recently announced
+that the company has
+been split into two parts
+with one half focused on video games
+and the other Blockchain.
+And then there's Sega,
+which just announced its plans
+to sell NFTs in the future,
+only a few days after your boy, Sonic,
+was tweeting about conserving electricity
+to save the planet.
+- That was a gutsy move back there.
+- Although right now, this
+remains mostly niche stuff,
+the vast majority of players
+haven't played a game
+in which Blockchain tech is incorporated
+in any meaningful way,
+but Ubisoft does have the
+potential to change that.
+And quickly too.
+If one of these startups
+they're working with
+proves really successful,
+there is a potential future
+in which the publisher says,
+you know what?
+Let's take some of those ideas
+and bring them into "Rainbow Six Siege"
+or "Assassin's Creed."
+Let's take a closer look
+at one of these startups.
+In March of this year,
+Ubisoft announced that it
+was partnering with Sorare,
+one of the teams previously
+selected for its startup programme
+to create a new free to play
+game called "OneShot League."
+This is a game in which you earn points
+based on your players'
+real life performances.
+And so what, you're thinking,
+I've played my fair share
+of "Fantasy Football"
+over the years, and I've
+never once needed to worry
+about exponentially increasing
+my carbon footprint.
+Well, in "OneShot League,"
+your players are in fact
+non-fungible tokens.
+The players are traded for ether
+on Sorare's official marketplace.
+And just like with CryptoKitties,
+this means that these cards
+don't just exist in game,
+but are actually recorded
+on the Ethereum Blockchain forever.
+In theory, this is meant to mean
+that if the game were to be discontinued
+or if Sorare and Ubisoft were to go bust,
+you would still own the
+cards that you'd purchased.
+Sort of.
+First of all, it's worth clarifying,
+that you don't actually own a card,
+you own a token that represents that card.
+If you look at one of these
+things on the Blockchain,
+it's essentially just
+a list of transactions.
+Without Sorare's marketplace,
+there is no player, no card, no context.
+Anyway, Sorare has much bigger plans
+than just this one project
+they're working on with Ubisoft.
+They want these cards to be used
+across a tonne of different
+games and experiences,
+and that idea has already attracted
+tens of millions of dollars
+in external funding.
+And it's bringing in players too.
+Early this year,
+a Cristiano Ronaldo card was
+sold for just shy of $300,000.
+Here's a quote from the winning bidder.
+99% of people probably think it is stupid
+to spend so much in something
+that you cannot touch.
+I would personally never buy a Picasso,
+but I was very happy to
+invest 300,000 USD in my idol.
+Bit of an unnecessary pop
+at Pablo there I thought,
+but okay, I get it, sort of.
+Sorare cards are high risk investment.
+So are racing pigeons, I imagine.
+But I think if you're
+treating them kindly,
+you should be able to go out and buy
+as many of those as you like.
+So what's different about these cards?
+Well, because Sorare are
+using the Ethereum Blockchain
+to do all of this,
+we can actually see a lot of the numbers
+that might usually only
+exist behind the scenes.
+For example, as I record this video,
+there were about 246,000
+Sorare cards in circulation
+held by almost 17,000 people.
+And between those cards being
+created in the first place
+and then being bought and
+sold in the marketplace,
+this has accounted for in total
+more than 670,000 individual
+Ethereum transactions.
+According to Offsetra,
+which is an organisation
+that helps people offset
+the carbon emissions associated with,
+amongst other things,
+their Blockchain activity,
+they reckon an average
+Ethereum transaction
+creates 18.05 kilogrammes
+of carbon dioxide equivalent emissions.
+In Sorare's example,
+that would equate to a total
+of something like 12
+million kilogrammes of CO2e
+associated with its cards' transactions.
+That's roughly the same amount
+of carbon dioxide emissions
+I'd be responsible for if I
+took 12,000 return flights
+from London to New York.
+Now, to me, that does sound like a lot.
+Enough that I think whoever's
+running this company
+should probably have something
+to say about all of this.
+So let's see if he does.
+Hello, Nicholas.
+- [Nicolas] Hello.
+- This is Nicolas Julia,
+the CEO and co-founder of Sorare.
+So, 673,000 transactions.
+What are the environmental
+implications of that?
+- We don't want to say
+doing the transaction
+on the Ethereum network
+is green at all.
+There's a lot of progress to be made.
+That's one of the reasons
+why in the coming weeks
+we're gonna announce a
+scalability solution.
+So that we're were gonna move
+to a scalable Blockchain solution
+where it's gonna cost
+way, way, way less energy
+to process a transaction.
+So, yeah.
+And the impact for the world
+will be way less, way less.
+- Right, but just based on
+those kinds of numbers alone,
+I know it's very difficult to find
+any kind of exact figures on that, but...
+- Yeah.
+- So, Offsetra have estimated
+that an average Ethereum transaction
+is responsible for about 18 kilogrammes
+of carbon dioxide equivalent.
+So, 18 multiplied by 673,000
+is 12 million kilogrammes of CO2.
+Are you aware of those kinds of numbers?
+- So we are working currently
+on estimating really the best numbers.
+I'm not sure that these
+ones are correct, because...
+I don't have the exact ones,
+but we are not sure about them.
+And so we have someone in the
+team currently doing the work.
+So I would rather hold off on this one.
+- Do you think as the CEO of the company,
+there's a responsibility
+to maybe offset those carbon emissions
+that have already happened?
+Because I know you're a startup,
+but you've had $50 million of funding
+coming in recently.
+- Yeah.
+- It's very, very successful.
+Is there a responsibility
+for Blockchain companies and NFT companies
+to actually put their
+money where their mouth is
+and try and offset some of that,
+and counter the kind of figures
+that are related to their product?
+- Yeah. Yeah, of course
+it's the responsibility.
+And again, this is something
+that our internal task
+force is evaluating.
+What we are going to do for the future,
+but also for the past.
+But yeah,
+we're gonna work on that
+and offset probably
+part, if not all of this.
+- To me, it seemed like
+maybe he said that
+to get out of an uncomfortable question,
+rather than it being something
+that the company has been
+discussing in detail before now.
+I could be wrong on that.
+It's just, if I am, I find it a bit weird
+that there's nothing
+on Sorare's marketplace
+right now, at all, that even references
+there being an environmental cost
+related to buying and trading NFTs.
+I don't care if your cards
+are trusted by Rio Ferdinand.
+Where's your statement
+about carbon emissions?
+This is a glaring problem
+with every NFT business model right now,
+and you're telling me you couldn't fit
+another couple of
+paragraphs into your FAQ?
+I think that's the issue for me.
+There are so many companies in this space
+rushing to be the next big Blockchain hit
+that any conversation
+about environmental damage
+tends to come later down the line,
+after they've found some success,
+looking back at the damage
+that's already been done
+rather than trying to avoid
+it in the first place.
+Which is again, why I
+think Ubisoft needs to have
+something to say on this
+topic, right now, today.
+Sorare is clearly an influential
+player in this world.
+But Ubisoft?
+Ubisoft is a $1.5 billion company
+with tens of thousands of employees,
+and who knows how many customers.
+If it's already developing
+games that use the Blockchain
+and I don't know, contemplating a future
+in which Rabbids become
+the next CryptoKitties,
+then what is its stance on all of this?
+Any of it?
+Does it even have one?
+Well, that's the question I've been asking
+for two weeks now.
+I started off by going
+through the official channels
+where I was told that
+there were some folks
+discussing our queries internally,
+and that they'd get back to
+me as soon as they could.
+They did not.
+And they also DM'd Ubisoft's
+Blockchain initiative director myself
+who did reply at first, and
+with a smiley face emoji too,
+which seemed promising,
+but then after I explained
+what I'd like to talk
+to him about, nothing.
+At some point, this
+silence becomes the answer.
+And perhaps it's an answer
+you'll want to bear in mind
+next time you see Ubisoft
+promoting its membership
+within the United Nations
+Playing for the Planet Programme
+or the rooftop garden it's just built
+for its new office in Sweden.
+Now, I love a rooftop
+garden. Don't get me wrong.
+But you can't be playing around
+with Blockchain tech in...
+Hello.
+But you can't be working
+with Blockchain tech in 2021
+without having something, anything to say,
+about the sea of
+warehouses full to the brim
+with graphics cards whirring
+away 24 hours a day every day
+to power this stuff that
+you're experimenting with.
+Also, let's not forget the
+elephant in the room here.
+The games industry is already responsible
+for a huge amount of energy consumption.
+Of course it is.
+From the manufacturing,
+to the distribution,
+to the server hosting,
+to the playing itself.
+But this does feel like
+another important turning point
+as the Blockchain world
+looks to companies,
+like Ubisoft and others,
+to further bring this
+tech into the mainstream
+with their games.
+And if they do that,
+if they make that decision
+to profit from Blockchain,
+then there's a responsibility
+that comes along with that decision.
+So tell us that you understand
+that responsibility,
+that you recognise there
+are environmental concerns
+surrounding Blockchain technology,
+and tell us what your
+plan is to deal with that.
+If you are embracing Blockchain,
+how are you going to counter those issues?
+Because right now, you're
+not saying anything
+and that's a pretty
+damning response in itself.
+It suggests that this decision
+is just about the money.
+Thank you so much for watching this video.
+And if you'd like to support
+more games journalism,
+just like this, in the future,
+the best way you can do
+that is through Patreon.
+Help us tell more stories
+by becoming a patron,
+and in exchange,
+you'll unlock access to
+extra videos like this one,
+a recent Patreon Show we published
+where we talked about with the proud owner
+of the Queen's Golden Wii as
+he looks to sell the console
+and it's bizarre backstory.
+We could not do this without
+your help. Thank you.

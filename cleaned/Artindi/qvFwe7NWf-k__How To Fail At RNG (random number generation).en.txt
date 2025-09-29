@@ -1,0 +1,126 @@
+the best way to fail at indie game
+development is to never try but if you
+never try you'll never actually fail so
+let's assume you do try here's how to
+fail RNG also known as random number
+generator also known as a thing in video
+games that never goes your way it's the
+aspect of video games that are left up
+the chance or at least appear to be for
+example I was trying to decide if I
+should even make this episode so I
+flipped a coin I'll let you know what
+the results are at the end of the video
+so there are four types of RNG and they
+kind of make a grid like this you got
+input random where the random things
+happen before the player has done
+anything things like random terrain or
+board generation output random things
+that happen because the player has done
+something and the result of that action
+is being
+decided and both of these two types fall
+into two different categories as well
+you have true random where it is exactly
+as it sounds the random result is just
+whatever comes up and pseudo random
+where the result feels like it's random
+but it's actually secretly being
+controlled by the developer most often
+to avoid anomalies but also to trick the
+player into feeling good so they don't
+hate their game anyway if we look at
+this chart we can see that Ah that's
+probably good enough not I know what
+you're thinking why would I tell you
+something helpful if this is a how to
+fail episode and the reason is simple I
+flipped a coin so please just ignore
+that last bit and we'll move on to what
+I really meant to say so there's
+basically one type of RNG I mean there's
+others but we don't really care about
+those and this type of RNG is a sort
+where a player does a thing and then you
+flip a coin to see if that thing works
+or not that's the only kind of random
+you need for your game and now you just
+have to decide if you're going to add it
+which you are the more of this type of
+RNG the better why because the more of
+this type of RNG you add the less the
+players actions have any any real impact
+because players love playing games where
+their choices don't actually affect
+anything at all so let's talk about this
+true random thing imagine a game where
+the player has a sword that has a 50%
+chance of Landing a critical hit and a
+50% chance of doing pretty much nothing
+one would expect that about half of your
+hits would be a crit and this would be
+true given enough time but because
+you've implemented true random the
+player will fail to get a critical hit
+for seven hits in a row more often than
+you might think resulting in the player
+losing and believing your game sucks
+which let's be honest it probably does
+so you know no loss there now imagine
+you made your RNG pseudo random you
+could make the chances 50% but then if
+the player hasn't gotten a crit for
+three swings in a row it will trigger an
+automatic crit no matter what that way
+they will never feel the hard reality of
+what 50% actually means and best of all
+not get mad at you there are lots of
+ways to swap out true random for pseudo
+random and best of all the players will
+never even know and yes once again I
+flipped a coin on if I should teach you
+something helpful or not so again you
+could just ignore that last part this
+coin tossing thing isn't working in my
+favor let's talk about loot containers
+these are containers that should be
+scattered around your game and have a
+chance of giving the player some useful
+or powerful items sounds simple enough
+and the only thing we need to understand
+is that players really like to grind
+they enjoy doing the same thing over and
+over only to be denied the one thing
+they're looking for and then when they
+finally I mean if they finally get it
+they burned out and hate your game so
+definitely you should use true random in
+this case and no there are no other
+alternate mechanics that could make your
+game more interesting than loot
+containers they're the only way to go
+that's how it's always been and how it
+always will be don't try to make your
+game interesting different or less
+mind-numbing basically any main progress
+mechanic should be unquestionably and
+intimately tied to RNG players really
+like that and don't worry you can trust
+me anyway the result of the coin toss
+for if I should make this video might
+surprise you I didn't flip a coin yeah
+that's right I haven't flipped any coins
+this whole time I'm like William Ernest
+Henley up in here I'm the master of my
+fate I'm the captain of my soul I do
+what I want and if you follow these
+instructions carefully you are bound to
+succeed at
+failure hey thanks for watching all
+right now to be totally honest about
+this episode this episode was um
+well uh all right it was kind of
+random did you get that did you get that
+joke did you get
+it yeah

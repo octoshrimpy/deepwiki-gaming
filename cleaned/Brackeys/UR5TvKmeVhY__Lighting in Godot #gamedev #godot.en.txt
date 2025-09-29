@@ -1,0 +1,5 @@
+So in this video, we'll look at how to
+use lighting to achieve different looks.
+We'll of course also cover global
+illumination, reflections, and the
+concept of light baking.

@@ -1,0 +1,968 @@
+Thanks for tuning in at
+Brachies. Hello everyone and welcome to
+video number 26 in the how to make a 2D
+platformer course. In today's video,
+we're going to have a look at adding
+some audio for our game. So, we'll
+expand on the audio manager just a bit
+and we'll be adding a bunch of different
+sounds and music to make the game a lot
+more awesome. So, let's just go ahead
+and get started. So, you can see on my
+desktop here I have the 2D assets pack.
+You can download that from the uh
+Brachis website,
+brachis.com. Under any of the uh 2D
+courses, there should be a free download
+link. And under the audio folder here,
+I've gone ahead and added a bunch of
+different sounds. All of these are free
+to use. You can use them both
+commercially or non-commercially and
+share them any way you want. Uh credit
+to me is of course wonderful. I didn't
+make these sounds. I just uh gathered
+them. Uh so you can see them here.
+Actually, some of them I made. And uh we
+also have a folder for music. Uh we have
+this chill music which is from the uh
+make a game course. You can go ahead and
+add that if you want. And we also have
+these two awesome tracks. And these are
+made by a very good friend of mine mine
+called uh Agil Poxin Jansen. And uh link
+to him is in the description or his name
+or whatever. And uh you can see here uh
+we have if I just expand on the name
+here we have the percussion space music.
+And I think we should just go ahead and
+have a listen to that. So just double
+click it
+here. So it's this very laidback and
+chill groove. Uh and it has this very
+ambient feel which I really like for the
+game. And we also have the relaxed space
+music.
+also a very ambient field, but this is
+without the groove. So, if you want uh
+this could be fine for a menu or maybe
+uh when the action isn't occurring. So,
+uh you can of course choose between
+these, choose the one that you like the
+best. And uh yeah, cool. So, uh some of
+the audio sounds uh or some of the sound
+clips here, you'll hear uh as we use
+them. So, I'm not going to play all of
+those right now. So, let's delve right
+into Unity here. Uh, and you can see I
+haven't changed anything since the last
+time. Um, I think I've reversed
+everything back to normal because, uh, I
+tried to record this, uh, last week and
+that was the reason why, uh, you didn't
+get a video last week is because I
+recorded like an hour of material and,
+uh, well, the sound wasn't working and
+that is not really good when you're
+making an an episode about audio. Uh, so
+that was a real bummer and I it took me
+like five hours of wasted work or
+something. So, but it's hopefully
+working now and uh everything should be
+reversed back to normal. So, what I
+basically want to begin with here is uh
+create a bit more of an awesome audio
+manager. Uh, because right now this is
+fine for a foundation. Uh but what I
+want to do is I want to create this into
+a um uh instance that will just
+transition or uh don't destroy whenever
+we know load a new scene so that we can
+have audio playing from the main menu
+directly over to the scene or other ways
+around. So if we change a scene um no
+matter where we begin it will spawn in
+an audio manager and when we then
+transition to a new scene that audio
+manager will persist. Um, so that's
+something that I have wanted to do for a
+while uh with uh to show you how to do
+for a while with some other stuff too.
+So I think uh we'll just begin with the
+audio manager here. So let's double
+click this to open it up in Visual
+Studio and I'll show you what you what I
+mean. Uh so the basic idea here is that
+so far we have had kind of the idea of a
+um audio manager instance and that's all
+fine and dandy and we'll keep that.
+However, what we want to do is have an
+audio manager sit in every scene that we
+want to have audio in. And uh then we uh
+in the awake method we check if instance
+uh is not equal to null. Meaning that if
+there's already something there, well
+then we want to uh check if the instance
+that is there is equal to this. And if
+it is not well then what we want to do
+is simply destroy this object. So we're
+simply going to say destroy
+uh game object. So this will uh you will
+need to have this um audio manager sit
+on a separate object or you're going to
+destroy all the scripts with it too. Uh
+I'm just going to make this very
+apparent. Um but uh you could of course
+just go ahead and disable it or
+something like that. I'm just going to
+completely remove the object so that you
+won't get confused. And then
+else uh we set the instance equal to
+this and we want to flag this as a don't
+destroy and load. So we simply call the
+don't destroy and load method and we
+input
+this. I don't think that needs to be of
+type game object. And what this will
+basically do is it will tell Unity
+whatever when well whenever we change to
+a new scene uh don't destroy this object
+just we'll take it into the new scene as
+is. Cool. So that was kind of the first
+thing that I wanted to change here. And
+uh this will allow us to take this
+component uh copy it then remove
+it. And uh let's create a new object.
+Control
+shiftn. Let's make uh or name this as an
+audio manager and just drag it up here.
+Reset the transform. And we're going to
+paste the component as new here. And uh
+what we can then do is take this, make
+it into a
+prefab, hop into our main menu, and then
+drag the audio manager up there. So now
+we have an uh a prefab instance in uh
+both cases. And uh if you notice here,
+if we start in the main menu scene,
+uh the audio manager is here when we
+then hit play and it transitions to the
+new scene. Well, for some reason there's
+also an audio manager there now. So, it
+looks like I've made some kind of error
+here. Uh, let's go back into the awake
+if instance is not equal to uh null. So,
+if there's already something there and
+if instance is equal to this, that
+should be if it's not um equal to this.
+And there we go. So, if we hit play
+again and play there, you can see that
+there's now only one audio manager in
+here and that is the audio manager from
+the first scene. The other one noticed
+that there was a new audio manager from
+the older scene and therefore just
+destroyed itself. It wasn't needed.
+Good. So that is uh kind of the good way
+to do it and some frankly something we
+should have done from the very
+beginning. Uh next up I think we should
+begin by adding in a music track because
+if there's something that really makes
+your game feel a lot more awesome and
+adds some uh audio depth uh to the game,
+well it's music. And also it's it's nice
+to kind of theme some of your sounds
+around the music that you're playing.
+So, let's go into the music folder, and
+I'm going to take the percussion space
+music and drag it into the audio folder
+in Unity. Come
+on, drag,
+please. For some reason, that isn't
+dragging. So, let's just import a new
+asset and uh then find it here. Dropbox
+to the assets pack, audio music, and
+take the percussion space music there. I
+don't know why that didn't want to drag
+and drop.
+That shouldn't be a reason for that.
+Okay, cool. And uh notice that all of
+the uh audio files in this pack are uh
+decomp or compressed already. Uh meaning
+that they are ready to play in your
+game. I mean, I've tried and set up the
+settings so that we get good quality,
+but the files aren't ridiculously large
+or
+anything. Good. So, we can hear it in
+here. Yeah. And that sounds awesome. And
+uh we're just going to leave all of
+these settings. Then we can find our
+audio manager and expand this array. So
+we already have the respawn here. And I
+want to change this to simply music for
+now. We might need a separate system for
+blending between different music tracks
+at a later point. But for now, we're
+just going to drag this in as a sound.
+So drag in the the clip layer. Change
+the volume to something like I don't
+know. 4 maybe. And the pitch at one. And
+we don't want any randomness on this
+whatsoever. Then we can double click on
+our audio manager. And in the start
+method, we can simply call the play
+sound music. There we go. So if we go
+ahead and try this out, hit
+play. We can hear the music playing in
+the background
+now. So that's perfect. Another thing
+that we want to do with this music track
+is have it loop. And that's actually an
+option uh for the audio source. So if we
+go up here uh where we kind of have have
+this class called sound where we define
+some different properties that we want
+to be able to change for our sound.
+Well, we can make a new property here.
+Um let's make this below everything
+else. And uh this is simply going to be
+a public
+bull whether or not we should loop the
+sound. So, uh, we're just going to call
+it loop and default it to false. Uh,
+then down here when we set the source,
+because this is not going to change, uh,
+when we play the sound, but it's
+something that's going to be constant
+for a sound, we can set it down here.
+And we are simply going to say
+source.loop equals
+loop. And it should be that easy
+actually. Um, so that's awesome. Another
+thing that I want to do is have our uh
+have the ability to actually uh stop a
+sound from playing. So um we're going to
+make a new public void here called stop
+sound. It's going to take in a name. And
+instead of sounds i.play, we're going to
+say uh sounds
+i. And uh then we can simply scroll up
+here and add that method up here. So
+instead of public void play, we're going
+to have a public void stop. And it's
+simply going to call that on the
+source. Later, we can maybe add some
+kind of fade out method here or
+whatever. That could be a parameter. You
+could add a fade out time. Uh something
+like that. A new track to transition to.
+The possibilities are endless. But for
+now, this is what we're going to do. So,
+now that we've added that in, uh let's
+just test this by uh let's say making a
+uh quick test update loop here.
+And we are simply going to say that if
+time dot time is greater than uh 5
+seconds then we are going to say stop
+sound music. So we should hear our music
+stop after exactly 5 seconds. Uh so oh
+and we also want to check looping here.
+So just going to quick quit that. So
+click loop on that and hit play.
+And it should stop right about
+now. Good. Uh so that's perfect. And uh
+you can see here that if we inspect our
+sound one music here, you can see that
+it's set to loop now. So that is all
+very perfect. Cool. And that's kind of
+all I wanted to do uh with our audio
+manager uh today at
+least. So uh next sound that we want to
+add. Well, I think we should go ahead
+and add some kind of a hover sound to
+the play and quit button. Uh, so let's
+go under our menu
+manager and let's add some uh method
+here. One called public void um maybe on
+mouse
+uh
+over and uh this is simply going to play
+a sound. So therefore, we need a
+reference to our audio manager. So we're
+going to have a void start
+here.
+Oops. Where we cache that reference. Uh
+so we're going to have an audio
+manager. We're just going to call this
+audio manager. And in our start method,
+we're going to say uh audio
+manager equals audio manager.
+And if audio manager is equal to null,
+well then something has went terribly
+wrong. And uh we're just going to go
+ahead and throw an error here. So
+debug.log
+error. No audio manager
+found. Good. And we're going to be using
+this piece of code a lot. So I'm just
+going to copy it uh to my clipboard and
+then uh I'm probably going to paste it
+later. So what we want to do here is
+simply say audio manager uh
+dot what do we want to say dotplay sound
+and then we want to give it the name of
+the sound that we want to play. And this
+is simply going to be a hover um
+animation or a hover sound. Uh and I
+have some pretty cool sound clips uh for
+that. But I think to make it easily ac
+uh changeable uh we're going to go in
+here and add a
+public let's make this a serialized
+field actually. So serialized field uh
+string and it's simply going to stay
+store the hover over sound. There we go.
+Um and that is going to be hover
+button
+hover by default. And then here we put
+the hover over
+sound. Something like that. Cool. Uh so
+let's minimize that. We should see the
+field appearing here now. There we go.
+The hover over sound. Button hover. Uh
+then in our audio manager, we're going
+to add in a new sound. And this is going
+to be the button hover.
+We're going to drag in a sound from our
+sound library. And this is going to be
+the button
+hover. So, and again, this is not
+working. I'm just going to go ahead and
+import a bunch of sounds here. I think
+we should have the button hover and the
+button press really. Okay, we can only
+go one at a time. That's going to be
+annoying. So, you can hear it
+here. Just this very, very short sound.
+And uh simply add that to the um audio
+manager there. Drag that in. Uh the
+volume seems fine. Uh the pitch at one
+random volume of one.1 and a random
+pitch of 0.1 and no looping. Uh that
+looks good. Then in our menu manager,
+that's set up correctly. Good. What we
+can then do is go into our canvas uh
+select the play button and uh down here
+under the event trigger you can see that
+I've added this component earlier. So uh
+basically we want to simply hit add
+component here event trigger. Then we
+add a new event type. This is going to
+be the uh pointer
+enter. And that's going we then going to
+add an event. We are going to add the
+menu manager to that event and call the
+function on the menu menu manager called
+on mouse over. Uh then we're also going
+to have another one in a minute for
+whenever we press a button. So uh that's
+all we wanted to do uh with that. And we
+need to remember to copy that over to
+the quit button as well. But we can just
+have a
+listen. So we have this very subtle
+hover over sound. And I think that's uh
+actually really really nice. I want to
+just make this a bit more clear. So
+something like 0.55 uh will be better.
+Let's also make another sound for
+actually pressing the button. So let's
+call this button
+press. Uh we're going to import yet
+another
+sound. And this is going to be the
+button press sound. Then under a audio
+manager, we uh drag that in there. The
+volume is probably going to be the same.
+You can just have a listen to the uh
+sound
+here. Cool. Uh actually it's a bit
+louder. So I'm going to have the this at
+like
+045. Uh the pitch at one. And I don't
+actually want any randomness on this. Um
+and remember to have it not loop. Let's
+apply that. Uh go into our menu manager.
+Go into the script here. And we're going
+to make another uh public void here
+which is going to be the actually we
+could just call this through the start
+game and quit game which I think we're
+just going to do. Uh we could make a
+separate method that we call but there's
+really no reason to. Uh so let's just
+have another serialized field. This is
+going to be the press button
+sound. Uh and this is going to be button
+press.
+There we go. And uh we're simply going
+to
+call maybe before we do that. So audio
+manager play
+sound and it's going to be the press
+button sound that we want to play. And
+we're going to do the
+same
+here. Cool. So let's save that. Head
+back into Unity. And uh we are already
+calling these events. So, we don't
+actually need to um to do anything
+except copy this component over to the
+quit button as well. So, you can see I
+have the event trigger there. We'll just
+delete that and paste component as new.
+Good. So, save that. Apply that prefab.
+Hit play. And we should hear hover over
+sounds for both of them
+and a press sound. And you can hear how
+all of the audio transitions to the new
+scene without any glitching. Cool. So,
+next up is probably some shooting, some
+explosion sounds, maybe some footsteps
+when we land or something. Uh, let's
+just go ahead and continue into the next
+scene. So, let's open up our main level.
+And, uh, let's add a shooting sound. So,
+on our player under our arm and then
+pistol, we have a weapon script. Let's
+go ahead and double click this to open
+it up. And uh you can see in here that
+or down here we have a method uh called
+effect where we spawn all of our
+effects. And right after we shake the
+camera I bas basically want to play some
+audio. So here
+play shoot
+sound. And uh this basically happens as
+with any of the other stuff. Um, we
+could have different sounds for
+different uh weapons and uh therefore I
+think we should have a variable up here
+with the uh name of the sound that this
+weapon uh uses. So let's go ahead and
+just make that very quickly. We're going
+to first have a um serialized
+field. Actually, we've just made
+everything else public. Let's just do
+the same here. So, public string and uh
+this is going to be
+the weapon shoot sound and it's going to
+default to
+uh Glock or
+um default shot. Let's just make that uh
+so we have this for now and we can
+always add to this. Just default shot
+will do. And uh then we're going to have
+a uh reference of course to the audio
+manager. Uh we should actually go ahead
+and just say caching. Uh and here we're
+going to have the audio manager. Audio
+manager. And in the start method down
+here we say
+uh audio manager equals audio manager.
+If audio manager is equal to
+null then we have done something wrong.
+So debug.log error uh freak out no audio
+manager found in
+C. Cool. And then down here we can
+simply say audio
+manager play sound
+uh weapon shoot sound. Good. Let's save
+that. Take back into Unity. Let's see
+what we have here. Right now this is set
+to default shot. That's perfect. Let's
+make a sound with that name. Under the
+audio manager. You can see how all of
+the settings have updated in here
+because we made it into a prefab. Let's
+change that to five. Uh, make a default
+shot. Let's actually import the audio.
+So, import new asset. Let's find the one
+called shot. Let's just listen to
+it. This very short pup sound. Uh, we
+then go into the audio manager. Drag in
+the shot. Uh the volume is going to be I
+don't know.7 maybe uh a random volume of
+0.1 and a random pitch of 0.1 is going
+to be fine. And let's try and apply
+that. So let's hit
+play. That is perfect. So now we can
+actually shoot our
+enemies and hear what's going on. Next
+up is an explosion sound. So I'm just
+going to go and collapse these there.
+And let's make the explosion. So six.
+And this is going to be
+simply
+explosion. Can always make more. Let's
+drag in some audio. Import new asset.
+Find the one called explosion. And I
+really like this one.
+kind of very old old school, a bit
+pixelated explosion sound, but it sounds
+so satisfying when we apply that to
+enemies. Good. Uh, so let's drag that
+under the audio
+manager. Explosion. Uh, the volume is
+fine. Maybe even 8 on this one. Ah,
+we're just going to keep it. And, uh,
+yeah, all of the settings are just fine,
+too. Uh, then we can go ahead and find
+the place in our code where we kill off
+an enemy. And I believe that's in the GM
+uh script actually. So if we go under
+our game master
+here, we can find the place where we
+kill the enemy. So kill player, kill
+enemy right here. Uh so you can see that
+we instantiate some death particles. We
+shake the camera. Uh we should actually
+go ahead and just add some comments
+here. Uh add particles.
+Go camera
+shake. Let's play some
+sounds. Good. And uh the sound is again
+going to be depending on dependent on
+the enemy. So let's go ahead and add uh
+that variable to the enemy that we uh
+have passed in as an argument up here.
+So, let's just go enemy dot
+uh let's say
+um audio
+manager and we have that reference set
+up for uh from earlier videos. So, audio
+manager play sound and then we're going
+to say enemy
+dot death sound
+name. And that's going to work just fine
+as long as we remember to find our
+enemy. Under prefabs here, let's just
+take the alien spaceship. We have our
+enemy script here. We are going to go in
+and uh create a new
+variable. We have the uh all of the
+stats. It's not what we want. We want
+one down here, which is going to be a
+public string enemy death sound or uh
+death name. What did I call this? Enemy
+sound name. Death name. game master
+death sound name. That's fine. We're
+just going to go with that death sound
+name and default that to
+explosion.
+And that was basically all we needed to
+do there, I think. So that is working.
+That looks good. You can see here that
+explosion appears. There it is. Let's
+try
+it. So,
+play. Let's get some enemies to
+shoot. That's perfect. And notice it
+also uh plays the sound if the enemies
+hit us without us killing them.
+So,
+for Okay, so this is weird. Um, for some
+reason, it waited a bit before spawning
+something there. Okay, that's a bug we
+might need to check out later. Doesn't
+look gamebreaking, but definitely
+annoying. So, you can see it also spawns
+motion there. Oh, yeah. And the respawn
+still works.
+Good. Uh, so the next thing that I want
+to do is add some kind of uh audio
+feedback for whenever our player takes
+damage or dies. Uh, so let's go ahead
+and import two new audio files. We're
+going to
+import new asset. And first off, we're
+going to have the uh death
+voice and also import the grunt voice
+too. So the death voice
+here is something I want to play
+whenever a player dies. And the grunt
+voice 2 is something I want to play
+whenever a player takes damage. You
+could, of course, since there are two
+Grunvoice twos, uh, play one at random,
+but I'm just going to play this. Uh,
+it's it's very simple to do that kind
+of, uh, randomness. And frankly, I think
+you know how to do that by now. So,
+that's completely up to
+you. So, let's find our audio manager
+and let's uh make room for two new
+sounds.
+First off, we have the death voice. And
+then we have the um grunt voice. Or
+let's just call this grunt vo uh grunt.
+Let's just call it grunt. There we go.
+Uh drag in the death
+voice. And drag in the
+grunt. And the volume here I think
+should be like 0.5. And this one like 04
+maybe. And don't want any randomness to
+these
+whatsoever. A bit of random volume on
+the grunt. Maybe. There we go. So, let's
+apply that. Uh we then go under our GM
+again. Uh because that's also where we
+uh kill our player. No, no, no, no. Uh
+let's h do this in our actual player
+script. Uh, I would like to have it sit
+here because what we can then do is play
+the sound dependent on whether or not we
+die because that's handled right here in
+the damage player method. So, let's just
+make set up some references here. We're
+going to have a Oh, see there, I didn't
+remember to delete these. We have the
+public string death sound name and I
+default that to death voice. And a
+public string damage sound name and I
+default that to damage voice. So, let's
+just use that. And uh that's fine.
+Instead of damaged voice here, we have
+grunt. Good, good, good. And then we
+want to set up a reference to the audio
+manager. So, we're going to have a
+private audio manager. Audio
+manager. And again, in the start method,
+we set audio manager equal to audio
+manager.
+If audio
+manager is equal to
+null, debug.log
+error.
+Panic. No audio manager in
+scene. Good. And then under the damage
+player, we say if stats.curren current
+health is less than or equal to null.
+Meaning if we've died uh with then we
+kill the player and we also play the
+uh play death sound. We call audio
+manager play sound death sound name. And
+down here if that did not
+happen. So else we play damage sound and
+it will play this no matter what has
+damaged you and no matter um yeah well
+no matter what um uh so either if we
+take fall damage if we implement that at
+some point that's going to apply here.
+If we die from our own missiles in the
+future that's also going to work and
+that's fine with me. So, let's do audio
+manager.play sound. And this is going to
+be the uh damage
+sound
+name. Good. And let's just inspect our
+player here and make sure that those two
+variables
+appear. And they do. But we have to
+change this to
+grant. So, let's apply that prefab. Uh
+collapse the scripts there. Just get rid
+of all the warnings. We can ignore them.
+We will fix them in a a future video
+probably. And I think all else should be
+working now. So, let's try and
+play. Wait till someone something uh
+damages
+us. Perfect. And then in a a moment we
+will die and hopefully hear something
+else.
+That is perfect. Good. And you will
+notice that also if I jump down,
+we hear the same death sound. So that's
+perfect. Uh the next thing that I want
+to add is a sound whenever we respawn
+again because we have the respawn
+countdown, but we don't really have any
+sound to kind of uh um
+uh follow it up. Uh so that's the next
+thing that I want to uh add. Also, we
+should have something from for the pause
+menu or the game over menu. And uh we
+should probably have some kind of game
+over sound, but I'm pretty sure that
+I've actually already have something in
+here.
+Um death death voice. Game over. Game
+over. That's perfect. So, we'll add that
+to the game over screen. Um we have a
+bunch of different things still to
+add. So, first up, let's add the uh
+spawn sound. So, if we find our uh GM
+object, uh go ahead and open up the G
+game master script. You can see that we
+have this respawn player. We play the
+sound uh respawn countdown, then wait
+for the spawn delay, and then we
+instantiate the player. Well, I want to
+change this just a bit. Uh so, instead
+of having just a
+uh spawn sound name here, I want to kind
+of change the terminology here. This is
+going to be the uh respawn countdown
+uh
+sound name.
+Yeah, that way we don't get confused.
+And uh then down here we're going to
+have the
+spawn sound name. And that's going to be
+a
+separate variable up here.
+spawn sound name and this is going to
+default to spawn and this is going to
+default to respawn
+countdown. All right, so now that we
+have set that up, we can just go ahead
+and add that to the actual audio
+managers. Just make sure that everything
+looks correct here. respawn countdown
+and the spawn sound name should just be
+spawn. So, let's apply that. Find our
+audio manager. Add in a new sound here.
+And also under respawn, we want this now
+to just be or this to be respawn
+countdown. Uh, yep. And this just to be
+spawn. And again, we want to take our
+audio folder, import a new asset. The
+asset that we want to import is
+spawn. Cool. And uh let's just drag that
+into the correct
+slot. The volume is going to be
+something like
+6. Uh the pitch is fine. No random
+volume and no random pitch. So let's
+apply that. Hit play and see if it
+works.
+Respawning. 3 2
+1 That's perfect. Okay, just so we get
+some kind of feedback uh that our player
+has actually spawned. So, that sounds
+super awesome. The next thing that I
+want to create is some uh some sounds uh
+for the game over menu. So, let's find
+our UI overlay. Uh let's find our game
+over here. And uh let's see where we
+actually spawn this in. So, we have the
+game over UI. This simply has again two
+uh methods, one one for each button.
+We're going to make a new one here. This
+is going to be a public void and it's
+going to be called um on
+hover on mouse
+over. There we go. And in here, we're
+simply going to play a sound. So again,
+we want to create a reference to our
+audio manager. I'm just going to steal
+that from up here. Uh, so that
+here. Cool. So, we have an audio
+manager called audio manager and we have
+a void start
+method where we do
+that. Good. Then down under the on mouse
+over and again we want to probably
+create some kind of field for this. So
+serialize field, this is going to be a
+string.
+Uh mouse hover
+sound name if you want to. And that's
+just going to be equal to uh button
+hover. And down here we call audio
+manager play
+sound mouse hover sound. Then under the
+quit and
+retry, we want to play another sound.
+That's going to be another serialized
+field. And this is going to be the
+string
+uh button press
+sound. That's going to be equal to
+button
+press. There we go. We add
+that here. Button press sound. And we
+add
+that
+here. Perfect. And now we go under our
+game over, find our retry button or or
+our quit button. Uh add a new component
+which is going to be the event trigger.
+Add a new event type of type uh pointer.
+Enter. Hit the plus sign. Drag in the
+game over objects. go under
+uh game over UI and hit the on mouse
+over. There we go. And let's just copy
+this component and paste it over
+here. Good. And uh we can just go ahead
+and hit uh this is not a prefab. So that
+was basically all we needed to do uh for
+that. Let's just uh hit play here.
+Actually uh let's test this out when we
+have also got the uh game over uh sound
+working. So under our GM
+object here we need to add another
+sound. And if we go under the kill
+player here we can see that uh destroy
+remaining lives. If remaining lives
+remaining lives are below or equal to
+zero then we want to end the game. So we
+should have a method here called end
+game. Indeed, we have where it simply
+says uh game over and we get the game
+over UI. Well, I want to add the game
+over sound here. Uh so again up here,
+let's make
+a
+short variable here. This is going to be
+the game over
+sound name. And that's going to be game
+over. And we simply want to say audio
+manager.play play sound game over sound
+name. There we go. Then we go into our
+audio manager. Uh we have the spawn
+sound there. Well, now we want to add
+the game over sound. So let's hit
+10. Go into audio. Import new asset.
+Game
+over. Audio manager. Drag it in. You get
+the idea by now. Hopefully. Game over.
+uh a volume of I don't
+know seven and everything else is good.
+So let's try that. Play
+just going to jump down a few times
+here. Two
+1. Respawning 3 2 1. And it should
+happen now. Game over. There we go. And
+we get the correct sounds here. here.
+And if we hit quit, you can hear that.
+And also if we hit
+retry. Perfect. And we're back in the
+game. So that was exactly how I wanted
+it to work. And I think that um the game
+feels a lot more interactive. Now, the
+very last sound that I want to add is uh
+a sound for whenever we land after
+having jumped because currently there
+are no sounds attached to the player
+other than the fact that we sometimes
+shoot. And sometimes it can feel nice if
+you have sounds when you collide with
+different things. Just a few sounds
+around the environment. So I'm going to
+add some kind of landing sound, just
+some footsteps whenever we hit the
+ground. So let's go ahead and import
+that sound. Import new asset. Let's find
+the uh landing footsteps. And you can
+listen
+here. I really like this sound. Then we
+go under the audio
+manager. Add that one too.
+This is going to be be the landing foot
+steps. Uh, drag the sound in. And I
+think six is probably correct. Um, maybe
+a bit less. Uh, you should really be
+more careful with the mixing than I am
+here. I'm just trying to get all the
+sounds in here. This video is already
+ridiculous and probably split into two
+parts. Anyways, so uh we're going to
+have a random volume of
+like one or two maybe even and a uh
+random pitch of
+0.1. And we can just apply that. And
+that's basically all we need to do um
+with the audio manager. Then under our
+player, we should have our platformer
+character 2D script. This is what
+controls our movement. And uh this is a
+very long and confusing script. Uh, but
+I'm going to show you exactly where we
+need to go in and change things. First
+off, we need to add a serialized field
+up here. Uh, and this is simply going to
+be um a string again storing the name of
+our landing footsteps. You could just
+hardcode this in if you wanted to. Uh,
+so landing um or yeah, landing sound
+name, that's going to be equal to
+landing. Uh, did I capitalize that?
+landing
+footsteps. I've been programming for too
+long. Yeah. So, that was capitalized. Uh
+let's just do that. Close it off. Uh and
+then in our fixed
+update, we'll uh quickly store a boolean
+called uh was
+grounded and set that equal to
+grounded. And then down here we're going
+to say uh if was grounded is not equal
+to
+grounded meaning that our state has
+changed
+and
+grounded is equal to true meaning that
+our state changed from uh not on the
+ground to being on the ground. Well,
+then we want to play a sound. And again,
+we want a reference to our audio manager
+for
+that. I don't know if I want to go in
+and actually cache this. Just for good
+order sake, we'll do it. So, uh, let's
+have an audio manager. God, I've done
+this many times today. Audio manager.
+And uh then in the void start
+method say if or audio
+manager equals audio
+manager.stance if audio
+manager is equal to
+null debug.log
+error. This is why we write error
+messages.
+There we go. Uh, no
+audio audio manager
+found. This way I will be so thankful if
+this actually throws an error.
+Good. Uh, and Y is with a an H. There we
+go. Uh, and then we down here say audio
+manager play sound. And the sound we
+want to play is the landing sound
+name. Good. Save. Save. Save. Save. Jump
+into Unity. Close that. Close that.
+Clear that. And now, ladies and
+gentlemen,
+hopefully,
+yes, we hear some landing footsteps
+whenever we hit the
+ground. Nothing
+loud, fairly subtle. They might actually
+be too loud already. So, I'll change
+them down to
+0.5. And then we'll call this a day.
+That is it. We've successfully added
+sound to our game. Uh made it sync
+between scenes. Uh transition
+beautifully. Uh all of that. It's a very
+easy uh workflow u for adding sounds to
+your game. I mean, just look at how much
+we were able to accomplish at this um
+fairly low amount of time. So, uh,
+thanks a lot for watching. I will just
+mess around with this for a second and
+then I'll see you in the next video.
+Respawning. 3 2 1

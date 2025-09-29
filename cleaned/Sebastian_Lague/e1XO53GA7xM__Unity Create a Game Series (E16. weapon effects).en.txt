@@ -1,0 +1,364 @@
+hi everyone welcome to episode 16 so
+today we're going to be looking at some
+weapon effects firstly getting shells
+ejecting from the gun when we shoot and
+secondly some muzzle flashes so let's
+start off by dragging the gun prefab
+some Wintel scene must go press F to
+focus in on that and I want to add a
+empty child object could we call this
+something like shell ejection point so
+if my gun terminology is not quite up to
+scratch but you get the idea this is the
+point at which the shells will be
+ejected from the gun it can maybe just
+rotate this up a bit so that they come
+out in a sort of arc yeah something like
+that should be fine you can just apply
+the change to the prefab and delete the
+gun from the scene and now let's create
+the actual shell prefab so I'm going to
+use the bullet as a template for that so
+just rename the bullet to the shell and
+create a new prefab out of that and
+we'll want to remove the projectile
+script and instead create a new one
+called shell it's a sign that did I get
+it nope here we go I'm also gonna want
+to add a rigidbody and a box Collider to
+it so that it can collide with stuff in
+the scene so physics rigid body physics
+box Collider maybe also just scale this
+out a bit so we're going to probably
+want the shell to fade out after a
+couple of seconds just so that doesn't
+sort of clog up the scene simply create
+a new material over here I'll just
+duplicate bullet I call this shell and
+leave it the same except for the
+rendering mode I'm going to change that
+to fade so that we can make it fade out
+and just assign that to the shell over
+there and that should be good it apply
+and delete okay so let's go into our
+shell script open it up and we're going
+to probably first of all want to
+get a force applied to the rigidbody so
+let's get a reference to that rigidbody
+public rigidbody I'm going to call it my
+rigidbody and we can assign that in the
+inspector in a moment but for now let's
+just say my rigidbody dot add force and
+we want to add the force to the side so
+we can say transform dot Wright is the
+direction and just multiply that by some
+variable force which will create in a
+moment we probably want this force to be
+the same for each of which shell since
+then each shell will follow the sort of
+same exact trajectory and that will
+maybe look a bit strange
+so let's rather create a public float
+force min and likewise float Force Max
+and then we can say that our actual
+float force is equal to a random number
+somewhere between those two okay we
+maybe want to add a bit of random
+rotation as well so let's say my
+rigidbody dot add talk and I'm just
+going to give it a random vector 3 so we
+can say random dot inside unit sphere
+and multiply that by force okay um so
+that as I mentioned I'd like it to fade
+out after a couple of seconds so let's
+let's just define a lifetime maybe maybe
+it lasts for 4 seconds after which it
+will fade out over a fade time of say 2
+seconds and we can create a KO routine
+to do that fading so ienumerator just
+call it fade and we can start off by
+saying yield return new waitforseconds
+lifetime so it will wait for the
+lifetime to expire before it starts
+fading so let's let's implement that
+fade we're going to want to want to
+create a float for the fade percent
+that's initially equal to zero then a
+float also for the fade speed which is
+of course just the
+just one divided by the time that we
+wanted to fade out over and then let's
+see we want to get a reference to our
+material so that we can affect the color
+so material i'm just call that match is
+equal to get component renderer oops not
+r andhra renderer dot material and then
+will someone to know our initial color
+so color initial color is equal to
+material color okay so we can now do a
+little fade loop so while the percent is
+less than one we increase the percent by
+time.deltatime x the fade speed and then
+we can just say material that color is
+equal to color dollar from the initial
+color to invisible so color dot clear
+and we pass in a percent all right we
+wanted to wait a frame between each each
+step of this loop so yield return null
+and once this loop is finished after
+percent reaches one we can just destroy
+the shell since it's now aware
+completely invisible destroy game object
+okay so we just need to call this cur it
+in from the start method so we can say
+start co-routine fade alright we're
+going to want to get this well let's
+actually just assign this variables
+quickly so drag in my rigidbody say
+force men maybe 90 and 120 and we want
+to get these instantiating from the gun
+so let's open up the gun script and
+recreate a public transform shell and a
+public transform shell ejector for the
+point at which i'll just got a shell
+ejection for the point from which it
+will
+is spawned so once we want we actually
+fire a new projectile we can say
+instantiate shell at the shell ejection
+position and the shell ejection dot
+rotation cool so that should be working
+if we just go into the gun prefab and
+assign these variables shell and for the
+shell ejection we can just expand the
+gun prefab and add the shell ejection um
+okay let's test this out press play and
+shoot that seem to be firing out some
+nice shells others fading out they do
+appear to be okay I've got myself nicely
+cornered but yeah that seems to be
+working nicely so the next thing we want
+to do is is to get some muzzle flashes
+working okay so I'm just going to spend
+a couple of minutes at creating some
+simple muzzle flash sprites you're
+welcome to skip ahead and just grab the
+file from the description but if you'd
+like to follow along you have Photoshop
+or or something similar I'm going
+to create a new canvas sort of 800 by
+480 and let's see let's let's zoom in
+and go to create a new layer I also want
+to just divide this up into four
+quadrants so go 50% and oops like to
+drag one out here as well
+50% okay so I'm just going to use my
+lasso tool to create some rough muscle
+flashy type shapes so over here maybe
+something like this these two sort of
+going backwards and then a little fish
+will spurt forwards something like that
+um and then can make another one over
+here say like this
+kind of running out of ideas for shapes
+already let's see maybe maybe like so
+doo-doo-doo I don't know that's a bit
+odd but she'll be fine
+this single only be visible for a
+fraction of a second of course see okay
+something like that should be fine so I
+want to just fill these all in with a
+white color and I'm going to apply a
+little blur to these maybe I just want
+to just want to position these a little
+bit closer to the edge
+um so Mac that should be fine I don't
+want the blur to sort of go out of the
+edges though so just need to be a little
+bit careful here
+um like that should be fine
+so I'm going to go filter blur just add
+a little radial blur maybe yeah three
+should be fine just something like that
+just to make a little bit more noisy I'm
+going to duplicate duplicate it with
+command J and let's go image adjustments
+hue and saturation do it colorize and
+just try make this a sort of orangey
+color yeah maybe something like that is
+nice
+okay I'm going to put that in the
+background um yeah I mean that that
+looks quite nice I'll maybe just
+duplicate this once and it looks much
+stronger duplicated maybe I'll just to
+actually keep that just come on II
+duplicate it again and for this one I'm
+just going to glue select the one in the
+background go filter blur and just add a
+little Gaussian blur something like that
+okay so that's looking looking fairly
+decent um except for the stop right one
+which is a bit ugly but never mind let's
+let's remove the background layer and
+just save this go to call it muzzle
+flash I'm going to save it as a PNG okay
+so let's now go back into unity and I'm
+going to import the muzzle flash that
+we've either created or you've
+downloaded from the description going to
+put that in my prefabs folder and we'll
+change the texture type from texture to
+sprite and go to turn off generate maps
+and go to set the sprite mode to
+multiple since we've actually got four
+different sprites in this one sheet and
+we can hit apply it's open up the sprite
+editor once you crop these into the four
+different sprites so you can go into
+slice and say grid by cell size and this
+image is 800 by 400
+we want to split it into 400 by 200
+blocks it slice can hit apply and just
+close this so we've now got our four
+different sprite images let's let's drag
+the gun into the scene again press F and
+go to go into the projectile spawn and
+just create a new empty child call this
+muzzle flash and under that I'm just
+going to drag in a muzzle flash okay
+just reset the transform so that it
+appears
+wow that's massive okay let's let's
+rotate it say this is probably
+90 and negative 90 and let's move it
+forward like so just go into the muzzle
+flash and scale this down okay just
+something like that I also go to
+duplicate this and just rotate it on the
+x-axis so that we get this sort of 3d
+effect I'll call this muzzle flash a 1
+and muzzle flash Oh - all right and
+let's see let's let's create a new
+script called
+muzzle flash like so I'm going to apply
+that to the gun open it up and we're
+going to want just two methods a public
+void activate and a void deactivate okay
+so in activate let's first of all get a
+reference to the to the muzzle flash
+object so we can call this public game
+object maybe call it the flash holder
+okay so when we activate we say flash
+holder dot set active true and when we
+deactivate we say flash holder dot set
+active false okay and probably when we
+start the game
+we'll just want to start with it
+automatically deactivated I can just
+call that so once it once we activated
+we wanted to deactivate automatically
+after a sort of small amount of time
+let's create a public float we can
+school at the flash time and we can just
+invoke the deactivate method so that it
+deactivates after flash time okay we're
+going to want to just pick a random one
+of those four sprites to be displayed so
+let's get an array of those sprites and
+say public
+sprite array we can call these our flash
+sprites okay and we're going to want to
+also want to have an array for each of
+these sprite render is here the two so
+public sprite renderer array and we can
+call that the sprite renderer okay so
+let's write render is so when we
+activate you'll first want to get a
+random index for our flash sprites so
+int call it flash sprite index is equal
+to random range between 0 and the number
+of flash sprites we have so flash
+sprites dot length and then we can this
+little for for loop through each of our
+two sprite renderer is so four into I
+equals 0 I less than sprite renderer is
+whoops sprite renderer is length I plus
+plus we want to set sprite renderer is I
+want to set the sprite equal to flash
+sprites with an index of the random
+flash sprite index we created okay so
+that that looks good we just want to go
+now into our gun script hang on
+apparently I made a little error missing
+missing a semicolon okay we want to go
+into our gun script and we want to
+create a public muzzle flash variable
+actually um this doesn't need to be
+public
+we can just say muzzle flash muzzle
+flash and we can get this in our start
+method so void start muzzle flash not
+capitals muzzle flash equals
+getcomponent muzzle flash all right and
+then when we shoot we just say muzzle
+flash
+dot activate cool let's try this out so
+on our gun we're going to want to assign
+all of these things so the flash holder
+is just this muzzle flash object here
+flash time maybe that's equal to 0.1 for
+the flash sprites let's go here and just
+assign each of these all right last one
+and the sprite renderer is are just
+these two guys over here flasher one and
+flasher to go let's apply and I'm just
+going to I'm going to put this gun here
+in the center because what would be nice
+to have as well is just when these
+flashes appear to actually have a light
+source as well under the muzzle flash so
+let's create a IMG child and just add a
+light component light okay so point is
+good let's just see can make this a
+yellowish color like so doesn't need any
+shadows um so maybe effecting a bit too
+large of an area something like that
+with quite a high intensity should be
+pretty good
+okay let's try that let's get a call
+this light and apply and delete it from
+the scene and let's run the game okay
+cool so we've got a low muzzle flash
+appearing I want to maybe just make it
+appear for a brief a period of time say
+0.05 perhaps see how that looks
+yeah that that's a little snappier um
+yeah that's pretty cool I think the the
+light is maybe a bit distracting but it
+turn that down see if I can just bring
+this into the scene find my light maybe
+change the intensity down to for supply
+and try it again yeah it's a little less
+distracting it maybe be even lower but
+fiddle with that some other time
+so there's actually just one a similar
+optimization I'd still like to make if
+we go into our shell object go layer add
+layer we can add in a shell layer and
+let's apply that to the shell so what
+we're going to do is make it so that the
+shells don't need to worry about
+collisions with other shells so we can
+just go into edit project settings
+physics and we can say the shell layer
+doesn't collide with other shells it
+does collide with the obstacles it does
+glide with the floor doesn't need to
+collide with the enemy UI water or any
+of these other things so yeah that will
+just speed up the the the the sort of
+collision detection for the shells a
+little bit cool so that's everything
+thanks for watching and I'll see you in
+episode 17 Cheers

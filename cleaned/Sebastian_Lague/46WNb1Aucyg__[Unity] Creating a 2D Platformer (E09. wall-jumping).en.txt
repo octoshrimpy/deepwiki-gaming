@@ -1,0 +1,254 @@
+hi everyone welcome to episode 9 uh
+today we're going to be looking at wall
+jumping so this is the sort of result
+we're aiming for first of all when we
+jump on a wall we want to slowly slide
+down it as if our character is actually
+sort of gripping onto the wall and uh
+while we're sliding down the wall when
+we jump we want to be able to perform
+three different types of jumps depending
+on our X input so uh say our input is
+toward the wall that we're sliding down
+uh then we will do this uh sort of wall
+hop where where we're actually climbing
+up the wall um if there's no X input
+while we're sliding down the wall when
+we jump uh we'll just sort of Hop Off
+the Wall like so and finally if there's
+input away from the wall when we jump
+then uh we're going to do this massive
+sort of wall leap like this so that's
+what we're going to be implementing
+right now okay so before we begin I'm
+just going to quickly set up a scene
+here with two long walls for us to jump
+between all right and let's open up the
+player script and I'm going to at the
+top of the update method just create a
+buol wall
+sliding equal to false by default and we
+want to now check for the case where
+wall sliding will be true so in order
+for it to be true we need to be
+colliding with a wall to the left or to
+the right of our character our character
+needs to not be touching the ground and
+also needs to be moving downwards so if
+controller do
+collisions to the left
+or controller do collisions to the right
+so if either one of those are true and
+we are
+not oops not controller.
+collisions do
+below and we are moving down velocity Y
+is less than zero if all these things
+are true then wall sliding is true and
+we want to constrain our downward speed
+to some wall slide speed limit so let's
+create a public
+float W slide Speed Max and I'll just
+set this equal to
+three and we'll say that if our velocity
+doy is less than negative uh wall slide
+Speed Max
+then we'll just reset velocity y equal
+to all slide Speed Max so we can never
+surpass that okay so if we go into unity
+and press play we should see that we're
+now nicely sliding down the Walls um one
+problem is that the controller 2D script
+is only detecting horizontal collisions
+if we're in fact moving horizontally so
+uh in this case where I'm just sort of
+sitting idly if I press jump um not
+going to w slide because it's not
+detecting the wall that I'm next to so
+to fix this let's go into the controller
+2D script and we want to check for
+horizontal collisions even if x is equal
+to zero so we'll just remove that if
+statement and uh we can't of course have
+horizontal Rays equal to zero so we need
+to remember the direction that we were
+moving in in other words the direction
+our character is facing um so let's just
+store this in the cision info can have a
+public in uh face Direction so one would
+mean the character is facing right and
+negative 1 would mean it's facing
+left so just so it has a starting value
+let's in the start method just say
+collisions
+do face direction is equal to one and in
+the move method we'll update that if
+velocity dox is not equal to
+Zer then collisions do face direction is
+equal to the S of velocity dox and face
+direction is an integer math f. sign is
+a float so we just need to cast this to
+an
+integer and now in the horizontal
+collisions instead of saying Direction X
+is equal to the sign velocity X we'll
+simply set that equal to collisions do
+face
+Direction and uh after we've set the ray
+length we want to say if velocity dox is
+less than our skin
+width um this should actually be the
+absolute value of velocity X since
+velocity could of course be
+negative um if it's less than skin width
+then we just want to set it equal
+to 2 * skin width so the one skin width
+is of course for uh just moving the aray
+to the edge of the collider and the
+second skin is just so that we've got
+some distance within which to detect the
+wall so if we save that and go into
+Unity what we should hopefully see now
+is that even if we are not moving um I'm
+not providing any sort of input on the
+on the directional keys if I jump it
+detects the
+wall okay so that's great
+um let's go into the player script
+again and uh let's create three public
+Vector tws to store the
+forces for each of the three different
+types of wall jumps we can do so public
+Vector 2 wall jump climb is that first
+wall jump I demonstrated where I sort of
+hop up the wall um then public Vector 2
+can call this wall jump off just we of
+Hop Off the Wall and finally the big one
+public Vector 2 W
+leap all right and and uh I'd also like
+to just move this input Vector 2 right
+up to the top of the update method and I
+want to create an integer um call it
+something like
+wall uh wall Direction X and uh this is
+just going to be equal to negative 1 if
+we are colliding with a wall to the left
+of us and one if we're colliding with a
+wall to the right of us so we can say if
+uh if controller.
+collisions.
+left then this will be equal to netive 1
+otherwise it will be equal to
+1 okay so going down to our jump code um
+this part about only jumping when we are
+touching the ground is no longer
+necessarily the case um we'll have two
+cases here if wall sliding then we'll do
+our wall sliding jump stuff and if
+controller dot uh do collisions oops do
+collisions dot below then we can do our
+regular
+jump all right so if we're wall sliding
+um let's look at the first type of jump
+the sort of climb jump where
+essentially the wall Direction X is
+equal to the input dox okay so we're
+trying to move in the same direction as
+the wall wec facing so here we can say
+velocity dox is equal to negative wall
+Direction X since we want to move away
+from it multiplied by wall jump climb
+dox and velocity doy will be equal to
+wall jump climb
+doy okay
+otherwise the next case is when input
+dox is equal to Zer this is where we
+just sort of jump off the
+wall so we can say velocity dox is equal
+to negative wall
+Direction um multiplied by wall jump off
+dox and as before velocity doy is equal
+to wall jump off
+doy okay the final case we can just say
+else this is when we are uh when we have
+an input that is opposite to our wall
+Direction um here we'll say velocity dox
+is equal to negative wall Direction X
+multiplied by wall leap
+dox and velocity Y is equal to wall
+leap.
+y okay cool let's go into unity and
+start giving these some
+values so I've experimented with these
+values beforehand so so to save time I'm
+just going to enter what I found works
+for me so 7.5 here 16 for the Y um
+8.5 and 7 and for the wall leap a
+massive 18 on the x- axis and 17 on the
+Y okay let's press play and try this out
+so for the little wall climb looks like
+that the wall jump off looks like that
+and the wall leap looks like this
+okay now the wall leap can be a little
+bit tricky to perform at times because
+um as soon as we sort of start moving in
+a direction opposite to the wall we
+start falling off the wall so we want to
+be able to specify some sort of stick
+time where the character actually sticks
+to the wall uh giving you a moment to
+press jump um before it actually falls
+off the wall okay so if we can just find
+our way back to the player script let's
+go to the top and I'm going to create
+two new variables a public float wall
+stick time equal to say a quarter of a
+second and another
+float uh time to wall
+unstick okay so now in our section on
+wall sliding over here I'm going to say
+that if the time to wall unstick is
+greater than zero
+then we want to start decreasing the
+time tool on Stick by time. Delta time
+um of course we only want to do this if
+we're uh if we're sort of moving away
+from the wall that we're sliding down so
+we'll say if um input dox is not equal
+to the direction of the wall and it's
+also not equal to
+zero then we will
+uh start counting down our time to wo
+unstick if this is not the case then
+we'd like to reset our time to wall
+unstick so we'll say time to wall
+unstick is equal
+to the wall stick time all right now
+while we want to remain stuck to the
+wall we need to of course reset velocity
+dox equal to Zer and this is only going
+to have any effect if we actually
+move this line where we calculate
+velocity X again to come before where we
+reset it so we'll move this up here and
+uh another thing we want to reset is
+this velocity of the smoothing um just
+cuz we're going to get weird results if
+we don't reset that so um we can just
+say velocity X smoothing where's that
+over here that should also be equal to
+zero finally since uh time to wall
+unstick starts at zero uh none of this
+is ever going to run so what we'll
+actually do is we'll say else if all of
+this is not true then we will also set
+time to wall unstick equal to wall stick
+time and uh let's try this out
+now we seem to be stuck to the wall for
+roughly a quarter of a second giving us
+time to do our little wall leap
+okay cool that's everything for this
+episode thanks for watching and uh if
+you have any suggestions for future
+episodes let me know in the comments
+cheers

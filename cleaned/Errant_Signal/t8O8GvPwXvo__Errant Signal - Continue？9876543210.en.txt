@@ -1,0 +1,190 @@
+continue.
+9876543210 is the latest indie game with
+a virtually unpronouncable title like
+ah for the awesome and v v. But as hard
+as it is to pronounce, continue is also
+surprisingly hard to describe. Though I
+would expect no less from the developer
+who brought the world the perfect
+strangers video game.
+So bear with my explanation of the setup
+here because the premise is both a bit
+complicated and also sort of necessary
+to understand what the game's doing. In
+continue, you play as one of six
+randomly selected video game sprites
+that have been killed in their
+respective game, but who are still in
+resident memory. See, in languages like
+JavaScript, which it's implied is what
+the player character's game is written
+in, stuff exists in memory until it's
+not needed anymore. And one way to check
+to see if something isn't needed anymore
+is whether or not any other bit of code
+is currently pointing to that memory
+address. If nothing is pointing to it,
+then it will get picked up in the next
+garbage collection cycle. Except garbage
+collection can be a process inensiveish
+task. So it's not kicked off but once
+every so often. So it's possible that a
+bit of data can exist in something akin
+to limbo. Still existing, still in
+memory, but no one references it and
+it's slated for deletion. And that's
+where continue starts with the player
+character sprite sitting in a computer's
+memory waiting for oblivion having
+served their purpose to the video game.
+They decide that oblivion doesn't sound
+particularly fun. So they take off and
+try to survive for as long as possible
+in the recesses of the ram. Your travels
+take you all over from trailer parks to
+prisons to volcanoes to ruins. But each
+area you visit is awaiting its own turn
+for the garbage collector to come and
+wipe it out. And a clock takes down the
+time as each reference to your location
+is deleted. Each time a reference gets
+removed, you play a miniame to fend off
+garbage collectors. And when the final
+reference gets cut, the whole area gets
+wiped from memory. So, while it's still
+there, you need to simultaneously make
+sure that you blast open the exits so
+that you don't get deleted along with
+the zone. And also build up a central
+town square to avoid the main garbage
+collection cycle that comes for you
+specifically every two levels. To do
+that, you quickly do tasks for towns
+folk, buying door access, remembering
+local lore, or returning sacred
+artifacts to their right temples.
+So that's the 10,000 foot view. A little
+halfminute hero here, a little Zelda 2
+there, and all sprinkled with a little
+bit of reboot. Interspersed between
+those comparatively tense gameplay
+segments are slow-paced cut scenes that
+reflect a bit of the player characters
+internal dialogue as they stare out to
+sea, lie face down in a field, or
+reflect on their childhood pet. The
+natural environments and the human
+longings espoused in these cutscenes
+stick out in stark contrast to the
+artifice of the NPCs and fantasy worlds
+in the core game, and it tremendously
+helps flesh out a bit of pathos that
+might otherwise be absent. It confers
+the game with a meditative feel at times
+and gives the player a chance to connect
+with their avatar before the end
+inevitably comes. And that inevitability
+is what brings the game together. It is
+very much a game about mortality and the
+certainty of death. And not just any
+death, but oblivion. The game makes it
+pretty clear it's not worried about
+afterlife and judgment, but the very
+sensation of being itself, and it's not
+treated like some heady, abstract
+concept talked about by NPCs, but far
+removed from the game itself. The
+mechanics hammer home just how close to
+that oblivion you are. Every reference
+that gets deleted gives the garbage
+collectors a chance to take precious RAM
+from you. And as each level draws to a
+close, the world begins to fall apart in
+a mad dash to the exit.
+Then you're asked to do it again, only
+now it's harder and harder. You're a
+doomed character in a doomed world. And
+it's not a matter of if, but when the
+collection algorithm will come for you.
+And then when the main garbage
+collection cycle executes after every
+other level, the gameplay consists of
+just taking shelter in the town you've
+built as your player character literally
+prays Oblivion doesn't come for them
+just
+yet. Speaking of praying, the Dennisens
+of these memory blocks have begun to
+worship the garbage collector as a god.
+It's not hard to see why. The garbage
+collector creates the garbage pile. The
+garbage collector expunes the garbage
+pile. It is in a very real sense the
+alpha and omega of everything these
+characters see and know.
+Some sects view deletion as the ultimate
+answer that removes want and need, and
+others cower and fear from an entity
+they view as capriccious and vengeful.
+Either way though, that religion gives
+context, meaning, and solace to those
+trapped in this limbo. My lightning, my
+prayer is sort of their version of amen.
+But it's not just a slogan. It's also a
+motif carried throughout the game.
+Lightning is force. It is power. It is
+wholly destructive. When the garbage
+collector comes, it comes in the form of
+lightning. But it also comes when the
+player character relies on the lightning
+of the NPCs to clear the path out of the
+levels. In contrast, prayers are
+meditative, passive, and reflect the
+desires and beliefs of those who hold
+them. They are what you collect to build
+up your town. They are the shield from
+the chaotic forces of destruction.
+They're also what you tend to take away
+from these villages if you're successful
+in your task, assuming you make it out
+before it's deleted. And it sets up an
+interesting dichotomy between action and
+idea, between destruction and creation,
+between short-term and long-term
+resource management. Immediate action
+can get you out of trouble, but it's
+beliefs, faiths, and ideals that shelter
+us against the true storms to come.
+And as the game closes, it becomes less
+about fighting oblivion and looking for
+meaning and more about making peace with
+one's own mortality. It can become clear
+early on before a garbage collection
+cycle even starts that you won't make it
+through another one. If you've had to
+expune a few buildings to free up some
+RAM after being hit by garbage
+collectors too many times, you may well
+know you're going to your death. And in
+a lot of games, that's a really crappy
+feeling. And it's where you turn off the
+game and quickload another save. But
+this game wisely uses a single save
+here. You have to carry your character
+into oblivion before you can even start
+a new game. And here at the end, you get
+a glimpse into the character's passing,
+the places they've been, and what
+they've learned there, who it helped
+them to become before they died. It's
+where those contemplative moments alone
+with them, that buildup of pyos really
+pays off. Then moments before deletion,
+you learn the emotion they went into the
+void with. It's surprisingly affecting
+owing to the fact that you not only
+watched this character you sort of got
+to know die, but in some weird abstract
+sense guided them to this moment. And
+you hope that whatever this last
+fleeting moment was, that it was good.

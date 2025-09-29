@@ -1,0 +1,312 @@
+hi everyone welcome to procedural Cave
+generation episode 6 so today we're
+going to be looking at how to connect
+isolated rooms together with passages
+we'll be connecting them based on
+proximity so a room will always be
+connected to the nearest possible room
+and just because this looks the most
+natural so let's go into our map
+generator script and let's scroll to the
+bottom and I'm going to list this under
+all gizmos method since I don't think
+we're going to be needing it again and
+instead let's create a class called room
+which is going to store all the
+information about our room
+so first of all we'll want a public list
+of coordinates to store all the tiles in
+the room then we're also going to want a
+list of all of the tiles that sort of
+form the edge of the room because when
+we're sort of trying to find the
+shortest distance between two rooms
+rather than search through all of the
+tiles in the room we can just limit that
+to just the sort of border tiles so
+that's a public list of coordinates edge
+tiles and we're also going to want a
+public list of rooms that will call out
+connected rooms and just to be clear
+what I mean by connected I mean two
+rooms that share a common passage so for
+example in this diagram room a is
+connected to room B but room a is not
+connected to room C even though you can
+access the one from the other through
+room through room B all right let's also
+create a public int for the room size
+which is just how many tiles there are
+in the room and let's go ahead and
+create a public constructor so that's
+public room it will take in a list of
+coordinates for the room tiles and we
+also want to pass in the 2d integer
+array that makes up the map so that we
+can detect which of the tiles are edge
+tiles so to start off with let's set
+tiles equal to
+Giles and room size equal to the number
+of tiles in our tiles list and we can
+set our connected rooms equal to a new
+empty list of rooms and we'll do the
+same for our edge tiles edge tiles
+equals new empty list of coordinates and
+now we're going to want to go through
+all of the tiles in our room
+so for each chord tile in the tiles list
+we'll want to look at all of that tiles
+neighbors and if any of the neighbors is
+a wall tile will know that the tile
+we're currently looking at is on the
+edge of the room so we'll do a for loop
+for int X equal to tile tile X minus 1 X
+less than or equal to a tile dot tile X
+plus 1 X incrementing by 1 each time and
+same story for the Y just copy this
+rename this variable to Y and child of
+tile acts of course becomes child or
+tile Y in both of these cases and we
+want to say if X is equal to tile dot
+tile X or Y is equal to tile dot tile Y
+which just means that we're excluding
+the diagonal neighbors so we're only
+looking at the four neighbors that sort
+of form a cross around the tile then if
+map X Y is a wall tile then we'll add
+the current tile to the edge tiles list
+with edge tiles dot add title okay so
+now we've got a list of all of our edge
+tiles the next thing we're going to want
+to do is to create a public static void
+called connect rooms this will just take
+in two rooms a room
+a-and a room B and we just want to add
+room B to room a z' list of connected
+rooms and vice versa so room a connected
+rooms dot add room B room B dot
+connected rooms dot add room a all right
+and let's also create a little public
+Boo is connected which takes in a room
+which you can just call the other room
+and it will return whether or not
+connected rooms contains the other room
+all right now while we're here let's
+also create a another constructor public
+room which takes in no variables so this
+is just our empty constructor in case we
+want to set the room just equal to an
+empty room all right and with that setup
+let us go to our process map method and
+in this block of code here we're
+removing all of the rooms from our map
+which are less than the room threshold
+size so let's create a list of rooms for
+all the rooms which survive this sort of
+culling process we can call these the
+surviving rooms that's equal just to a
+new list of rooms for saying if the room
+size is less than the room threshold
+size then remove it otherwise we want to
+add it to our list of surviving rooms
+the surviving rooms dot add we need to
+create a new room we have to pass in the
+tiles of the room which is the room
+region we defined over here and of
+course we also want to pass in the map
+all right next let's create a method
+which we can call something like connect
+closest rooms this will take an a list
+of rooms which we can call all the rooms
+and at the end of our process map method
+will call
+connect closest rooms and pass in our
+list of surviving rooms alright so in
+here we are going to want to go through
+all of the rooms celestial all for each
+room we can call it room a in all the
+rooms and we want to compare room a to
+every other room to find the closest one
+so we'll live through all the rooms
+again for it from room be in all rooms
+will now look at the distance between
+all of the tiles in room a and all of
+the child's in room B or all of the edge
+tiles obviously so as to live for loop
+for and let's call this tile index a is
+equal to zero tile index a less than
+room a dot edge tiles dot count tile
+index a plus plus and let's just copy
+this we're going to need to do one for
+tile index B this is less than room B
+dot edge tiles to account and let's just
+create a coordinate tile a is equal to
+room a dodj edge tiles with an index of
+tile index a and Co wood tile B is equal
+to rhom beaded edge tiles with an index
+of a tile index B so let's create an
+integer called distance between rooms
+and we're now going to use our distance
+formula to find the distance between
+tile a and he'll be except we're not
+going to square root the result because
+we don't need to know the actual
+distance we just need to be able to
+compare distances to see which is the
+lowest distance so we'll cut out the
+relatively expensive square root
+operation
+and just say tile a dot X - tile B dot X
+and we want to square that so we'll say
+math f dot power and we'll raise it to
+the power two and we'll add the same
+thing except with tile Y and since math
+after power returns a float
+we'll just want to cast all of this to
+an integer all right so we've got the
+distance between the rooms but we want
+to really keep track of what the best
+distance between the rooms is so up here
+let's create a integer best distance can
+be equal to zero by default and of
+course we also going to want to know
+which tiles resulted in this best
+distance so we can say Co would best
+tile a is equal to a empty code and
+called best tile B is equal to a new
+code we also want to know which rooms
+these tiles come from so room the best
+room a is equal to a new empty room
+which is why we made that empty
+constructor and room best room B it is
+also equal to a new room all right and
+finally we just want to rule to say
+whether or not we have yet found a
+possible connection so we'll call this
+possible connection found and by default
+that's equal to false okay so once we've
+calculated the distance between the
+rooms of want to do is we want to say if
+the distance between the rooms is less
+than the best distance in other words
+we've found a new best connection but
+also if we have not yet found a possible
+connection
+so first of all best distance is now
+equal to the distance between the rooms
+we have now found a possible connection
+so we can set this equal to true and we
+just want to go through best tile a is
+equal to tile a best I'll be is equal to
+tile V and the same thing with the rooms
+best from a is going to be equal to room
+a and the best room B is equal to rhom
+be okay once we've found the best
+connection it's going to move on to the
+next to the next room to find a
+connection form so we'll just want to
+reset possible connection found equal to
+false so we can move on to the next room
+inside here of course at some point room
+a is going to be equal to room B and we
+don't want to try find a connection
+between the same room so we can say if
+room a is equal to room B then we can
+simply continue meaning we just skip
+ahead to the next room be another case
+could be that room a is actually
+connected to room B and in this case
+since room a already has a connection
+we'll just break which means we skip all
+of this and go to the next room a
+alright so once we've finished this this
+for each loop over here and we've now
+found our our connection between remain
+room B we actually need to do something
+with that information
+so we'll say if a possible connection
+was found then let's call a new method
+we're going to create called create
+passage and this method is going to want
+to know the two rooms from a and room B
+that are being connected as well as of
+course the tiles tile a
+and tile B that are being connected
+all right so if possible connection
+found then create a passage we want to
+pass in of course the best from a the
+best room be the best tile a and finally
+the best tile B all right so in our
+create passage the first thing we want
+to do is you'll want to tell from a and
+room B that they're now connected to one
+another so we use our room
+Connect rooms and we pass in room a and
+we pass in room B and for now let's just
+draw a little debug line between tile a
+and tile B so we can visualize the
+passage to do that we're going to need a
+method that converts a coordinate into a
+actual world position so let's create a
+method that returns a vector3 called
+cord to world point of course this takes
+in a code which can call tile and will
+return a new vector3 for the x value we
+want to go to the far left of the maps
+that would be negative width over 2 plus
+1/2 and then we want to add our tiles
+tile xvalue for the y axis we can just
+say to traverse of rays itself above the
+ground and for the z axis that will be
+negative height over 2 plus 1/2 plus the
+tiles tile Y all right so now I can say
+debug dot draw line from code to world
+point of tile a to go at old point of
+tile B and let's give it a color
+something like colored green perhaps and
+we can just make it last for a hundred
+seconds
+all right now one thing that I've
+forgotten to do is over here when we say
+if room a is connected to room B then we
+don't actually want to make any
+connection any passageway from room a
+since it already has one
+so at the moment when we break it goes
+out of this for each loop but um if if
+we've already found a possible
+connection it's just going to create a
+passage anyway between the best thing
+it's found so far so before we break we
+want to say possible connection found is
+equal to false so that it does not
+create the passageway alright so now
+let's go into unity and on the map
+generator let's set our random full
+percent up to something like 53 so we're
+sure to get a bunch of isolated rooms
+and let's press play now as you can see
+we do have nice connections between the
+closest rooms so that's working however
+you might have noticed one rather
+substantial problem the entire left side
+of our cavern is isolated from the right
+side and this can happen because the
+only rule that we have in place is that
+a room must be connected to another room
+there's nothing saying that there must
+all in some way be connected to one
+another so in the next video along with
+actually forming these passageways that
+were just representing as debug lines at
+the moment we're going to be looking at
+how to do a second iteration to actually
+force all the rooms now to be
+interconnected so that there's no
+portion of the map that is not
+accessible from another but that is
+everything for this episode so I hope
+you had fun and if you have any
+questions feedback requests leave a
+comment and until next video
+Cheers

@@ -1,0 +1,99 @@
+hey everyone my name is art indy and
+this is a Godot game engine tutorial on
+how to use the auto tile feature so that
+you can use your tile map or a tile set
+in the most effective and efficient way
+possible
+this tutorial has the basics and should
+get you started in the right direction
+so let's start with step 1 first you
+have to make a tile map or you can just
+steal one from the Internet while no one
+is looking however if you're being an
+honest person and making the towel set
+or tile map yourself use this video of
+mine that will step you through the
+logic of all the tiles you will need the
+link is in the description everything in
+that video tutorial will work perfectly
+for the auto tile feature in fact I will
+reuse the tile set from that tutorial
+for this one once you have your tile set
+go ahead and import it into Godot start
+a new scene and add a tile map node in
+that node go to tile set click on empty
+and new tile set then click on it again
+you cannot drag and drop here so click
+on the little plus icon and add your
+tile map click on new Auto tile and turn
+on the grid snap after you click on the
+tile app you can adjust the grid snap to
+your needs
+the default is 32 by 32 and in my case I
+need 16 by 16 now select all the tiles
+that you wish to include in your auto
+tile tile set the thing that makes the
+auto tile tool work is the bit mask
+while the bit mask tool is selected you
+will add little red squares to the tile
+map it everywhere you click the location
+of these red squares helps the program
+know where each tile will go during Auto
+tile drawing the default size for the
+bit mask is 2x2 and this will be enough
+if you have the simple tile map with
+just walls corners and inside corners
+but if you have a more complex tile map
+like this one then you will have to
+change it to 3x3 you can do that by
+selecting selected tile and then change
+bit mask size to 3 by 3 and don't forget
+to change the cell size to match that of
+the grid snap that you have on now the
+easiest way to proceed is just to put a
+red square on everything except for the
+surfaces that you don't want the player
+to pass through in the case of the tile
+without walls or Fernando as I like to
+call it it will be everything and in the
+case of the tile with walls on every
+side also known as Helga it is only in
+the middle square you cannot include
+slopes in your Auto tile set
+at least I don't know how to do it maybe
+someone else does maybe there's a way
+out that I don't know once you have
+everything under the bit mask add
+collision shapes and occluders as needed
+and with the icon button you can change
+which tab will represent your Auto tile
+set in most cases it's Fernando right
+away you can use your new tile set in
+this scene be sure to adjust the cell
+size here as well but we will want to be
+able to use this in other scenes as well
+so we will need a step 5
+click on your town map and get back to
+the place where you would be able to
+edit it and click on the Save icon up in
+the corner and save it with the name
+that you want and keep the file type as
+dot TR es now on any scene that you'll
+be using this tileset you can create a
+tile map node drag-and-drop your save to
+tau set into the appropriate spot and
+you're ready to draw out your level
+this tutorial will get you going in the
+right direction and there really isn't a
+step 6
+sorry everyone thank you so much for
+watching there's a little bit more to
+this tutorial than I thought there would
+be and so I kind of just glossed over
+some things if you're really kind of
+confused leave a comment down below I
+just try to keep my videos pretty short
+but if you enjoyed it and you want to
+see more you know what to do and feel
+free to leave a comment thank you so
+much have a good day

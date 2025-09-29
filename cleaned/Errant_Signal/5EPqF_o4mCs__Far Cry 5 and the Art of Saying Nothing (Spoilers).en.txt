@@ -1,0 +1,601 @@
+the general critical consensus on far
+cry 5 is that like a lot of its Triple A
+peers it's committed to saying nothing
+this is unfortunately not an uncommon
+thing in the world of expensive temple
+game releases it's hard enough to get
+any game to say something coherent just
+getting it game out the door is
+challenging but to get mechanical design
+art direction writing level design and
+more all to move collectively towards a
+higher creative end is even more
+difficult but tent poles have the
+additional challenge of financial
+pressure if a game costs a hundred
+million dollars two hundred million two
+hundred and fifty million or more to
+make there's an incentive to avoid
+saying anything specific in order to
+ensure that they alienate as few
+potential customers as possible as the
+only way finances work on games as large
+as if the game is a blockbuster with
+everyone purchasing a copy the result is
+usually a sort of milquetoast cowardice
+to confront any of the topics the game
+skirts around bringing up which is a
+recurring pet peeve of mine
+see also Deus Ex mankind divided
+BioShock Infinite or watch dogs for
+examples of me ranting about this in Far
+Cry 5s case the attempts at controversy
+avoidance are obvious its cultists are
+vague cartoonish parodies that are light
+on specifics to avoid offense
+well obviously ambiguously Christian the
+game goes out of its way to avoid name
+dropping Jesus or any specific ideology
+or theology and instead focuses
+everything on Joseph's seed in a vague
+lowercase G God and his faith that holds
+us together
+and without it we are lost going so far
+as to have the cult leaders bring up
+Greek gods in order to make their point
+rather than rely on Scripture do you
+know what hubris arrogance before the
+gods the Greek side has a dangerous form
+of pride that invoke a goddess
+nemesis who would seek retribution their
+secession Airy position isn't motivated
+by paranoia or federal government
+overreach or how taxes are inherently
+theft they're just sort of incidentally
+secession Airy because they overthrew
+all the cops and bought up all the land
+they started buying up every fun for
+miles than the radio station not long
+after that they even had the [&nbsp;__&nbsp;]
+cops their own sovereign religious state
+built right here under our noses they're
+a cult but the kind that uses mind
+controlled juice rather than the kind
+that actually exists they're a nonsense
+amalgamation of signs and symbols that
+imply relevance to David Koresh and
+sovereign citizens movements and the
+rise of right-wing extremism but
+actually reflect none of them in any
+meaningful or substantive way
+consequently the game isn't the scathing
+takedown of angry alt-right Americana
+that a lot of people thought it would be
+for every step the game takes towards
+criticizing those targets it takes
+exactly one step back leaving it as a
+sort of carbon neutral flavorless but
+really fun good time just some emergent
+comedy and heart pounding action in the
+great American outdoors
+but I don't know if it's that simple
+a lot of effort was clearly expended
+trying to avoid stepping on toes
+throughout the game so I kind of wanted
+to look under the hood and see how they
+try to pull that trick off and indeed
+whether they did pull that trick off and
+for a point of comparison I'm going to
+do what every obnoxious video game
+critic does when talking about the Far
+Cry series and use far cry 2 as a point
+of reference not because it's my
+favorite game in the franchise although
+it easily is but because I think that
+unlike Far Cry 5 far cry 2 is definitely
+interested in expressing a world view
+even if it does so and potentially
+awkward or heavy-handed ways
+superficially at least far cry 5 and far
+cry 2 have a lot in common both are open
+world first-person shooters set in an
+exotic wilderness both almost never
+break from that first-person perspective
+both encourage coming up with your own
+solutions to the problems you face
+through creative use of firearms in your
+environment both have vehicles and a
+progression system tied mostly to perks
+and new weapons both encourage hilarious
+emergent events in combat and both focus
+on quixotic eccentric demagogues who
+leave messages for you from afar you
+know there's a book I read a long time
+ago just don't think about it every day
+the house fenders 10 life out here the
+book talks about myth and what motivates
+them simple really a living being seeks
+above all else to discharge a strength
+help us will to power nothing else
+matters I claim to be a perfect man
+but I saw what was coming and I chose to
+add to lead
+because society is broken
+and the only way forward
+just go pack my things once were from a
+distance that you games sit easily next
+to each other in a series for more so
+than the original Far Cry and any of the
+games that followed it up but it's when
+you dig down into the nuts and bolts
+implementation of the gameplay that a
+degree of intentionality starts to
+assert itself in Far Cry twos play that
+is simply missing from Far Cry 5 as a
+one-off example Far Cry 2 has semi
+destructible shacks made from sheet
+metal that bullets have a tendency to
+penetrate and that can be blown apart by
+cars or explosions making most of the
+obvious cover impermanent and flimsy
+there's the occasional solid stone wall
+Iraq you can use but because most of the
+missions and checkpoints are full of
+thin walled structures it becomes really
+hard to hide from incoming fire or
+vehicles far cry 5 has some of this on
+occasion
+but mostly it has bulletproof trees
+bulletproof furniture bulletproof walls
+bulletproof crates if you can put a
+physical object between you and your
+enemy odds are cover is going to be
+ensured I was actually able to avoid a
+snipers fire by hiding behind a
+chain-link fence with a tarp draped over
+it
+and that minor change and how cover is
+handled encapsulates much of the
+philosophical differences between these
+two games far cry 2 is a game about
+entropy and decay a game about the best
+laid plans of mice and men about a
+nihilistic take on the human compulsion
+to combat about the fallout from
+conflict and how it stretches far beyond
+the obvious targets before I get ahead
+of myself though I should also probably
+note that far cry 2 is not deep and its
+most complicated it's a parable about
+the uncontrollable flames war and the
+collateral damage it tends to cause it's
+a nihilistic depressing bedtime story
+for 25 year old nerds in 2008 as deep a
+game about the gun and blood diamond
+trades as the snitches is about 1960s
+racism but it does have a position on
+these things that it expresses through
+its mechanics so in Far Cry 2 places you
+in combat situations where cover isn't
+really good and enemies can deal damage
+unseen it's emphasizing that angle of
+chaos and if battles never fully being
+in your control it sells its tone and
+thematics through its play far cry 5 on
+the other hand emphasizes player
+empowerment if you see cover its cover
+and that more than anything else is the
+trick again and again you'll see this
+pattern repeat in almost any instance
+where the designers could choose between
+empowering the player or having their
+mechanics do something interesting that
+might say something they went with the
+option that indulged the player in
+escapist fantasy rather than convey a
+concept in a lot of ways it's like what
+we saw happen in Dead Rising for what
+we're mechanical staples that drove the
+work and gave it its identity and
+worldview could also be seen as
+frustrating to some players cutting them
+out made the game more enjoyable in an
+immediate and superficial sense it
+refocuses the game on being whatever the
+player wants it to be but it abdicates
+the developer from any responsibility to
+define anything but a core Kombat loop
+and maybe some tertiary side missions
+consequently while Far Cry 5 might be
+more immediately engaging it's play is
+less meaningful because the interesting
+choices and challenges were removed in
+favor of never upsetting players of
+always granting you power and authority
+for another example consider fire the
+untamed elements the oldest of man's
+mysteries giver of warmth destroyer
+forests far cry is known for having fire
+fire propagation was sort of a big
+gimmick mechanic in Far Cry 2 it was the
+big technological hook that was sold as
+a golly-gee thing and
+been included in every Far Cry game
+since because it became a franchise
+defining mechanic kind of like parkour
+and Assassin's Creed or an intense sense
+of buyer's remorse in the Star Wars
+Battlefront games but as time has gone
+on I feel like it's been used less and
+less effectively like it's included now
+because it's just a requirement for any
+Far Cry game to have fire propagation
+tech but it only shows up when you use a
+flamethrower or Molotov cocktail or
+incendiary rounds and that's about it
+like in Far Cry 5 it shows up when you
+the player perform an action that would
+cause fire in the universe intentionally
+and occasionally when you bring a plane
+down or encounter a flamethrower enemy
+or maybe hit a stray red barrel or
+whatever it doesn't even really show up
+that often in car explosions
+it turns fire into more of a cool
+aesthetic choice than a system you have
+to regularly contend with but in Far Cry
+2 fire is framed is a wild and
+uncontrollable force cropping up all
+over and tricky ways that are difficult
+to predict like when you fire Rockets
+not only does the impact site of the
+rocket itself light the ground on fire
+but when you launch a rocket the area
+directly behind you catches on fire if
+there's any fuel to burn so you'll often
+find yourself surprised in the heat of
+battle when in a panic you fire a rocket
+and then turn around to face an inferno
+cars taking heavy damage tend to catch
+fire which in turn can propagate to the
+surrounding environment and so too can
+just about any random explosion
+oh and pressurized canisters fly every
+which way before exploding potentially
+igniting the ground in areas you can't
+predict til it explodes and there are
+propane tanks that explode but also set
+the surrounding environment to flame all
+of these things are in copious supply
+around the various areas the game asks
+you to do missions while fire was a
+concern once or twice in Far Cry 5 for
+me fire is a constant threat in Far Cry
+2 and this is maybe a more minor point
+but those mission areas are far more
+claustrophobic in Far Cry 2 from Far Cry
+3 on the enemy Forge you need to take
+over our smallish and open facilitating
+any number of approaches from any angle
+and a lot of the story missions take
+place in military bunkers and other
+places where fire doesn't really matter
+for our Cry 2 asks that you have to
+drive to the middle of say a refueling
+station or an airport or a junkyard and
+that might only have one or two vectors
+of approach this doesn't mean that
+stealth is way more tacked on and
+vestigial in Far Cry 2 which yeah but it
+also means you're constantly in the
+thick of fights you often only escape by
+the skin of your teeth after things go
+horrendous ly awry in Far Cry 5 with its
+emphasis on player empowerment it's
+trivial to just take out the alarms from
+afar with a sniper rifle and then take
+out the remainder of the guards however
+you want
+it's about player choice and expression
+through whatever means of horrendous
+death you want to inflict on people
+there's a whole host of little mechanics
+I could go into that show this idea in
+Far Cry 2 weapons degrade and jam
+providing an emergent element of panic
+but also reminding you that these are
+secondhand guns
+imported from still other wars which the
+jackal is quick to point out when did
+you get the Wet Ones it's a romantic
+notion that they all came out of the
+Soviet Union after the collapse that was
+a windfall back in 89 maybe through 91
+but that's all over I move weapons I
+profit from circulation you get a
+ceasefire in Liberia both sides disarm
+you think this like 2000 tons of guns no
+they sell them to me i resell them
+wherever the next war is starting throw
+some Soviet guards from 1980 night
+that's about half the response they come
+from old European armies after they
+abandon their colonies in the 60s and
+70s you know French guns dutch belgiam
+so some of these cars are very old have
+been sold bought and sold repeatedly
+enough biodegradable aw there's the oft
+maligned malaria mechanic a sickness
+that the player-character has come down
+with and will at random points the game
+including in the middle of combat hit
+you with a bout of nausea that you need
+pills to recover from when enemies go
+down sometimes they are really down and
+will continue to shoot you while
+clutching their wounds respawning
+outposts a recurring complaint about far
+cry 2 also showed the futility of your
+actions every time you clear an area out
+more soldiers just keep coming the point
+is that in Far Cry 2 there are forces
+that are bigger than you forces that you
+can try to account for but will foil
+your plans regardless you are not
+entirely in control your fights are
+messy there's a ton of collateral damage
+and none of it amounts to very much the
+omnipresent threat of fire in its
+unpredictable spread second or third
+handguns that constantly Jam malaria
+clouding your vision the flimsy cover
+and the arbitrary and ever shifting
+respawning enemies you're tasked with
+taking out all contribute to that it's a
+game about entropy and decay a game
+about how conflict has victims you can't
+predict it's a game with a dour view on
+human nature but deeply rooted in the
+way we ignore the consequences of our
+actions and it tells a lot of that story
+through its mechanics far cry 5 isn't
+really interested in any of that it
+doesn't want to be a game about fighting
+an actual secessionist religious cold
+because it doesn't want to make
+grandiose statements about the rules of
+religion or race or class in America and
+it definitely doesn't want to talk about
+how those concepts feed into some of the
+country's collective ills it's a game
+whose mechanics are entirely about
+making you feel like a cool shooty
+person and it hopes it can skirt by
+using those ideas as set-dressing
+while having a good time so does far cry
+5 managed to be a sign field of games a
+game about nothing well no it turns out
+the game isn't about nothing it might
+not have a lot of the intentionally
+design mechanics of Far Cry 2
+but what mechanics does Far Cry 5 have
+it has fly-fishing from a dock with a
+cooler full of beer or the deck of your
+own pleasure craft speaking of pleasure
+craft it has purchasable vehicles from
+jet skis the ATVs too big
+trucks to fishing boats to helicopters
+you can use to view the mountains from
+on high this game lets you collect paint
+and ride around in them as you will
+it has side missions where you race
+through fiery rings in a classic
+American muscle car with the Stars and
+Stripes surrounding you as a callback to
+stuntman like Evel Knievel it is hunting
+hunting bears hunting deer skunks
+turkeys you name it it has hiking and
+rappelling and parachuting I would argue
+that far cry 5 is in a lot of ways a
+celebration of Montaigne Ian mountain
+life but not the real thing because that
+would involve looking at the actual
+politics history and lived realities of
+the region instead it's the Coors Rocky
+Mountain beer ad an American built Ford
+Tough commercial view of what it means
+to be an outdoorsy Montaigne Ian a
+vacation package plus shootie bits
+and those shootie bits are executed with
+fancy guns that never Jam never degrade
+and are customisable with different
+paint jobs and accessories the game
+fetishizes firearms not as the tools of
+a corrupt trade or a death bringing
+product of arms dealers like in Far Cry
+2 but as a fashion accessory not
+everyone in the game is armed but so
+many are that the population feels less
+like local community members and more
+like an occupying militia nice work
+getting rid of those cultists might be
+it could help me with something else
+balls I knows we got people to protect
+finally someone I can depend on citizens
+and your outposts will praise the Second
+Amendment as you swing in and try out
+the fancy gun the game just unlocked
+this time it was a golden shotgun ooh
+none of the ludecke criticism of guns
+remain from Far Cry 2 just the fun
+shooty bits and as a result the game
+kind of embraces guns and gun culture in
+a way far cry 2 didn't even though
+they're both shooters the game has also
+brought back the buddy system from Far
+Cry 2 allowing people to come save you
+if you get downed in Far Cry 2 it was
+set up to reveal that they weren't
+really your buddies when you flip to
+work with the jackal at the end you have
+to fight and kill them they are paid
+mercenaries after all and you can go
+from buddy to target because someone
+paid them to shoot you in Far Cry 5 it's
+mostly to give you a second health bar
+in a pinch as well as to pick which of
+nine ways you want to emphasize your
+gameplay again it's more about player
+empowerment than it is about making a
+point Far Cry 5 also lets you hire
+locals as backup happy to lend a helping
+hand they don't have any of the special
+abilities of the nine unique super
+friends but they can't help shoot
+Peggy's in a pinch every for takeover
+involves everyday people coming and
+tearing down the symbols of Peggy's and
+putting up good old-fashioned American
+flags
+any NPC might alert you to a new mission
+or weapons cache and random hunters will
+trade goods and arms with you
+it creates an intimacy not with
+individuals but with the population it
+paints this idea of a sort of
+hard-working blue-collar America that's
+got a scrappy can-do attitude but it's
+just caught up in all this cult nonsense
+and because of all this far cry 5 ends
+up framing its conflict as one between
+the beer commercial idea of real
+Americans and these twisted monsters
+that use brain controlled juice and kill
+indiscriminately and are just cartoons
+nothing says far cry 5 more to me than
+this scene that involves three campers
+next to two dead bodies presumably
+killed by them there's a dancing couple
+and another seated playing music and the
+couple have military-grade rifle slung
+over their backs and wear t-shirts with
+American flag patterns one of which is a
+skull the scene with its dissonant
+images of peace and violence death and
+life mundanity and murder would surely
+be a piece of parody in any other
+context
+don't you
+tell me where but here it's played
+straight a quiet intimate moment where
+you get to see the common folks being
+themselves guns death Americana and all
+it ended for me when faith appeared
+disappeared in some and some angels at
+which point everyone started shooting
+their guns and wolf bit my leg because
+far cry
+but the idea that the game thought it
+was being sweet and intimate with that
+image really haunted me that scene
+cemented what to me far cry 5 is
+ultimately about the game condemns the
+Peggy's as murderous cultists but
+advocates for something of a prepper
+light lifestyle not full-on hunker down
+in a bunker prepper but prepper adjacent
+it's a game about how cool guns are
+a game about the real America being lost
+and needing to recapture it by force we
+fought for this we fought for this good
+free feeling a game about a local cop
+doing what federal government won't or
+can't a game whose perspective is that
+living in a bunker is probably overkill
+but having a bunker is maybe a good idea
+a game where the good guy is torture
+enemies through electrocution and it
+doesn't go remarked upon because that's
+what you do to your enemies when I
+joined the army I heard torture stories
+you get put in an enemy chair and
+pressed for answers Intel that's one
+thing not a whole lot of them get a kick
+out of seeing you squirm they do it
+because they have to finally it's a game
+that through its endings suggests that
+the best way to face the angry
+secessionist religious death cult next
+door is to turn a blind eye to it leave
+them in peace and nothing happens
+force them to change and you are
+responsible for the violence that
+follows the player either falls victim
+to their mind-control or witnesses the
+apocalypse either way you lose and they
+win and it's framed as your fault
+countless people have been killed and it
+is your fault
+when you can realize that every problem
+cannot be solved
+the nihilistic fatalism of far cry 2 is
+ending stemmed from a bitter distaste
+for conflict in the face of its
+inevitability given human nature far cry
+fives empty nihilism just suggests that
+while the cult was wrong you were also
+kind of wrong to interfere anyways they
+weren't violent until you force their
+hand and they were either right about
+the apocalypse and in a way kind of
+prescient in preparing or you get your
+comeuppance for interfering by being
+forced to attack your friends because
+brain control juice this is a lazy trope
+late and I asked you to be violent and
+you were jerk what does that say about
+you haha style video game gotcha that is
+just entirely too common these days but
+it can also be read as an argument that
+you maybe should mind your own business
+and let folks believe as they will
+regardless of the harm it may cause
+others it's really not subtle the way
+the game suggests the most important
+thing you could do is ignore David
+Koresh a sovereign citizen types no
+matter what you first came here I gave
+you the choice to walk away
+you chose not to
+face of God I'm making you that offering
+one last time and yeah there's something
+mildly ironic about a game some people
+were excited to see critique the extreme
+right that tries so hard to say nothing
+it ends up embracing center-right
+politics but just because it's politics
+are potentially disagreeable doesn't
+mean it's saying nothing and we ignore
+that at our peril and to be clear I'm
+not saying the game is bad because it's
+politics our right-leaning you can
+respond to the games politics for
+however you will it's not like I can
+rake Far Cry 5 across the coals for
+making shooting things fun after I've
+praised its software for doing the same
+thing in multiple videos what I am
+saying is it's bad to suggest the game
+has no political perspective because it
+doesn't try to tackle its most obvious
+targets far cry 5 doesn't have a view
+from nowhere it's not a completely
+vacuous nothing even though it's clear
+it wants to be that with how much it
+pulls its punches on its subject matter
+but by focusing on empty surface level
+player empowerment and refusing to take
+a stance on anything either through
+narrative or gameplay far cry fives more
+incidental ideas come to define the
+game's worldview

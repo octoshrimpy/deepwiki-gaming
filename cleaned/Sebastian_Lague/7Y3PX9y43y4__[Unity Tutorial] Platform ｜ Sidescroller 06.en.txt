@@ -1,0 +1,432 @@
+hi guys welcome at last to part six so
+today we're going to be taking a look at
+implementing a wall jumping mechanic um
+so the first thing you need to do if
+you're uh using the model that I've
+provided is um just to go into the
+description and download the updated
+file and then open up your model and
+press shift F1 navigate to wherever the
+new file is saved go into it into
+actions and import the new animation
+called wall hold alternatively you can
+just make it yourself um you just split
+the view and go into the dope sheet
+action
+editor um scroll down here you can see
+there's just a very simple onef frame
+animation with the character just in
+this sort of um pose just sort of
+grabbing onto the wall um and you can
+just press the the F over here just to
+make sure that this animation gets saved
+and you can press command s to save and
+now we can close this
+file and wait a moment for Unity to
+import and now in the animations tab
+over here of this model we're going to
+add a new
+animation and going to select wall holds
+as the source and we can just hit
+apply so now in our animator which you
+can get to just by double clicking the
+uh player animator controller here and
+uh over here we're going to create a new
+parameter a wol called
+um we can call it wall hold I guess um
+so that will be the state before the
+wall jump is initiated as they're just
+sort of grabbing onto the wall um and
+we're going to create a well we're going
+to drag in this animation over
+here and um we're going to transition
+from
+jumping to wall hold if wall hold is
+oops not sliding if wall hold is true
+and uh from wall hold we're going to
+transition to
+Jumping if um wall hold is false and
+jumping is true so that will be the wall
+jump part of it and we're going to
+transition from wall hold to
+movement if
+um if W holding is
+false and uh if jumping is Al false so
+in other words if we just sort of slid
+down the side of the wall and and hit
+the ground again then we don't want to
+play the jumping animation we want to go
+straight back to our movement blend tree
+and
+um if we go into a wall jump um from
+from a state which isn't jumping so for
+example if you're high up and you walk
+off something and you're falling we
+currently don't have a a falling
+animation state so for now we're just
+staying in the movement when we walk off
+something but we still want to be able
+to transition into wall hold so from
+here we can also go straight to wall
+hold if that is true Okay so we've got
+our animation blend tree completely set
+up for this part um now I'm me just save
+we can go into our scene here
+um and let's see what we're going to do
+first um the S blade we're going to just
+turn it into a prefab just by dragging
+it into our prefabs folder and now we
+can just delete it get it out of our
+way um so now we need to do a bit of
+scripting work so it's going to Mono
+develop and uh we're going to work first
+in the player physics script so we're
+going to want a public pool but we don't
+want this to appear in the inspector so
+we can just use hide in inspector and
+it's a public bu called can wall hold
+and that will be true if um collisions
+are detected on either the left or right
+of the player so in our move you can see
+we've got these check collisions left
+and right and uh that's this block of
+code
+here now um we actually only want this
+to
+uh to run if Delta X is not equal to not
+so in other words if there's no movement
+left or right then we don't want to be
+checking for collisions left and right
+um that's essentially what that is um
+now also we want to just up here we want
+to say Can wall hold is equal to false
+because we're going to be checking if
+it's true every frame so we can just
+initially set it to false so that all
+other cases are C right at the beginning
+here now in the the actual raycast part
+we can just say if hit do cider do tag
+is equal to wall jump and this is
+something we'll set up in a moment
+then
+um then can wall hold is equal to
+True okay and now in the player
+controller we are going
+to just go down um you can see we've got
+this line of code here well this block
+actually which is if player physics.
+grounded and right at the bottom of that
+we want to say else so this is if the
+player is not touching the ground in
+other words they're jumping or falling
+um then we want to say
+if I apologize if you can care all the
+motorbikes going past it's really quite
+noisy today um if player physics do can
+wall hold
+then we want to
+say wall
+holding equals true and wall holding is
+a variable we'll set up right now we'll
+go into our states and say private oops
+private bull oh God my typing's off
+today private bull wall holding okay and
+from
+here we're also going to say oops where
+are we we're going to say
+animator do
+setb wall
+hold and we want to oops we want to set
+that to
+True okay and
+this only needs to be executed I guess
+if not wall holding
+um all right now let's go into unity and
+just set up those tags quickly um or
+rather that tag
+um let's create a
+cube and just scale this up a nice
+lot
+um just put it over
+here and this is going to have a tag
+called wool
+jump or wo jump I can't remember what I
+named it hold on if we go into player
+physics said jump yes that makes more
+sense um so wall jump and we're going to
+apply the tag right here and uh we're
+going to just duplicate this with
+command
+D and uh let's let's just add the S
+blade material to this for now just to
+differentiate it from these cubes in the
+background um
+so with our player here when we jump
+okay sorry these also need to have the
+layer collisions of course so that our
+raycast detects
+them so now when we jump into them we're
+getting um this wall holding animation
+played of course we want some way for it
+to um to stop playing at some point um
+so in the player
+controller we're going to say right here
+in the um if play physics Stu
+grounded um we'll say if wall
+holding then wall holding equals
+false and animator do
+setable wall hold also false because of
+course if we're wall holding but we're
+actually touching the ground then we
+might as well just be standing so that's
+what that's
+doing and uh now if we go in here and
+play
+we can see that if uh if we jump onto
+this wall and slide down the animation
+will stop
+playing now we still have a few problems
+we need to sort out the first is just
+that we're sliding down this wall much
+too fast you know we're we're holding on
+so we want it to be a really gradual
+slide down other words if we jump and
+then uh change direction you see um well
+that looks ridiculous so we actually
+want to see that once you're holding on
+um if you I'm moving in the other
+direction you'll keep holding on um
+until you jump or decide to slide down
+so
+over in the player controller script um
+we've got this little bit of code here
+where where we're setting the amount to
+move and then we're calling player
+physics um and telling it to move that
+amount so between where we're setting
+amount to move dox and where we're
+applying the gravity um we're going to
+say if wall
+holding
+then
+um then we want to set the amount to
+move dox to
+zero and uh
+if not uh hold on how do want to do this
+we want to say um what we're trying to
+achieve is
+that
+um if the player is holding the down key
+then they'll slide slide down the wall
+um as if normal gravity is being applied
+otherwise if they're not holding down
+the down key then um just this little
+bit of gravity will be applied each
+frame
+so if um input do get axis
+RW
+vertical
+um if that is equal to
+-1 rather if it's not equal
+to1
+then um we're going
+to set amount to move. Y to zero and
+then uh instead of this gravity
+accumulating um over time because it's
+minus equals um it will just be starting
+from from zero each time and we'll get
+this sort of slow slide down so let's
+see how this is working if we jump in
+here and I change direction okay so we
+still got to change this um so that he
+doesn't rotate but uh at least he's not
+moving Off the Wall now and also we've
+got this very nice slow slide down and
+if I press the down key you can see that
+he goes at um normal speed down
+again um so that's looking good but of
+course we want to change the rotation
+issue so um over here we have a little
+bit of code saying face
+Direction and uh we said if move
+direction is not equal to not and now
+we'll add in a little something where we
+say
+and not wall holding so if you're wall
+holding then you can't change
+direction just like this no longer
+changing direction okay
+now the problem is once we're holding on
+to the wall we can't jump anymore so we
+need to fix
+that um and the way we're going to do
+that
+is let's see we're going to take our
+jump input which is currently inside the
+if player physics stock grounded block
+which makes sense but um we actually
+want it now
+to run even outside of
+that so we'll we'll just move it up
+above that and uh we'll
+see
+this can run if player physics. grounded
+or that's the um double straight line
+thing is which is shift
+um shift what shift forward
+slash
+um
+and so it's if player physics are
+grounded
+or um if wall
+holding that's when we will be able to
+to
+jump and
+um if we are wall
+holding
+then we
+uh we want to first of all no longer be
+wall holding because we're actually wall
+jumping now so wall holding equals
+false and um we want to change the
+animation Boolean to reflect that change
+so animator do setb wall
+hold is now
+false and uh let's see if that's working
+at
+all so if we
+oops okay so um all of a sudden we have
+no jumping functionality at all um
+that's not intended let's
+see okay so I guess the problem is that
+we're setting amount to move umy to jump
+height but then we're still grounded so
+we just we're just getting it reset back
+to zero again so that's easy enough to
+fix we'll just shift this all the way
+down below this block of
+code just over
+here um make sure you don't put it in
+the L statement because we want this to
+able to execute even if
+we're even if we are grounded um so now
+let's see if this is
+working so yes we can jump
+again and we can still wall jump and
+look at that we
+can jump up this wall and we
+can sort of jump from either side that's
+good but they're obviously a few things
+that need to be ironed out um
+so let's see what is the first thing
+that needs to be ironed out um here it
+is if we cuz we've got the sort of
+acceleration thing going um which is
+giving us a bit of slidy movement which
+I quite like um as you change Direction
+you don't suddenly just start moving in
+the other direction you've got this bit
+of aate slide however this does have the
+result that um let me just make this
+full screen if even though we're um
+facing
+or rather um the rays are not
+necessarily being cast in the direction
+we're facing so if we jump this way then
+suddenly turn um the Rays were still
+hitting against this uh this wall here
+so what we're going to do is we're going
+to create a
+variable a oops caps lock off private um
+float called move Direction
+X and uh we're going to set move
+Direction X we can just set it um over
+here by the input we'll say move
+Direction X is equal
+to um input. get axis for all
+horizontal um and we can just now
+replace all instances of get AIS for
+horizontal with move Direction X so
+let's just you can see we actually
+created a temporary variable that is
+doing kind of the same thing but um this
+was local to um to this block of C of
+code so we want to make it Global
+um move Direction X what else can we
+replace um over here this needs to be
+moved Direction
+X and I think that's everything so what
+we're going to be doing with this move
+Direction X is uh passing it in to the
+play physics. Move method you'll just
+add comma and move Direction X now if we
+just go over to the player physics move
+method um handy trick if you don't know
+um if you have a name of some function
+or variable um if you just select it and
+press command y it will jump over to the
+script and show you exactly where that's
+located
+um just another example example of that
+if I select Delta Y and press command y
+it will show me what was instantiated up
+here I find that very useful um so this
+move method is taking in a vector 2 move
+amount and now it's also taking in a
+move Direction X which of course is a
+float
+um now what we want to do
+here um in this if statement we want to
+say this is only
+true
+if Delta
+X let's
+see we'll say if the
+sign of Delta
+X is equal
+to the sign of um move Direction
+X so if the direction that um is being
+applied is the same as the um sort of
+Target direction if that makes any sense
+then um then we can wall hold so now
+that should get rid of the
+um uh errors double click um that needs
+to be move Direction
+X
+okay is that all the errors you have for
+me yes now if we
+run
+um as you can see we're no longer having
+this this problem here if we change
+direction here then uh it won't consider
+that wall holding
+but okay so we also can't wall hold
+anymore
+um H troubleshooting time let's
+see I'm an
+idiot
+uh sorry about that um
+um let us delete that debug.log
+statement and
+uh change this from
+sign to uh
+sign we don't want our trig function we
+want to know if it's negative or
+positive sorry about that that was um
+was exceedingly
+dumb uh all right let's see how things
+are going now um h I want my camera
+zoomed out a little bit actually I'm
+going to change it to like
+that okay so we can grab onto the wall
+we can jump from either side we can jump
+up and grab on whenever we
+want and we slowly slide down unless we
+press down in which case we accelerate
+down
+it's not perfect but
+um I think for now it's going to do so
+thank you very much for watching part
+six and uh I hope to see you again in uh
+part seven
+cheers

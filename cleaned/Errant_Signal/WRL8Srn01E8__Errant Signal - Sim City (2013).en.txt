@@ -1,0 +1,384 @@
+when designing games it's typically
+important to know what your overall
+goals are whether it's a specific tone
+or a style of challenge or a thematic
+idea you want to explore it can help
+refine your approach to building up your
+game systems this is doubly true for any
+sort of simulation game since they're
+typically based on real world systems
+you have to be really careful about
+cutting away systems people expect to
+see or simplifying behaviors people
+would just assume to operate a certain
+way the ability to focus design
+decisions around a goal can help ground
+simulations less they become simulations
+in the sense that Goat Simulator is a
+simulation of being a
+goat
+delicates to that end the original Sim
+City's goal feels educational though
+perhaps more for its developer than its
+audience while developing raid on
+bungling Bay Will Wright famously found
+playing with the level editor more fun
+than the game itself he had also
+developed a newfound interest in urban
+planning having read The Works of
+Professor J Wright Forester in the late
+' 50s Forester at the time a professor
+of electrical and computer engineering
+had tried to build systemic models of
+Corporations to help them better manage
+themselves and in the 60s he had moved
+on to applying the same techniques to
+cities and urban planning so wri with a
+newfound interest in City Planning and
+level editing began experiments that
+would become Sim City the resulting game
+sort of reflected a consumer approach
+system very Loosely adapted from bits of
+Foresters work it wasn't an accurate
+model of the role of mayor or even
+municipal government but rather the
+forces that WR and by proxy Forester
+thought controlled City growth demand
+for housing for jobs tax rates zoning
+laws traffic electrical networks Etc if
+civilization views everything from the
+perspective of state power Sim City
+views everything through the lens of
+those Dynamic systems and tries to
+educate the player on the rough
+approximation of those forces without
+having them worry about the actual math
+behind any of it and that Focus resulted
+in a game that was at once expressive
+and educational of course that was 1989
+Flash Forward 24 years to 2013 the last
+Sim City game had come out a decade ago
+and while over the years Sim City has
+added complexity to its simulations
+introducing things like pollution and
+garbage collection the core values have
+been the same incremental improvements
+aside at a certain point you're teaching
+the same lesson about the same half
+reinvented model of City growth and
+Decay meanwhile the genre that Sim City
+had inadvertently created had spawned
+games and focused on looking at cities
+from the perspective of traffic
+dictatorships in the Caribbean sci-fi
+takes on City management RPG takes on
+City management even City management
+games about heaven and hell going back
+to the well for a straightup
+reproduction of the old Forester
+influenced model of pure Urban Dynamic
+systems wasn't going to cut it it was
+time for something new the question was
+what and that is where Sim City 2013's
+problems began Sim City 2013 never seems
+to settle on that one big idea that
+singular Focus to drive its design
+instead it sort of juggles around
+several ideas each one sort of in
+ongoing conflict with the others the
+most controversial decision of course
+was to make the game online only there's
+been lots of discussion about whether
+this was done in some half-hearted
+attempt to combat piracy but regardless
+of whether that's true the high level
+game really does seem to be designed to
+focus on cooperative and collaborative
+city building which isn't even that far
+out there Sim City 4 experimented with
+breaking large Maps down into a series
+of interconnecting cities and this seems
+like it would be a natural outgrowth in
+that direction imagine being in charge
+of the Region's Metropolis where your
+middle managers come in from the suburbs
+that are run by your friend and the
+policies he enacts in his City might
+have direct impacts on your businesses
+downtown or maybe your friends could
+build a major industrial center that
+slowly drains industrial demand from the
+other parts of the region forcing them
+to focus on alternative economic engines
+like tourism on paper it actually sounds
+kind of neat a multiplayer mode in Sim
+City that allows for an analysis of not
+just how forces Drive City growth but
+how different cities and those forces
+interact with each other but it doesn't
+really work like that mostly because
+there's not really any reason for your
+friends to join you the connection
+between you and other players is pretty
+weak for example it's not quite clear
+how other cities are simulated as you
+play you'll get notifications when they
+automatically send a spare police car or
+firet truck your way but they're not
+really being actively simulated
+alongside your game it's an online only
+game mode that lets you play next to
+each other but not really together you
+don't share city building
+responsibilities you can't establish a
+council that sets Regional laws or tax
+rates there aren't any complex resource
+or border disputes to really be had in
+fact your primary means of communication
+and interaction with other Mayors is the
+region wall a Facebook style feed that
+lists Regional events and lets Mayors
+leave each other messages and it's
+damning that when you go to the regional
+view to get advice the game often tells
+you to use the region wall to just ask
+other players to do things seriously
+like the whole game is built on an
+online only multiplayer mode where the
+multiplayer interaction is predicated on
+just leaving notes for other players who
+are since the games public by default
+likely just randos to help you out out
+of the kindness of their hearts by say
+zoning low density residential because
+you need unskilled labor it's an online
+only game that features an asynchronous
+approach to multiplayer that offers
+little to know player-to-player
+interaction and no real incentive to
+work together and make no mistake you
+are supposed to be working together
+because another of Sim City 2013's
+design goals are to gamify Sim City a
+bit Sim City has long been criticized
+for its lack of traditional system
+Mastery wind State driven Play It's
+supposedly one of the reasons that
+Wright had trouble publishing the game
+for a few years way back in the 80s Sim
+City 2013 takes it upon itself to fix
+this as well as align players in a
+region to a common goal by means of the
+regional great works you know major
+Metropolitan airports a space shuttle
+launching pad an archology or a solar
+farm to provide cheap power to the
+region they're not a wind State per se
+but they function as an implicit wind
+state by being a region-wide goal they
+require a ton of money often require
+research from a major university that
+someone's going to have to build and
+often require materials that themselves
+require a business or trade heavy City
+to import or a mining City to extract
+from the earth it's really difficult for
+one city alone to build a great work and
+so it typically falls upon the region to
+work together if they want to reap the
+rewards so great works become a sort of
+de facto win state especially for newly
+formed regions that have none of them
+but when you have a multiplayer mode
+built on Post-it notes being used to
+facilitate this big complicated Tech
+Tree and resource requirement list the
+coordination just isn't there unless
+you're doing it yourself one wonders how
+they expected a public server full of
+strangers each trying to build the
+biggest city in the region to work
+together towards these goals great works
+feel too optional to invest in but too
+big to tackle yourself and it's not just
+a loose-knit multiplayer where they've
+tried to add more structure citizens in
+town will occasionally ask the player to
+complete specific challenges sometimes
+for a reward this amounts to having
+quests in the middle of a Sim City game
+and yeah that doesn't work some of them
+are straight up tutorial helpers letting
+you know you can modify buildings which
+you know whatever of the rest half of
+them are simply requests to build a
+thing so your quest is just waiting
+until you have the money and then
+plopping down the thing the other half
+don't really require you to do anything
+making sure that garbage gets collected
+from a party or that your fire trucks
+respond in a timely manner is more or
+less just asking you to put your faith
+in the infrastructure you've built
+cities are just too static to make the
+short quests engage the player directly
+meanwhile the game tries to avoid longer
+or more impactful quests like say
+switching exclusively to wind power
+because that might ask players to go
+against what they actually want to do
+with their City after all Sim City has
+always encouraged player expression by
+its open-ended nature from remaking your
+hometown to christening local landmarks
+to renaming your local sports team the
+game has always been about building your
+city whatever that means and Sim City
+2013 tries to recapture this a bit
+there's a mayor mansion that you can
+customize after having high approval
+ratings for a while sort of like the
+throne room in Civilization and there
+are also random aesthetic features you
+can change on the buildings like the
+placement of signs and flag poles and
+while I sincerely appreciate the effort
+it just just feel so inconsequential the
+flare worn by TGI Friday's workers is a
+more meaningful expression of self than
+where you plop each prefab upgrade which
+by the way for the Mansion have to be
+unlocked in a specific order so it's
+even less interesting than you think but
+it's not just that the existing creative
+Outlets are mediocre it's that the game
+is newly restricted in ways the previous
+titles weren't for example you can't
+terraform the land so you're stuck with
+the geography of pre-chosen plots if you
+do want to rebuild your hometown I hope
+its geography is shaped and scaled to
+one of the prefabs the game comes with
+otherwise
+eh worse where Sim City 4 offered a
+variety of interconnected plots of
+varying size there is exactly one size
+super tiny really you can fill this map
+in about an hour or so of play the size
+is so small that cities are forced to
+specialize not because of player choice
+or economic or systemic pressures but
+because there simply isn't enough room
+to dedicate cities to more than one or
+two goals large projects like
+universities or airports or theme parks
+take up a tremendous percentage of your
+map and choke out opportunities for
+other growth but hey you can always just
+leave passive aggressive notes for other
+Mayors if you need stuff right that tiny
+City size is a direct consequence of Sim
+City 2013's final design goal what Maxis
+has dubbed the agents paths zones model
+of simulating the city basically all
+resources that need to move about the
+city cars electricity water sewage Etc
+are represented as agents that move
+along a path in this case the roads
+zones alongside the path that is the
+buildings will generate or consume
+agents of different kinds depending on
+their needs so for example a power plant
+will release electricity agents that
+will flow along the road looking for the
+nearest building in need of power as the
+agents pass over each node they lose a
+little electricity until they are
+consumed Water Works much the same way
+here you can see how one building is
+thirsty after a shortage and is slowly
+consuming agents to get back to full
+stock this same system plus or minus
+some Transit rules drives people to and
+from work sewage to treatment plants and
+students to school and the result is not
+ideal first as a system for simulating
+traffic it's it's just bad people have
+found issues where agents will get stuck
+with no ability to turn around and no
+real Target to push them forward others
+have seen issues stemming from the
+algorithm taking the shortest route
+spatially even if it's congested and
+full of traffic rather than taking
+longer open roads they even had to
+stagger the opening of businesses just
+to keep the rush hour cluster to a
+minimum this issue is largely unseen in
+densely populated cities built on grids
+which leads one to think that they built
+and tested this model to support a
+specific City type rather than a robust
+and general solution to the problem
+second while this approach to simulation
+can be hypnotically beautiful to watch
+as traffic flows through the arteries of
+your city it's extraordinarily taxing on
+your Hardware once you start reaching
+the upper bounds of agent numbers which
+is why the city sizes are so small
+frankly I'm not sure what we get out of
+the agents path zones model that a more
+performant abstract approximation of
+these resources wouldn't give us it's
+the worst sort of simulation CPU
+intensive yet completely Divergent from
+reality and not in a way that generates
+interesting scenarios or makes us
+rethink our assumptions about how to
+build roads or distribute Power and
+Water it feels like the goal was
+emergent behaviors because all the
+agents travel along the roads they all
+could theoretically interact giving you
+the idea to say build a school on one
+part of town so School Bus traffic goes
+against rush hour traffic rather than
+contributing to it but the effects are
+so small that players lose perceivable
+consequence hey a call back as to what
+placing objects one place or another are
+going to do to traffic
+patterns look taken individually these
+design goals aren't necessarily bad I
+like expressive play and Cooperative
+multiplayer and experimental
+simulational models and system Mastery
+driven play but none of them are the
+core of this Sim City and thus none of
+them got the focus they needed to really
+shine worse all of these ideas work
+against each other creativity is
+undercut by City size and the
+multiplayers request that you work
+together instead of doing your own thing
+the multiplayer is undercut by the game
+focusing so much on simulated agents
+that it can't facilitate meaningful
+interaction between cities ities the
+agent stuff doesn't work with the
+creative City layouts and make some of
+the in-game quests feel like a roll of
+the dice and the resulting City model is
+so static that it really doesn't
+facilitate a lot of win state driven
+play even in the short-term quests
+because the game lacks a singular Focus
+Sim City 2013 is a game where systems
+work badly alone and work worse together
+and holy crap that's 2,300 words on how
+broken the systems are and we haven't
+even broached what Sim City says about
+well cities this this may have to be a
+two-parter to be continued

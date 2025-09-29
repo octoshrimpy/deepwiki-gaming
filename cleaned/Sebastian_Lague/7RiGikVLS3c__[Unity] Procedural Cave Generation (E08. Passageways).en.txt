@@ -1,0 +1,259 @@
+hi everyone welcome to episode 8 so in
+the last few episodes we've been
+creating a system to figure out the
+start and end points of uh the sort of
+passages in the map and we've been
+displaying those passages with simple
+debug lines so in this episode we
+actually want to replace those debug
+lines with the actual passages now as
+you know our map is essentially a grid
+of tiles Each of which can be on or off
+meaning that it's a wall or it's not a
+wall so if we have a line representing
+our passageway all we need to do is to
+figure out which tiles lie beneath that
+line so that we can turn those into
+non-wall
+tiles now to begin with we need to find
+the equation for our line so we can do
+this first of all by looking at the
+change in X and change in y over the
+length of the line so uh if our line
+ends up in Block four on the xaxis and
+starts in Block zero it will give us a
+changent X or Delta x equal to 4 - 0
+which of course is 4 and we we can do
+the same thing for Delta y that will be
+equal to 1 - 0 which is 1 and we can now
+write the gradient of our line as Delta
+y over Del X which in this case is 1
+over 4 and as you probably heard the
+equation for a straight line is simply
+the gradient multiplied by the x value
+plus uh some value for the Y intercept
+which I'll just call C so our line can
+be expressed as y = 1 4 * X which of
+course is just X over 4 plus Z so we can
+just leave that out so using this we're
+now able for each value of x to plot the
+corresponding y value um which is all
+very well but we need to constrain this
+to our grid so what we really want to
+say is that the actual value for y only
+increases once this y value passes a
+certain threshold namely the the sort of
+point between zero and one which of
+course is a half so we could say that y
+increases
+if our gradient Delta y over Delta X
+multiplied by
+X plus a half is greater than or equal
+to 1 now to simplify this we could
+multiply everything through by Delta Rex
+to get uh Delta y * X Plus Delta Rex / 2
+is greater than or equal to Delta XX so
+this is what we're going to be using in
+our algorithm and the algorithm is going
+to run something like this we'll start
+off by defining a value called GA which
+stands for gradient accumulation and
+this is equal to Delta X over 2 so
+that's this uh value over here and then
+we enter a loop inside of the loop we
+say Okay X increments by one so each
+step we've got X
+incrementing and uh each step we're
+increasing greater
+accumulation by Delta y so instead of
+multiplying Delta y by X we're just
+adding Delta y each time that X
+increases which is kind of the same
+thing and then we're saying if gradient
+accumulation is greater than or equal to
+Delta Rex this part then we want to
+increase our actual y value so that's
+when this would jump from here
+up to here and we will then
+subtract Delta Rex from gradient
+accumulation so that this uh whole
+process can start
+again now of course this algorithm is
+currently assuming a bunch of things
+like for example that Delta X is greater
+than Delta y if we had a steep line such
+as this one then uh of course we
+wouldn't want to be increasing X each
+frame but rather decreasing y each step
+and having X be the one that is
+increased uh using this gradient
+accumulation which of course changes all
+of the other things Delta Rex here would
+become Delta y Delta y becomes Delta Rex
+uh everything swaps around in these
+cases so that's all stuff that we'll
+have to of course think about when we
+are implementing it into the code but I
+hope this little Preamble has made
+things a little bit clearer so without
+any further delay let us begin
+programming okay so inside of the map
+generator script I'm going to go down to
+the create passage method and just below
+that I'm going to create a method called
+get line which returns a list of
+coordinates for each point in the line
+and this method will take in two
+coordinates a starting point for the
+line and an end point for the line and
+let's begin just by creating this list
+of coordinates to store the line in so
+that's equal to a new list of
+coordinates and let's say in X is equal
+to our starting tile X and in Y is equal
+to our starting tile y now let's figure
+out our Delta X and Delta y so int DX
+equal 2. tile x minus from tile X and
+similarly Delta Y is equal to 2. tile y
+minus from. tile
+y now assuming for the moment that Delta
+re is greater than or equal to Delta y
+then as I was demonstrating earlier ins
+of the loop we're going to want to
+increment X each step now whether we
+increment it positively or negatively of
+course depends on the sign of Delta Rex
+so let's create an INT step which is
+just the value uh by which we're going
+to increment X each step so we want this
+to be either negative 1 or positive 1 so
+we'll just set it equal to math F do s
+with a G of Delta Rex and uh this
+function returns a float so I'm actually
+just going to use the math do sign
+function so I don't have to bother with
+casting it to an integer um and then we
+also want a value for our gradient step
+so that's the step where our y value
+changes once again assuming that Delta
+Rex is greater than Delta y so this will
+be equal to
+the S of Delta
+y okay now let us actually date int
+longest is equal
+to the absolute value of delta Rex and
+int shortest is equal to
+the absolute value of delta
+y now if longest is in fact less than
+shortest then uh we know that they're
+inverted so we want to sort of flag that
+fact so up here let's create a bull
+inverted equal to false and we can say
+inverted is in true and we then want to
+say longest is actually equal to the
+absolute value of delta Y and
+shortest is equal to the absolute value
+of delta re and then instead of uh
+instead of incrementing X each step
+we'll be incrementing y each step
+so we'll say step is equal to the S of
+Delta Y and we'll be incrementing Delta
+X in the gradient step so gradient step
+will be equal to the sign of Delta
+XX okay so now let's define our integer
+gradient
+accumulation and as I explained this
+will be the longest over two well it was
+Delta re over two in my demonstration
+but uh since this is now sort of
+accommodating the fact that Delta y
+could be greater than Delta X we will
+make it work for both cases by just
+saying longest over two and then we'll
+have our Loop for in I equals
+not I less than longest
+i++ so we want to start off by adding to
+the line the current Point that's a new
+coordinate using X and Y and then if we
+have
+inverted then we want to say y+ equals
+step
+otherwise X plus equals
+step and uh we want to of course
+increase gradient
+accumulation by the
+shortest and if
+gradient accumulation is greater than or
+equal to
+longest then we want to say once again
+if
+inverted then X increases by the
+gradient
+step otherwise y increases by the
+gradient step and finally we say
+gradient accumulation minus equals long
+and at the end of all of this we return
+our line so to quickly show our
+algorithm in action I have just created
+this uh little grid where I can click on
+two tiles and it just connects it up
+using our getline method and uh you can
+see that the lines are all very nice and
+so All That Remains to be done now is to
+use this in our create passage method to
+actually form the
+passageways okay so let's go up to the
+create passage method and create a list
+of coordinates for our line This is
+equal to get line and we'll pass in tile
+a and tile
+B and we want to go through each of the
+coordinates in this line and be able to
+specify some radius to uh draw each
+point in the passage so let's create a
+little method void whoops draw Circle
+and we take in a coordinate C and an
+integer for the radius I want to do a
+little for Loop 4 in X = to negative
+radius while X is less than or equal to
+radius we increment X and let's just
+copy this for the Y value just rename X
+to
+Y and now
+uh we'll say
+if X2 +
+y^2 is less than or equal to our radius
+squar in other words it's inside of the
+circle then we want to create an integer
+real X for the actual point that we're
+drawing so that will be coordinate do
+tile x + x and in real y = to
+coordinate. tile y + y now we want to
+check if these are inside of the map so
+we can say if and we can use our in map
+range method just pass in real X and
+real
+y if they're inside of the map then we
+simply want to say map real X real Y is
+equal to
+zero and I think I'm just going to
+rename real X to draw X and real y to
+draw y all right so now we just need to
+go through each of the coordinates in
+our line so for each cward C in
+line we want to say draw Circle we'll
+pass in C and we'll pass in a radius
+probably just use one and let's go into
+unity and run this and hope it
+works cool we've got passageways isn't
+that exciting uh let's see what happens
+if we uh bump up the radius to two
+predictably we've got bigger
+passageways and uh just interested to
+see what it would look like if we really
+make the radius quite
+big yeah looks interesting Okay cool so
+that's the end of episode 8 uh please
+leave a comment if there's anything
+you'd like to see covered in future
+episodes until then cheers

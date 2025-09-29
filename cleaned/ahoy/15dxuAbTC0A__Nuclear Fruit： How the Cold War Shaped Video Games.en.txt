@@ -1,0 +1,1480 @@
+they say knowledge is power and this is
+seldom more true than in
+war to know your enemy plans and deny
+them the same privilege is to stack odds
+in your
+favor military cryptography has a
+history as long as any signal core from
+the simple ciphers used by the Ancients
+to more complex electromechanical
+devices of the 20th
+century one such machine was the German
+Enigma it resembles an over-engineered
+typewriter but the encryption it
+provided for the Nazis proved tough to
+break PL text is passed through a
+scrambled pathway a series of rotors set
+to a secret configuration each
+day orders locations or Mission details
+could all be safely transmitted over
+radio with no fear of
+interception without knowing the
+machine's State translating a coded
+message back into a readable form would
+have been almost
+impossible
+almost its complexity was such that mere
+Manpower could not solve it within any
+reasonable time to crack the code would
+require a Mechanical Mind
+instead the first successes in cracking
+Enigma belong to the Polish Cipher
+Bureau but much of the wartime glory is
+attributed to one
+man the brilliant mind of Alan
+choring known for his pioneering work in
+the emerging field of computer science
+he found himself at Britain's
+codebreaking Center at bedley
+Park it was here that he and his team
+achieved The Impossible a machine was
+made that could unravel the German
+ciphers leaving their private plans laid
+bare no doubt the efforts spent breaking
+Enigma saved lives and shortened the war
+a secret success that shaped the Allied
+Victory the world would never be quite
+the same after
+1945 nuclear punctuation marked the
+start of the Modern
+Age the computers roll in war had only
+just
+begun many of us have grown up with
+video
+games the video games grew up during the
+Cold
+War this is a story about how the Modern
+Age took shape and how new technology
+and political tension gave rise to the
+games we play
+today from mechanical mines to the
+pursuit of other
+worlds huge nuclear arsenals and their
+alarming
+potential video games and War
+have more in common than you
+think the aftermath of World War II saw
+Europe in Ruins and two new superpowers
+emerged instead of the old the Soviet
+Union and the United
+States former allies left standing in a
+divided World Rife with paranoia and
+Espionage an inevit struggle for power
+had just
+begun having proven their wartime worth
+computers found their way into an
+academic setting governments were Keen
+to invest in technology lest they be
+left
+behind shorings work on anigma was
+shrouded in secrecy and so he quietly
+resumed his role in Computing
+research with no codes left to break he
+instead sought an answer to a question
+that has dogged the minds of
+philosophers and Engineers alike
+can machines
+think Jing's approach to artificial
+intelligence was a pragmatic one a
+convincing opponent need not think like
+a human only behave like
+one he devised a method to evaluate AI
+ability a blind test in which a neutral
+party poses questions to both their
+computer and human participant in an
+attempt to discern which is
+which he called it an IM ation game but
+we know it better as the choring
+test the game aail between machine in
+mind the Mechanical Turk was a Marvel of
+a machine built by Hungarian engineer
+Baron Wulf gang Von kemplin a formidable
+opponent this metal man best flesh With
+A Clockwork
+efficiency it was all a fake of course
+but the idea of an automate on opponent
+a thinking
+machine was
+fascinating artificial intelligence is a
+natural application for a game like
+chess albe it a very challenging one
+simulating a chess board is easy 64
+squares 32 pieces 16 for each of the two
+players implementing the rules is a
+little trickier but still feasible on
+early
+machines grids and rules are concrete
+logical a natural fit for a computer's
+memory more difficult is a simulation of
+not just the game board but an
+opponent the game grows in complexity as
+it's played decisions strategy hundreds
+of possible moves compound into
+trillions in just a few
+turns the first chess playing programs
+appeared in an academic setting alen
+shuring wrote One during during his time
+at the University of
+Manchester dubbed turbo champ it started
+life as an algorithm without a computer
+a theoretical implementation only but a
+working one
+nonetheless in 1951 Christopher sty
+developed a program to play the simpler
+game of
+drafts and derric Prince implemented a
+practical chess algorithm that could
+solve ma in 2
+problems computers of this era were slow
+to taking minutes or hours to deliberate
+all available
+permutations but these early programs
+seed the seed for later AI routines
+including those that found their way
+into video
+games hunt the wus was originally
+written in the basic programming
+language in
+1972 and was later adapted for a number
+of other
+platforms the premise is straightforward
+you are in a labyrinth comprising
+multiple Chambers one of which is
+occupied by a
+monster as the title of the game implies
+you must navigate The Maze avoiding
+hazards such as Bottomless Pits and bats
+and hunt the
+wus the catch is that you must do it by
+smell alone if you stumble into the
+monster it's game
+over instead you must fire your arrows
+blindly into an adjacent chamber if you
+strike the Beast you win but if you
+don't the Wampus will
+move a very simple program but from its
+few lines of code emerge a virtual
+adversary governed by Simple Rules yet
+affording an interesting challenge to
+the
+player 1980s Pac-Man was a hugely
+popular arcade title and much of its
+appeal stems from its character the
+yellow circle section was the star but
+the four ghosts who chase him were each
+given names and a different
+Behavior All operate under three
+different modes Chase scatter and
+frightened the latter limited to a brief
+duration after a power pel is
+collected scatter mode sends each of the
+ghosts to a separate corner and occurs
+at preset times during a
+level by default the ghosts will chase
+Pac-Man and it's this mode where the
+individual AI routines start to make the
+game
+interesting the Red Ghost also known as
+Blinky is the most aggressive making a
+beline directly for Pac-Man's position
+and speeding up as dots are
+consumed pinky attempts to Ambush the
+player targeting the position four
+squares ahead of Pac-Man's direction of
+travel light blue Ghost Inky has the
+most complex targeting seeking the tile
+opposite the red ghost's position
+relative to
+Pacman effectively a penser maneuver
+designed to trap the
+player finally the orange ghost Clyde
+will Target Pac-Man
+directly until he gets too close in
+which case he'll Retreat to his maze
+Corner
+instead these four independent AIS give
+each of the ghosts their own
+behavior and by extension their own
+personality today computer opponents are
+a little more developed far from perfect
+but still capable of some surprisingly
+human
+Maneuvers they perform best in games
+with a rigid rule set with discrete
+turns scaling from the simplest such as
+the perfectly solved Tic-Tac toe to the
+greater scope of grand strategy games
+a computer opponent can prove formidable
+to play against but a human player can
+exploit an AI player's predictability to
+their own
+Advantage some games feature more
+adaptive
+intelligence shaping their own
+algorithms based on previous input
+allowing for growth over time and the
+potential to overcome previously failed
+objectives however such techniques are
+difficult to implement and done with
+potentially unwanted side
+effects there's nothing worse than a
+neurotic
+machine years and years similarly
+challenging is passing natural language
+computers struggle to understand English
+much less compose a cogent
+response this is fatally apparent in
+early text Adventures only a sanctioned
+list of keywords are permitted and
+attempting to interact with characters
+in any way outside these bounds it's
+often met with
+disappointment real-time decision-
+making is an essential part of
+firstperson Shooters with reactive
+enemies more satisfying to kill than
+static
+targets smaller touches like when the
+monsters fight each other in Doom can be
+quite effective a reaction to unexpected
+circumstances and a break from
+relentlessly targeting the
+player the radio chatter of the enemy
+soldiers and halflife gives an insight
+into their mind and while such a stream
+of Consciousness isn't entirely
+realistic it is nonetheless satisfying
+to hear their panic when you toss a
+grenade in their
+Direction like Pac-Man's ghosts
+diversity in the enemies you face can
+make for more interesting
+battles the varied makeup of the
+Covenant in Halo helps communicate
+expected
+Behavior the smaller grunts are tough in
+larger groups when led by an elite but
+decapitate their command and they'll
+disperse rendering them less
+effective even the star war Elites can
+be broken get too close and they might
+reposition a contrast to the Relentless
+assault more Mindless enemies might
+offer AI remains an emerging field and
+there are many challenges left to
+overcome but within the context of games
+the ability to provide a simple opponent
+is very
+valuable the best AI is invisible the
+illusion of intelligence only breaks
+down when an opponent does something
+stupid without it single player games
+would be a hollow experience no
+challenge no
+surprise no real
+opposition silicon versus flesh Man
+versus
+machine in 1997 IBM's deep blue a
+supercomputer was able to best chess
+Grandmaster Gary Casper
+off this was the first time a world
+champion was defeated by a computer
+under regular time restraint and it
+wouldn't be the
+last upon its Victory deep blue ranked
+upon the fastest machines on the planet
+but today you can find a similar amount
+of number crunching power in your
+pocket with the right application
+artificial intelligence is
+smart and it's only going to get
+smarter the impact of the work churing
+did cannot be
+understated he defined the very essence
+of
+computing considered how they might
+think and proved their military
+worth his death a tragedy
+his
+treatment and
+embarrassment as one war ended another
+began a power vacuum fueled by paranoia
+two Nations found themselves
+perpendicular American individualism
+versus Soviet
+collectivism blue versus
+red
+US versus them
+postwar America was
+peaceful a strong economy funed in more
+modern conveniences than ever before an
+Endless Summer captured in Kodak Chrome
+Beauty space travel was the reserve of
+sci-fi idle dreams of Distant
+Worlds project Vanguard was the closest
+America had to a space program t Ted
+with getting a satellite in
+orbit its schedule was relatively
+unhurried until a rude
+awakening the starting pistol of the
+space H had a strange report commencing
+not with a
+bang but with a
+beep in October
+1957 the Soviet Union launched Sputnik 1
+into orbit the very first artificial
+satellite
+there wasn't much to look at a silver
+sphere with four trailing antenna a
+little over half a meter in
+diameter but it was the first man-made
+object to pierce the
+sky if anyone had any doubts about
+Soviet
+capability the evidence was
+overhead its radio transmitter emitted a
+steady beep as it orbited the earth a
+simple message broadcast to all
+the Space Race had
+begun the sputnick crisis triggered a
+massive technology investment within
+America ordained by President
+Eisenhower science budgets bloomed and
+new initiatives were born such as the
+advanced research projects agency or
+arpa who would later be responsible for
+the precursor to the
+internet the same year space agency NASA
+was founded with one simple mission to
+rest space superiority from the
+Soviets the Red's momentum carried them
+to a number of space
+firsts Leica in 1957 the first dog in
+orbit Luna 2 in
+1959 the first spacecraft to reach the
+moon in
+1961 Yuri Gagarin the first man in space
+in the Soviet Cod of arms a final goal
+line was drawn one that would prove the
+culmination of the Space Age proposed in
+JFK's 1962 speech we choose to go Cho to
+go to the Moon do the other things not
+because they are easy but American
+progress kicked into a high gear
+billions of dollars poured into
+education and no expense spared on
+technology computers were now an
+essential part of Academia and a new
+generation of programmers could get a
+grips with these
+machines many early games spawned in an
+academic setting a fertile mix of bright
+mind and accessible
+Hardware space war was a product of this
+hacker culture at MIT in
+1962 a two-player game played on the
+circular CRT display of a DEC
+pdp1 a mini computer which which cost
+the equivalent of nearly $1 million
+today its gameplay was simple two ships
+the needle and the wedge embroiled in a
+space dog
+fight a star in the center of the
+display complicates things with its
+gravitational pull altering the
+trajectory of anything passing
+nearby avoid crashing into the star
+projectiles or your opponent and land a
+successful shop to win
+space war was an oncampus hit proving
+popular with those able to play it but
+the high cost of the hardware prohibited
+any commercial
+exploitation nevertheless the game was
+particularly influential a prototype for
+future arcade
+games meanwhile time was
+ticking the Apollo Project's first
+launch was in
+1966 testing the the Saturn rocket
+needed for a Luna
+Mission 1968 Apollo 7 the first man test
+of the
+platform Apollo 8 the first manned
+flight to the
+Moon every Mission a step closer to the
+goal every delay an invitation for the
+Soviets to slip
+ahead July
+1969 Apollo
+11 after years of planning it was time
+to shoot for the
+moon one small step for man one giant
+leap for
+mankind in 1950 9% of American homes had
+a television by
+1962 it was
+90% a rapid transformation from rare
+luxury to True mass
+media an estimated half a billion people
+worldwide witnessed the moonlandings
+live 14% of the world's population at
+the
+time space was firmly lodged in the
+public
+Consciousness it was around this time
+that the very first coin operated arcade
+machines began to appear a chance to
+take video games outside their academic
+setting and rake in a few coins in the
+process
+the first was a game from Stanford
+University named Galaxy game a clone of
+the earlier space War running on a PDP
+1120 mini
+Compu it was popular but with only one
+machine its impact was
+limited a mass-- produced game was
+needed computer space was the first yet
+another version of space War brought to
+Market by Nolan Bushnell and Ted Dabney
+some 1,500 units were sold although
+computer space proved too complex to be
+a real Commercial
+Success while the general public might
+have been fascinated with new technology
+few had any experience with video
+games bushnel and DB's next game in 1972
+would Fair much better as would their
+company
+Atari Pong is a definitive video game
+the first two really break into public
+View and proof that there was a market
+for this new form of
+entertainment it wasn't space themed but
+it was definitely Space Age and by
+emulating a familiar sport pong was far
+more accessible than any other video
+game that came
+before its instructions were distilled
+into three simple lines deposit quarter
+ball will serve automatically avoid
+missing ball for high
+score around 35,000 arcade units were
+sold with countless more clones and Home
+console versions designed for domestic
+televisions sold by the hundreds of
+thousands Atari became a household name
+and video games a permanent cultural
+artifact as arcades started to flourish
+this space age sentiment was perfectly
+encapsulated on film by the 1977 release
+of Star
+Wars a translation of the recent space
+Mania into a fictional realm and a
+runaway success that shaped pop culture
+for years to
+come this renewed interest in sci-fi
+sparked a golden age of the arcade with
+more advanced Hardware offering a wide
+variety of
+games space or sci-fi themed cabinets
+were incred incredibly popular early on
+with games like 1978 Space Invaders an
+alternative amongst dwindling interest
+in pong
+clones space shooter Mups were the next
+big thing the empty background of space
+perfect for the Spartan Graphics of the
+age and with high scorel single player
+gameplay
+asteroids lunar lander
+galaxian
+Defender these games def the Golden Age
+of the
+arcades a heady Space Age mix of an
+Apollo Afterglow and Star Wars fantasy
+Yahoo you're all space will forever
+remain a part of Gaming's
+Roots exploration is a major theme of
+space games a satisfaction of the desire
+to travel to Worlds beyond our own and a
+bridge to span the seemingly
+insurmountable gap between the
+Stars Elite from 1984 is the perfect
+example of the sort of Freedom such a
+game can
+offer it kickstarted the space Trader
+genre just you your ship and A Cargo Bay
+full of interstellar
+profit a chance to retail Tales of
+pirates on a new
+frontier and a surprisingly comfortable
+seat at the helm of your
+craft some titles seek to inspire the
+same sense of drama and danger of the
+real space
+race games like buzz aldrin's race into
+space serve as an educational means to
+convey the difficulties of a lunar
+Landing even the light-hearted challenge
+of running your own Kerbal Space Program
+is fraught with
+danger the cold vacuum of the cosmos is
+an unforgiving
+Place simply reaching outer space is one
+challenge to forge a world a new is
+another
+entirely the colonization of space is a
+common sci-fi extension of strategy
+games what better place to explore
+expand
+exploit and
+exterminate a chance to fix the faults
+of the old world but all the violent
+baggage that mankind insists on carrying
+leads to an inevitable descent into face
+War a longing for an investment lost a
+chance to imagine Humanity free from its
+cradle free from Petty dispute but
+fraught with challeng a
+new even after all these years there's
+something magical about
+space a certain hope an aspiration for
+the future a transcendental leap to a
+new era for mankind
+we might have been born too early to
+explore the
+universe but we can still
+dream the pursuit of space is a noble
+goal it grants new technology a greater
+understanding of our universe and a
+chance to extend our reach to the
+Stars however a more Insidious side of
+humanity lurks in the shadows of
+progress the embodiment of war and a
+currency of
+Peace nuclear weapons unlock the
+explosive power of the atom
+pound-for-pound a potential a million
+times greater than
+TNT a destructive force that can strike
+Terror into even the most powerful
+Nation a secret struggle for superiority
+which would Define the decades ahead
+the first nuclear weapons were designed
+to be delivered by aircraft by dropping
+the payload directly on the
+target a b29 super Fortress named Inola
+gay embarked on an historical Mission
+the first atomic bomb used in war 1945
+Hiroshima it's hard to keep something so
+loud a secret and so America's time as
+sole nuclear power was
+short the Soviets tested their first
+lightning in
+1949 in the standoff that followed
+strategic bombers were the Agents of
+Destruction massive long rrange craft
+like the tupv t95 and B52 strata
+Fortress bearing the fate of the world
+on their
+frame aircraft were the most visible
+aspect of the tensions between two
+Nations and the missions flown the
+closest approach to Conventional War
+it wasn't just bombers Cold War sky saw
+a menagerie of exotic birds intensitive
+sorties of all
+kinds from spy planes like the U2 and
+SR71 Blackbird to scrambled a
+superiority
+Fighters flight simulators have long
+been used to train Pilots with scale
+simulakra far less expensive than
+risking A real
+plane amateur flight simulations made an
+appearance shortly after the rise of the
+8-Bit home machines with aeronautical
+enthusiasts seeking to emulate the
+thrill of aerial
+combat they vary in realism with some
+titles taking authenticity very
+seriously and others seeking simpler
+action Centric
+gameplay the Soviet Mig 31 caused quite
+a stir in the West in the late '70s with
+claims of a new super fighter faster
+than anything else and capable of
+intercepting cruise
+missiles this Panic was reflected in
+1982 film Firefox along with its tie-in
+game on laser
+dis even more popular was 1986's Top Gun
+with dog fighting migs a backdrop to
+fighter pilot
+drama it too spawned a number of video
+games to cash in on its name and it
+likely influenced sega's After Burner
+released in
+1987 not a particular clearly realistic
+simulator but the impressive scaling
+Graphics imposing cabinet and non-stop
+action made for a memorable arcade
+experience the most pressing threat of
+the Cold War wasn't delivered by
+airplane however but instead a
+self-propelled means able to Target
+anywhere on the globe and nearly
+impossible to
+intercept intercontinental ballistic
+missiles or
+icbms a Sinister side effect of
+developing Rockets able to travel to
+space it was the Soviets who devised the
+first in
+1957 the R7
+SEMA this was the same platform that
+launched Sputnik but rather than
+reaching for the Stars its nuclear
+payload was aimed squarely at American
+Shores in the United States naturally
+this caused a bit of a stir and the US
+quickly developed a similar platform in
+response the sm65
+atlas total Annihilation anywhere on
+Earth delivered in 30 minutes or
+less while the Space Race stole the
+Limelight the real struggle was behind
+the scenes a failure to keep Pace with
+the soviet's nuclear Arsenal might be to
+seed superpower
+status ballistic calculations have been
+a necessity since the earliest days of
+artillery the sooner you can calculate a
+projectile's trajectory and thus its
+point of impact the more likely you are
+to strike your
+target pre-calculated tables with the
+go-to means in the early 20th century
+but as computer technology took off
+their ability to rapidly crunch numbers
+meant that they soon played an
+instrumental
+role nuclear missiles are no exception
+and the machines used in the 1950s to
+calculate their path were typically
+analog
+computers reliant on variable voltage
+instead of discret digital
+bits these machines could simulate basic
+physical
+scenarios and this ability gave yield to
+a very early video game example tennis
+for
+two like an early version of pong the
+game is a two-player rendition of tennis
+with the ball shuttling back and forth
+between the
+players one of the first games ever to
+use a graphical display it was created
+as an attraction for visitors to the
+Brook Haven National
+Laboratory technology designed to
+deliver destruction instead co-opted for
+peaceful
+play SS to plow shares Doom to
+Delight the threat of missiles raining
+from the sky was present for most of the
+Cold War and as nuclear arsenals swelled
+rapidly throughout the 1960s their use
+seemed
+inevitable atari's Missile Command
+perfectly encapsulates the fear with an
+endless onslaught of missiles headed
+towards an unwitting
+population you are tasked with their
+destruction by means of interception
+with counter missiles careful placement
+required to make sure all threats are
+blocked should a missile slip through
+your defenses one of the six cities at
+the bottom of the screen might be hit
+and permanently
+destroyed Missile Command is unusual in
+its defensive approach rather than the
+conventional shoot them up
+formula while the mechanics are parallel
+shooting becomes more about saving
+yourself than destroying an
+opponent this is mirrored in real life
+with the Strategic Defense Initiative or
+SDI program sometimes known as Star
+Wars it was an attempt to build a
+defensive Shield against these Soviet
+missile
+a means to diffuse mutually assured
+destruction and to tilt the scales in
+favor of the
+West the technology required was a tall
+order and an impermeable Shield would
+have required Decades of research by
+which time newer missiles capable of
+bypassing it might have left the project
+moot like with Missile Command it was a
+futile effort the missiles keep coming
+in ever greater numbers until all your
+cities are destroyed and there's not
+left to
+save such is the nature of nuclear
+war tensions reached a crisis point in
+1962 when the Soviets broke at a deal
+with Cuba to host their nuclear
+missiles this placed them a mere 90 M
+from Florida and granted a distinct
+advantage in First Strike
+capability the Cuban Missile Crisis saw
+the world on knife edge and is probably
+the moment closest to midnight the world
+on the brink of its Doom with all that
+nuclear war a button press
+away thankfully it was resolved via
+diplomacy the Soviets withdrew their
+missiles in exchange for the
+dismantlement of American missiles in
+turkey and an agreement to stay out of
+Cuba for all the potential of the atom
+it proves impotent through stal
+mate this futility is a common trait in
+the depiction of atomic weapons
+providing instant obliteration at your
+fingertips but inviting your opponent to
+deliver the same fate unto
+you such terrible weapons shape the
+balance of power an opponent without an
+equal ability to respond forced to
+capitulate leaving an oligarchy of
+nuclear States left to battle for
+superpower
+status
+with the prospect of a surprise
+decapitation a strike rendering a nation
+unable to respond the concept of second
+strike capability has the potential to
+upset the
+balance a secret Fleet of submarines
+each capable of launching multiple
+nuclear missiles and each instructed to
+retaliate should the enemy take
+action perhaps you could eliminate every
+last missile silo but can you be sure if
+dest destroying every single
+submarine retaining the ability to
+strike in retaliation serves as a very
+potent deterrent and renders any First
+Strike strategy almost untenable in the
+Miss in the
+almost mutually assured destruction is
+an odd sort of
+equilibrium who would dare launch the
+first missile who would dare
+disarm the only viable option is to
+match your opponent to do otherwise
+might invite the
+apocalypse as technology evolves so too
+will the balance of power with neither
+side seeking destruction nor prepared to
+back down there's another one the power
+of nuclear weapons all but denies their
+use but mandates an atomic quiver ready
+for immediate
+dispatch a power so compelling even
+Gandhi himself might not
+resist there is an art to this political
+game of chicken the de balance needed to
+stay close to the edge without falling
+in they call it brinksmanship
+it takes nerves of Steel but you can
+exploit your Enemy's Fear to gain
+political
+concessions treaties disarmament or
+currying public
+favor however even the strongest
+leadership is subject to chance and the
+most terrifying thing about nuclear war
+might not be a deliberate
+act what if someone made a
+mistake in 1983 the Soviet early warning
+system detected the launch of an
+American
+ICBM retaliation was poised for
+immediate
+dispatch it was a false alarm a
+malfunction but only the Judgment of a
+single man prevented the
+Counterattack the event wasn't made
+public until the 199 90 s but the
+potential for a nuclear false alarm was
+the subject of 1983 film war
+games it was a fusion of Cold War fear
+and the rising popularity of video games
+a young Matthew Brodrick hacks into a
+military computer and unwittingly starts
+a training exercise in the belief that
+it was just a
+game truly we live in a fragile world
+with Armageddon hanging by a thread and
+where a single mistake
+invites
+destruction the fate of the world
+subject to a slip of a
+button how about a nice game of
+chess an unwinable War a futile Pursuit
+the only winning move not to
+play the Ultimate Weapon at Mankind's
+disposal and the first of our Creations
+that might prove our
+undoing nuclear weapon might be a
+currency of
+Peace but what a terrible
+price for all the fear nuclear weapons
+instill we know little of their actual
+effect testing can reveal explosive
+yield and the dispersion of radioactive
+isotopes but the impact of nuclear war
+on society remains largely
+unknown Duck and Cover was the best
+advice on offer to civilians during the
+1950s there's not much else to be done
+in the face of a surprise
+attack safe to say the aftermath
+wouldn't be pretty scorched flesh and
+demolished homes but what about those
+who
+survive could Society
+rebuild and if so what would life be
+like after the
+apocalypse the first step towards
+survival is a well stocked fallout
+shelter an insurance policy for the
+American
+dream a sturdy Refuge underground will
+bear the brunt of an explosion and also
+provide a place to live until it's safe
+to
+emerge Fallout is perhaps the best loved
+series of games set in the
+post-apocalypse and their underground
+vaults underpin the
+story The smiling face of Vault booy
+sells voltech altruistic goal to save
+Humanity in the case of nuclear
+war however their true purpose is
+altogether more Sinister the vaults
+serve as an experiment on their human
+subjects Unbound by ethics and with
+scant regard for safety how's it
+nevertheless life in the vault is as
+comfortable as it gets for
+many but the warm confinement of the
+womb is no place to
+stay a rebirth is inevitable an
+emergence a a dream shattered a world
+transformed the death toll if it were
+able to be measured would rank in the
+millions beyond the realm of tragedy
+instead a grim
+statistic in nuclear strategy a million
+deaths are rolled into a rather Sinister
+concept Mega
+Death a post-war vision of tactics not
+designed to avert destruction only to
+mitigate it oh my God Earth left
+scorched by scores of artificial Suns
+robbed of its warmth by a g of
+radioactive
+Ash the onset of a nuclear winter a
+world left cold
+dead this resultant Wasteland is the
+stage for the
+post-apocalypse what few could survive
+between searing light toxic pollution
+and the resultant chaos life on Earth
+would be all but annihilated stay in
+your mass extinction the destruction of
+Agriculture the collapse of ecosystems
+and the entire planet left
+baren upon emerging in such a world the
+living might envy the
+dead it's no surprise that nuclear
+weapons are so feared the destruction
+they could wkak is the stuff of
+nightmares however the secondary
+radioactive consequences are more
+Insidious capable of invisibly
+destroying life from the inside
+out nuclear material is dispersed by
+atomic detonation into the upper
+atmosphere where the fine particles can
+be carried for thousands of miles by
+atmospheric currents before falling to
+Earth nuclear fallout can contaminate
+entire continents with poisonous
+Isotopes an exposure can lead to
+radiation sickness cancer and
+death the power of the atom has some
+lingering side effects not to mention
+terrible
+PR nuclear power was once the herald of
+a new atomic age but between bombs and
+Fallout it was never going to have it
+easy in the public
+eye accidents such as the sh disaster in
+1986 with the final control rolled in
+the
+sarcophagus with a catastrophic meltdown
+irradiating Millions resulting in
+countless cancer cases and directly
+costing the lives of at least 31 during
+the cleanup
+operation it is the single most severe
+accident in the history of atomic power
+soured the public perception of the
+entire nuclear industry for generations
+to come and rendered a parcel of land
+with a radius of 30 km unusable for the
+next 20,000
+years notably these stalker series is
+set in the zon surrounding the chobble
+nuclear power plant a territory torn by
+radioactive emission and strange
+anomalies this setting builds the game's
+atmosphere unrelentingly hostile Bleak
+fractured devoid of comfort sa for a few
+trading bolt holes and nomadic bands of
+stalkers drinking vka around a
+campfire its story drives you closer to
+the heart of the Zone where the Threat
+Level multiplies
+exponentially bands of soldiers
+grotesque mutants and some truly
+terrifying hazards that can't be seen
+with a naked
+eye the depiction of an invisible
+radioactive threat can be quite
+difficult its effects are not immediate
+and its appearance not distinctive
+attack dangerous material is sometimes
+marked with bright color and an ominous
+shine green like a radium glow the
+bright Hues of yellow cake or an
+otherworldly blue seen in cherenov
+radiation other times it's a more subtle
+unsettling effect static like noise a
+clinging fog or blurred
+vision audio qes are less variable and
+somewhat more realistic the soft
+clicking of a Gea counter marking
+discrete ionization with the pace
+picking up the closer you get to a
+radioactive
+Source however it's indicated the
+gameplay mechanics behind radiation
+mirror that of real
+life bad things will happen if you
+suffer Too much exposure so it's
+generally wise to move on as quickly as
+possible such is the nature of a nuclear
+Wasteland a hazardous place pockmarked
+with poisonous
+scars and yet the environment represents
+only a fraction of the
+danger for the Denis of the Wasteland
+survival means
+Scavenging picking clean civilization's
+corpse a new frontier A desperate world
+with scant relief fertile only for
+Humanity's worst
+traits from this Crucible emerges a
+polarized morality those seeking to
+rebuild versus chaotic agents of
+Destruction this dichotomy is the plot
+basis of Step King's The Stand but an
+exploration of righteousness and virtue
+is a common theme in post-apocalyptic
+fiction a mirror for the biblical idea
+of the end times the last judgment the
+world on the brink between salvation and
+Damnation culminating in a final battle
+of good versus evil
+life in the Wasteland is tough
+homesteads there are normally ramshackle
+rough F abodes cast together from
+salvaged
+materials clustered settlements form
+around natural resources or easily
+defensible
+positions built in a fashion aping
+former civilization with shops clinics
+bars a cruel pasti of the old world
+built on its
+bones still there remains a will to
+rebuild society and the desire to
+restore some aspect of civilization is
+often the driving force behind the
+story water electricity food weapons all
+such Commodities command a high price
+but come with commen at
+risk one of you as a new Society emerges
+so too does the need to defend it
+assemble a shining City and jealous eyes
+will look on from the
+Wilderness man's tribal nature is not so
+easily
+tamed as new settlements are built and
+groups coales factions unite under
+banners and
+ideals some seek the glory of the old
+world others wish to forge a new
+Empire some simply Revel in
+chaos with the veneer of civilization
+Stripped Away there is a regression to a
+more Primal state but this new dawn is
+destined for an all too familiar
+Sunset so it goes wandering a world in
+ruin is a deadly Pursuit a Lonesome Road
+a
+journey Mad Max is what happens when a
+road movie meets the end of the world a
+ribbon of asphalt torn through a
+desolate
+land its traversal mirrors the hardships
+faced in the story the distance traveled
+a reflection of a changed
+protagonist the perfect Avenue for a
+post-apocalyptic Tale the Wasteland is
+an anvil for Heroes to be
+forged for a subject so dark apocalyptic
+fiction seems surprisingly popular
+what's the appeal in the end times is
+there a dark desire in us to see our own
+destruction
+an end to all our problems or perhaps
+just a wish for a new
+beginning any game that explores
+Armageddon has to take a few liberties
+with reality but gently bending world
+events to fit fiction can paint a more
+believable
+backstory like slipping into another
+dimension an alternate history can help
+explain terrifying outcomes because of
+what if the Nazis developed nuclear
+weapons
+first what if North Korea invaded
+America exploring these questions
+results in a radically different world
+but one familiar real but for the grace
+of
+Fate not every apocalypse is brought
+about by nuclear weapons but when faced
+with a destroyed world the details
+rarely
+matter sometimes it's a bacteria a virus
+or a voodoo curse
+zombies are a common theme which lead to
+similar
+circumstances the collapse of society
+and a resultant struggle for
+survival invariably set amidst Urban
+Decay ruined buildings ransack for
+supplies tribal bands of survivors wary
+of Outsiders and the sustained knowing
+of a shambling
+threat The Walking Dead are the
+destruction of humanity made
+manifest a reminder of a selfish hunger
+in the hearts of all
+men similar themes of world destruction
+turn up in science fiction normally
+where a thinly veiled super weapon
+serves as an analog to the atom
+bomb in Gears of War we see the ruins of
+a human Colony torn asunder by orbital
+weapons cities of Ash that well familiar
+belong to another solar system all
+years the massive SC scale of space can
+magnify
+consequence nukes threaten destruction
+on a planetary scale but the Reapers
+from Mass Effect have Galactic
+consequences old mistakes in a new world
+a look to the Future can cast a new
+light on the past the end of the world
+makes for a great
+story true there are are few Happy
+Endings but when you start in the midst
+of hell what hope could there be
+even when faced with the greatest
+Testament to our
+sins man's nature will never
+yield destroy the
+world and we'll rebuild just to do it
+again it's kind of funny when you think
+about it Gallows humor with all our
+necks on the
+line in the middle of the 1980s the end
+of the Soviet Union was nigh Decades of
+conflict and a stagnant economy a change
+was needed and the glasnost policies of
+M Gorbachev began the
+process a move away from State
+censorship and the oppression of free
+speech and a realization that technology
+was starting to make the complete
+control of information
+impossible the miniaturization and cost
+reduction of microprocessors paved the
+way for the the rise of the micro
+computers in the late
+1970s these cheap 8bit machines had
+crude graphics and even cruder sound but
+it didn't matter for the first time
+computers were becoming commonplace in
+homes first found in the hands of
+hobbyists the earliest micros were sold
+in kit form but later products like the
+Apple 2 and Atari 8 bit range broke into
+Mass Market
+appeal many were bought with the intent
+of settling home accounts or working out
+of the office but invariably the most
+compelling feature was the
+games unlike consoles microcomputers
+were programmable with the right knowhow
+you had everything you needed to create
+your own software from
+scratch an invisible cottage industry
+emerged passionate individuals with a
+love of games and the Curiosity to
+master this new hardware
+the dawn of the bedroom
+programmer finally the means of video
+game production in the hands of the
+people with the widespread distribution
+of computers surprisingly popular games
+can spring from unexpected
+places the best known Soviet
+contribution to the interactive Arts was
+a game developed by Alexa pajitnov in
+1984 whilst working as an artificial
+intelligence researcher at the dored
+niten Computing Center in Moscow
+Tetris is a puzzle game based on the
+arrangement of falling tiles tetrominos
+comprising various Arrangements of four
+squares the game requires that you
+arrange a sequence of these tiles to
+form contiguous rows and upon successful
+assembly the lines disappear
+supplementing your score and granting
+more room to
+maneuver a surprisingly addictive game
+emerges from these simple rules and its
+early popularity led to Western
+Publishers clamoring for its license
+rights Tetris was the first
+entertainment software to be exported
+from the USSR to the west and how it was
+marketed is an interesting reflection of
+the attitude of the
+time the original game was quite Spartan
+a Texton monochrome display no music and
+nothing Superfluous to the
+gameplay however in the west the game's
+exotic origin was trumpeted at every
+turn
+festooned with a hammer and sickle faux
+cilc lettering Russian imagery from
+cosmonauts to the
+Kremlin and in the case of the game boy
+version a particularly catchy version of
+a Russian folk
+song it's this handheld version that
+helped to establish
+tetris'd play sessions of handheld
+play even today Tetris remains a popular
+title and you'd be hard pushed to find a
+platform that doesn't have its own
+version with their Universal
+availability the game from Beyond the
+Iron Curtain defied the odds and became
+one of the most important games in
+history from Russia with
+fun as Millions built with blocks in
+Tetris Millions more sought to tear down
+a divine Ive wall the Revolutions of
+1989 spread across communist Europe with
+a weakened Soviet Union ousted in favor
+of
+democracy the close of the Iron Curtain
+an Autumn of
+Nations the USSR was formerly dissolved
+in
+1991 the event which marks the end of
+the Cold
+War the world had seen massive change
+over its duration the Advent of modern
+Computing Man's first journey to outer
+space
+the mass adoption of
+television and the cultivation of
+weapons of mass
+destruction will continue on and on not
+least of all the birth of a new
+industry the product of a half century
+of research and already an established
+part of popular
+entertainment video games had Truly Come
+of
+age their formative years had seen them
+molded by the political events of the
+Cold War and some of the conventions
+established then persist
+today beyond the broad themes space
+nuclear tension and the fear of
+annihilation 40 Years of conflict has
+had some subtler
+influences games are littered with cold
+war cliches even down to the simplest
+element the need for an opponent leads
+to a distinction of two or more sides
+and even the colors used evoke images of
+propaganda red versus
+blue both primary colors and both
+distinct perhaps it's just a convention
+that's stuck but enemies are often red
+and most players will instinctively
+avoid them without
+instruction a convenience for game
+designers a Trope repeated without
+question the good guys shoot blue lasers
+the bad guys shoot red
+lasers
+there are very few groups who make
+convincing enemies without causing too
+much upset and it seems as though
+Russians are first pick from the gallery
+of
+evil of course a good bad guy must dress
+the part and so military great coats
+ushankas and hammer and sickle flags are
+all standard
+issue a thick Russian accent is a must
+too along with an enduring loyalty to
+the
+motherland the evil Soviet stereotype
+can turn up anywhere and frequently does
+but is most at home within the political
+tension of the late 20th
+century considering the influence of the
+Cold War and video games it's perhaps
+surprising that more games aren't set
+within it perhaps it's the lack of
+conventional action most fighting was
+via proxy wars such as in Korea and
+Vietnam and few such conflicts had as
+satisfactory an end as World War II nor
+one particularly flattering to the
+Americans
+when these theaters are depicted the
+focus is normally on Special Forces
+rather than regular troops stories of
+subus during secret missions such Tales
+are filled with far more Intrigue
+delicate operations with high stakes
+emphasizing the Romantic idea that the
+heroic few can influence the fates of
+many the '90s were a dynamic time for
+video games and emergence from novel
+diversion to multi-billion Dollar
+industry we saw technology evolve with
+the first machines powerful enough to
+render 3D scenes in real time dedicated
+gpus and CD ROM storage enabling
+recorded voice soundtracks and full
+motion
+video as the scope of production
+increased small groups of hobbyist
+programmers coales into ever larger
+Studios the IND blossomed in the areas
+that had invested most into technology
+education America Japan Europe and
+Russia it's no coincidence that the
+majority of games are made in the first
+and second
+world the 1990s officially ended with a
+damp squib of Millennium
+celebration we'd have to wait nearly two
+more years for the true end of an era an
+Uninvited Awakening that served as a
+reminder of a fragile World 9/11 changed
+everything from Fear to
+Fascination and back
+again with two monuments to America
+toppled after the shock subsided a
+collective Lust For Revenge
+emerged as one war ended another
+began this time a war on
+terror and if you thought nuclear war
+was futile try fighting an abstract
+concept nevertheless America found an
+enemy in Iraq action broadcast live on
+24-hour news the world witnessed to an
+invasion live from the front
+lines a new US versus a new them and
+this time it was
+personal terrorists entered the stable
+of acceptable opponents us shanka shed
+for kefia instead the stage set for a
+new
+theater Modern
+Warfare the fear of a Soviet strike
+replaced with something even less
+predictable an errant Arsenal in the
+hands of terrorists with nothing to lose
+a nuke By Any Other Name weapons of mass
+destruction wmds cover a broad spectrum
+of threats nuclear chemical or
+biological United by their capacity to
+do harm
+a small device in a densely populated
+area could be
+devastating and a strike could come
+anywhere at any
+time of course the threat of terrorism
+is incredibly small perhaps not worthy
+of the attention paid to it but like the
+elevated fear of shark attacks that
+followed the release of
+Jaws humans are not best known for their
+rational
+Behavior some fears are more Justified
+than others
+and what could Rouse more terror than
+the possibility of one's web history
+being made
+public governments rely on mass
+surveillance to curb potential Terror
+threats and our lives are becoming
+increasingly searchable
+online privacy has become a major
+political
+issue such themes have become quite
+common in video games as surveillance
+cameras and hacking lend themselves well
+to
+gameplay cameras can work both ways
+particularly in stealth
+games avoiding their slow moving cone of
+vision to avoid detection or accessing a
+security console to gain Insight of
+threats that lie
+ahead hacking is something which is
+almost never depicted accurately and
+games are no exception normally using
+the activity as an excuse to add a
+puzzle-based miname access granted still
+these mechanics can help diversify play
+Styles an element of strategy in games
+which make otherwise be dominated by
+Braun and in some cases can serve as a
+social commentary on the potential risks
+of unwarranted
+surveillance some technological threats
+lur menacingly on the horizon yet to
+come to
+fruition the idea of a rogue artificial
+intelligence has been a long presentes
+facet of fiction from how 9000 to the
+Terminator there exists a weariness of
+killer
+machines perhaps it's not surprising
+then that some reservations have been
+expressed about the combat use of
+autonomous drones loaded with
+missiles for now these platforms are
+governed by a human operator but even
+remote controlled weapons platforms are
+not free of ethical
+dilemma it's no doubt safer for the
+pilots to be removed from the action but
+killing by proxy almost seems
+unsporting nice more troubling is the
+expansion of such weapons or autonomy
+should a machine be allowed to make its
+own assessment of targets would it ever
+be wise to Grant full Fire Control to an
+algorithm perhaps it's an unfounded fear
+based on Decades of Science
+Fiction but AI has no problems beating
+humans at chess and War might not be
+much
+different if knowledge is power then
+technology is its weapon from longbows
+at aenor to the machine guns tanks and
+aircraft of the 20th century technology
+and War are inseparably
+interwined a chain reaction ignited by
+our greatest
+hopes and darkest
+fears the information age was built on
+Cold War technology and culture like War
+has a thirst for
+communication the rise of television has
+kept us fed with a stream of news now
+major political events resonate louder
+than ever with works of fiction
+exploring the fear and consequences of
+real world
+actions video games are not exempt games
+which explore the topic of War are
+commonplace and some of the most popular
+titles in recent years are a mirror
+image of recent
+conflicts when the Computing technology
+that drives them has roots in military
+research search the link might be
+uncomfortably close for
+some to condemn war is not to condemn
+video games for all their violent
+imagery they are just a reflection of
+reality games appeal to Mankind's
+competitive
+nature a chance to tell a hero's tale of
+Valor or to serve as a warning of
+Humanity's
+Folly you going to extract him War War
+might yield a terrible
+crop death destruction
+Terror but even from these bitter Roots
+something wonderful can
+emerge a product of War but for the
+purpose of
+Peace an unintended
+Harvest a nuclear
+fruit
+thank you very much for watching and
+until next time
+farewell
+e

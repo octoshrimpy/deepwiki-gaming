@@ -1,0 +1,373 @@
+Do you know that feeling when you make
+an entire video and forget to hit record
+that feeling is what we begin with today
+Thanks for tuning in at
+braies so Hello everyone Welcome to this
+video on creating a tower defense game
+in Unity Today we are going to be adding
+a new cool turret to the game It's going to
+be a missile launcher We Begin by
+importing the model We then be setting
+it up With The turret Script in order to
+make it point towards and shoot enemies
+and finally wel be implementing It Into
+rui
+able and on the map one thing that we
+will do to is kind of Ching the Bullet
+to allow for Explosions so that we will
+damage players in a radius and have
+explosion particles and all that that is
+for a separate video So without further ad
+Let's delve right into it so you can
+see that H Unity and basically what we
+want to begin by doing is finding some
+cold model to use for this turret and
+you can of course go and create your own
+or you can use one that I provided for
+you here under the Tower Defense assets
+pack This is available at patreon under
+one of the posts you can download it
+here if you're patreon or not completely free
+and I will Of course have a link to
+it in the description however Now that
+you are here you could Choose to become a
+patreon that means that you will
+support me with a monthly donation It
+gives you some cool rewards And also
+helps me create a lot more awesome stuff
+more stuff in the assets in the assets
+pack more cool videos the next goal is
+live streaming and a
+game math Essentials course which is
+going to be super cool So please do that
+it's of course 100% Optional and without
+further ado Let's actually get to the
+video part here so when Once you
+downloaded this assets pack and unip it
+you will get this folder called the
+Tower Defense assets pack if we Click
+this you will see two folders on the
+models and missile launcher we have
+three files Which are the Ones that we are
+going to need in this video the
+first one is the missile launcher blend
+This is if you have a blender installed
+and want to be able to edit it you can
+Simply open this up in blender and you
+can also import it directly into Unity
+if you do not have blender installed
+There is also an fbx file Which works
+either way and a missile launcher
+texture to use with one of the two model
+Files so I'm just going to be using the
+missile launcher fbx and the texture
+here so Make sure to Select both of them
+and then we can drag them into Unity
+however Let's Just make sure that we
+have the correct folder structure here
+so Under Our imports Let's create a
+separate folder for our standard turret
+and drag our materials and turet und
+that and let's create whoops not sure in
+Explorer Let's Create another folder
+which is going to be our missile
+launcher This is a really great thing to
+do have one folder for
+because into one folder Unity will
+import a lot of materials into one
+folder that it generates called well
+materials and there can be like hundreds
+of materials in there and you might
+never notice that you're not using them
+and they will just clutter up the
+project and it's a whole mess So this is
+a really great thing to do and now We
+can just Take these two files and drag
+it under that folder and you can see
+here What I was talking about These are
+the generated materials Let's Select the missile
+launcher and get rid of those by
+disabling this import materials And now
+we're able to Simply remove this folder
+and it w come back then what we can do
+is we can drag our missile launcher into
+our hier Key make sure it's centered and
+let's Focus On It by hitting f and
+shifting away from the 2D tools you can
+see that this is currently quite large
+so let's Just bring up a reference here
+in size by dragging in standard turret
+Let's reset this as well and
+on the y and Dr it over here Us holding down
+control to snap it to the Grid and
+you can see that this is way too huge
+let Select our Miss launcher and change
+the scale Factor here to something like
+5 And everything else looks fine so let
+H apply on that and you can of course
+also Go disable rig and animations here
+but there is no animation on the object
+So It might not be too important cool
+so you can see now that it fits in
+scale but we still need to set up a
+bunch of materials so to do this Let's
+first actually take our Miss here and
+just drag it out and don't mind that it
+will break the prefab instance that is
+fine Just H continue on that and Let's
+Just disable the miss and Focus On The
+launcher itself so the first thing that
+I want to do is Just bring this launcher
+up to actually stand on the node and do
+that Byting y to just as with other
+turret but you can see now it currently
+floats a tiny bit above the node and to
+change this what we do is We Select our
+stand and our turret and just drag these
+down until they are barely touching the
+surface it needs to just rest on the
+node so it does that right there and
+that is fine thus We are preserving the
+y value of on the Miss launcher itself
+cool then on stand here that is called
+base on the Other models Let's rename that
+and the turret here will call that
+the head Let's Just drag it up there so
+it makes sense and now We need to add
+some material so you can see both on the
+head here and on the base there are two
+materials added and both of them are
+currently using the default material and
+this is because both both the head and
+the base have a primary color and an accent
+color secondary let create Let Go create
+Let's add a folder for these
+materials and let's right click and create
+a material here and we call this
+the missile launcher and then we call
+this the primary and let's duplicate this
+and call this one the
+secondary and the primary we will make
+kind of black will adjust it in the
+second and the secondary we will make red
+then we can take the primary Col
+actp of the barrel here
+ande primary on the second SL secondary
+on the first
+SL these materials are not looking great
+Let's compare it to a other turret and
+make it look somewhat like that one you
+can go ahead and use exactly the same
+Colors But I like tweaking it to fit
+this particular instance after all it is
+two different turrets so let's change
+the albedo here firstly to something a
+lot Darker and let's Bring up the
+metallic n quite a bit and take the
+smoothness on down just a tad I think that
+looks pretty cool then Under Our
+secondary color here I want this to
+Shine very brightly Red so in order to
+get more saturation in here Let's Bring
+up the
+metallic and we can bring this up fairly
+Far and the smoothness down just a tiny
+bit I really like the feel of that øhm
+yep I think that looks super cool
+Again spend more time on these graphical things
+than I do I just don't have time
+to tweak and and do all that sort of
+stuff in the video So I'll just continue here
+but feel free to spend More
+also
+only of have materials on the head and
+on the base and can also go in and create
+your own textures should you want to do
+that so let's just rename this to
+missile launcher in one word and let's
+now add to the base of this to the missile launcher
+object Let's add The turret
+Script and wel just change the
+Range here to something a something like
+30 and the fire rate to something like
+25 that means fire one Bullet every F
+ONE Miss every f Seconds and then we
+have some Unity setup Fields Here we
+have the enemy Tag Which is the same
+then we have the part to rotate if we
+look under the turret we had this Empty
+object called part to rotate that
+basically allowed us to change the
+rotation of our head here in such a way
+that we make sure it always points in
+the Z Direction Let's do the Same here
+because currently our head
+in X i is Yes it does and z isting
+upwards let create an empty game object
+under the head and let's reset that so
+that will be centered at the pivot using
+the local Axis here make sure you set
+the pivot and local up here reset that
+there then we can drag it out rename
+this one to part to rotate drag our head
+on the part to rotate and then we can
+take our head and rotate on the Let's
+see what we are going to need here
+actually wait wait wait Something is
+wrong Okay let's drag out the head Again
+Here we need to rotate this Of course to
+point in the right Direction here so
+that's Zero on the X here and let's do
+NE 90 on the y There we go so now this
+is pointing in the right Direction and
+then we can take our head and drag that
+on there now
+Act cool and then we can go in here and
+we can right cck Create another and this
+is going to be our firep so let's Call
+This Fire Point and we can Maybe just
+Shift to the side view here Shift to
+isometric view by clicking in Cent there
+Let's drag this up and out to make ced
+and have it B out We sure that the won
+overlap with our model and clip thr it
+and it will look kind of weird so now on
+a miss launcher we can take our part to
+rotate and drag it und part to rotate we
+can take our firep and drag it on the
+firep and finally we can take our Bullet
+prefab and drag it on the Bullet Again
+now in the next video We are gna create
+a separate Bullet prefab which is going to
+be a missile prefab and that will
+have its own graphic and its own
+settings But for now We just use the
+standard one then we can take this
+missile launcher and turn him into a
+prefab
+let Click and drag him into the prefabs
+folder to turn him into a prefab and we
+can now remove these two turrets from
+this scene the last thing that we want
+to do is now integrate this into our ui
+so we can Select the turret and actually
+spawn It Into the Scene and that is very
+easy to do with this way that we have
+things set up right Now we go canvas Shop
+you can see that we have a standard
+tur item and we can focus on this by
+hitting f and then shifting to the 2D
+tools there and we have another tur item
+and All we want to do is Simply instead
+of having this be another tur actually make
+this a missile launcher item and we
+need to change the icon wel do that in
+just a second and instead of calling
+purchase another turret we want to
+configure our Shop Script to have a
+function called purchase missile
+launcher so let's just Click here to go to
+our Shop object double click on a shop
+Script to open it up in Visual
+Studio and all We really need to do here
+is a tiny bit of
+renaming so if this will just get done
+loading That's the build manager the
+shop here you can see we have this
+Method called purchase another turret We
+just want this to say purchase missile
+launcher It's not going to make any
+difference For The End user but it is
+good to always make sure that your
+naming is correct so
+Purge missile
+launcher selected and you can see that
+this Call set to build on the build
+Manager and it inputs build manager
+another tur pref and therefore we want
+to find the build manager scp folder I
+already have it Open here and we want to
+go here and
+inad of another tur prefab
+to missile launcher prefab and the way
+that I'm doing the renaming Here is by
+hitting control r control
+r control r r if you want to be quick
+about it you could go right cck and then
+rename in some ides It's called refract
+and that will just make that we rename
+it both here and Under the SH there
+nothing else you can of man and
+that Alling that we need to do already
+in there we need to add a function each
+time we add a new tur and add a prefab
+each time we add a new tur cool so now
+that we rename this Method We need to
+relink the missile launcher item button
+to that Method It's Lost its connection
+because of the renaming launer item gock
+event can see reference to the SH
+missing Shop purchase another t so let's
+Change That to Shop purchase missile
+launcher and now that should actually be
+set up finally we go to game master and
+we can see that we have our missile launcher
+prefab in here we want to drag
+our missile launcher prefab There we go
+and the final and this is the very final thing
+that we want to do is change the
+icon to something more fitting and in
+the first video Where We implemented the ui
+here um We are discussed how you can go about creating
+some icons I have Of
+course already created an Icon for you
+if you don't want to go through that so
+Again go to the assets pack instead of
+going on the models we go on the sprites
+and we find the missile launcher icon
+that's also a psd if you want to edit it
+and we just drag it on your Project
+panel change the texture type to Sprite
+and the format to true color you can
+change the max size to 512 but it won
+make a difference it's already 512 and
+hit apply and now you can see it has a
+transparent background and All we need to do
+is Select our missile launcher
+item and drag on missile launcher icon
+under that slot and we can Maybe just
+make a new one folder here since we now have
+a lot of icons called icons and we can
+also drag our two scripts under the scripts folder and
+everything looks so
+clean now and you might think that this
+icon is a bit too large you can either go
+in and edit the icon file just go
+down here and change the preferred with
+and height height to something like 90
+and I think that fits much
+better so that was basically all and Now
+we are ready to play test so let's hit play
+and see if this is working firstly
+We cannot click Anywhere then we Select
+our standard turret And He should work there there we
+go He is then we Select
+our missile launcher and Click there and
+you can see that it's in the game and
+the fire rate is a lot lower and you can
+also see that the Range is a lot higher
+than with the standard turret it's now
+exactly double as as large a Range so
+that was all I wanted to show you in
+this video I hope you found it exciting
+I definitely did in the next one wel
+Have A Look at some Explosions which is
+also really really fun So without
+further ado Thanks for watching and I'll
+see you in the next video Thank you so
+much to all of the awesome patreon
+supporters Who donated in Ju and a
+special thanks to vix fone Andrew K and
+Lux ​​game TV these videos wouldn't be
+possible Without
+You

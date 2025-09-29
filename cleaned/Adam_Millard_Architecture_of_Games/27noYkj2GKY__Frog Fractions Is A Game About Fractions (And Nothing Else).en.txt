@@ -1,0 +1,622 @@
+frog fractions is a game about fractions
+you play as a frog who's trying to
+defend his fruit from an army of
+invading bugs
+taking the form of a space invaders
+style old-school shmup
+it's a classic setup particularly for
+flash games but the really interesting
+part of frog fractions
+and what i want to talk about today is
+the fantastic way that it makes maths
+fun and teaches you everything there is
+to know about fractions
+using cutting edge early 80s game
+mechanics
+but first a bit of a spoiler warning i
+am going to be spoiling all of the sums
+in frog fractions
+yes even the optional top-heavy
+polynomials
+so if you haven't played it please stop
+the video go and play frog fractions
+and then come back there is a link in
+the description because we're about to
+get into some pretty tricky maths
+okay right see you in a bit
+are they gone okay let's start the real
+video
+as you all to have figured out by now
+frog fractions is not
+in fact a game about fractions but a
+beloved genre-bending masterpiece that
+turns from a shoot-em-up into a visual
+novel
+into a walking sim that a text adventure
+and so on
+the game is nuts in the best possible
+way and has earned a bunch of awards in
+a claim for good reason but why am i
+talking about this eight-year-old game
+now
+well frog fractions is for fractions is
+for fractions
+the game of the decade edition for the
+game i just mentioned plus its brand new
+health dlc came out just a few weeks ago
+and i thought it would be a great idea
+to look back at frog fractions and
+consider what made it so great in the
+first place
+because if i'm being completely honest
+it sure as hell wasn't the gameplay
+frog fractions is trivially easy it
+controls
+awfully and has entire systems like the
+bug erotica creation mechanic that are
+more or less entirely pointless and
+don't even get me started on the ddr
+bit but the thing to note is that while
+frog fractions is
+weird clunky and at times just plain
+badly designed
+that's kind of all part of the charm all
+those things i just mentioned are either
+deliberate jokes at the player's expense
+or subversions of our expectations
+done so as to highlight the fundamental
+weirdness of video games that we often
+forget
+or to make a commentary on the way we
+play them so what
+right frog fractions is a joke game why
+are we still talking about it
+well that's because frog fractions is
+actually a part of a much
+larger cultural trend that being
+metafiction
+a word that draws from the ancient greek
+word meta meaning beyond or to transcend
+and the english word fiction
+meaning you know stories meta fiction
+and by extension meta games like frog
+fractions are games that transcend the
+usual limits of video games by directly
+interacting with the player or
+commenting on the nature of games
+themselves
+you might have heard the term meta game
+used to refer to the balance of
+strategies and options in a competitive
+sense and whilst the competitive
+metagame is all about decisions that
+take place outside the normal scope of
+the mechanics it's
+also not quite what i want about here
+it's a bit confusing
+i just wanted to outline the distinction
+not only is metafiction an incredibly
+powerful tool to create extremes of
+emotion in the minds of
+jacob from new york and emily from
+london it's also a crucial milestone in
+the development of video games as a
+medium as they mature into something
+more than simple entertainment
+but how can that be the case i hear you
+ask in the internet comments
+how can making dumb jokes about
+princesses in castles and
+gamers always doing what they're told
+push the medium forwards
+well i'm glad you asked because that's
+what i'm here to explain today
+i'm going to give you a crash course on
+a few of the most popular ways
+motivation can be used in games before
+explaining why it's so important to the
+medium at large
+sound good wait why am i asking you this
+i wrote this like a week before you'll
+ever get to see it
+you don't actually have any say at all
+let's just
+move on shall we if you haven't heard of
+metafiction before you probably have
+heard
+of breaking the fourth wall which is
+sort of the same thing
+fourth wall breaking is something that
+comes from theater see
+in a traditional stage play there are
+three closed walls and one transparent
+one through which we observe the action
+when the actors run into the stands or
+interact with the audience in any way
+they're
+breaking the barrier of this imaginary
+fourth wall so
+when a piece of media acknowledges it's
+not real by breaking the fourth wall of
+the stage
+screen or i guess paper it can be a
+great source of comedy
+one of my favorite examples of fourth
+wall breaking is in the movie space
+balls where in order to work out what's
+gonna happen next the bad guys watch a
+vhs copy
+of spaceballs the movie they're
+currently
+in video games can break the fourth wall
+too
+and it's no wonder that so many meta
+fictional games choose to take things in
+a comedic direction
+by bursting through the fourth wall meta
+games can make jokes that take us
+completely by surprise
+and also make fun of the
+responsibilities we as players are
+expected to have to ensure the game is
+played properly
+in paper mario the thousand year door
+characters directly address the player
+yell at them to pay attention or in one
+memorable segment
+ask the player to not rap them out to
+mario similarly in the borderlands games
+characters often make glib references to
+the fact that what's happening right now
+could only make sense within the context
+of a video game and in banjo-kazooie
+characters will get angry at you for
+messing around during their lovingly
+prepared tutorial
+fourth wall breaks aren't the only kind
+of meta humor though
+games can also make jokes of themselves
+by using a meta fictional perspective
+to question game design tropes and
+expose the inherent absurdity of the
+medium
+this is exactly what frog fractions does
+realizing you have zero control over the
+vn segment
+invites you to mess around and say dumb
+stuff like you wish you could in
+every other visual novel the cast of
+continually rotating front characters
+who spout obvious information and won't
+shut up satirizes silly video game
+companions and the walking simulator
+segment is funny
+because even though it's mocking
+quote-unquote introspective arty games
+and is composed entirely of lies
+it manages to be one of the most
+engaging and entertaining parts of the
+game
+but amphibian arithmetic isn't alone
+here poking fun and satirizing game
+design through metafiction
+is also done through quite a lot of
+other games such as the recently
+released
+there is no game a non-game which
+doesn't exist
+the second level of there is no game is
+this big send up of lucasarts style
+pointer clicks which are infamous for
+their horribly convoluted puzzle design
+in there is no game however your aim is
+to cheat your way around those very same
+puzzles by manipulating the crt monitor
+the game is plugged into going behind
+the scenes of the game or destroying the
+ui
+you see this hand that's clearly meant
+to be used for the pickup command
+well now i'm gonna knock it out of place
+and then use it to smash stuff
+sorry game there is something amazingly
+cathartic about seeing a classic
+moon logic puzzle and then bypassing it
+with an even weirder solution that
+somehow makes more sense in context
+like when a ritual calls for a bucket of
+snow meaning you need to steal some ice
+cream from the game's internal directory
+of all the assets
+and then use the cone to scoop up some
+tv static or snow
+by tuning it to the wrong frequency
+undertale would be a great example of
+both forms of metafictional comedy at
+once
+exemplified by sans and papyrus the
+skeletons two
+classic video game baddies who defy this
+role in interesting ways
+sans is clearly aware of the player's
+existence and is constantly turning to
+the camera
+and breaking the fourth wall when he
+cracks jokes or is messing with you by
+giving you classic tutorial advice
+in the least helpful way possible
+papyrus on the other hand
+satirizes video game vility presenting
+you with mazes
+puzzles and platforming gauntlets ripped
+straight out of other games
+only for them to literally blow up in
+his face the best example is when he
+spends ages reading out the incredibly
+complex rules for his impossible to
+solve randomized puzzle maze of doom
+only for it to generate a trivial
+solution broadly speaking
+meta humor works because it deconstructs
+video games and allows us to look at the
+parts that make them up from a new
+perspective
+in mmos like world of warcraft we never
+question the lives of the quest givers
+standing around giving us chores
+because they're just a part of the game
+but when you become one
+in the quest welcome to the machine
+you're given a glimpse into just how
+awful and stupid most players are
+and have a good chuckle in the process
+making players laugh is only one half of
+an analogy i'll get around to finishing
+in the next draft
+meta fiction can also be a fantastic
+avenue for freaking the player out
+just as meta fictional and fourth wall
+breaking humor destabilizes our
+understanding of games and exposes the
+inherent weirdness
+meta games can also terrify us by making
+us feel like we can't trust what we're
+seeing and removing the comfort that
+comes from knowing the game is going to
+react to our actions in a predictable
+way
+to continue the undertale theme toby
+fox's opus does this brilliantly as well
+spoilers for the first 30 minutes of the
+game skip here to avoid them when most
+players face off against toriel
+the first boss of the game they want to
+try and beat her nonviolently
+but often can't find the solution so
+they tried to get her to low health and
+trigger the option to spare her that way
+as they've been taught to do by toil
+herself on regular enemies
+unfortunately as you gradually
+chiptorial down to half health your next
+hit
+will kill her instantly it's a total
+moment of surprise that leads players to
+load their save and try again out of
+nothing more than panic however
+even if they do successfully spare toil
+the second time around
+flowey the flower the main villain is
+still there to call you out not only for
+your weakness
+but also for cheating the realization
+that undertale remembers your attempts
+to reset it
+challenges several core assumptions
+about how games are supposed to work and
+freaks you out by removing the
+conceptual safety net that is you being
+able to reload a save and try again with
+no consequences
+while we don't often realize it the
+existence of a fourth wall between the
+fictional world and the real world can
+be an immense source of comfort
+as it completely defines the terms of
+our relationship with video games
+we get to exert control upon them by
+mashing buttons and pressing keys but
+video games never get the same sort of
+access to us
+so when this idea is challenged by games
+acknowledging the fourth wall or even
+giving the illusion of having power over
+us for a change it can be deeply
+unsettling
+one of the most iconic examples of this
+is in the batman arkham games
+where scarecrow's fear toxin doesn't
+just mess with batman it messes with you
+as well
+in asylum the fear talks in segments
+screw with your understanding of the map
+taught you with character deaths that
+never actually happen and in one
+memorable scene trick you into thinking
+the game has crashed making you think
+you've lost all your save data
+when the game stops glitching it freaks
+you out even more by replaying the
+opening sequence only with joker and
+batman swat
+in arkham knight it goes even further
+replacing various character models and
+decorations with the jokerfied versions
+for a moment
+lying about the controls and even
+temporarily booting you into an entirely
+different genre
+pony island by the lovely daniel mullins
+is more directly metafictional
+and sees you playing a game within a
+game that may or may not be controlled
+by the devil
+pony island will pull really creepy
+stunts like taking control of your
+keyboard and mouse
+playing tricks on you by screwing the ui
+around and even sending you fake
+steam messages amongst other stuff that
+happens later in the game
+which i won't spoil these kinds of
+scares are so effective
+because they break the unwritten rules
+of game design that we've learned after
+however many years of playing them
+mario zelda call of duty any of the
+foundational games that many people have
+played
+would never try to [&nbsp;__&nbsp;] with the player
+like this so when a game does
+it takes us off guard by removing the
+sense of security we get from
+understanding the underlying rules of
+the game we feel powerless and
+vulnerable
+even frog fractions does this towards
+the end of the game after sleeping in
+the cryopod you're thrust into a
+nightmarish version of the first level
+but instead of playing as a frog you're
+a pathetic
+tiny tongued human having an absurdly
+easy game be suddenly inverted into
+something that's totally impossible is
+weirdly unsettling and it only works
+because of how trivial the regular game
+is
+metahuma and meta horror could be
+standalone video topics in the wrong
+right
+and far better youtube video essay
+people have done just that
+but as i promised you uh one two three
+four one thousand six hundred and forty
+six words ago i'm going to explain
+why meta metafiction is more important
+than simply making us laugh or trying to
+scare us
+by delving into how games work at their
+most fundamental level we can better
+understand not just what goes into
+making them but how to improve our
+experience with them as well
+and no game does this better than one of
+my all-time favorites
+the stanley parable in the stanley
+parable
+you control a man named stanley who
+finds his usual office
+completely deserted and with an overly
+british narrator
+constantly talking in his ear the
+narrator will guide you on a
+quote-unquote adventure where you
+deactivate a horrible mind control
+device by pushing a button
+thereby earning your freedom forever
+this is all a fairly simple meta joke on
+the surface
+stanley never really has any control
+he's a thoughtless automaton controlled
+by the player
+but when you think about it neither do
+you as you were just blindly following
+the narrator's instructions
+this is where the stanley parable gets
+interesting instead of the game just
+ending
+the stanley parable lets you play again
+and this time your mind has been opened
+to the possibility of defying the
+narrator he entered the door on his left
+this was not the correct way to the
+meeting room and stanley knew it
+perfectly well
+instead of blocking you with an
+invisible wall or just funneling you
+back to the critical path the game
+continues regardless of what choice you
+made
+frustrating the narrator as well as
+unlocking a bunch of different endings
+in one the explosion ending the narrator
+gets upset that you're trying to ruin
+his lovely story and kills you in a
+massive explosion
+in another where you defy all of his
+instructions he comes to the conclusion
+that you aren't enjoying the game and
+makes a new one for you to play
+and if you can glitch out the
+progression by backing out through a
+door you're not supposed to you can even
+disable the narrator entirely and quote
+unquote
+break the game of course all this stuff
+is intentional but the purpose is to
+highlight the inherent conflict between
+player and designer
+unlike in almost every other form of
+media where whoever's telling the story
+has total control and can expect the
+audience
+to shut up and listen in video games the
+player has a certain capacity to change
+how the story unfolds
+for example in event zero a game
+centering around the ai
+chatbot kaizen players managed to
+manipulate his ai
+into creating a brand new fourth ending
+the developers never intended
+and in breath of the wild players can
+abuse the physics system and push it way
+beyond its intended limits with the
+stasis ability as well as well-timed
+shield bounces
+to soar all the way to the final boss in
+a matter of minutes
+completely bypassing 95 percent of the
+game
+one thing that meta fictive works like
+the stanley parable or frog fractions
+remind us of
+is that basically all media is meta to
+an extent
+even something as simple as an
+introduction a credit sequence or even a
+tutorial is breaking the fourth wall and
+addressing the world outside the story
+and that's not even mentioning the fact
+that video games literally don't
+function without a player to drive the
+story forwards
+meta fiction allows us to explore the
+way video games designers and players
+work in the same way we'd be able to
+explore ideas or emotions in other kinds
+of stories
+dr laguskov the tiger and the incredibly
+cursed emerald gives us a fascinating
+insight into the back end of game dev
+as you try to keep a complicated heist
+game running behind the scenes so the
+person actually playing has a nice time
+and in one shot an adventure slash
+puzzle game we're reminded by cute
+cat child nico that whilst video games
+aren't real our actions within their
+virtual worlds are a reflection of how
+we view reality
+by unpacking the way games work meta
+fictional games can also criticize and
+challenge game design norms
+without bioshock we'd be much less
+conscious of the fact that games can
+subtly condition the player into
+thinking
+and acting a certain way and moon a
+fantastic rpg for the playstation
+points out that rpg protagonists do some
+pretty horrible things
+and that violence shouldn't be the only
+form of conflict the games portray
+meta fiction is one of those things that
+seems very high-minded and
+artsy with almost no practical
+application and while that is absolutely
+true
+it can also create some truly fantastic
+experiences as well as get us to
+appreciate media in a different light
+this is why frog fractions is such a
+great introduction to the subject
+the entire franchise serves as a way to
+remind us that the form of games isn't
+nearly as rigid and static as we like to
+think
+the original game defies the limits of
+genre and expectation by constantly
+changing what type of game it is
+frog fractions 2 was both an arg that
+took place inside other indie games and
+was a mini game compilation hidden
+inside glitch image and grove and frog
+fractions 3 was
+ah you'll figure it out put your
+thinking cap on
+games can be so much more than what they
+are right now and the first step to
+realizing that potential
+as frog fractions teaches us is to break
+down the format to see how it works
+and more importantly how it can be
+expanded upon and improved
+which is why after watching this video
+you should be able to realize that
+everything i make is terrible
+and that i should have been banned from
+the internet years ago
+getting rid of jokers like me is the
+natural path to improve the video essay
+format
+look i don't make the rules it's just
+gotta happen okay
+hi i'm not gone that was what we in the
+business call
+a joke i'm not going anywhere [&nbsp;__&nbsp;]
+first of all welcome to all the new subs
+who joined as a result of the longing
+video
+uh that one did better than expected
+didn't it whoa and second of all if
+you'd like to support my continuing
+nonsense please give me some cash on
+patreon
+if you do you'll get access to a very
+special thing my university dissertation
+on meta fiction and games
+written like four or five years ago now
+it's very bad
+and i update but if you'd like to see
+proto architecture games in the flesh
+then you can give that a read
+and if you pledge 10 a month on patreon
+on the other hand you get to join the
+illustrious and ever-growing list of my
+mysterious benefactors
+who are alex delaunch assaran
+ausa cav baxter heal big chess
+bodhi bran lab brian natariani
+chill chloe long constantinapunkt daniel
+metchez
+david sester dirk jan karen beld eugene
+bulkin
+evie philip magnus george sears greta
+hannahsen items to astound on dm's guild
+jacob dylan riddle
+jordan gear joshua binswanger janos
+faketa
+kai gillespie lee berman lucas slack
+lunar eagle 1996
+mace window 54 max philippov nwdd
+patrick romberg philby the bilby regal
+regex
+rey's dad samuel vaderplatz sheldon
+hearn
+steve reilly strategy in ultima and ciao
+okay that's it that's all see you in the
+next video i promise it won't be a
+pretentious one this time around
+maybe bye

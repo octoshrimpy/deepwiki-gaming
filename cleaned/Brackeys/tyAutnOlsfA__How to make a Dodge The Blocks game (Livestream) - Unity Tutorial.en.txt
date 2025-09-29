@@ -1,0 +1,1668 @@
+Thanks for tuning in at
+Brachie. Hello everyone and welcome to
+this video. This is a recording of the
+first ever Brachie live stream that we
+did yesterday and it was a blast. I had
+so much fun. You guys were awesome and
+we basically created this uh dodge the
+falling box style game. Uh so the
+recording for that is coming up in just
+a second. I just wanted to say that this
+is an extra video on top of the other
+videos that will come out this week of
+course. Uh so don't worry about that.
+And also, if you want to download the
+game and play around with it yourself, I
+have a link to the source code in the
+description down below. I uploaded it uh
+to GitHub, so that's fully available.
+So, without further ado, enjoy the
+stream and uh I will see you there.
+Okay, so I'm really glad that everything
+is uh everything is working. And um if
+you haven't seen this on on YouTube, um
+what we're going to be making today is
+one of those uh dodge the block kind of
+games. Um, so I already have the game uh
+set up here so we can see what we will
+be working towards. Uh, this is mostly
+for the beginner to intermediate. Um, we
+are going to be going uh fairly slowly
+forward so I will be able to explain
+most of what we're doing. Um, so but
+it's going to be a lot of fun. I can
+just show the game here uh while we're
+waiting for for people to join the
+stream. So this is what we're going to
+be making. Uh, you can see that I have a
+player here with uh some amazing art. I
+did it myself. It's true. And if we hit
+play here, we're able to move around the
+scene and some uh blocks will randomly
+spawn in. And one really cool feature
+that I like is this kind of slow motion
+death cam. So when we when we get hit by
+something, you can see that it slows
+down time until it it loads a new frame
+and we have some physics going on there.
+So um that's kind of what we are going
+to be working towards. Uh in this
+example, I also have a feature
+implemented where we um uh kind of make
+the blocks uh fall faster and faster as
+time increases. Um so if we have time, I
+will uh show how to do that as well. Um
+cool. And also of course ask all the
+questions you want in the comments. I am
+probably bad at paying attention to them
+uh while uh talking, but I will try and
+answer some of them uh along the way or
+at least we'll do some Q&amp;A towards the
+end. Um so yeah. Um so I think a lot of
+people are in here already. Um so um I
+think that we should just go ahead and
+get started. And yes to the first
+question, I did use time scale to make
+the slow motion. Uh but whenever you
+adjust the time scale, you have to
+adjust um time.fix delta time as well
+because we are doing some uh physics
+movement. Uh if you don't do that, uh it
+won't be smooth. Uh but we'll get into
+that in a second. So
+another sip of water here. And um
+another question. Yes. Um I will try and
+upload this to YouTube. So if Twitch
+stores it properly and I'm able to pull
+it off the servers, I will definitely uh
+um upload it. Um, but we'll see about
+that. I don't know about the tech uh
+tech technicalities yet. I haven't set
+up to be able to record this while
+streaming, so I will have to pull it
+from Twitch. So, if there's any issues,
+uh, I might not do that. So, okay. So,
+let's get started. So, uh, what I want
+to do here is just go ahead and create a
+new project. And I'm going to, uh, call
+this one the, uh, block dodge game. And
+it's going to be a 2D project. and I'm
+going to store it in my projects folder.
+I have an entire projects folder set up
+for this and a lot of bad stuff in
+there. And I'm going to hit actually
+let's just disable Unity Analytics. And
+I'm going to hit create project. By the
+way, if you hear some stumbling around
+in the background, that that's just my
+cats. They are being kind of crazy
+today, so they might interrupt the
+stream at some point. So, you can see
+that I'm here in Unity. And what we want
+to do is uh begin by creating the most
+essential uh parts of the game, which is
+of course the player and his movement.
+So let's or hers, it could be a her. Uh
+so let's uh go ahead and uh create some
+kind of player. And whenever it it comes
+to doing uh 2D things in Unity, there's
+always the default sprite. So, if we
+right click in the uh hierarchy and go
+create 2D object sprite, um we will see
+here uh that it doesn't appear. But if
+we go over here to sprite and select one
+of the default ones here, such as the UI
+sprite, we will see a tiny square with
+rounded edges. This doesn't look too
+pleasing. So, what I am uh going to do
+is quickly jump into Photoshop. And
+really, you can just Google for this or
+you could use any kind of software. All
+I want to do is just create something
+like a 16x6 wide image. That's it. Just
+a white square. So, I'm just going to do
+this now by going to new and then
+calling this
+square.
+Um, and it's going to be Yeah, let's
+just do 16 by 16. But really, it doesn't
+matter because it's just one big pixel.
+And we can zoom in on this. And you can
+change the background. uh but we are
+just going to leave it white here and
+I'm just going to save this in directly
+as a Photoshop file but you could also
+export it as a uh JPEG if you wanted to.
+So let's go to projects uh block dodge
+game and let's go to assets and let's
+just save that in here. Actually no we
+we won't be creating folders today. This
+project is small enough that we can uh
+do without. So I'm just checking the
+comments here. Everything looking good?
+Um, a lot of people from the forum,
+that's that's nice to see. And, uh, if
+you see me
+commenting or, uh, actually, never mind.
+Okay. So, um, what we're going to be
+doing now is, um, we're going to be
+dragging the square into the UI sprite
+to fill that in. And you can see here
+that works just fine, uh, right away.
+And let's now um, rescale our player a
+bit. So, let's uh change the scale here
+to something like six. And then we'll
+keep the one on the Y and one on the Z.
+Uh we can also take our main camera and
+move it
+up. Um and let's just move it up by
+something like four, I believe, is going
+to be fine. That looks fine to me. And
+we can change the U background here. But
+actually what I want to do is I want to
+bring in another square and use this as
+u part of the background because what I
+had in the other example was um this
+main background color that was kind of
+the playable area and then I had a
+darker background color uh in the
+outsides of uh that playable area to
+indicate that the player uh can't move
+there and that there won't be spawning
+any blocks there. Uh, so let's uh take
+this new square here. And he's currently
+on top of the player. Uh, so let's just
+scale this up and we'll scale it up
+quite a bit on the
+Y. Um, something like that looks fine.
+And then we'll do, I don't know, 20.
+Let's do 75 on the
+X. Cool. So we have something like this,
+which currently looks horrible. So let's
+go in and find a cool looking color
+here. And I went with something kind of
+redish, kind of magenta, like something
+like that. You don't want it too
+saturated or it will be annoying to look
+at. This might even be too much. And
+then we'll take the main camera and
+we'll uh change uh the background
+here to that color. And we won't use
+skybox. We want to use a solid color.
+And then we can just darken it a tiny
+bit. So you get kind of this
+effect. And um looking at my other
+monitor here uh which has some different
+color settings, this looks very
+saturated. Uh but on this one it looks
+fine. So it's just one of those things
+where you'll have to play around with
+it. As always, I'm just going to
+continue because it's not very exciting
+to see me uh just spending a lot of time
+finding the right color. So at this
+point, we're ready to save our scene.
+And let's just uh save it as the main
+level. will only be having this main
+level. Uh, and because technically the
+levels are procedurally generated, I
+mean they are generated at runtime. Um,
+you um most of the time only need one
+level. So, we'll just call it that. And
+we have this new sprite here. Let's call
+this one uh this is the player. So,
+let's call him
+player. And we have the square here
+which is the background.
+Cool. Uh so you can see currently our
+background is on top of our player. And
+uh to uh simply fix this, we could
+change the ordering layer to something
+smaller, which means that it will be uh
+drawn um before the player and so the
+player will be drawn on top. Or we could
+go and add a whole sorting layer. Since
+we only have this one thing in the
+background, I'm just going to input
+something like minus two here and we'll
+be fine. But please do add a layer if
+you have multiple things in there. Then
+let's select our player, hit add
+component, and let's create a new
+script. And don't worry about the error
+that I'm getting down here. It's just
+something that the Unity editor has been
+doing to me for a while now. Uh it's
+kind of annoying, but it doesn't have
+any effect on the game whatsoever. I've
+uh I've went through a whole Ludum Dar
+with that error uh in my console. So uh
+for the name here we are going to select
+um player our original and let's double
+click uh that to open it up in Visual
+Studio. And again I will remember to
+drink
+water so I don't sound like an old
+man. Um so I'm just going to look at the
+comments here while we are opening this
+up.
+I do not have a gamejolt uh account
+actually
+um or anywhere to play my
+games. You can go to brachis.com. I have
+a few projects there that you can uh
+check out. Um I made one for a jam
+called Flabby Bird and that's an alarm
+going off. So just fix that real quick
+or called Flabby Cow, which was of
+course a Flabby Bird spin-off about a
+flying cow. It's pretty cool. Also kind
+of dumb. Um but you can check that out.
+Um also in two hours exactly there will
+be a video airing on the YouTube page.
+Um that is about creating
+uh the uh my latest Ludum Dar entry uh
+called uh Digan. Um so you can go there
+and check that out of course. Um that is
+also playable um through links to the
+Brechie page but I actually haven't put
+it on the Breis page to be displayed
+there. So go to ludon diary.com uh for
+that. But sure um okay so we'll continue
+here uh in Visual Studio. So what we're
+going to be making here is some movement
+controls and we're going to keep it
+fairly simple. We're going to be doing
+all of our movement inside of the fixed
+update because that's a good um place to
+do our physics stuff because well it
+runs on a fixed timer and physics likes
+to do that. So, if you're going to be
+doing a lot of movement, I really
+suggest splitting it up into registering
+the movement in the update and then
+doing the actual movement in the fixed
+update. But today, we're just going to
+be using um the horizontal input axis,
+which works fine inside of the fixed
+update itself. So, let's start by
+getting uh our movement. And we could do
+this by going like if input get key down
+arrow right or arrow left. uh but that
+won't allow for smoothing of the
+movement and it will not uh uh be usable
+with a joystick. So instead we'll go
+here and fetch the input axis. So we'll
+have this uh float called x and we'll
+set that equal to
+input.getaxis and if you don't want any
+smoothing on this you can do raw but I
+do. And uh then we put in an axis name
+and we are going to be using the
+horizontal axis which means left and
+right movement. And what this will do is
+it will fetch from Unity information
+about when we have pressed uh um move
+right or move left. And um also if we're
+using a joyad it will throw that in
+there as well. And it will smooth it a
+bit out too. So we'll get an x value
+between minus1 and one uh that uh kind
+of interpolates alerts or smooths from
+one setting to another. Cool. And one
+thing that we always want to do when
+doing movement is multiply this with
+time.fix delta time because this is
+inside of our fixed update which is the
+amount of time passed since our last
+fixed update was called. And therefore
+it will make it independent on of
+whatever our fixed delta time is is
+running at. And uh then we will have a
+speed variable. So let's go up here and
+create a speed variable. Uh it's going
+to be a float and we'll call this speed
+and default it to something like I have
+no idea. Let's do 15. And let's u
+multiply uh that down
+there. Cool. So now we can use this x
+variable to do actual movement. And uh
+we are going to be moving using a rigid
+body. So let's go into Unity and add in
+a rigid body. So let's go add component
+rigid body and then 2D because we're
+using two dimensions here and we want to
+uh turn on is kinematic and this will
+allow us uh to only use the rigid body
+in terms of colliding with other objects
+but moving the rigid body is completely
+controlled by us through a script.
+That's basically what that does. So it
+doesn't matter that our gravity scale is
+set to one. It won't fall to the ground.
+You don't need to do any constraints or
+anything like that. Uh, it's only moved
+by us in this script. Cool. Uh, and I'm
+just going to take a look over here. Um,
+I hope to continue the C tutorial once I
+have something relevant uh, to say. Uh,
+I really find that um, we I covered most
+of the things that I wanted to do when
+starting the tutorial and there's a lot
+of demand for other stuff at the moment.
+Uh, but I don't consider it completely
+dead either. So, we'll see where that
+goes.
+Um, cool. So, let's actually use this.
+So, let's first off get a reference to
+our rigid body component because we want
+to move using it and so we need to
+reference it in some way. And therefore,
+we make a private rigid body RB called
+or rigid body 2D called RB and we cache
+this which means that we find the rigid
+body on our object and put it into this
+variable in the start method. So, we
+only do this once. And then here we set
+RB equal to get component of type rigid
+body
+2D. And it's that easy. That finds the
+component. It goes down and searches all
+of the component, finds the rigid body
+2D on our game object and calls it RB.
+So now when we want to do something with
+the rigid body, we simply use the RB uh
+name dot and then we can use move
+position. And this move to moves uh the
+object to a certain position checking
+for collision along the way. And the
+useful thing here is that the position
+that we want to move to is our current
+position plus some x value. So we want
+to move uh to our current position
+either a bit to the right or a bit to
+the left. So our current position is
+called
+rb.position. And then we can add on to
+that. And we can't just do x because uh
+this really doesn't make sense. Our
+current position is in two dimensions.
+It's in x and y to the left and right
+and up and down. And then we're adding
+on a one dimensional value. That doesn't
+make any sense. Instead, we use vector 2
+right. And this is the same as saying
+that we want to um go uh zero up and one
+over to the right. So one x and zero y.
+And then we can multiply this with our x
+variable. And that basically means that
+instead of always going one to the
+right, we now can go minus one, which
+means to the left or somewhere in
+between. So that will uh correctly move
+our rigid body. And we can actually go
+and place play test this now if I'm not
+mistaken. I'm just going to clear the
+console there because I freaking hate
+those error messages. And you can see
+that I can now now move from side to
+side and it smooths out uh smooths out
+the movement a bit which is super cool.
+I can do that using A and D or the arrow
+keys or
+whatever. Good. One problem that we do
+still have is if we try and do this, we
+can fly off the map. So, let's just make
+sure to clamp um this uh movement a tiny
+bit. And we do that by going up here and
+declaring some kind of uh float. Uh and
+we'll call this the um map width. And
+we'll set that equal to something like I
+have no idea. Let's set it equal to 20
+10. Let's do 10. Let's do five. Let's
+try five. Uh so the map width here is
+basically a way for us to uh to uh
+choose how how wide our map will be. And
+the way that we then clamp this value
+here which means limit the value between
+so it doesn't go above the width is to
+use um
+math.clamp which takes in a value that
+it should limit then a minimum value and
+a maximum value. It's very simple. So
+let's split this code up a bit. Let's
+take all of this which is the new
+position that we want to move to and
+let's store that in a temporary variable
+uh vector 2 variable called new
+position. So we set that equal to all of
+that. Then we can do new position x. So
+we only want to edit the x value here.
+And we can set that equal to and then we
+can do
+math.clamp. And the value that we want
+to limit is new position.x. And we want
+it to be between minus map width and map
+width. Okay. So, uh if that makes sense.
+And yes, technically our map width is
+then only half of the actual width
+because we're doing both the negative
+and the positive. But don't be technical
+with me here. We are programming. And
+so, um let's put our new position into
+the position that we want to move to.
+And now that should indeed be fixed. So
+let's hit play here. And we should be
+able to move to uh from negative uh five
+on the x to positive five on the
+x-axis. So that's perfect. I'm going to
+have yet another sip of
+water and I am going to
+continue. Uh so what we could maybe add
+now is some falling blocks. That is of
+course essential to what we're doing.
+So, let's go ahead and start by adding
+some blocks. Let's create uh some blocks
+here. So, let's drag in the square
+again. Uh the basis of all nice things
+is a square. And um I don't know, that
+didn't make any sense, but we are going
+to go with it. And uh we're going to set
+an uh x value of 10 and a y value of
+something like four. And um then we can
+call this a block. And we can even add a
+block component to it. Uh but we'll wait
+with that. We'll do that later. And
+we'll add a rigid body 2D. And we don't
+want this to be kinematic because we
+want it to fall on its own. And we can
+add a um
+collider. More specifically, we can add
+a box collider 2D. So we can see that
+that just fits this collider very
+nicely. Actually, it fits it so nicely
+that it's almost hard to see the green
+line here, but it is
+there. Uh cool. So we can then move this
+up. And when I now hit play, it's very
+simple. It falls down, but it doesn't
+collide with our player. What's wrong?
+If we look at our player, our player
+doesn't have a collider. So, we'll add a
+box collider 2D to that as well. And now
+it should collide with our player, but
+the game doesn't end or anything. We'll
+add registering that in a moment. Let's
+first uh begin by actually spawning out
+these blocks. And this is the most
+difficult part of the tutorial. And it
+is a bit difficult because we are going
+to be using an array. And an array is
+just a list of items that we where we
+associate each item with an index. So we
+say that we have three items. The first
+item we associate with the number zero,
+the second one with the number one, and
+the third one with the number two. And
+then we can say uh that this list and
+then we use some bracket keys uh one
+then references the second object. So in
+order to actually uh get some use out of
+this information, let's go ahead and
+create an empty object. And this will be
+responsible for spawning our blocks. And
+we'll call this one the block spawner.
+We can then move this up and off the
+screen so that all of our blocks can
+just have the same Y position. We can
+move that to the top of the hierarchy
+just for ordering sake and add a new
+component called block
+spawner. Create an ad. Let's double
+click this to open it up in Visual
+Studio and reload all. And everything's
+fine. Cool. So, we can uh delete that
+name space there. It's really not
+necessary. Um and then we can add a
+public and then transform. And remember
+transform how uh transform is how we
+reference an object that we want to uh
+do some kind of position or rotation
+checks with. Uh so uh we could actually
+actually ah let's do a transform here.
+So basically the way that I want to do
+it is I want to create a few spawn
+points something like five spawn points
+up here. Uh and then I will have the
+computer choose one at random. So we
+will have a list of all of the spawn
+points. It will choose a random spawn
+point and that is where no block will
+spawn. So it will just choose a single
+one and it will spawn a block on all of
+the others and it will do that on a
+fixed timer. So let's actually create
+this array, this list of blocks and we
+make this into an array. Right now it's
+just a singular thing by using these
+square brackets. Now it's a list. It's
+that easy. So now we can call this our
+spawn points and close that off. And
+what this allows us to do is if we head
+back into Unity. Remember to hit save.
+Uh we can see that we now have a spawn
+points list. And we can increase the
+size of this list to let's say five. And
+we can now drag in objects. I don't want
+to drag in the main camera. However, I
+want to create some empty objects that
+we can use for this. So let's go up
+here, hit create empty. Let's reset the
+transform on that. Let's call this one a
+spawn point. And let's have the first
+one be at 0 0 0. And that is relative to
+our block spawner because it's a child.
+Let's duplicate that. And move this over
+by two on the X. Duplicate again. Move
+over by four on the X. And uh these
+values, I know them because I've done
+this once before. Uh play around with
+them. You can even take the block up
+there uh to use as a reference if you
+want. And uh we're just going to
+duplicate the uh first one here once
+again. Now do a -2 on the X and
+duplicate that one and do a -4. And the
+way I'm duplicating here is by going
+control D or command D if you're on a
+Mac. So now we can select all of our
+spawn points and uh we should actually
+what we're going to do and I should have
+done this before. You can go ahead and
+select an icon for this which I am just
+going to do. So that will just um very
+clearly show that we have some spawn
+points up here. For some reason you
+can't edit multiple icons at once. You
+could quickly turn this into a prefab if
+you wanted to. Uh, but there you go. So,
+now we can actually visually see the
+spawn points in the scene, but not in
+the game. Cool. So, now we need to drag
+all of these into the list. And we could
+go like this. That takes a lot of time
+if you have many objects. I'm just I
+only have five. So, instead, we could
+remove uh the or change the size here to
+zero. Lock the inspector. then select
+all of the spawn points by uh using
+shift and then drag all of it over here
+and it will insert all of them right in.
+It's a super handy trick and then we can
+unlock the inspector once again. So um
+now that we have this in our spawn point
+array,
+um we can go in and actually use this to
+do something. So right now we'll just be
+doing this in the start method. And what
+we want to do here is we want to select
+a random spawn point. How do we do that?
+We use a random number. So, Unity
+provides the ability to give us a random
+number between a minimum and a maximum
+value. And because all of our spawn
+points are associated with indices with
+numbers, we can just use that number to
+get the spawn point that uh that number
+is represented
+by. No, that that to get the spawn point
+that is connected with that number.
+Okay. So now integer um we are creating
+a new temporary variable here which is
+an integer just a flat number and we're
+going to call this the random index and
+we set that equal to random range and
+this is Unity's way of getting a random
+number and we're going to get that
+between zero and then spawn
+points.length. We could just input five
+here and that would work just fine but
+then we would have to change it every
+time we added or removed a spawn point.
+So instead we just get the uh amount of
+spawn points in the list by using
+llength. Um cool. Then what we do is we
+loop through all of the spawn points. So
+we say for int i equals z i is less than
+spawn
+points. Then we want to do
+something.
+So this is a way of saying that we want
+to do something x amount of times. In
+our case we want to do something spawn
+points.length amount of times. That
+means five times. So for each of our
+spawn points we will do something and
+then we have a number associated with
+each iteration of the loop. So the first
+time I will be equal to zero. The second
+time it will be equal to one all the way
+up to four. So we can use this I to get
+the spawn point that we want. That's
+basically what this means. So it
+declares a variable I. It says that we
+want to keep going until we've reached
+the end of our list. And it should
+increment I by one each time. So now we
+can get a random spawn point by going
+transform. And we'll call this one the
+uh spawn point or maybe even random
+point. Uh no uh let's not do that.
+Instead what I want to do is I want to
+check if random index is equal to I. So
+if this time that we are looping over
+this index that we've reached this spawn
+point should be the one selected up
+here. If it's the one that we chose the
+random single one that we don't want to
+spawn a block. If that's the case well
+then we don't want to do anything. So do
+nothing.
+But if it is not and we do that by
+simply putting an exclamation mark up
+here. If it's not equal to that then we
+want to do something. So let's actually
+do that. And what do we want to do? We
+want to spawn in a block. And we do that
+by using the instantiate function. So
+let's go up here and let's create a
+reference to what we want to spawn in.
+And that's a game object we want to
+spawn in. And the game object that we
+want to spawn in is uh let's just call
+it the block prefab.
+So, we want to spawn in our block
+prefab, and we do want to do that at a
+certain position. More specifically, we
+want it to be spawned at our spawn
+points position. So, we'll do spawn
+points. And the way that you get when
+iterating through the spawn points here,
+the way that you get a spawn point at a
+certain index is always using these
+square brackets and inserting the index.
+So if I wanted to get the first spawn
+point, I would do one uh zero. The
+second one I would do one, two or three.
+You can input the index and it will give
+you the spawn point. But in our case, we
+want to get the E spawn point. So the
+first time we go through, we want to get
+the first one. The second time we want
+to get the second one, and we want to
+keep doing this unless, of course, we
+get the uh it's it's the random spawn
+point that we've chosen we reach, or we
+run out of spawn points. So we want to
+use spawn points I do. We want that
+position. And whenever you don't want to
+rotate anything, you use
+quatnian.identity. That just means don't
+do anything to it. And really don't ask
+me why you have to put in
+quturnian. It is h quturnian uh is
+quturnians is a whole field in
+mathematics and it's super complicated
+and we're not going to get into it.
+just just learn that by now. Um just
+yeah memorize it and we won't comment on
+that
+again. Um how did I do the uh auto
+intellisense thing for the for loop? You
+mean the auto completion there?
+Basically what you do is you just write
+for and then tab and then tab and it
+will uh give you the ability here to
+change the variable name. So, such as
+the X tab on, and you can change uh the
+uh condition here um to say spawn
+points.length and uh then you hit enter
+and it will put you down here. So, uh
+it's it's a really really handy uh
+shortcut. You can do that with switch
+statements as well, while while loops,
+uh a lot of lot of stuff. Um cool. So,
+now we're instantiating that and
+everything's looking good. And that was
+the most difficult part. It's over, I
+think. So, let's see if this is working.
+So, let's jump into Unity and uh we have
+the block prefab slot here now. And
+instead of just dragging our block
+directly in there, let's drag our block
+down into the inspector. We've now
+turned it into a prefab. That means that
+if we have multiple blocks in here, I
+can put in multiple of them and change
+something on one of them and hit apply,
+it will be uh transferred to the other
+object. So, uh that is the awesome thing
+about using prefabs. And also we can
+reference them without having them in
+the project. So let's select our block
+spawner and drag our block right in
+there in the block prefab
+slot. So now when we hit play, we should
+see right away it spawns. Yes, it spawns
+a block for uh all of the uh spawn
+points except one and it should be a
+random one. It is. So it changes every
+time. However, it currently does this
+only once, and that is in the start
+method, which means right at at the
+beginning of our game. So, let's have it
+do this on a fixed timer instead. And to
+do this, we change this to do uh to be
+done in the update loop. And actually,
+what I want to do is I want to take all
+of this code and I want to move it into
+a separate function. I just cut the code
+there. Ctrl X. You can also just Ctrl +
+C and then delete it. Um, and then void.
+And we'll call this uh spawn
+blocks. And we can paste all of the code
+in there. And now instead uh whenever we
+want to do all of this code, we simply
+write spawn blocks. We simply called it
+that way. Uh it's now a separate uh
+method. Um but we don't want to do this
+every frame. So update is called every
+time the computer draws a new frame
+which means in most games on decent
+computers a lot of times between 30
+and 200 500 times. Uh so that would be a
+lot of blocks. So what we're going to do
+instead is we are going to keep track of
+time. Uh more specifically, we are going
+to have some kind of private variable,
+some kind of private number that stores
+the the time for the next time we want
+to spawn a block. So, it will just be a
+number uh the amount of seconds lapsed
+since we started the game and then until
+we want to store or to spawn. So, let's
+say private float here, and it's going
+to be a um uh let's call this the time
+to
+spawn. And we're going to set this equal
+to two. That means that there will uh
+that 2 seconds after we start the game,
+the first block will spawn. Then we will
+be utilizing time dot time. This is a
+unity variable and basically it is just
+the amount of seconds that has passed by
+since we started the game. So right when
+we start up the game it's of course
+going to be zero. 5 seconds after it's
+going to be five. Um and the cool thing
+about this is that we can use it to
+determine whether or not it's time to
+spawn and the next time we want to
+spawn. So you can see here that if we go
+if time dot time is greater than or
+equal to time to spawn well then we want
+to spawn something. The time that we
+want to spawn is after 2
+seconds. There's gone 3 seconds by which
+means that time is greater than or equal
+to time to spawn. And then we want to
+spawn something new. So let's do that
+here. Let's move spawn ducks in here.
+And then we want to change time to spawn
+to be again some amount of seconds
+after. And uh this amount of seconds
+here is normally what we refer to as a
+rate. Uh 1 divided by the number of
+seconds is the rate. Or we could just
+have a an interval. So let's do a public
+float here. And let's call this the um
+time between spawns or between waves.
+Let's let's call it waves here. And it's
+going to be uh defaulted to let's say 1
+second here. And what we can then do is
+we can say that time to spawn down here.
+So right after we've spawned a wave or
+some blocks, we can say time to spawn
+equals time dot time plus time between
+waves. So now time to spawn. If 3
+seconds have gone by, and this was 2
+seconds originally, this will now be 3
+seconds plus time between waves, which
+means that it will be 4 seconds. And
+then the update loop will keep running
+until 4 seconds or more have passed. And
+then it will spawn the blocks and again
+increment by one. So we keep doing that
+in an infinite
+loop. All right, so let's try this out
+in game. I'm just going to make sure
+that everything's working here. It looks
+like it. And let's hit play here. And we
+should see after 2 seconds, it spawns
+the first wave, the second wave, the
+third wave, the fourth wave. And so it
+keeps on going. And you can very easily
+adjust time between waves to make uh
+waves spawn faster and faster. And I
+definitely recommend you to do this, but
+we won't be doing it uh here right now
+because frankly this stream has already
+lasted for
+long. So um question time. I'm just
+going to look over here just for a
+moment and then we will continue.
+Um someone asked why I had to use the
+quitterian. Please don't ask that
+question. It has something to do with uh
+how you rotate and keep track of
+um I don't want to explain
+this. I I'm now that we've reached the
+Patreon goal, uh I'm going to do a Game
+Math Essentials uh uh course might have
+something in there. We'll see. Um other
+than that, not much here. Um what
+happens if you use forces and stuff like
+that in update instead of fixed update?
+Well, um most of the time, uh things
+will seem like they're working, but you
+can get some really weird behavior. Uh
+when you do physics in in update, um
+collisions won't work properly. Uh you
+will have jittery motion. Um it's it's
+just a mess. So, move it to fixed
+update. Especially if you're if you're
+modifying this kind of stuff in update
+and then, for example, um want to um
+have your main camera follow the player.
+So, if we do our player movement in
+update, want to have the main camera
+follow the player, uh that will be a
+very weird motion because they're doing
+it in the same loop. They need to be
+separated out. Uh Unity has some great
+uh chapters on this if you want to read
+up on it in their manual. Cool. So,
+let's continue here um by actually um
+making something happen when we hit the
+blocks because at the moment here uh
+things are a bit dull.
+uh we can just keep doing this
+infinitely. Um so what we'll do is we'll
+go in and uh modify our player script to
+do this. So let's double click on our
+player here and let's uh add a new
+function here. And this is going to be
+an on collision enter 2D. And you need
+to write this out exactly as I've done
+here. Normally you're able to change
+your method names to whatever you want.
+But this particular function is what we
+call a callback function. And that means
+that Unity decides to call this force
+just like start and fixed update and
+update. This is called not when the game
+starts and not when a frame is drawn but
+whenever we hit something using our 2D
+collider. And then we can do things down
+here such as destroying the player or
+ending the game. So in our case, we're
+going to be ending the game. But let's
+just check that this is working first.
+So let's say we got
+hit. Just debug.log lock that just throw
+it out in the console. So, we should see
+now that when we collide with uh
+something that we get hit uh and that is
+indeed true and we it does that multiple
+times, but it won't matter because well,
+we're only going to be ending the game
+once. Uh and we could go ahead and end
+the game right here, which means
+reloading the game and adding that cool
+matrix effect and all that. But what I
+want to do instead is I want to create a
+separate script to do this. And it's
+great to separate out your code um
+because I don't think ending the game
+really has anything to do with player
+movement. So let's create another empty
+object here. Reset the transform and
+let's call this one the game manager. A
+game manager is one who ends games. So
+now let's hit add component game
+manager. And let's hit create an ad on
+that and double click the game manager.
+And in here, we'll just make a public
+function, just a public void called end
+game. And then this will be called from
+our player script. And then we can do
+all of our ending game sort of code in
+here. So all we can do now is maybe just
+debug.log the same thing here. Ending
+game. And then we can just call this
+from the player. But how do we do that?
+How do we reference this game manager
+that sits on this object with this
+component that has this method? Well,
+the way to do it, one way to do it,
+there's plenty of way to do it. Um, one
+one's more correct, one's really not
+correct, and um the the way that we
+could do it is that we could use a game
+object or actually a find object of type
+and then you give it a type. So we find
+an object of type game manager and then
+you can simply use end game. So there we
+go. We now had access to that function.
+So we're basically just searching the
+entire scene after an object called with
+a game manager component. This could be
+called anything. It doesn't have
+anything to do with the name. Just uh it
+just needs to have a game manager
+component. So that also means if you
+have multiple game managers, this code
+will become weird. So don't do that. Uh,
+and it's not very safe and it's not very
+performant, but it works. So, we'll
+continue with that. So, uh, in our game
+manager, uh, we should now see if we hit
+play here, um, that it will throw out
+this debug.log statement. And it does.
+So, that's perfect. And, uh, now we can
+separate this with some other code.
+Let's go in here and use um, Unity
+engine dot scene management. And then
+we'll just do scene manager. And you
+need to do this whenever you want to
+load new scenes. Scene manager.load
+scene. And the scene that we want to
+load is our current scene. So we could
+just go in here and put main level or
+zero because it also uses a build index
+and ours is first in the list. But we
+could also use scene manager dot get
+active scene. So this will just get the
+the scene that is currently active and
+then use that dot build index or dot
+name. We'll just use build index here
+because integers are smaller than
+strings. Cool. Um, so that will load
+reload the scene and it will do that
+immediately. So this one look cool but
+it will work. So if we hit play here and
+we die, we
+reset. It's already a game really. It is
+a game. It's not very rewarding but it's
+a
+game. Um, cool. So, um, one thing that I
+want to fix before doing the matrix
+stuff, I'm really teasing that towards
+the end, um, is I want to make sure that
+our blocks when falling down, um, get
+destroyed at some point. So, you can see
+here. Okay, so I actually have to play
+the game a bit here to show you. So, I'm
+just going to kind of move. Okay, I suck
+at my own game apparently. The pressure,
+it's too much. Okay, so you can see now
+a lot of blocks have have fallen down.
+And if we look on our main level, all of
+the blocks are now in the scene. If you
+are good at the game and play a lot,
+we're going to have way too many objects
+in here. So, what we'll do is we'll just
+select the block and add a quick script
+to this that will make sure to delete it
+once it reaches, let's say, a Y value of
+-2 somewhere down here. Let's create
+this block script. And there are
+multiple ways of doing this. You could
+also just put a destroy timer uh through
+the block spawner here. Um whatever. And
+uh we're going to do this using the
+update method. And what we want to do is
+simply check
+um if our current position, so
+transform.position.y. If our y component
+is less than or equal to actually let's
+just do less than uh something like -2.
+Well, then we want to destroy ourselves.
+So we want to call destroy on this this
+object. So we reference that by game
+object with a small G there. So now when
+we hit play and it's just a very quick
+fix. You will see if you look over here
+that the objects are destroyed again. So
+it's removing uh them just as quickly as
+it's spawning them back in. So that's
+perfect. That just helps keep the
+hierarchy clean. And now for the matrix
+stuff. Okay. So, before we get started
+with that, just wanted to see if there's
+any questions.
+Um, uh, let's see
+here.
+Um,
+okay. Yeah, one one guy commented when
+he's working with the uh, game manager,
+he is referencing it through a property.
+That's a much better idea. Uh have some
+kind of singleton pattern, but I think
+uh this the scope of this tutorial is a
+bit too simple to get into static game
+managers and all that. So let's just
+continue right
+away. Uh so what we want to do here is
+we want to head into our game manager
+where we end our game. And the problem
+here is we want to kind of delay this a
+little bit because when we just load a
+new scene, we don't have any time to see
+the matrix effect that we're going to be
+adding. So what we'll do instead is
+we'll use what is called a co-outine.
+And whenever we're using co- routines in
+Unity, the syntax is super weird and
+doesn't make any logical sense unless
+you understand how I enumerators work
+and what an I enumerator is. But I will
+just show you how to do this and then
+just follow along and pick up on the
+points that you get. So uh you can see
+up here when we using coroutines we need
+to have this using
+system.colctions that is important. Then
+what we do is we create instead of
+typing in void here, we create another
+function of type I
+innumerator. So we say that the function
+has an I in numerator return type. And
+this is a weird word. And we'll just
+continue on. Uh and we are going to call
+this restart
+level. And you can see all the other
+syntax is just uh is is a completely
+normal function. And then what we have
+the ability to do here is we have the
+ability to type in yield return new wait
+for seconds and then the amount of
+seconds that we want to wait. So in our
+case let's wait just a second. Let's
+just wait 1 second. So this uh will wait
+and then it will call the
+code down here. So after 1
+sec sec and this
+is before 1 sec. Okay. So that basically
+means that we can take our scene manager
+uh code here the code the switching
+scenes code and we can put it down here.
+So now it will be called after 1 second
+and then we need to call the restart
+level and normally we would go in and do
+this but with co routines of course the
+syntax different. So we have to do start
+co- routine and then do restart level
+and remember the parenthesis here. We
+need uh start and end for the restart
+level and a start and end for the cor
+routine. Cool. So let's uh save that.
+Head into Unity. And now we shouldn't
+see any matrix uh things or anything
+like that. Um but we should see that it
+waits a second before restarting. There
+we go. Uh so now to the actual changing
+of time. What is time? I don't know, but
+we're going to change it. So, you can
+see here that we have time dot time
+scale. Time dot time scale is a number
+that is usually uh usually set to one,
+which just represents a a factor or
+something that Unity multiplies every
+code that they do with basically. So,
+it's just our current time. If it sets
+to one, it's regular time. If it's zero,
+it time isn't moving. Minus one will go
+backwards. I don't think they actually
+support that. Two, it will go d twice as
+quickly. You get the point here. So, our
+time scale can be modified very easily
+by simply setting it to a new variable
+or to a new value. In our case, I want
+to have a tweakable value up here, a
+public float. And we're going to call
+this the slow down factor or something
+like that. So,
+slowness almost sounds cooler. And we'll
+have that be something like 10. So we
+will move where time will move 10 times
+slower. Then we can set time scale equal
+to 1 and then divide it by that 10. So
+that means
+effectively.1. But we don't want to put
+in 10 here. We want to put in slowness.
+However, when we adjust time scale, we
+also have to adjust fixed update because
+when we are doing uh uh things inside of
+our fixed update, we use this uh value
+called fixed delta time and this isn't
+changed together with a time scale. So,
+if we want that to be smooth, we have to
+change it. So, let's let's use time
+dofixed delta time and we want to set
+that equal to u fixed time.fixed fixed
+delta time divided by
+slowness. So whatever it currently is
+divided by that amount. Cool. Then we
+want to wait for a second. Then we want
+to load a new scene. However, we want to
+set our time back because our time is
+transferred to the new scene. And so we
+need to set it right back. So we could
+set time scale back to one there. And
+time.fixed delta time. We want to set
+this to uh time.fixed delta time
+multiplied with slowness. So we
+multiply, we divide and then we multiply
+and it evens out and it's back to the
+original state. Uh however when we wait
+for 1 second this is also affected by
+time scale. So if we slow down by 10
+wait for 1 second here we will actually
+be waiting for 10 seconds and that's a
+lot of time to win for an end screen. So
+instead what we're going to do is we're
+going to do 1 divided by slowness here
+as well. So that will make sure we
+always wait exactly one second real
+time. Awesome. So I believe that code
+should work now. Great if you understood
+what corines allows you to do. I really
+don't understand you or expect you to
+understand everything about them. So
+let's hit play here. And look, my cat is
+joining in on the screen. Say hi. Say
+hi. Okay, I'll put her down here. Um, so
+if we get hit by a block here, you can
+see that time slows down and we have
+this cool matrix effect that I slow uh
+showed you before. It just makes it very
+clear to the user that um um the game
+has ended. The last and very final thing
+that I wanted to show in the stream was
+just to how to make the blocks speed up
+so that the game becomes increasingly
+harder over time. And a very easy way to
+do this is to go into our block script
+and modify it a tiny bit because we have
+already a variable available to us
+called gravity scale. If we set the
+gravity scale of the blocks to two, they
+will fall with twice the amount of grav
+gravity, which means twice as quickly.
+So let's just in here in the script
+change our gravity scale depending on uh
+the amount of time that has passed since
+we loaded the level. So let's do and we
+only need to need to do this what right
+when they spawned in. I don't think they
+need to increase over their lifetime.
+They just need to begin uh or to spawn
+with a greater gravity. Uh so uh our
+void start here. Uh that's fine. Then we
+can get a reference to a rigid body. We
+know how to do that. Get component rigid
+body 2D. And then we do dot and then we
+do
+uh gravity scale. There we go. And of
+course this is set by one uh by def set
+to one by default. So we want to plus
+equals uh that that means we want to add
+something on. So if I put in one here we
+will get two and so on. Um, so we want
+to add on a value to that. And the value
+that we want to add is time dot
+um time since level load. We don't want
+to use time dot time because that is the
+time since we started out the game. So
+if we uh die and it then um reloads the
+scene, we want this difficulty to reset
+or else it would just continue going
+crazy. But we want the amount of time
+since we loaded the level. And then uh
+of course this would very quickly become
+difficult because this means that each
+second this will get um um increase
+gravity scale by one. So after 1 second
+it will be twice as hard and and that's
+not desirable. I think we should divide
+this by something like 20. Uh and we can
+maybe go in here and uh define a
+variable here that we will call
+um
+gravity scale.
+Uh, I don't know. Factor something. Grav
+gravity
+scale. I don't know. Let's I'm just
+going to I'm just going to put in 20. I
+don't I don't have a good name for this.
+I'm just going to hardcode it in. You
+can put in a variable if you want. You
+know how to do that. Um, so yeah, time
+since level loaded divided by 20. That's
+fine. So now let's hit play and we
+should see. And I'm going to show you
+this. So, I'm just going to pause this
+here. These blocks now have a gravity
+scale of 1.15. And if I continue the
+game, let me switch over real quick
+here. These blocks have a gravity scale
+of 1.2. And the ones after have a SCR
+gravity scale of 1.25. So, they will
+increase in speed. And I'm just going to
+show you this by maybe playing the game
+a little bit. Please don't tease me if I
+lose. I lost on the first. Uh, okay. So,
+this is going better. I'm a bit lucky
+there. Okay. So, you can see actually
+visually that the game is becoming
+harder. And I think we are at a pretty
+nice difficulty state here. So, that's
+fine. That's basically all I wanted to
+show you. If you want to continue
+working with the game, I really suggest
+adding some kind of score. Just some uh
+timers since I've shown you how to do so
+much with uh time. try and uh add a UI
+element just in the corner of the game
+or whatever somewhere on the screen that
+displays the amount of time that has
+passed so that the user can be proud of
+how long he was able to survive. Or you
+could have a wave counter so each time
+it spawns a block uh or spawns a wave of
+blocks, it's going to increase by one
+and you can see how many block waves
+you've survived. That would be ideal for
+this sort of game. I think we're out of
+time for now. This stream has lasted so
+crazy long. I will do a bit of uh
+question and answers here. So uh you can
+go ahead and leave them uh in the uh
+comments here or in the Twitch feed and
+I will see what I can
+do. Um and yes, I am just coding what my
+cat tells me. Uh they are my biggest
+inspiration.
+Um from where can we get those files
+your Unity project? I haven't made them
+available uh yet anywhere, but I will.
+I'm just going to switch to this mode
+here. I will definitely uh upload them
+somewhere and let you know. I know
+that's that's super dumb. Um, but I will
+definitely be able uh make sure to to
+upload them. Uh I will probably publish
+them to the Brachie website uh
+somewhere. Uh but I will make sure to
+publish a Facebook post or and a Twitter
+post and maybe mention it uh in a video.
+We'll see. Um, so follow me there if if
+you want to be notified about that. Uh,
+I should do it rather quickly when the
+stream ends. I will figure something
+out. So, um, yeah, but it's not
+available yet. Um, I'm not going to.
+Maybe I'll upload it to GitHub. It's
+actually not a bad idea. I mean, it
+might be a bit much. Some beginners seem
+to be confused with Git GitHub. I
+understand why it has a lot of
+functionality that is unusual. Um, but
+yeah, I I could definitely look into
+that. When will you introduce currency
+in your tower defense game? That is
+soon. As soon as we get the missiles
+done. Uh, I think um it is about time
+for currency. I just wanted to get a
+secondary turret in there because it
+looked super weird with the UI only
+displaying uh like or displaying two
+copies of the same turret.
+Um, let me see here. Um, the microphone
+I'm using is an
+SM7B from Shure. So, it's a Shure SM7B
+and it's plugging into a Moto uh audio
+interface. Cool.
+Uh, what kind of education do you have?
+Um, Danish terms are fine. The Danish
+term is uh gim um that means
+um somewhat relates to high school. I
+haven't taken a uh longer education in
+uh programming or anything like that. I
+am pretty much uh self-taught on on much
+of this, but I've been programming for
+very long time now. Um but yeah, I I
+don't have any official degree or
+anything like that. That's actually a
+question I get a lot. So, thank you for
+asking that here. Um am I thinking of
+doing an 8-bit 2D RPG? That was very
+specific. Um, I am not thinking about
+doing an RPG at the moment. I think most
+of the time I RPG projects tend to get
+crazy very quickly and demand a lot of
+content. Uh, and I think that would
+steal emphasis from a lot of the other
+projects we have going. Um, things that
+I'm working on is a lot more on the 2D
+uh 2D tower defense, a lot more or 2D
+tower defense, a lot more on the tower
+defense, more multiplayer FPS videos.
+Um, now the game math essentials. I'm
+also, don't tell anyone about this, uh,
+working on some Blender tutorials. Maybe
+very much work in progress. Don't quote
+me on that. And, um, yeah, a lot of a
+lot of cool stuff to do. So, no, an an
+RPG is not really on on the schedule at
+the moment. Um, I am 19 years
+old. That is my age, but that's just a
+number. And, uh, how exactly does
+Patreon work? I will support you. It
+will automatically get my money every
+month. Um yeah, pretty much. Well, um
+Patreon is just pretty much like any
+other crowdfunding site except you're
+able to make a monthly recurring
+donation and you're able to cancel it at
+any time. Donations are charged at the
+beginning of the month and it might take
+up to 72 hours, but that is how it
+works. You are uh you can choose a
+completely optional amount. You can
+choose a price tier. Generally, you just
+have complete control and that is
+something I haven't mentioned. If you're
+you like this sort of stuff, if you want
+to see more of it, if you want to see
+more videos on all that, um, thank you
+so much for the support I've already u
+received here. But if you want to see
+more, you can go to the Patreon right
+there, uh,
+patreon.com/brachies and leave a
+donation. Um, it really helps me out a
+lot. I mean, this would not be possible
+without uh that extra uh money each
+month. Uh so, you guys are awesome.
+Thank you so much for that. Um but yeah,
+um that that's basically how it
+works.
+Um yeah, age is just an integer. Yeah,
+it's true. Um I was not at games scope
+games in Albo. I'm sorry. I am Danish.
+Yes, that's true. I am a Dane. Um, I
+have done uh some client work in the
+past. I don't do much of it anymore. Um,
+but I do have to do a a bit because it
+the money even with Patreon is not
+necessarily enough. So, I do do a tiny
+bit of uh client dood do a tiny bit of
+client
+work.
+Uh, am I going to do a 3D platformer or
+MMO? I'm never ever going to do an MMO
+tutorial. I'm sorry if that was what you
+were waiting for. You can go ahead and
+unsubscribe. Um, that is a a bad idea.
+It's it's just too much to show in a
+tutorial video. If you're going to do an
+MMO, you need a team. I'm not a team.
+And I cannot explain all of the steps
+that goes into an MMO. You also need
+cash as well. It's it's I've seen some
+guys on YouTube who create an uh who's
+working on an awesome MMO project. I
+believe they're just two or three
+people. They've been working on it for
+like 5 years. Um, you can go and search
+for Unity MMO project or something like
+that. I'm sure it will appear. I can't
+for the life of me remember the name.
+Uh, those guys are amazing, but that is
+really the closest I've ever seen anyone
+get to an MMO uh in Unity with a small
+team. So, it's it's very
+difficult. Um, will you ever make Unreal
+Engine tutorials? That is very possible.
+I actually wanted to do it a long time
+ago. Uh, but then my education got in
+the way and I had all sorts of excuses.
+Um, that might be a thing. I'm by no
+means an Unreal expert, but it is a cool
+engine and I don't necessarily want to
+uh do everything in Unity. I probably
+will never stop using Unity, but um, of
+course that might be nice as an addition
+uh, of course to the regular regular
+videos. Um, any good suggestions for a
+way to make an installer? That depends
+on what you are installing and for what
+OS. Um, if you want to see some uh
+recommendations when it comes to
+packaging up your games and stuff like
+that, go watch the
+uh second to last make a game video uh
+called Make a Game Standalone or
+something like that, exporting to
+standalone. Uh that shows a bit uh about
+that also. Um yeah, I I would just go
+there. Um I I'd talk about it there.
+Um, do I have any plans to remake my
+older videos um when you were using
+Unity 4 with Unity 5? Uh, not at the
+moment. I think we have a lot of other
+very exciting community things going uh
+that I would rather focus on, but if uh
+the demand is there, I I might do it.
+I'm I'm not not close to that sort of
+idea. Uh but it's it's not really a
+priority at the moment.
+Um
+um let's
+see advice a book for C
+sharp. Let me just find here for you the
+book that I read upon starting and my
+mouse has quit on me now. So I will have
+to restart that somehow. Just a moment.
+I will have to restart my mouse.
+See th this is uh kind of the bit that I
+cut out when doing a video. Um that's
+the exciting part of of a live stream.
+You never know what can happen. My
+squid, everything goes crazy.
+Explosions. Um yeah. So um I really
+enjoy enjoyed the uh book called
+Beginning C Programming by Jason Lim. I
+I think it's just short and to the
+point. It really is just a logical
+introduction. Uh I can I can just go
+ahead and put
+this in the chat here in case I
+pronounce something wrong. There you go.
+So, it's in the chat and um yeah, it's
+it's it's it's pretty nice, but only the
+first part. The second part gets crazy.
+Don't go into that kind of stuff. It's
+really not
+beginner-minded. Are you planning on
+making your own complete game for sale?
+not a tutorial, but some longer game you
+could submit on Steam, for example. That
+would be super exciting to do at some
+point in the future. It's not something
+that I am working on at the moment, but
+I will definitely want to create
+something uh at some point. Um, but uh
+really all my energy right now is just
+going into uh helping you guys as much
+as possible with with all that stuff to
+Patreon and with videos and all that. I
+really wouldn't have time to create
+create a game on my own.
+um and
+FPS. Um in the FPS tutorial, will I make
+a tutorial on picking up guns and
+switching
+guns? Maybe weapon switching. That would
+be exciting. Um maybe weapon
+customization. It's something I get
+asked a lot. Maybe some class picking
+class selection um screen. That would be
+exciting as well. Um but I won't go
+ahead and promise promise anything uh
+just yet. But just know that I'm
+definitely looking into that stuff. Um I
+think we need after having taking a look
+at the user counts and data
+serialization and all that. Um I think
+we need to uh think of ways that we can
+expand that series and that would
+definitely be on the list
+somewhere. Um cool. Yeah, my my cat
+killed the mouse. That's that's
+funny.
+Um let's see here. When will multiplayer
+FPS 25 episode come out? Um, when I make
+it. I will get around to that very soon.
+Um, as I said, uh, a video airs in just
+an hour on my Ludum Diary entry. I'm
+really excited about that. Uh, and that
+means because today it is Wednesday that
+I will probably uh or pro yeah I will
+probably have a multiplayer FPS video
+out on this Sunday. Uh, so I try to
+upload uh Wednesdays and Sundays. Okay.
+And that is on a priority right now. So
+um, yep. Are you going to going to do
+more live stream? I hope that means that
+you enjoyed this. I I sure think it was
+super fun. Um I am going to do more live
+streams. Um if you support the Patreon,
+it allows me to do uh to do more. Um but
+I I will try and do it as often as as I
+can. Uh at the moment, the uh limit for
+the uh Patreon tier that we just reached
+is one a month. So you have one uh uh
+guaranteed live live stream each month.
+Also, uh you're free to leave some uh
+suggestions as to what uh kind of
+content you want to see in these. I just
+thought I would go ahead and just make
+something so we have something to
+discuss here, but we could do something
+just completely Q&amp;A oriented or uh
+something more community oriented. This
+was a lot of just me doing a live
+tutorial basically. So, uh we'll we'll
+see that. Uh I will consider donations
+on Twitch. uh this was just my first
+time so I I wouldn't want to bombard you
+or me with information. Um so but that
+is definitely something that I could
+look into but for now the focus is on
+Patreon should should people want to it.
+Um I think we're getting towards the end
+here guys. Final questions and then uh
+we'll do some wrap-up. My
+voice is slowly quitting on me and um
+frankly if I if I have to package this
+up and and all that uh the work day is
+already very long.
+Um let's see here. Final
+questions.
+Um yep, I should do
+that.
+Um, is it possible to change languages
+inside the game in
+Unity? I'm not sure what you mean if
+you're talking programming language or
+uh like languages that we speak. Uh, but
+it is definitely possible. Yeah, there
+are plugins that help you change uh
+speaking languages inside of the game so
+you can get the game out to more uh to
+more users in other countries.
+Definitely. Uh it's it's as simply as as
+changing out a string. And yes, you can
+also have multiple programming languages
+in one one project, but it is um not a
+good idea, frankly.
+Um did I do the monthly subscription for
+Unity Pro? No, I uh purchased it through
+studyc
+uh student discount once back when I was
+still a student um and back when they
+had uh this sort of when they didn't
+have this sort of payment model. Uh, but
+I did purchase uh Unity Pro. Uh, but I
+think now that they've switched over to
+all of this client stuff, um, or and
+cloud stuff, it's really not necessary.
+Um, I I wouldn't do that unless I I had
+the money. Of course, don't buy
+something you don't have the money for.
+Uh, but I I would only do that if I was
+a full-time
+developer. Um, I should make a Q&amp;A about
+myself. That is a good idea. I'm
+actually working on a setup video that
+will show some of the gear here because
+there a lot of people have been asking.
+So, that is something that you can look
+forward to. Um, IKEA glass. Yes, that is
+correct.
+Um, am I going to upload this to
+YouTube? Uh, as I said earlier, I will
+try to. This will probably be stored on
+Twitch servers. If I find it worthy, I
+will definitely upload it to YouTube and
+if everything uh works out. So, I I'll
+try and do that.
+Uh how did I discover C? Uh through
+Unity actually. I started
+um that's not entirely true. I did some
+programming before I discovered Unity.
+Um some and a bit of it involved C, but
+really um it was just the need for a
+more solid and uh like syntax heavy
+programming language than uh JavaScript.
+Um so I started with JavaScript in Unity
+and quickly found that that was limiting
+and led to
+issues. Um
+um I mainly on
+um you cannot get the uh dark gray
+background for the engine with Unity
+personal. That was my number one reason
+for buying as well. Now alarms are going
+off all the way uh all all over the
+place. So, I am going to stop the live
+stream here, guys. Thank you for being
+so awesome and so positive about
+everything. I really, really had a
+blast. Um, let me know if you want to
+see more of this. Patreon is there,
+YouTube is there, everything below. You
+know how it goes. So yeah.

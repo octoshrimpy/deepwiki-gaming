@@ -1,0 +1,393 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 14 in make a game a cool
+series on making a video game in unity
+today we're just going to be doing uh
+some different fixes here in there and
+we also going to be playing a lot around
+with physics so I just wanted to give
+you an overall introduction to some of
+the more unknown parts of the physics
+system in unity so we're not going to be
+scripting today it's going to be all
+visual stuff so let's Del right into it
+first off I just want to fix the ambient
+light because when we now open up Unity
+I think that some parts of the scene are
+just a bit too dark and you'll see that
+when we start to add more models into
+the game this is of course not its final
+graphic State I hope to add some details
+to it later on cool so first off as you
+see here there's quite a bit of shadow
+on the ball so what I'm going to do is
+first I'm going to turn down the
+sunlight and this seems weird that I'm
+fixing this by turning down the light
+but that is so we can turn up what is
+called ambient light to get some more
+fill light into the scene so we'll get
+uh rid of those Shadows there so we'll
+do 1.3 here maybe let's see this in the
+game that looks nice when we now pump up
+uh uh the ambient light and you do this
+under edit render settings and then
+ambient light so we go in here and we
+still want this to be aay grayish color
+maybe just a tiny bit Blue from the sky
+but that's up to you and we'll just bump
+it up a bit here like this I think this
+is much better and maybe actually give
+it some more light from the sun still so
+it
+becomes very very lit up yeah some like
+0 actually let's still do
+0.4 so now it's it's very bright
+everything is is very lit up but I
+really like this feeling for such a um
+cartoon like game cool so what we're
+going to do now is we going to uh let's
+see on the list here we're going to fix
+the ball rotation because right now when
+we play the
+game wait a second I'm just going to
+bump down the music here so it's not too
+loud for
+you this is probably better so right now
+when we play the game and we roll over
+here uh the b ball might sometimes start
+to go in the wrong direction see if I
+can get it to do it here I might not be
+able to oh yeah that did it so right now
+it's rolling off in some of the
+directions that we cannot control and
+and that's a problem because sometimes
+the ball will just randomly roll off the
+platform so what we can do to fix this
+is really easy we simply select the ball
+and we use what is called rigid body
+constraints so under the rigid body
+component go under constraints and we
+can simply uh check the different axes
+that we don't want the ball to either
+move or rotate in so right now we are
+only moving um along the Y and the X x
+axis so I'm just going to go ahead and
+check uh Z so that it won't position
+itself on the
+z-axis and in the rotation tab here we
+are actually only rotating on the Z axis
+so I'm just going to go ahead and check
+X and Y and now when we play the game we
+will still be able to move in the same
+directions but we are sure that the ball
+will never start rolling
+off cool so what we can do now is we can
+go ahead and uh begin with all the fun
+stuff so this uh was the basic
+introduction to R Body constraints but
+radiant body constraints can be useful
+for many things and here I'm going to go
+ahead and show you an example so we are
+going to go ahead and create a
+cylinder here and this is not going to
+be pretty by any means I just want to
+illustrate what you can do with these
+things and then you can uh come up with
+some nice gameplay elements on on your
+own so I'm going to rotate this on the
+x-axis by
+90° and I'm going to bump this down to
+here cool now uh let's uh get some of
+this stuff out of the
+way here and change the uh the uh uh
+positioning to Global just move it over
+here and let's maybe do two of these
+right next to each other like this this
+is only to test it out so we're just
+going to move this closer to the center
+and then we can duplicate one of these
+platforms here and position it directly
+on top of the cylinder so we'll just
+choth both the cylinder and the platform
+and we'll give them a custom x value so
+let's see what we are going to need here
+something like 13.5
+let's do that great and then we can just
+move down the platform a bit here like
+this this looks nice we're going to
+rename this to um
+rotatable
+rate able
+platform and then we are going to add a
+component a physics rigid body and in
+here we're just going to freeze some of
+the positions so we're just going to
+leave everything like it is but we're
+going to freeze the uh let's see X Y and
+Z position we don't want this to move at
+all and then we're going to freeze the X
+and the Y rotation so now this will only
+rotate along the cylinder so when we now
+play the
+game we can use this as a
+springboard so this gives us a lot of
+control over what are different body
+components do and will allow us to
+create interesting physics gameplay so
+please go ahead and experiment with this
+uh on your own and uh constrain it in
+different ways to uh to make the game
+fun to play and you can of course also
+drag up the mass if you want this to be
+more difficult to move for the player or
+whatever you want to do so this was just
+an overall
+introduction great so now that we have
+the uh rotatable platform out of the way
+uh let's actually just parent the let's
+see how we're going to do this um let's
+make a new game object let's go to game
+object create
+empty and let's call
+this um
+springboard and then select the
+rotatable platform And the cylinder and
+let's drag them under the spring board
+and let's rename the rotatable plan
+platform here to just
+platform And the cylinder to
+base or AIS or whatever you want to do
+now let's break the prefab here because
+we don't want this to be um be connected
+to the preforms prefabs from the other
+platforms and there's multiple ways to
+to break uh a prefab one of the ways is
+just to drag it down into a new one and
+then delete that one and it will be
+broken uh here so there's multiple ways
+to do this I just it's a bad habit but
+that's the way I do it and uh now we can
+go ahead and instead uh bring down our
+springboard as a prefab so we can
+distribute this around the scene and
+this again it's not pretty I just wanted
+to show you how this can be done so now
+we can go ahead and delete the spring
+board and we might revisit it
+later great so what we're going to do
+now is we're going to go ahead and
+create a um uh we're going to go ahead
+and create a joint and uh basically
+there are different kinds of joints they
+are fixed hinge and springs there are
+also some others like character joints
+but we're not going to look into those
+so these are the three most basic joints
+and they're good for different things
+the fixed joint will make a game object
+try to position itself uh as much as
+possible and then you can give it values
+for when it will break the hinge
+um uh the hinge component will be good
+for stuff like doors because you can
+give it certain axes that it will rotate
+around we could do we could have used
+the spring uh the hinge component to do
+the spring board if we wanted to then of
+course there are Springs uh which are
+just like they sound you connect them to
+a a certain position and uh then you
+give them values for dampening and
+spring values and they will be uh able
+to be flexed and bent uh but they will
+always try to get as close to that
+position as possible so let's try to
+implement these and see them in action
+uh these descriptions of those
+components are of course not um exact
+but I just wanted you to understand
+basically what they do so now let's try
+to implement them
+of course if you want more precise
+descriptions of what they can do and
+what the different values um uh will
+will do for these components please go
+ahead and just visit the unity scripting
+reference um I I try to stay away from
+those long and boring um descriptions
+cool so now let's finally go ahead and
+Implement some of this so let's go ahead
+and hit create game object and uh let's
+do a a let's do a capsule no let's do a
+cylinder and for this cylinder let's um
+first off scale this down in the Y so
+something like
+0.2 yeah this looks pretty nice and
+let's bring this upward so we have some
+space for
+this and let's call this
+base then let's duplicate this game
+object move it down here and let's scale
+it down on the X to something like
+0.2 on the Y to something like 0.3 and
+on the set Z to 0.2 again so yeah this
+looks just fine what we can do is we can
+move this up so that it just barely
+collides with our
+base and uh we can go ahead and rename
+this to joint
+let's do joint one actually and let's
+hit add component physics and then um
+let's see where is it spring joint let's
+also go to the base here and hit add
+component physics and then fixed
+joint you here you can go ahead and add
+a brake force or a uh break torque uh
+for when this joint will break so how
+much weight needs to be applied to this
+before it will fall down since this is
+just floating in free air I'm not going
+to do any break Force but that's a
+option for you if you want to the rigid
+body we are not going to connect
+everything because um if you don't it
+will just try to uh stay at the position
+it was in when you hit play so basically
+the position you set in the scene here
+will be its fixed
+position now for the joint one here we
+have the spring joint component
+and this does a bunch of things first
+off let's bump up the spring to
+something like 100 because we want this
+to be pretty tight then you can twak
+stuff like damper minimum and max
+distance I'm going to do max distance to
+something like 0.1 and I'm not going to
+make this able to break so this should
+give us a pretty nice joint for our
+setup here now let's duplicate this
+rename it to Joint
+two drag it down a bit to here and that
+looks pretty nicely now for I joined one
+we are going ahead and connect the uh
+base to a rigid body here so under
+connected uh body simply select the base
+one then in joint two we are going to
+connect joint one and uh should we do a
+third one we can do that so let's direct
+this one
+down and let's connect uh let's first
+rename it actually and and then drag in
+joint two so as you can see we've made a
+chain of spring joints and now when we
+hit play it will look like
+this so as you can see they're not fully
+connected but you are able to use them
+just like any uh any reasonable chain so
+that's what a series of spring joints
+will look like that's of course really
+good for creating different gameplay
+elements but instead of spring joints
+let's use something else let's use what
+is called a hinge joint and this is much
+more restricted in the way that it moves
+and behaves you have much more control
+so let hit let's hit remove component on
+all three joints hit add component
+physics and then go to hinch Joint now
+let's chain up the rigid bodies once
+again so for joint one we'll do the base
+for joint two we will do joint one and
+for joint three we will do joint two now
+select all of them again so we can triat
+the parameters uh at the same time now
+we're going to do anchor instead of X
+which is the direction in which these uh
+orange AR arrows will point we want to
+do Z so that they will rotate only
+around the Z axis so let's do one in the
+Z
+and we can see that the direction of
+these uh orange arrows has changed to
+the
+Z cool the anchor we're just going to do
+y1 that's going to be just fine and now
+let's have a look at this this will be
+much better for the kind of game we are
+creating because first of all they will
+stay much closer they don't have that
+spring effect and also uh they will only
+Move Along one axis so let's now try
+ahead and see how this behaves whoops if
+I can jump up correctly here and hit it
+there it was so you can see that this
+gives also a pretty nice effect it might
+not be as realistic in the way it moves
+but it uh it it will do so of course
+there are uh there are pros and cons for
+both of these methods uh I just wanted
+to show you both of them and how they
+can behave and uh and and and such you
+can also just use the uh uh spring
+joints and then use constraints to only
+make them move certain ways or you can
+do some scripting uh it's all up to you
+it's uh this all becomes really fun when
+you start adding forces to change like
+this great uh then at last I'm just
+going to create a cube here and I'm
+going to move it
+over just so it's kind of right let's
+look at this from the one y AIS
+here um we can soup through actually
+let's put this into wireframe look at it
+from the y axis from the bottom let's
+now hit this uh cube in the middle in
+the top right to switch into isometric
+view which will allow us to position
+this better now move it over just the
+way you want it here and let's uh click
+back on the cube again here to make uh
+to change back into perspective and
+change back into textured now we can
+just scale this down on the x-axis to
+something like
+0.3 and now we have a pretty cool chain
+that ends up with a it almost looks like
+a hammer actually here so this will be
+be fun to experiment with and please go
+ahead and add some forces uh through
+scripting oh yeah of course we also need
+to create a body body for this so let's
+go ahead and find it uh where's the cube
+there let's rename this to
+hammer let's add a physics R uh let's do
+hint joint and let's connect the joint
+three and change the axis to one in the
+Z so now this will behave just like the
+other ones and we will have a pretty
+nice effect so let's see yes this indeed
+does work wake cool so now let's go
+ahead and make this into a prefab so
+let's create an empty game object by
+pressing control shift n let's rename
+this to um chain Hammer
+thing e let's just do chain hammer and
+let's just move all of this under there
+and let's drag it down to make a prefab
+out of it so again we might revisit this
+this later and use it but for now I just
+wanted to show you how it's done so
+let's go ahead and maybe just pull this
+back like it was before and let's save
+this out and that was pretty much it for
+this tutorial I hope you think that
+these new tools are fun to play around
+with um of course there are more coming
+out also the pong tutorial series is uh
+I've just finished that so now I will
+have time to start another one which is
+really exciting so thanks for watching
+and I'll see you in the next video

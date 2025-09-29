@@ -1,0 +1,172 @@
+Dear Activision:
+My name is Javed and I'm a filmmaker and game designer in Sydney, Australia
+2016 marks the 20th anniversary of 3D Platformer pioneer, a video game icon Heavyweight: Crash Bandicoot
+The series tasted that same sweet distinguished air as home console heroes Super Mario and Sonic the Hedgehog are fairly two years of glowing reviews
+massive sales.
+Crash connected with the public in a big way,
+but at the turn of the console generation, began to lose his way and the series came to sudden halt six years ago...
+So Activision as you're the current holder of crash's development rights,
+I'm addressing you in this essay to present my case for what I believe is the cause of crash's terminal failure and hopefully in turn
+provide insight into how the series can be revived.
+I'm labeling this essay: "Crash bandicoot
+An Icon Decline
+Crash 1, 2, &amp; 3 were released within a year of each other under the guidance of award-Winning Dev. team Naughty Dog.
+All three titles were met with critical acclaim and praise for their creativity and ingenuity!
+Crash Bandicoot 3: Warped released in 1998 which outsold all of the biggest platforming titles that year including Banjo-Kazooie, Spyro the Dragon
+Abe's Exoddus, and even Sonic Adventure. All three Crash games sit in the top 10 bestselling PS1 games of all time and
+'Warped' rates the highest in the series with 91%.
+So why is it that we see the significant drop in ratings in the Crash Bandicoot games that followed the original series?
+Well between 'Warped' and 'Wrath of Cortex'
+There was not only an introduction of Next-gen home video game consoles,
+but an exchange where we saw Naughty Dog pass over their development rights to different teams?
+Something was clearly lost in translation when these new developers tried to execute their vision of Crash...
+And this is what I want to discuss here.
+I want to put into three words the core creative essence of the primary games and then put the secondary titles under the lens of this
+assessment to determine why and how these developers fail to engage audiences as successfully as the originals...
+So let's start from the beginning
+The first Sony Playstation console hit North American Shelves in September 1995, the Sega Saturn launching that same month.
+Nintendo dropped their N64 console a year later in June
+96 and the polygonal Era was officially upon the public. The platforming genre at this time had existed predominantly in the two-dimensional space.
+With only a few minor titles pushing that third dimension like jumping flash on the PS1,
+but no 3D platformers existed in the mainstream until 96. The only notable 3D platformers to be released that year were BUBSY 3D
+Super Mario 64
+and Crash Bandicoot.
+Mario 64,
+which is undeniably the figurehead game for 3D platforming, places its importance on level architecture and character controller feel which is brilliant;
+visually though, Mario 64 is just nonsense.
+Mixed textures and conflicting colors while no doubtingly intentional decisions made by Nintendo,
+remain relatively forgettable and Nintendo cleaned this up in that DS remake.
+Now to bounce this off Crash Bandicoot, which released that same year, highlights the reason the Crash series began as strong as it did.
+Not only does Crash present a strong execution of a platformer game, the architecture surrounding these levels are brimming with lush detail.
+Fleshed out flora and fauna species,
+incredible attention to detail in Nature, man-made objects and the enemies.
+All of which aren't essential to Crash's core game play system, but are used as the foundation for Naughty Dog's level design:
+Trees, lily Pads, wooden structures, industrial Design, etc.
+They've used nature to build their levels which isn't anything to turn our heads out here in 2016,
+but in 96
+this was new in the 3D platforming space and Naughty Dog knew it. "Moustache-man, your worst nightmare has arrived! (Pack up your stuff)
+I got a little surprise for you here check it out. What do you think about that?
+Got real-Time, 3D
+lush organic environments."
+A fixed camera angle allowed for an increased polygon draw distance,
+but it still had its limits. With limited polygon count allowed on screen at any given time,
+Naughty Dog used a new technique called 'Occlusion Culling' to keep these polygons balanced. In short,
+you could hide a dense group of polygons behind one larger polygon.
+until those vertexes were needed to render the stage out as it comes into view.
+This means Every Hill in valley,
+structure, and leaf positioning are strategically placed throughout each level to conserve polygons and avoid any system lag.
+Hacking the original PlayStation hardware was the only method of achieving this occlusion technique,
+but hitting the hardware directly when against PlayStation development guidelines at the time.
+In a 2011 article on the subject,
+Original Crash creator Andy Gavin explains
+how Sony's very own internal development team had attempted to compete against Crash with a title called "Jalapeno harry,"
+but was later cancelled after failing to achieve anything close to the same visual complexity (on their own hardware) "In Crash 1 &amp; 2, the
+maximum distance of which you could see any polygon was about 70 meters. In Crash warp,
+we've opened that up to seven hundred and some odd meters." Crash Bandicoot, as a game, is a visual and programming Marvel,
+so the word "Beautiful" seems appropriate to use for Crash's creative essence, and this doesn't just relate to the political
+Density, '"In the line art is a more finished artwork that leads eventually to being a color key which has the actual
+palette of the of that level"; while bright and beautiful,
+we see the color palettes chosen in each stage exist to complement Crash's orange and blue design.
+From deep greens and Sandy brown jungle landscapes to the cold steel grays of Cortexes' industrial levels.
+What's more, we're shown impressive uses of particle systems in the lighting engine.
+Naughty dog broke ground technically and were praised by critics for their water physics across all three original games.
+Sound designs were ambient and weave in and out of the music to create feelings of space.
+and the soundtrack itself exercised artistic restraint and its melody minimalism.
+Thus, "Beautiful" is our first chosen word.
+The second way I want to argue in Crash's creative essence is the word "Sharp"
+The Sharp concept relates to a few different areas, but the main one here is in the character design.
+Generally in character design, we use something called Shape Language. In short, everything
+we see specifically here in the west; from the alphabet to everyday objects are variations of the three primary shapes:
+square, circle, and triangle. We've learned that we associate certain emotions to each of these shapes and character designers,
+sometimes obviously or subtly, implement these shapes in their design to help their characters convey a certain personality.
+The square commonly represents stubbornness, pride
+strength and simplicity, while the circle conveys a softness friendliness and trust. The triangle is associated with danger,
+unpredictability and wildness.
+If we take a look at Crash's original design, we see his makeup consists of all triangles: from the body shape, the snout
+the hair, the ears to the eyebrows! There is a sharp edge to his design and this communicates his persona of
+insanity to the player strongly enough. I recently interviewed Original Crash composer Josh Manchell
+and he speaks into this: "... goes with the character design, Crash's
+type is kind of angular (you know what I mean) it has this kind of like
+sharp look to it. And when I listen to the Crash music, I'm like, "Oh yeah,
+this is like kind of this you know busybody percussion stuff has this kind of like pointillist
+vibe about it. Which kind of goes with the pointing nose and like you know..' "I can't believe that
+you just said that because I'm working on a
+case..." that the way crash controls also falls under this umbrella of sharp.
+Huge steps were made between Crash 1 and 2 in the way we relate to the character through the controller.
+From only a jump and a spin in the first game, to combo in Crash 2 with slides, high jumps,
+slide to high jump, slide to high, spin jump and belly flops.
+More power was given to the player, and this move set was quick sharp and precise.
+This created an energetic relationship to those beautiful environments I already mentioned! Now we had to navigate certain areas with speed and quick thinking.
+And so, "Sharp" is the second chosen word in Crash's creative essence
+through the energetic controls and the angular character design communicating a sense of insanity, which leads perfectly into my third and final argument...
+"Insanity" [Cortex Laughs]
+"Crystals... Of course!"
+The most subtly underlying, yet completely obvious technique in the series, is Naughty Dog's insane combination of different designs.
+We mentioned briefly how Crash visually pops out against the environments; this concept carries over here.
+Naughty dog emulated the ambiance and feeling of real-world places: from detailed native Mayan architecture, steel and metal power-plant design.
+The inspiration for these levels called upon real places and everything that populates these areas makes sense.
+What doesn't make sense? An orange, anthropomorphic punk rock bandicoot with a Mohawk, jeans and Chuck taylors
+vastly through these ancient landscapes.
+A common advertising technique is used when mashing together the two things that don't naturally belong, create something compelling.
+Naughty Dog has used this technique here: Crash's overall visual aesthetic, and is definitely interesting.
+Referencing again Mario 64, Nintendo's color Scheme, as bizarre as it is, is one that matches Mario's character design and it works.
+In other words, Mario feels like he belongs here. In Crash 1, 2, and 3, our protagonist doesn't belong where he is .
+A 20th Century Western character design,
+against an ancient backdrop untouched by the Modern age, or a futuristic laboratory riddled with robots and laser dance parties.
+The juxtaposition was insane, but it seems to be connecting with the public.
+We have the insane motives and characteristics of the villains: Cortex turning animals into servants; N. Brio's and N. Gin's mad scientist persona;
+Pinstripe and Ripper is overall insanity.
+And Uka Uka is lust free, "Destroy You!" And finally...
+We can see that Naughty Dog knew what they were trying to achieve in the games' overall
+character; from the title of the very first playable level in the series:
+N. Sanity Beach
+Beautiful. Sharp. Insanity.
+Summing up, these three themes don't exist in separation from each other,
+but as we've discovered seem to be continuously and intricately bouncing off one another from beginning to end.
+These themes have covered everything from visual and sound design,
+subtleties and character personas to game play.
+The primary games are strong.
+They have polish; they pushed boundaries, and Naughty Dog clearly perfected a compelling game play
+formula over the course of the Trilogy and its' sold millions!
+But now let's look at the secondary games....
+'Wrath of Cortex' drops late 2001, three years after the release of warped and the first with a new developer Traveller's tales,
+responsible for such games like Sonic 3D blast and some pixar licensed games. It sold well,
+coming in at 7.2 million units sold across the PS2, Xbox and game cube,
+but like we saw, didn't connect as well as the originals coming in at only 66%.
+Their 2nd Crash game, 'Twinsanity', hit slower at 64% three years later.
+Radical entertainment,
+responsible for "The Simpsons: Hit &amp; Run" and some Hulk games, takes over development and releases "Crash of the Titans" and "Mind Over Mutant".
+[back-to-Back] in 07 and 08. They both do better, but never quite hit the originals.
+2 things are behind this decline. The first is a case we've seen time and time again in video game scene: failure to jump Gens.
+It's an interesting problem in an interesting corner of the entertainment industry. With the increase of stronger hardware availability and audience engagement
+comes an increase of consumer expectation.
+The original Crash games perfected their formula inside the constraints of the PS1's hardware capabilities.
+When the PS2 hardware dropped to quadruple the memory, the confines Crash Bandicoot were constructed in were naturally knocked down.
+This happened the same time Naughty Dog let go of their development rights, and this is the second problem;
+it's a classic case of Cover-Band Syndrome
+As much as you learn and practice the parts to that song,
+that song will only ever exist as a projection of what you think that song is to you.
+These new developers studied the game itself without studying the developer behind it.
+The creative essence established by Naughty Dog became muddied in the water of weak developer projections and new consumer expectations,
+resulting in games that are too self-aware: "I've been doing this for 10
+stinkin' years back and forward, back and forward..."
+One-off gameplay gimmicks are reused in "Wrath of Cortex,"
+While rounded and bouncy visuals are introduced, moving against the grain of Crash's sharp precision focus. formula
+The insane character personalities in Twinsanity remain relatively intact, but the execution is off-Center.
+It uses a sillier and more slapstick approach which, for lack of a better phrase, doesn't feel quite right.
+At the same time, move to a more "open world" (end quote) landscape...
+In the Originals, the focus is predominantly around progress feedback; the challenge is in completing your overall progression
+percentage and collecting crystals, gems, and relics: the means to that 100%.
+This completionist's dream is sacrificed for a forward, open-world progression and this continues through to radical entertainments interpretation
+while also open-world.
+Crash's character design on his last two games, a fall to a fuzzier more animalistic aesthetic which come with a bouncer cartoon animation set.
+Putting these games under the lens of beautiful sharp insanity reveals holes in the foundation of where that fan base stands.
+So where to from here?
+Well Activision, you and Sony have been teasing us for a few years now on the subject,
+so I have no doubt that you already have something in the works,
+but hope this assessment illuminates something about who exactly is excited for a new Crash Bandicoot game, and why.
+Personally, I prefer the bones of that Bandicoot to stay buried, but still I'm interested to see what you bring us.
+Being the 20th anniversary of the series,
+the time feels right for something new and I would love to experience again that romantic world of beautiful sharp and insanity.
+Thank you for listening.
+Love Javed

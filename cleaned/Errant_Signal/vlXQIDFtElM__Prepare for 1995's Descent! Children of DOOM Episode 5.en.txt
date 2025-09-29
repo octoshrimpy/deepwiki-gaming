@@ -1,0 +1,717 @@
+one of the goals of this little series
+is to track the different ways first
+person games have evolved over the years
+that might mean looking at say how
+improvements in rendering tech can open
+up new experiences
+or it might mean looking at titles that
+signify profound shifts in the way
+first-person games are approached
+but sometimes it also means looking at
+weird sub-genres and offshoots that
+emerge from first-person games that
+don't necessarily take root or grow into
+anything more
+to that end today we're looking at the
+granddaddy of six degrees of freedom
+shooters
+descent
+in dissent you play as an opportunistic
+freelance pilot with no scruples
+hired by the post terran mining
+corporation to clean up their messes
+you had been responsible for killing a
+lot of civilians in a pinkerton-esque
+attempt to shut down a unionization
+movement a few years back
+and now the ptmc is offering you your
+biggest payday yet
+for a job that seems suspicious but
+potentially very lucrative
+see a virus has gotten into their system
+that has caused the robots of their
+mining facilities to act a little screwy
+at their various mines across the
+entirety of the solar system
+the drones designed both for drilling
+and excavation as well as security
+have started to run amok worse they've
+started to self-replicate
+and even develop more refined weapons
+and means of defending themselves
+your job is to stop the spread of these
+machines by finding and blowing up the
+core reactor in each infected mine in
+the system
+optionally saving any miners that happen
+to be left in the facility
+and getting the heck out of there before
+she blows up
+the hook for those who haven't played it
+is that because the game is set in space
+and with you driving a vehicle
+you're given six degrees of freedom
+that's the ability to both move and
+rotate across all three dimensional axes
+so you can move forward and backward up
+and down
+left and right as well as adjust your
+pitch
+roll and yaw
+this results in a game that is
+undeniably more 3d at a time when any 3d
+at all was all the rage
+doom may have been 3d but its movement
+and shooting mechanics are still
+basically the 2d top down shooter of
+something like smash tv
+just played in first person but descent
+was fundamentally 3d
+with movement patterns and level design
+that simply couldn't be mapped to a 2d
+format
+rooms had exits in the ceiling that you
+could just simply float up through
+you could chase a target down a lava
+fall then do a 180 to fly vertically up
+away from the pool at the bottom
+or flank targets from above as well as
+to the side this is something that doom
+with its almost purely horizontal combat
+simply couldn't do and it is at once as
+mesmerizing as it is occasionally
+nauseating
+now to be clear like a lot of exciting
+new and different things descent wasn't
+cut from whole cloth
+there had been countless first-person
+flight sims that existed prior to
+descent
+going all the way back to vector
+graphics games in the early 80s
+which by necessity tended to simulate
+movement around all six axes
+the two developers who founded parallax
+the company that made dissent and would
+eventually become volition
+actually met one another while working
+on flight simulators and their
+experience played heavily into their
+plans for dissent
+and space combat games like origins wing
+commander or lucasarts x-wing and tie
+fighter series
+had enabled players to fly around in
+first person in space for years before
+descent
+came out in 1995. heck just a year
+before in 1994 system shock had its
+cyberspace hacking minigame
+take place in 3d mazes where there
+really was no definite up
+so it's not like games with six degrees
+of freedom of movement were completely
+unheard of
+or that first person titles hadn't
+experimented with this concept of
+abstract tunnels with no easy way to
+tell what it weighs up or down before
+descent
+what descent did was mix the idea of a
+full six degrees of freedom of movement
+with well a whole lot of influence from
+doom
+the battles in descent are nothing like
+the tactical cat and mouse dogfighting
+of combat simulators
+that rely on relative positioning and
+predicting the movements of your enemies
+this is straight up run and gun circle
+strafing just with more directions to
+strafe
+where controlling your movement requires
+enough attention and dexterity that
+it feels a bit like piloting a ship even
+if the actual rules of movement are
+closer to running around in a
+traditional fps
+there's no penalty for hitting walls or
+crashing there's no complex docking or
+takeoff maneuvers
+there's not even a ton of inertia you
+have to control for there's just enough
+to give your vehicle a sense of heft
+but never enough that you feel like you
+aren't in complete control the overall
+sensibility is less red baron and more
+castle wolfenstein
+and the developers were transparent
+about the fact that they leaned on id
+games to determine what features to add
+or cut
+which is why the game doesn't really
+have any cutscenes to speak of but does
+include three primary color-coded key
+cards to unlock doors
+and while i can't find any official
+source that quotes it as an inspiration
+saving random people in a confusing set
+of tunnels and then trying to get out
+before the place explodes
+is very hover tank and it's kind of cool
+that we're still referencing that game
+five episodes in
+with it's barely their story and
+emphasis on taking movement ideas honed
+in flight sims and applying them to what
+is very clearly an id fps formula
+descent feels a bit like an experiment
+in formalism
+a game that exists just a toy with its
+particular twist on existing design
+rubrics and see what shakes out
+and such an experiment could probably
+only come about there in 1995
+for one it was an era where having a
+joystick could be a reasonable
+requirement to play a game
+there was a time when flight sims were
+some of the most popular games on the
+market for pcs
+and flight sticks were a comparatively
+common pc gaming accessory
+but that wouldn't always be the case in
+a 2011 interview with pc gamer
+jim boone a producer at volition said as
+much when he noted that joysticks were a
+common input at the time of descent's
+release
+but were less common by the time free
+space 2 came out in 1999
+this is less of a problem now in an era
+of ubiquitous dual analog controllers
+and usb joysticks
+but the late 90s through to about 2010
+would certainly feel a lot more hostile
+towards a game that really needed analog
+stick inputs in order to
+sing you can play descent with a
+keyboard but i don't think anyone would
+realistically recommend it and even all
+of my footage was recorded with a dual
+analog controller
+but more than the availability of
+joysticks in 1995 3d games were still
+just being figured out and that included
+how players were going to move around in
+them
+it's kind of hard to fathom now with
+over two decades of dual analog sticks
+as standard inputs
+and wasd is an accepted default movement
+system in first person games
+but for several years we were still
+figuring out and experimenting with what
+moving in a 3d space should be like
+looking glass games had their lean
+buttons and their physical momentum
+id games focused on speed and horizontal
+movement that minimized verticality
+and third person cameras wouldn't even
+start to be figured out until 1996
+when games like tomb raider started
+showing what didn't work in games like
+super mario 64 showed what did
+so 1995 seems like a natural point to
+ask we have 3d now we have all of these
+axes of movement
+why not use them in an action shooter
+and in its best moments it's easy to see
+the appeal
+the fights are no more intense than what
+other first person games were offering
+at the time
+but they were more complicated requiring
+far more spatial processing
+rounding a corner firing a smart bomb
+into the biggest cluster of enemies you
+see
+then immediately strafing up and
+dropping laser blasts down on your next
+target
+until you're flying upside down
+laterally moving over to the key card
+you need and then blasting your way out
+of the room before adjusting your pitch
+on the way out the door so you're
+upright again
+is just the coolest feeling in the world
+you feel like an ace pilot
+doing that when the timer starts
+counting down and you have 45 seconds to
+get to the level's exit
+ideas like being upright suddenly matter
+far less than the fastest way to snake
+your ship to the tunnel that leads to
+the airlock
+you'll be flying upside down and
+sideways as long as you can get through
+the door and get out of there
+it can confer this sense that you've
+mastered a world where up and down don't
+mean anything and space is relative
+the same mind expanding sense that you
+can see the space around you in a new
+light that
+say portal managed we live in a 3d world
+but we tend to operate on 2d planes
+and having to actually think
+three-dimensionally is surprisingly
+difficult
+but also kind of rewarding going back to
+it now one thing i noticed is that it's
+much harder to get lost in the tunnels
+than when i played descent as a kid
+some of this might just be a lifetime of
+playing 3d games i tend to map spaces in
+my head as i explore them
+but it's also not as abstract or
+confusing as i thought
+it's occasionally a bit subtle and it is
+super easy to get turned around
+but there is an actual up and down into
+sense levels lights tend to be placed on
+the top surface of any hallway
+while lava or water pools at the bottom
+exits are usually in a ceiling directing
+you on how to escape to the surface
+while the humans you save are all firmly
+planted on the ground
+and the game has a bit of a soft lock
+system that tries to align you to the
+nearest surface
+reducing the amount of time you just
+spend it like an awkward 45 degrees
+askew
+the game's auto mapping system that
+marks walls doors and items as you see
+or get near enough to them
+also proves invaluable you will have to
+consult it frequently to figure out
+where to head next
+but it's quite effective at
+communicating how to get to the next
+unexplored area missed key card or
+unopened door
+it can occasionally be easy to get
+turned around and not know which way is
+up
+in descent but it's hard to not know
+which way to go in descent and i'm
+thankful for that it works really well
+all of this results in a game that's far
+less nauseating and confusing than i
+remember from my childhood
+and really lets you focus more on the
+second to second combat than worrying
+about where to go or
+how to get there what hasn't aged as
+well is the
+actual combat descent borrows a lot from
+doom
+but one thing it failed to borrow was
+any sense of a defensive game
+in doom you can paint enemies to juggle
+who's attacking and easily dodge
+incoming fire
+even incoming fire that tends to home in
+on your location a little bit and
+hitscan monsters have
+terrible accuracy they were a threat but
+only if you got real close to them or
+let them take pot shots at you for too
+long
+or face them in huge numbers descent
+didn't really take any of those lessons
+and the result is a game that feels
+designed to grind players down
+the homing missiles from enemy ships are
+basically guaranteed damage against you
+that are exceptionally difficult to
+avoid reliably
+hitscan enemies open fire almost
+instantly as soon as they see you
+and with near perfect precision making
+them your highest priority targets
+and health orbs that replenish your
+shields are not only rare but confer a
+scant 15 shields out of 100 when you
+manage to find them
+in addition level design seems poised
+against you ambushes around tight
+corners and monster closets are common
+further increasing the amount of damage
+players are more or less forced to just
+tank
+fancy flying can mitigate some of it but
+only some
+in place of an ability to play
+defensively descent has a system of
+lives much like older id titles
+each time you die you respond at the
+beginning of the level with none of the
+equipment you'd gained
+but unlike id titles the power-ups
+weapons and enemies don't reset
+monsters you've killed remain dead and
+power-ups you've picked up remain
+gone this results in some interesting
+strategies you can pick up weapons you
+already have for more ammo
+or leave them in case you die and you
+need access to another weapon most of
+the time though it just leaves you
+underpowered and vulnerable until you
+can reach where you died and collect all
+your gear
+this is particularly dangerous because
+it's likely that where you died was an
+area of intense conflict
+meaning you're now going back into a
+place where you died fully armed
+and are trying to get all that stuff
+back while taking nigh unavoidable
+damage from robots that killed you the
+last time
+so dying doesn't just mean losing a life
+but often not being able to be back on
+your feet until you've sustained
+additional damage in the next life
+this tendency towards punishing players
+dying and game overs
+combined with a lack of real narrative
+thrust and an emphasis on high scores
+makes the whole thing feel much more
+like an arcade game which even by 1995
+feels a bit archaic and weird
+doom and marathon had already moved away
+from this approach in previous years
+and this combined with the game taking
+place in a variety of tunnels which
+over time all began to blur together
+make the game's then standard 30 levels
+seemingly stretch out forever where the
+original doom's 30 or so levels felt
+oddly small and beatable in just a few
+hours
+much of descent is spent dying and
+retracing your steps or save scumming
+the same encounter over and over and
+over again
+to end it with a satisfactory level of
+health because you know you'll just lose
+it later
+it's not a miserable experience again
+the highs of getting the controls down
+and manipulating yourself through
+complex twists and turns and maneuvers
+while still successfully defeating
+enemies and saving humans can be
+quite satisfactory it's just that those
+moments come as the 4th
+5th 10th attempt at clearing a room with
+minimal damage
+lest you lose an unnecessary life and
+then have to take the walk of shame back
+to your stuff
+then with the room cleared you save and
+move on to the next room to start the
+process over
+it's fun in spurts but it also takes a
+lot out of you and grinds you down
+some people were surprised when i chose
+this particular game to cover because
+it's such a niche
+short-lived offshoot of first-person
+games but i think that's exactly why i
+wanted to look at it now
+going forward the genre would begin to
+calcify there would still be experiments
+in design
+and we'll get to some of them but blue's
+got ideas like what if we just threw
+some flight sim movement onto doom and
+made it a major release
+become less common the further we go
+both because what a first person game is
+becomes more rigidly enforced and
+because higher fidelity graphics make
+radical experimentation with the form
+more risky
+i concluded the doom and marathon
+episodes by saying how cool it was that
+a genre was starting to really coalesce
+but the loss of cool
+if flawed experiments like descent is
+the downside of that
+as the genre coalesces these experiments
+start to fade out there would be
+follow-ups
+descent would get two sequels and
+eventually an entire space combat
+spin-off franchise in descent free space
+which itself is a pretty big influential
+title
+and there would be titles that explore
+the same general ideas terminal velocity
+came out just two months after descent
+in may of 1995
+and its windows 95 sister project fury 3
+fury cubed came out in august
+these are similar in that they're
+free-flying first-person shooters but
+they lean much closer to traditional
+aerial combat than dissent's fps
+influence
+they were dogfighting flight games about
+tailing enemies and bombing bases
+not corridor-based circle strafing later
+1998 would see the release of forsaken
+the first
+true spiritual successor to dissent it's
+fine it's more descent more or less
+really my biggest takeaway was that it
+was released in that very specific era
+of 3d engine design
+where colored lighting was a novelty so
+everything that had colored lighting
+needed to be bathed in neon greens and
+dark room reds it's kitschy but also
+it's exactly the kind of kitschy that i
+love
+and with the retro shooter boom of the
+2010s we've seen projects like overload
+attempt to bring back the six degrees of
+freedom shooter to a modern audience
+in a way that's a loving homage to the
+original but with significant quality of
+life and design improvements
+plus it's just much prettier and i think
+you could make a strong argument that
+even something like star wars squadrons
+might owe more than you'd think to
+dissent's attempts at tackling six
+degrees of freedom action in confined
+quarters
+rather than deep open space and volition
+would go on to make another first person
+game about mining in space and labor
+issues
+red faction so it's not like descent
+contributed nothing or left no legacy
+its influence lives on and echoes of it
+can still be heard today
+and that's not bad for a game that was
+envisioned as basically you know
+doom but with flight controls
+meanwhile in 1995 star wars dark forces
+was obviously the other real contender
+for this year
+and i didn't pick it mostly just because
+i didn't want to talk about star wars
+again
+although geez i probably should it
+certainly can be good for views
+anyways star wars has a long history of
+first person games from arcade cabinets
+to flight sims like x-wing and tie
+fighter that themselves may well have
+informed dissent
+but dark forces was the first time as
+far as i can find anyway
+we got a proper boots-on-the-ground
+first-person title in the star wars
+universe
+it's notable for pulling the focus away
+from the jedi stuff
+a new storm trooper that can take out a
+rebel base that quickly
+i should have kept working for the
+empire kyle katarn was a smuggler and
+privateer
+who did jobs for whichever side of the
+war paid more credits
+and used blasters and thermal detonators
+to solve problems he wasn't a jedi with
+the rebel alliance wielding a lightsaber
+and force powers
+not yet anyway
+it's also cool because they hadn't quite
+made the cut over to fmv cutscenes yet
+that would happen with dark forces 2
+jedi knight so we get this beautiful
+hand-drawn artwork that is totally early
+to mid 90s lucas hearts and i love it
+and yes i'd be remiss if i didn't point
+out that this is indeed the game that
+introduced the dark troopers
+that did recently once again become
+canon in the second season of the
+mandalorian
+i've alluded to this before but my
+favorite thing about the dark forces
+franchise is how it made a lot of the
+more pedestrian bits of star wars seem
+semi-tangible you got a sense of why
+it's hard to hit anything with blasters
+given their spread
+you got to see a variety of villages and
+outposts first hand
+you got a sense of how ridiculous it is
+to live in a universe so full of
+bottomless pits without railings
+before black spire outpost and batu
+these games were how star wars developed
+a sense of
+at least virtual physicality as spaces
+you could visit or interact with
+and i'll always have a soft spot for
+them because of that
+meanwhile marathon 2 durandal was
+released this time both for mac and ibm
+compatible windows machines
+though not on windows machines till 1996
+marathon 2 greatly expanded its scope by
+focusing on the player not just being a
+lackey subject to durondal's whims
+but a pawn in a war between multiple
+competing ais each with their own
+motivation
+all against a backdrop of alien lore
+that spans millennia
+marathon was well written but fans
+generally agree that marathon 2 and
+marathon infinite where the story
+expands into a true science fiction epic
+is really where the game gets good
+jumping flash is an early example of a
+first person platforming game released
+for the playstation
+it mostly holds up shockingly well the
+colorful low poly look is still
+endearing and it manages to keep both
+its platforming and its combat
+rudimentary enough that it's never
+asking too much of you
+the goal is simply to collect the jet
+pods in each level then reach the exit
+enemies exist and will try to damage you
+but you can shoot them to get rid of
+them
+really though the focus is on the
+platforming outside of the occasional
+boss fight
+in a way it kind of feels like a mario
+game in its design
+platforming with extraordinarily light
+combat just to spice things up
+easily its smartest decision is to force
+the camera straight down after every
+double jump
+giving you clear visibility into exactly
+where you're going to land
+considering all the ways first person
+platforming can and has gone wrong
+this game is a minor miracle and i'd
+really recommend checking it out if you
+have the means
+it's super cool easily the surprise hit
+of 1995
+for first person games all right
+speaking of first person platforming
+rise of the triad released in 1995. it
+was directed by tom hall fresh out of
+being let go from id in 1993
+shortly before doom's release and it was
+exactly as quirky and comedic as you'd
+expect
+from an item that gives you the powers
+of the arc of the covenant to randomized
+wacky difficulty setting options seeped
+in sarcasm
+to stuff like this
+heck one of the characters names is ian
+paul freely or
+ip freely which at that point in the 90s
+was probably more of a simpsons
+reference than anything
+it's funny but it's a bizarre thing to
+play in 2020
+a mishmash of hold over world war ii and
+nazi enemy stuff from when the project
+was originally a wolfenstein follow-up
+mixed with a lot of 80s action movie
+bravado that was 3d realms hallmark
+sprite-based jump pads and floating
+platforms and an engine
+simply not designed for them and cool
+ideas like enemies playing dead
+in combat that feels too shallow for any
+of it to really be enjoyable
+as ever tom hall's goofball sensibility
+is welcome in a genre that can take
+itself
+way too seriously but i do think the
+overall package here
+never really gels if i could risk my own
+simpson's reference
+it's less chocolate and peanut butter
+and more gum and nuts
+finally there was william shatner's tech
+war based on the series of science
+fiction crime novels ghost written by
+ron gillard tech war is one of those
+games whose reach exceeds its grasp
+it's not really an open world game per
+se but
+it has a central hub via the subway that
+lets you reach various levels
+each of which is a sprawling few city
+blocks full of civilians cops and
+criminals
+and your goal is to play as each of the
+various characters
+to kill specific tech dealers tech in
+this universe is basically if the matrix
+was a drug you could take
+but drawing your gun makes the cops
+suspicious of you and makes the
+civilians cower
+and some civilians are suicide androids
+that you need to shoot before they get
+to you and explode
+and look it's a confused mess that kind
+of wants to be what grand theft auto
+would eventually become or
+maybe an immersive sim like deus ex it
+just doesn't achieve any of it it's
+it's very confusing and and not very
+well done
+despite its very big ideas my favorite
+thing about it is that the camera height
+is all wrong
+and it feels like you're only two and a
+half feet tall when you approach other
+characters
+that really is that's that's that's it
+that's my favorite thing but
+hey this does look like our old friend
+the build engine
+and it's being used to render gritty
+urban decay
+which leads us to 1996.
+next time quake and duke nukem 3d square
+off for a vision of what the future of
+this new genre should be
+who will win stay tuned and find out
+you

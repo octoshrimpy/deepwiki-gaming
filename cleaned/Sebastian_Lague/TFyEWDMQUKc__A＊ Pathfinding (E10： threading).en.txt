@@ -1,0 +1,225 @@
+hi everyone in this episode we're going
+to be getting our pathf finding code to
+run on a separate thread so that the
+game never freezes up when we're
+searching for a path we'll start in the
+path request manager
+script in here I'll start by deleting
+all of the stuff that we're no longer
+going to need so the current path
+request and the path request Q as well
+as is processing path and the entire Tri
+process next
+method then the bodies of request path
+and finished processing path are going
+to be completely changed so let's delete
+all of that in
+there and now the request path method
+instead of taking in all of these
+different parameters we're going to
+simplify it to just take in a single
+path request struct called our
+request now if a unit wants to request a
+path it should of course have to create
+a path request so we'll need to move the
+struct outside of the class so it can be
+accessed from elsewhere so let's save
+that and go into the unit script and now
+when we request a path we can say New
+Path request and pass in all of this
+stuff and we need to do that again over
+here New Path
+request and pass in all of that all
+right let's save and go back to the path
+request manager so in here we'll want to
+to start a new thread so up at the top
+let's add using system. threading so
+that we can create a thread start
+variable you can just call thread start
+and set this equal to
+delegate open curly brackets and in here
+we need to put the method that we want
+to call on the new thread so that will
+be instance. pathfinding doind path
+currently find path is a
+private co- routine in the pathf finding
+class but we'll change that in just a
+bit this will take in a
+request and it will also take in a call
+back for the finished processing path
+method so let's pass that in
+there all right add a semicolon here and
+then we can start the thread by saying
+thread
+start do
+invoke all right now when the finished
+processing path method is called we'll
+want to return the result to whoever
+requested the path so we're going to
+need this call back in order to do that
+so as an additional parameter here let's
+take in path
+request original request all right so
+now we can access the
+Callback but what we must be careful of
+is since the find path method is running
+on a separate thread and it calls the
+finished processing path method from
+that thread that means that this method
+will be running on the separate thread
+as well and if we simply say something
+like original request. callback and pass
+in the path and the success pool now
+suddenly our units on path found method
+will be running on that separate thread
+as well and that will cause all sorts of
+problems so we need to get back onto the
+main thread before we make this call
+back so what we can do is add all of
+this relevant information that is the
+call back the path and the success pool
+to a q that we'll Define up at the top
+of the class and then inside of the
+update method which of course is running
+on the main thread we can then get that
+stuff out of the queue and use it to
+make the call back now in order to to do
+this we'll need to be able to store of
+this information inside of a single
+variable so let's create a struct which
+I'll call Path
+result and this will have a public
+Vector 3 array for the path public bull
+for the
+success and finally the same call back
+from the path request here all right we
+then want to make a Constructor so just
+command I
+and select these three members that we
+want to be
+initialized and then up at the top here
+let's create our
+Q so Q of
+type path
+result I'll just call this results it's
+equal to a new Q of path
+results and then in here we can say path
+result result is equal to a new path
+result with path success and original
+request.
+callback we then want to add the result
+to the Q so we say
+results.
+NQ and we add our item so that's the
+result now what we have to be careful of
+is if multiple threads are running this
+method
+simultaneously and at the same time they
+all try to uh inq the result then we can
+get some strange Behavior So to avoid
+this we first want to lock the results
+cue so that only one thread can access
+it at a time so we say
+lock
+results and then open and close curly
+brackets all right now let's create our
+update method void update and in here
+we'll say if
+there are items in the results Q so if
+the count is greater than
+zero then we'll
+say items in Q is equal to results.
+count and then we can lock the Q so lock
+results and now we'll say for and I
+equal 0 I less than items in q i ++
+we'll
+get path result result is equal to
+results.
+DQ and then we say result. callback and
+we pass in result. path and result dot
+success as the two
+arguments all right so now that we have
+this path result struct it might
+actually be cleaner if our finished
+processing path method doesn't take in
+all these different parameters but
+rather just a single path result
+variable called the result so we no
+longer need to create that here because
+that will now be created inside of the
+pathf finding
+class so we will need to make the path
+result struct accessible to the
+pathfinding class so let's just cut that
+and paste it outside of the path request
+manager
+class while we're here we should make
+both of the struct
+public so public struct path result and
+public struct path
+request we can then save this and head
+over to the path finding
+script and in here we're going to delete
+the start find path method because we're
+going to be calling find path directly
+so this is no longer going to be a co-
+routine it's just going to be a public
+void and its parameters have changed so
+instead we take in a path
+request collect the request and DOTA
+takes in a call back so
+action and the one parameter is the path
+result can call this
+callback now to get our start position
+and Target position we just use request.
+path start
+and request. path
+end then coming down to the bottom here
+we of course no longer want to yield
+return null because this is not a CO
+routine
+anymore and instead of calling finished
+processing path directly we use our
+callback and we pass in A New Path
+result with our parameters being the way
+points the
+successful and our
+request.
+callback okay so since we're now using
+this callback we can get rid of our
+reference to the path request manager up
+here as well as the get component call
+in the awake method and then let's save
+that and go into Unity looks like we
+have an error and object reference is
+required to access non-static member
+finished processing path
+so in this static method I've passed in
+this uh non-static member as it refers
+to it so we've got to add instance Dot
+and then that should work
+fine all right let's run this to make
+sure that the pathf finding still works
+and let's quickly try it with multiple
+Seeker objects just to make sure that
+nothing strange happens
+all right that all seems to be working
+correctly now one thing that was pointed
+out last video is that if I take this
+target object and move it a very small
+amount can sometimes get this index out
+of range
+exception and what's happening here is
+that when we call retrace path we're
+getting a waypoints array back that has
+nothing in
+it so what we'll say here is that path
+success
+equals waypoints do length greater than
+zero so if there are zero elements in
+the waypoints aray then path success
+will be set to
+false you can save that now and that
+problem should be gone so that is
+everything for this episode until next
+time cheers

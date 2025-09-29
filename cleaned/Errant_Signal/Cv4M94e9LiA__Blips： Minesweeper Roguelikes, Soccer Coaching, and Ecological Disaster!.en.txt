@@ -1,0 +1,475 @@
+you
+minesweeper is not the most exciting
+game in the world for people under 20
+who didn't grow up with minesweeper as
+one of three or so pre-installed games
+on their Windows computers it's
+basically a game where the user is
+presented with a grid and must figure
+out where the mines are by looking at
+the numbers on surrounding tiles to tell
+you how many mines they're adjacent to
+then you mark the mines clear the safe
+tiles and and that's it that's
+minesweeper send tweet new revisions on
+this formula aren't exactly a new
+concept
+minesweeper dates back to the dawn of
+the computer age and variants have
+existed more or less since its inception
+but with new computational power comes
+new possibilities for example all of
+this footage is from globe sweeper and
+attempt to bring minesweeper into the
+21st century by making it 3d and letting
+you choose between traditional pentagon
+and hex codes and it's fine if you're
+looking for a decent twist on
+minesweeper
+but despite the perspective twist it's
+still pretty conventional what's really
+interesting to me are titles that take
+this old well-worn premise and try to
+spruce it up with new mechanics from
+completely different genres and recently
+to minesweeper roguelikes have been
+brought to my attention which is just so
+out there of an idea I had to go and
+check it out the first is radical
+dungeon sweeper this game came out in
+2018 but it feels kind of like a lost
+pop cap game from the mid-2000s in a lot
+of ways it's got that GUI driven
+gameplay thing going on it's high on
+production value and it renders it a 4:3
+resolution and it integrates its
+roguelike influences in a few obvious
+ways first you pick a character who has
+their own unique powers at the start of
+each game second each grid has a start
+point and an exit the goal is to get to
+the exit and to send down the stairs to
+the next level the dungeon but unlike
+normal minesweeper you can't just clear
+points at random you can only clear
+tiles that are adjacent tiles you've
+already cleared as if you're actually
+moving from the entrance to the exit
+also instead of uncovering mines you're
+uncovering monsters which you need to
+kill for experience and money and keys
+to unlock the exit and various chests
+pinning them in traditional minesweeper
+play by marking all the tiles around
+them gives you an advantage as you can
+see whether they hold any items and thus
+are whether they're worth your time and
+also you get first strike on attacking
+them you can also find swords and
+shields and other equipment that gives
+you a per level damage or defense boosts
+to make it easier to take them out
+without incurring damage the cutesy
+cartoon images Balai a game that is
+surprisingly punishing though
+for example when you unlock a character
+they don't stay unlocked you unlock them
+until they die at which point they're
+thrown back in jail somewhere in the
+dungeon waiting to be unlocked again the
+only character always unlocked is the
+sort of boring default guy this
+effectively means 99% of your games will
+be played with him and makes losing as
+the other characters super distressing
+there's also a time management element
+each turn you spend fighting sweeping
+areas and using items brings a
+game-ending monster closer to you there
+are ways to mitigate that but it
+reorients the emphasis away from
+completely clearing the board like in
+traditional minesweeper and towards
+getting to the next level as fast as you
+reasonably can it's definitely more of a
+game that uses minesweeper mechanics as
+a base but then builds out to a puzzle
+based roguelike from there this is in
+contrast to the other minesweeper
+roguelike I found called demon crawl
+demon crawl is much more traditional in
+its implementation of minesweeper
+leaving the core rules of the game more
+or less untouched
+unlike radical dungeon sweeper you can
+absolutely click anywhere you want and
+you don't really do battle on the map or
+look for an exit your goal is
+minesweepers goal just find the mines
+slash monsters and mark them while
+clearing the rest of the board the
+roguelike elements are more incidental
+here first the puzzles are in the
+context of a big sprawling campaign
+start in the forest with a small easy
+beginners puzzle and move through caves
+and tombs and volcanoes that each have
+more powerful enemies or a higher
+likelihood of modifiers there are dozens
+and dozens of items and curses to help
+and hinder you but they're not that
+important they supplement the
+minesweeper gameplay in ways that can
+make a mistake instantly fatal or help
+you clear an area more quickly or safely
+but the bulk of the game is this
+it's also kind of like if
+there's one thing that this game
+actually takes more inspiration from
+traditional roguelikes than radical
+dungeon sweeper its how readily random
+number generators will just straight up
+and murder you which I guess also comes
+from minesweeper I also ended up doing a
+lot of research on minesweeper while
+playing this game and I love this quote
+from minesweeper info quote sometimes in
+minesweeper you need to guess a typical
+case is a 50/50 situation where one mine
+is hidden in two squares guess quickly
+and move on thinking does not improve
+your chance of guessing correctly it
+only wastes time waiting to see if you
+guessed right also wastes time so assume
+you survived and try to keep playing do
+not delay taking forced guesses solving
+the rest of the board first is a waste
+of time if you end up guessing the wrong
+square
+end quote minesweeper fans do not screw
+around
+anyway stuff like that makes me realize
+how much of a natural fit these two
+genres are given how easily random
+number generators can screw you in
+either of them regardless where radical
+dungeon sweeper feels friendly but is
+cruel for locking its player characters
+back up demon crawl is just mercilessly
+difficult it's so in flinching in its
+difficulty that like I said I had to
+start reading up on strategy on how to
+actually play a minesweeper like sure I
+knew the basics but now I know all about
+1 to 1 and 1 to 2 1 patterns because I
+was sick of dying too what I felt were
+random deaths ultimately if you're in
+the market for a highly polished not
+super deep roguelike with some
+minesweeper inspired elements try out
+radical dungeon sweeper it's easier to
+get into and it's prettier to look at
+but if you're a die-hard minesweeper fan
+looking for a new challenge or maybe
+just a minesweeper game with a campaign
+mode demon crawl is surprisingly
+addictive providing just enough grindy
+unlockables and level 2 level strategy
+to keep me coming back despite still not
+even beating the first quest and it's
+cool to see two such radically different
+takes on an idea that at first blush
+seems just utterly bizarre and switching
+gears from mere narrative free
+minesweeper puzzles let's talk about a
+story driven game in some distant memory
+you play as the professor a scientist
+historian and a citizen of one of only
+two known remaining colonies of humans
+on an earth ruined by an explosion of
+corrosive toxic algae you're on a
+mission to scour the earth for survivors
+for Salvage or
+recover and record Earth's lost history
+along with you as commander ty a
+survivor from the other colony and
+Aurora and artificial intelligence
+that's capable of recreating a
+simulation of the past through context
+clues while out on an expedition in
+hopes of finding any sort of Nan algae
+plant life you accidentally stumble into
+a cave untouched by the algie's
+corrosion and as you explore what seems
+to be a strange and alien landscape it
+quickly becomes apparent that this was a
+house from just before the collapse the
+professor jumps at the opportunity to
+explore the world that was while
+commander ty helps remotely while
+seeking shelter from an incoming algae
+storm above from a gameplay perspective
+at some distant memory is a lot like a
+2d version of Tacoma you walk around now
+empty hallways looking at knickknacks
+and logs and data cards discovering the
+past lives of those who came before you
+in each room once you've collected
+enough data Aurora is able to generate a
+short simulation of what is likely to
+have happened there but not always
+perfectly accurately
+as you me Andrea way from room to room
+of this house a story unfolds it spans
+three generations leading up to the
+collapse there's a DES and Ernest the
+oldest couple Emmy their daughter and
+her son Rickon who grows up and inherits
+the house from his grandparents once
+he's an adult there's some sort of
+inherent melancholy in watching three
+generations play out all at once to see
+Aida and Ernest to be a happy
+middle-aged couple in one room and then
+to see them be old and a little bit
+bewildered by popular culture in the
+next or to see Emmy bring home baby Rick
+into her parents with such pride and
+then to see her leave her toddler son
+with her grandparents to pursue an
+acting career out west and that I think
+is what's brilliant about the use of the
+piecing together a story from context
+clues conceit here it establishes a way
+to open up the scope of cause and effect
+by compressing all those years down to
+explorable snapshots causally connecting
+events fifty years apart from each other
+is a lot easier when they can both be
+displayed by holographic projections in
+the same room and the game absolutely
+benefits from this time compression
+because some distant memory is at its
+heart about climate change not directly
+and not in an obvious or preachy way
+like there's an undercurrent of
+environmentalism and a lot of the random
+periodicals you run into to make the
+parallel more obvious but it's
+fundamentally a story of human tragedies
+that take lifetimes to play out some
+distant memory is a story of a family
+where each generation unknowingly dooms
+later ones sometimes in very obvious
+indirect ways and sometimes in ways that
+don't become apparent for years but the
+focus is always on people and the way
+that things we do today can have ripple
+effects down the line both good and bad
+for those we care about I don't want to
+oversell it too much it's on par with
+young adult fiction on the subject both
+in tone and in depth but it's good young
+adult fiction that paints believable
+fleshed out lives across four separate
+generations of humans exploring this
+house and how they've inherited the
+boons and the problems of their elders
+my only real complaint is that the
+game's world building is not great
+actively bad maybe even like I don't
+want to denigrate a game that looks
+pretty and tells a tale of distant
+remorse because this game is absolutely
+that but it's also painful at times like
+the programming language Rickon is
+writing his video game in is called
+mocha script instead of JavaScript and
+of course his girlfriend a real
+programmer hates mocha script his
+favorite video game as a kid is
+superb Mario whose enemy is browser
+among the movies in his room or copies
+of under forgiven and jangle most of the
+way so much of the game is this joke
+from Family Guy if we passion McDaniels
+or a burger queen let's hop out no
+that's right we're on television oh I'd
+love a flame-broiled Bopper
+so frustrating we all know what we're
+talking about but that's just like a
+personal pet peeve of mine and I don't
+want it to scare you away from the game
+if it otherwise seems up your alley it
+does a great job of capturing the
+minutiae and small intimate moments of
+the lives of one early 21st century
+household you just need to put aside the
+goofy Mad Magazine parody names to be
+able to enjoy it ultimately the game is
+a plea for people to consider that their
+actions have reverberations that echo
+beyond their lifetimes in an
+environmental context yes definitely but
+also just in general and that's kind of
+cool so if you like Tacoma or gone home
+and that kind of material sounds up your
+alley I'd strongly recommend it it's
+kind of obvious looking over my channels
+coverage that I'm not the world's
+biggest fan of sports games or sports
+more broadly I've played the occasional
+golf Simran Dov Madden Virtua Tennis mad
+or NBA Jam here and there but outside of
+an ongoing love affair with the Tony
+Hawk pro skater series I haven't really
+followed nor do I have strong opinions
+on most sports titles and I can't tell
+if that makes me more or less a mark for
+football drama a 20-19 game by Openlab
+Games and Demi giant in football drama
+you play as Rocco Galliano a football
+coach that's soccer coach to American
+viewers who had his career ended seven
+years ago by some controversies but has
+been brought out of retirement to coach
+the Cal Chester assembled Football Club
+what sets football drama apart from the
+FIFA's and soccer manager Sims of the
+world though is how it mixes elements of
+sports management sims with those of
+visual novels in between matches you
+have various encounters that can
+influence your ability to coach your
+team you attend press conferences after
+each game to take credit for wins or
+assign blame for losses you can meet
+with your club owner and keep his good
+graces or don't you can get offers you
+can't refuse from unscrupulous
+underworld types who can help you for a
+price
+they don't really feel like role playing
+choices or even story beats though so
+much is interactive narrative prompts to
+help generate stat changes to make
+things more interesting on the field do
+you turn down the mafioso offering you
+quote unquote help in the next match and
+maybe lose as a result or do you let him
+work his magic despite the fact that it
+puts you in his pocket or for example
+take the difficult choice when dealing
+with the press after a win you can claim
+credit yourself and the press will call
+you a selfish braggart say that the win
+was thanks to the hard work of the team
+at which point the press will say that
+you're coaching doesn't really matter or
+say it was just a lucky day both
+angering the players and making you look
+unnecessary
+a lot of these segments though by no
+means all of them repeat regularly so
+it's not really a narrative choice it's
+a gameplay one if you have to take a hit
+which hit you take in order to keep
+coaching the team well the soccer
+matches themselves take place in a
+turn-based manner during each turn you
+can decide to take a safe or a risky
+move with risky moves being more likely
+to win and win big but which come at a
+cost to both your team short-term energy
+and long-term athletic stats which get
+carried over from game to game
+additionally you can issue cards that
+you earn both from how you perform as a
+coach during your soccer games and how
+your personal life is going these can
+range from various formations and plays
+to stuff like intentionally starting the
+brawl on the field the cards themselves
+take a few turns to go into effect and
+when they do you can either succeed or
+fail at them based on your relationship
+with your team or other statistics
+if you succeed some stats are modified
+in different ways some good and some bad
+if you fail the stats still move because
+the team just didn't listen to you
+the end result is kind of fascinating to
+me at least as someone who doesn't
+really do sports so much it captures the
+back-and-forth rise and fall excitement
+of a game of soccer as your team brings
+the ball close to the goal for a scoring
+shot or as the enemy team does the same
+to your goal but more than that it
+separates you from play your calls
+aren't immediately reflected on the
+field and even when they're received
+they manifest as minut stat changes the
+number of statistics that go into
+calculating your success or failure each
+button press is incomprehensible
+overwhelming ultimately all you're doing
+is making suggestions that the team
+could follow and deciding whether or not
+to play it safe or go hard each turn but
+really it's up to the players
+represented through stats and dice rolls
+and this way it captures the sense of
+being a coach of a sports team nicely
+where your influence is indirect and
+somehow both unbelievably important but
+also intangible and easily dismissed as
+meaningless the game that has some fun
+with this with galeano engaging in
+existential debates about the necessity
+of his job and the function of the sport
+it really exemplifies the ethereal
+influence that a coach has over a team
+paradoxically really important and yet
+also kind of hard to point directly to
+but it's also a good example of the
+limitations of perceivable consequence
+the developers put up a youtube video
+where the designer breaks down how it's
+not quote-unquote just random and he's
+not wrong in the way of handling
+deciding and playing is very simple but
+that's what's behind the scene it's not
+so simple so lots of things are taking
+into account like your team's athletic
+condition a routine 16 power dimensions
+which we see soon but also whether it's
+your home in a way what's the weather
+and so on but also when you have this
+many statistics weighted in ways you
+can't see influence by three wave
+functions with different periods and
+modified by a stamina bar alter result
+and outcomes that feel binary even if
+they aren't since plays either push you
+towards the goal or not
+the systems convey a sense of
+indifference to the player
+as a result I don't know if it's a good
+sports game I'm not the best person to
+ask but also it isn't really trying to
+be it's less a soccer game than a game
+about soccer the institution the culture
+the ritual and pageantry the corruption
+of something pure through money the
+tense moments of a scored goal or wide
+shot it's a bit cynical and it's very
+European but it's the most interesting
+game about a sport rather than an
+adaptation of a sport that I think I've
+ever played so that's november's blips
+here in December last month was weird
+I'll be back soon with even more semi
+obscure games in the meantime I think I
+might want to revisit Star Wars for a
+bit

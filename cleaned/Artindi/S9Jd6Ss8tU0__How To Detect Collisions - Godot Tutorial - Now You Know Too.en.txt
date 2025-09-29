@@ -1,0 +1,176 @@
+hey everyone my name is artindy and i'm
+going to show you a quick and easy way
+to detect collisions with a kinematic
+body
+this scene is very simple i have like
+area 2d node a kinematic body 2d
+static body 2d and rigid body 2d and a
+kinematic body that i can move around
+this move and slide function is set up
+with all its default parameters and this
+first parameter is of course the
+vector2d node that you're passing in
+in order to actually move the kinematic
+body around well mostly default this uh
+this one is
+it's got much more digits many many much
+more digits than what you see here the
+move and slide function will return a
+kinematic collision anytime your
+kinematic body
+collides with another body and the way
+to actually access those is with these
+two lines of code so this line will go
+through all the different collisions
+that you might have had
+in the current frame because potentially
+you can be in contact with
+multiple things at once and then here is
+where we assign it to
+a variable so that we can manipulate and
+do things with what we've collided with
+or so that we can have an event happen
+so the git slide collision function
+actually accesses what you've collided
+with
+and this just cycles through all of them
+so basically these two lines of code
+will detect your collisions for you and
+this is going to work with everything
+except for rigid bodies unless you set
+this last parameter
+to false this last parameter
+is the infinite inertia parameter it
+will cause your kinematic body to
+continue moving no matter what
+when it collides with rigid bodies and
+for some reason
+when it's set to true it
+this just doesn't work for rigid bodies
+you will run into new problems
+so i've linked a video in the
+description
+i might have a pop up in the corner as
+well from kids can code if this video
+will
+help you know what to do with this and
+how to make
+collisions with rigid bodies a little
+bit more realistic
+but for this tutorial just know this has
+to be set to false in order to detect
+collisions with rigid bodies
+so these two lines of code assuming this
+is set to false will be able to detect
+all the collisions that you might have
+with your kinematic body
+however that's kind of a problem because
+we don't really want to have
+an event happen every time you collide
+with any body
+so like if you're walking on the floor
+or touch a wall or something you don't
+necessarily want
+something to happen so we want to narrow
+down
+which things we're actually colliding
+with these are three different ways that
+you can filter down what you are
+colliding with
+so one is through groups another one is
+through the name and the other one is
+through
+an actual node type this first one super
+easy
+to add a node to a group just click on
+the node
+go to the node not inspector but node
+under groups you can just type in what
+group you want to add it to
+click add and then it will be added i've
+already added all of my bodies to
+a group called bodies so that when i
+collide with them it will trigger an
+event
+in this case i'm just printing out the
+name of what i've collided with
+next one is also very easy you're just
+specifying what
+the name begins with so whatever you've
+collided with if the name
+begins with in my case sir then
+activate the event so i've named all my
+nodes appropriately so i can make those
+collision detections however you can
+name yours you know obviously
+whatever you want then the last one is
+just filtering down to
+things by node
+type so in this case rigidbody2d
+and then printing out the name of
+whatever it is i've collided with but
+this is a super simple way to detect
+collisions
+works very well you can see it's
+printing out what i've collided with
+or the name of what i've collided with
+so
+yeah another way to detect collisions is
+with area 2d nodes
+you'll just have to add an area 2d node
+to your kinematic body
+and give it a collision shape make the
+collision shape of your area 2d node
+just slightly bigger
+than the collision shape of your
+kinematic body because the area 2d nodes
+only send signals when something
+enters it not when something collides
+with it
+so you have to have that extra little
+gap there then all you have to do is
+click on your area 2d node go to node
+again not inspector but node and under
+signals
+click on the signal that you want to
+send area entered
+or body entered is probably what you'll
+want to use double click on that
+then click on the node that you want to
+attach the signal to and click
+connect when you do it will create a
+nice little method like this
+it won't have any of this meat in it i
+added that myself but it will make
+this signal right here here i'm doing it
+by name again and having my event
+happen so i have the method for the area
+when i
+when the area enters my area or when a
+body enters my area
+and it works really great i can collide
+with area 2d nodes
+kinematic body 2ds static body 2d and
+rigid body 2d
+so that's how it's done however i would
+still watch that tutorial that i linked
+in the description
+just so that you can have more realistic
+collisions
+with rigid bodies
+thank you so much for watching hopefully
+you found this helpful
+i know i struggled for quite a while
+figuring out how to detect collisions
+and so you know that's really the reason
+why i made this tutorial
+if you know any other cool ways to
+detect collisions that are simple or
+easy
+please let us know in the comments i
+mean the reason why someone might be
+watching this is because they're looking
+for those things so if you know some you
+know help us all out
+otherwise thank you so much for watching
+and have a beautiful day

@@ -1,0 +1,458 @@
+welcome to the third part of this uh
+pathf finding series today we're going
+to be implementing some AAR so uh
+jumping straight into things let's
+create a c script and call this
+something like pathf finding and uh we
+can just attach this to our AAR game
+object and let's open it
+up and uh Delete all of this and create
+a method called something like find path
+and this is going to take in two Vector
+3s a start
+position and a Target
+position all right so the first thing we
+need to do is convert these uh World
+positions that are given to us into uh
+nodes and in the last video uh in our
+grid class we made a method that could
+do just that so uh let's get a reference
+to our grid um so we can say grid grid
+and in our awake
+method we can say that grid is equal to
+get component type of
+grid all right so these two uh scripts
+must be on the same game object in order
+for this to work and uh now we can
+simply say node start node is equal to
+grid do node from worldpoint and we pass
+in our start position and now we do the
+same thing for our Target node I'm just
+going to copy and paste this target
+Target
+node is equal to grid. node from
+worldpoint Target
+position all right so now let's refer to
+the pseudo code that I showed in the
+first episode and uh we can see that the
+first thing that we need to do is to
+create an open set and a closed set so
+now to decide which data structures
+we're going to be using for these
+variables let's have a look at what uh
+what they're required to do so for both
+the open and the close set we want to be
+able to add nodes to them we want to be
+able to check if they already contain a
+specific node and uh we also need to be
+able to remove nodes from them so that's
+all standard enough we could use a
+dictionary or a hash set um but the open
+set is a little bit trickier because um
+we also need to be able to uh search it
+for the node that it contains with the
+lowest F cost and uh this is in fact one
+of the most expensive parts of the
+algorithm them and uh in either part
+four or part five we'll look at
+optimizing this by using a uh a data
+structure called a heap to um speed
+things up dramatically but for now we're
+just going to stay pretty simple and uh
+we're going to use a list for our open
+set so we're going to say using systems.
+collections.
+generic and uh we're going to create a
+list of
+nodes for our open set this is equal to
+a new list of nodes and let's use a hash
+set for our closed our close
+set
+um close set is equal to a new hash set
+of nodes all right and as you can see in
+the pseudo code we now need to add the
+starting node to the open set and we
+need to enter a loop so uh we can simply
+say open set do
+add start
+node and for our Loop we can say while
+the open
+Set uh is not empty so while open set.
+count is greater than zero we can keep
+looping all right so the next thing we
+need to do is to find the node in the uh
+in the open set with the lowest F cost
+so um before we can do that we need to
+go into our node class and uh add some
+things to it so let's create a public
+int for the G cost and a public int for
+the h cost and uh as we learned in the
+first episode F cost is equal to G Cost
+Plus H cost so um let's just create a
+little uh public in F cost over here and
+uh we can say get and this will just
+return G Cost Plus H cost so we're doing
+this because you'll never need to
+actually assign to F cost you always get
+F cost by calculating the G cost and the
+H cost all right so that's why we're not
+having a set over here we uh only want
+to be able to get it all right so now
+back in our pathf finding script let's
+say node current node is equal to for
+now we'll say it's equal to the first
+element in the open set so open Z
+zero and um now we're going to Loop
+through all of the nodes in the in the
+open set and we'll start with in I
+equals 1 because we've set it by default
+to the uh zero index so I equal 1 while
+I is less than the uh open set. length
+uh sorry that should be count and uh
+incrementing by one each time now if the
+uh let's see if the node in the open set
+I is uh has got an F cost that is less
+than the current node's F
+cost then the current node is equal to
+that
+node and as we talked about in the first
+episode if the two nodes have got an
+equal F cost then we see which one is
+closest to the end node by comparing
+their H costs and we take the one
+closest to the to the end node of course
+so we'll say
+or if uh open set I fost is equal to
+current node. fost
+and op set dot uh sorry open set I do H
+cost is uh less than current node. H
+cost then we'll also set it to uh we
+also set the current node to that node
+so um this is obviously terribly
+unoptimized but um as I said we'll be
+optimizing in uh either part four or
+part five um depending on whether I have
+to split this into two parts or not so
+um now that we have the node in the open
+set with the lowest F cost we need to
+remove it from the open set and add it
+to the closed set so uh this is easy
+enough open set do remove current
+node closed set do add current node and
+now if the current node is equal to the
+Target
+node then we have actually found our
+path so we'll just exit out of the loop
+we'll just say return for now and uh
+we'll come back to that otherwise we
+need to Loop through each of the
+neighboring nodes uh of the current node
+so um in order to do this we're going to
+have to create a little method let's do
+this in the grid class I think it makes
+most sense to have it there we can have
+a public um we don't actually we can't
+use an array because we don't know how
+many nodes are going to be neighbors to
+the node I mean usually there'll be
+eight but um if it's on an edge for
+example in a corner um then it might be
+fewer so let's use a list so once again
+we're going to have to use uh systems.
+collections.
+generic and we'll create a public method
+which returns a list of
+nodes and uh we can call this method um
+simply get
+neighbors and we just pass in a node uh
+what can we call this just node I
+guess so the first thing we need to know
+is where exactly is this node in our
+grid in our 2D array of nodes so um the
+easiest way to to do this is just to let
+our node actually keep track of its own
+position in the in the array so um let's
+give this a public int um um and we can
+call it grid X and a public in Grid
+Y and we'll assign these uh in the
+Constructor uh so if we'll take in an
+underscore grid X and an
+intore grid
+Y and we'll assign them here grid x
+equals
+underscore oops not a minus and
+underscore grid X and grid Y is equal
+toore grid
+y okay and we can set that um when we're
+creating the new node we'll just now
+pass in uh X and
+Y all right so now um inside of our get
+neighbors method let's create a
+list um a list of nodes and we can call
+this Neighbors
+and we'll just set this to a new empty
+list of nodes okay so now let's make a
+loop which basically is getting to
+search in a 3X3 block so um we can say 4
+in x = -1 while X is less than or equal
+to one and we increment X by one each
+time and uh we'll copy this put it
+inside and just change the X to a y um
+now you can imagine if if this is sort
+of relative to the nodes position
+position uh we're searching in a 3X3
+block around the node and when X is
+equal to not and Y is equal to not then
+we're in the center of that 3x3 block um
+so we want to skip that iteration
+because it's not a neighboring node it
+is in fact the node that was given to us
+so we say if x is uh equal to
+not and Y is equal to not then we just
+say continue which will just skip this
+iteration um
+otherwise what are we going to do we're
+going to say that um let's write an
+integer check X and this is going to be
+equal to the nodes uh grid X Plus X and
+an INT check Y which is equal to the
+node uh the node grid y + y so now what
+we want to check is if this is actually
+inside of the grid so we say if check X
+is uh greater than or equal to
+zero um
+and check X is less than our grid size X
+which is the uh size of our
+array um and we did the same thing for
+the Y if check Y is greater than or
+equal to
+zero and check Y is less than than the
+grid size
+y
+then we can add this node to the
+neighbor so neighbors do add
+grid
+uh check X comma check
+y all
+right and that is our little um get
+neighbors method all that's left to do
+now is outside of the for Loop we want
+to return this list so we say return
+neighbors okay let's go back to the path
+finding and now we can simply say for
+each node which we can call
+neighbor in grid. getet neighbors and
+we'll pass in the current
+node and there We're looping through all
+the neighbors so referring back to the
+uh code we can see that the next step is
+to check whether the neighbor is not
+walkable or if it's in the closed list
+uh then we want to just skip ahead to
+the next neighbor so let's say if
+uh
+not neighbor.
+walkable
+or if the um if the Clos set do
+contains neighbor
+then
+continue okay so sooner or later we're
+going to have to be able to get the
+distance between any two given nodes so
+uh let's create a little method for that
+um it will return an integer and we can
+call it um get
+distance and our parameters will be two
+nodes we can call it node a and uh I
+guess node
+B all right so I'm going to draw a very
+quick diagram I'll explain this distance
+thing so um we first count on the x- AIS
+how many nodes away we are from the
+target node so in this case we're five
+nodes away and on the Y AIS we are two
+nodes away so now we take the lowest
+number so we take the Y AIS with two and
+that um will always give us how many
+diagonal moves it will take to be either
+horizontally or vertically uh in line
+with the end node so you can see here we
+just make two diagonal move moves and
+now we are in line with the uh with the
+nend node and now to calculate how many
+either vertical or horizontal moves we
+need uh we just subtract the lower
+number from the higher number so this
+will be five - 2 to give us three and uh
+that is how many horizontal moves we
+need so our equation for this would be
+14 which is how much each diagonal move
+costs as we talked about in part 1 14 y
++ 10
+* x -
+y um and this is only in the case that X
+is greater than y if y were to be
+greater than x then this would be 14 x +
+10 * y - x so to program this quickly we
+can have an integer for our distance on
+the x axis and this is equal to the
+absolute value of uh node a do grid x
+minus node B do grid
+X and uh same thing for distance
+y except of course we replace all the
+X's with
+y's and now we can say that um if
+distance X is greater than distance
+y then uh we want to
+return
+14 multiplied by distance
+y plus 10
+* distance
+xus distance
+y all right
+otherwise we want to do the opposite we
+want to do 14 * distance X+ 10
+multiplied by distance y minus distance
+X all right okay so let's take another
+look at our pseudo code and uh we can
+see that what we need to do now is uh
+check if the new path to the neighbor is
+shorter than the old path or if the
+neighbor is not in the open list and
+then we're going to do a bunch of stuff
+so let's create an integer for the uh
+New Movement
+New Movement cost
+to uh to neighbor that's quite a
+mouthful um this is equal to the current
+node's G cost plus the cost of getting
+from the current node to the neighbor
+node which we can get obviously using
+our handy get distance method we just
+created so plus get distance um we pass
+in current node and we pass in neighbor
+node all right so now we do check if the
+New Movement cost to neighbor is less
+than um the neighbor node's current G
+cost or if the neighbor is not currently
+in the open list so if not uh op set.
+contains
+neighbor
+then uh let's look back at our pseudo
+code to see what we need to do we need
+to set the F cost of the neighbor
+so as we discussed earlier we don't
+simply set the F cost we calculate the G
+cost and the H cost so G cost well we
+say neighbor. G cost is equal to and we
+just calculated its new G cost the New
+Movement cost to
+neighbor and
+neighbor. H cost is equal to and if you
+remember from the first video we
+calculate that as the distance from the
+uh
+from the node to the end node so we'll
+use get distance once again from the
+neighbor node to the end node uh what
+did we call it the target node there we
+go not Target position Target
+node all right and then uh we want to
+set the parent of the neighbor to the
+current node um currently node does not
+have a parent variable so let's go into
+the node class and create that
+um we'll make a public node
+parent and now in the pathf finding
+class we say neighbor. parent is equal
+to the current node so the last thing
+that we need to do is check if the
+neighbor is not in the open set and if
+it's not then we'll add it to the open
+set so over here we can say if uh not OP
+set. contains
+neighbor then open set do add
+neighbor all right so at this point in
+theory our fine path method should work
+um what we need to do now is uh once we
+found the target node so if current node
+is equal to Target node we're currently
+just exiting out of the loop but we
+first need to uh retrace uh using the
+parents we need to retrace our steps to
+get uh to get the path from the start
+node to the end node so let's create a
+uh little void method here called uh
+something like retrace path and this
+will take in a node start node and the
+node uh end
+node and now before we exit out of the
+loop we can call retrace path and we'll
+give it the start node and the target
+node
+and uh in here let's have a list of
+nodes which we'll call our
+path and we'll create a node called the
+current node which is going to be equal
+to the end node so we're going to have
+to trace this path backwards CU that's
+how the parents work so um we'll say
+while the current node is not equal to
+uh the starting
+node
+then uh path do add current
+node and current node is equal
+to current node do parent so this is how
+we'll retrace our steps until we reach
+the starting node at which point we'll
+have our path all right and finally our
+path is currently in Reverse so um all
+we need to do is say path do reverse to
+get it the right way around and uh now
+let's do a little test so we want to be
+able to visualize our path so we'll use
+our gizmos again so um just to test this
+let's say grid. path which is a variable
+we'll create in a moment is equal to the
+path and uh now in the grid class um
+just above on dra gizmos we can just
+create a little uh public list of
+nodes called uh
+path and over here just we're resetting
+the color we can say if path is not
+equal to
+null then um if the uh if the path
+contains the uh node n that we're
+currently looking at then we can just
+set gizmos do color instead equal to uh
+let's say color. black
+and uh now back in the pathf finding
+script let's create two public
+transforms um a seeker and a
+Target and we'll create an update
+method and each frame will'll just call
+find
+path with seeker. position and target.
+position and now in unity we've already
+got a capsule for our player from the
+second episode let's call this our
+seeker and let's duplicate it and uh
+call it our Target and we can just move
+this somewhere else and on AAR let us
+apply our seeker and our Target game
+objects and I'm going to save in case
+everything crashes and press
+play all right well it would appear that
+Victory Is Ours we have a lovely path
+being drawn let's grab this target game
+object and move it around a bit and uh
+the path is updating
+wonderfully um yeah that's pretty much
+perfect so um I'm going to leave this
+episode for today uh in the next part
+we're going to look at doing some
+serious optimizations so that uh things
+don't start getting laggy when we have
+uh bigger maps and multiple units while
+trying to pathfind at the same time but
+um yeah until then cheers

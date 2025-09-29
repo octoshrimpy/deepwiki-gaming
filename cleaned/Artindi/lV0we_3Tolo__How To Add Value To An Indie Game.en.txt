@@ -1,0 +1,163 @@
+while working on my game void titan i
+came up with several ways to increase
+the overall value trying to avoid
+gimmicks of course this way players can
+feel like they're getting their money's
+worth if they buy it as well as
+increasing the overall play time and
+enjoyment so i'm going to share them
+with you here as many of them i believe
+are pretty universal first of all just
+so you can hopefully understand context
+for each of these points i'll briefly
+explain my game in this game you play as
+an elite soldier tasked with stopping
+void titans massive terraforming rogue
+robots that destroy everything in front
+of them when one is detected you get
+portaled in and by gathering enough of
+the different kinds of matter each
+slightly harder than the next you can
+build up to a point where you can create
+something that stops the giant machine
+altogether all while trying to stay
+ahead of the ever nearing void titan
+right now it doesn't look very pretty
+but that's because i'm still in the
+prototyping stage but now that you
+understand context let's get into it
+i added an end of mission score screen
+this isn't anything unique to my game
+but showing a player how well or poor
+they did can encourage them to improve
+or find new strategies with this end
+screen i created a reward system for
+successful missions this will give some
+sense of earnings or acquisition and
+help players feel like they're making
+progress towards in-game goals or maybe
+even their own because i created a space
+where they can spend their earnings
+this place also adds a nice calm change
+of pace from the frantic stay ahead of
+the giant death machine missions
+to be lore friendly after a successful
+mission a player is paid with matter
+they can then build whatever they want
+using this matter in the home area
+adding this building space gives the
+player the ability to set their own
+goals and customize their experience
+just a little and adds a layer to the
+game that i feel is definitely needed
+right now there are only three blocks to
+build with but i want to add many more
+options which brings me to
+i put out a poll and asked everyone what
+they thought about unlockables most
+people thought it was a good idea and
+many only as long as the unlockable
+isn't just a cosmetic or in other words
+it adds some sort of mechanic or
+practical use to the game most
+unlockables will be recipes for new
+devices you can make while on missions
+these unlockable devices will hopefully
+improve or add new strategies hopefully
+changing the dynamic of the game
+completely as you go and obviously the
+more powerful or useful a recipe is the
+more it will cost to unlock and give the
+player something to work towards many of
+the unlockables in the home space will
+be a little bit more on the cosmetic
+side i've already added the
+functionality to unlock new backgrounds
+it doesn't look good right now but it
+will eventually and i also added the
+ability to purchase a larger space as
+you go and like i said i don't have any
+right now but i want to add many more
+blocks to build with but i don't want
+the home unlockables to be only cosmetic
+i plan on adding some devices that
+display numbers of wins or other cool
+stats that the player can show off and
+potentially other fun indirectables if
+you have any ideas i'd love to hear
+i added an item called the core node
+this will spawn very rarely and is quite
+difficult to get but the reason why it
+is great is because a player could win a
+mission and not even see one but in the
+end screen they will see that it is
+something that they could have found and
+collected so on the next mission they
+might look for them each one will
+increase total earnings at the end of a
+mission by a percentage multiplier
+they're definitely worth going after but
+because of how hard they are to get you
+might be better off waiting until you
+have some better gear these core notes
+provide a great opportunity for more
+unlockable recipes including this one
+which is the seeker beacon the device
+which you need in order to get the core
+node in the first place and in the
+future i also want to add an unlockable
+which will help you crack into the geode
+faster as well or maybe something that
+can light up if there's a geode close by
+saving you from needing to dive
+underground to check yourself these kind
+of unlockables are totally optional but
+by getting them it can dramatically
+change gameplay that's why i like
+optional goals because it adds a lot of
+opportunity both for a developer and a
+player
+i created this neat menu where you can
+sort your recipes into three tabs this
+way you can prioritize what recipes you
+think will be most important and it will
+hopefully make your buttons less
+cluttered and list like especially as
+you unlock more of them it also gives
+the hardcore players who really want to
+get good a way to optimize button
+positions
+now i haven't actually added these yet
+but i want to add at least two
+additional kinds of terrain generation
+to play on one will be more of a desert
+wasteland but will be much more
+difficult to traverse and potentially
+the void titan is sending little drones
+to try and stop you another will be a
+city or town with npcs that you have to
+get to and use the secret beacon to
+portal them out of harm's way in order
+to win the mission depending on time and
+player feedback i may add other cool
+game modes as well
+the next step is to do some basic play
+testing then make the game look feel and
+sound good and shortly after that i
+should have a public demo available
+which will more than likely get me a lot
+of much needed feedback as well as
+hopefully get players excited for the
+actual game if you have any great ideas
+for unlockables or otherwise any ideas
+for the game i would love to hear that
+this is still the prototyping stage
+after all and so there's opportunity for
+adding or changing things i can't add
+every good idea but i'd still love to
+hear them and if you have any feedback
+on what i've added to the game so far
+i'd love to hear what you think either
+way though thanks for watching and have
+a beautiful day
+you

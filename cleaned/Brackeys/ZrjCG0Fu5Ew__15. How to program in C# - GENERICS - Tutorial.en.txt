@@ -1,0 +1,392 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 15 in the how to program in
+C course in today's video we're going to
+take a look at generics first off we'll
+talk about what uh generics are uh
+creating generic classes and methods and
+using some of the stuff inside the
+system. collections. generic namespace
+so generics might sound really
+frightening but they're extremely useful
+for a bunch of things when programming
+so I'm kind of excited to show you this
+and uh also I want to mention that the
+reason why it's been so long since the
+last video is because I've started a new
+series that I'm really enjoying and it's
+called U making a multiplayer FPS in
+unity so if you've ever used Unity or
+been wanting to make a multiplayer game
+or an FPS of course uh well then I
+definitely suggest you check that out by
+clicking the screen now and if I if not
+uh will then enjoy today's video so the
+very concept of generic classes and
+methods is actually fairly simple but it
+can sound complex at times so the idea
+is that when we don't know the type of
+our object we use generics so it allows
+us to handle objects of an unknown data
+type so if we start here by an making an
+example out of a generic class so let's
+start by making a class giving it a name
+and I'm going to call this a key value
+pair and uh the reason why is in
+programming it's often useful to group
+together two pieces of data I mean uh
+this can be used for a number of uh
+different things for example if we
+wanted to uh create this idea of a
+library that Associated a name of a book
+with a certain book well then we would
+create a key value pair where the key
+was the name of the book and the value
+was the actual book we could also have
+this uh idea of price list for example
+where we had the name of the product
+associated with the price of the product
+so we can do many things and store them
+in these uh
+duples so now that we uh know what a key
+value pair is let's try using generics
+to model this out in code so normally
+when making a class we would go in here
+and we would open and close some Cur
+brackets and that's also what we want to
+do but right after the name we want to
+add on a bit of code and we start by
+open and closing some of these uh less
+than and greater than signs and in here
+we want to give it uh give the computer
+uh a uh name for the types uh that we
+are going to be using in the class so uh
+we often start by calling these T
+sometimes you will see in programming
+that um it's only called t uh but I like
+to kind of infer some kind of usage so
+we'll call this one the T key and this
+one the T value so these are now the
+types so whatever we pass in let's say
+that we wanted to have the uh the uh
+name of the product and the price well
+then we would pass in the a string here
+and T key would now be a string and T
+value would be an integer because we or
+a float value if you wanted to have
+decimal places in your price so these
+are now types not values then what we
+can do in here is we can basically treat
+these as any other data type so we can
+make a public T
+key and we can call this key and this is
+now just a variable of type T key
+meaning whatever we passed in and the
+value uh we're going to assign it in a
+second and then we'll have a t value
+which we are going to call Value so I
+know this maybe uh feels a bit abstract
+uh but just how useful it is uh you're
+going to realize in a moment so um now
+we can uh go ahead and create a
+Constructor for this key value pair
+class and we do this uh as we would with
+any other class so we make a public
+whoops key value pair and uh let's give
+it some arguments so we can uh maybe get
+a t key and we'll call this key and a t
+value and uh we'll call this underscore
+value and uh then we will simply assign
+key
+key or t key to key and set value equal
+to underscore value there we go so this
+looks like any other class except the
+types that we are using are the are the
+general or generic types up here okay so
+now that we have this idea F key value
+pair and this is able to store data
+already we need to kind of visualize
+this uh in some way so let's create a
+method that will print out the data in
+this class so let's simply make a print
+method uh and in order to do this we
+just make a public void and we'll call
+this
+print and it is simply going to say uh
+console. right line and uh then it will
+do
+key uh not underscore key but key. two
+string and we can maybe just say that
+this is the key
+plus and copy that down here and this is
+now the
+value and this is the value. two string
+so this will print out the key and the
+value all right so uh now that we've
+modeled out this class let's try using
+it so uh we could go ahead and create a
+new key value pair and for this we of
+course just give it uh the type and then
+the name and I want to call this meaning
+and I want to set it oh yeah of course
+this is a generic so we have to put in
+the data types that we want to be using
+and uh here I first want to give it a
+string and then an integer so this is uh
+kind of the uh Syntax for doing that
+we're saying that t key should be the
+string type and T value should be the
+integer type then we name the variable
+as with any other and we'll name this
+meaning and we'll set it equal to a new
+key value pair and again we have to pass
+in string and integer nothing's changed
+and uh then we want to pass in the key
+and the value into the Constructor here
+so the key is going to be live and the
+value is going to be 42 so now that we
+close when we've Clos that off uh we
+should be able to run the program but of
+course we want to print this out so
+let's do meaning do
+print and now when we run this hit play
+you can see it prints out that the key
+was live and the value was 42 and this
+is all stored in One V one variable
+called meaning so now we've created a
+data type that's much more complex than
+a s than a single standard data type
+like string or int we've actually paired
+these two together and created a way for
+us to print them out so so that's a a u
+fairly uh simple uh use of a generic
+type but something that is used all the
+time I mean um if we go up here and say
+using system. collections do
+generic well then uh include included in
+the uh C language is this collections
+just. generic namespace and this hosts a
+bunch of uh kind of um utility classes
+and methods uh for handling um generic
+things and one of these is the um list
+that's basically a resizable array as
+we've seen but it also has another class
+uh called the um dictionary and the
+dictionary is basically a list of key
+value pairs I mean if we have this idea
+of a dictionary where we have a whole
+book where we associate a word with the
+description of the word well then you
+can see that we have an a list of a
+bunch of key value pairs so that's
+basically what a dictionary is and if we
+wanted to go ahead and and use this you
+can see just how similar it it is to
+what we just created I mean we can go
+ahead and create a new dictionary here
+and we can say that we want this to be
+string and uh integer again and uh we
+can call this um prices set it equal to
+a new
+dictionary and would we would again give
+it a string and an integer and uh in
+here we would uh give it the capacity
+how many elements are in uh can be in
+the dictionary so uh we would maybe set
+this equal to five and uh then we can
+simply go ahead and say prices. add and
+we could add a key value pair so we give
+it the key here and that could maybe be
+a water millon
+pretty sure that's in one word right and
+then uh the value uh could maybe be five
+we could also add
+a car and this is pretty much any car
+apparently and the value for this is
+going to be
+100,000 and uh we could of course just
+go on here we could uh remove elements
+and all that and we can print them out
+so you can see that this has exactly um
+the same principle applied here so now
+we can go ahead and maybe print out
+prices and then we'll uh take the first
+element here uh so I think we are able
+to just say
+console. right line and then input
+prices at zero index fairly sure so nope
+we have to maybe do that two string
+still doesn't work so I'll just check
+for the way to do this okay so I was
+being stupid there it's apparently too
+late for me to do a video uh so the
+whole idea with the dictionary is of
+course you don't put in the uh index of
+the value but instead uh we give it the
+uh key so we would put in watermelon
+here and we should get the value uh five
+so that's kind of the whole point so if
+we remove that and go like that we
+should be able to get the value five
+there and you can see that we indeed uh
+we indeed did and we could put in the
+value car and we get the value 100,000
+there um so you can see just how useful
+that actually is good so let's now
+remove this system. collections. generic
+uh namespace and uh let's take a look at
+the generic method so if we wanted to go
+ahead and create a generic method inside
+a non generic class uh we could make a
+non-generic class here called maybe uh
+utility and this is something I do for a
+lot of the uh applications that I WR is
+I create some kind of uh utility class
+that hosts a bun of generic methods for
+doing things that I often do um
+especially because sometimes I like to
+uh model out uh the uh way of handling
+handling this data myself instead of
+using the collections just do generic
+namespace is um because that can
+sometimes act funny and it's better if
+you know exactly what it's doing so
+inside of this utility class let's
+create a method called compare values
+and that will basically check if two
+values of unknown types are equal so um
+let's create a public void and uh the
+method here or pool of course public
+static pool let's make that stating and
+uh we'll call this
+compare values and uh the first type is
+just going to be type one and the second
+one we're going to call
+T2 just like that and we're going to
+take use these two
+types as arguments so in here we're
+going to have an argument of type T1 and
+we're going to call this value one and
+an argument of T type two or T2 and
+we're going to call this value two so
+now we can pass in two
+values with different or the same data
+types and uh then we can compare them so
+we can simply return and then we can
+check so we can say value one.
+equals value
+two and we don't need to cast these
+objects in any way we don't need to
+generalize them into an object uh or
+anything like that we simply say that we
+this could be an integer a string it
+could be a custom class it could be
+anything and it will check its value up
+against this one so and it will be
+stored in uh these two variables so it
+will simply uh then take the value one
+use the equals method to see if it's
+equal to Value two if it is it will
+return true if not it will return false
+so let's try that so console. right line
+and uh inside of this we'll simply call
+utility. compare
+value uh or maybe compare
+values there we go and uh you would
+think that you needed to go ahead and
+put in string and in here or whatever uh
+but actually you can exclude this and it
+will infer uh the types upon the usage
+uh so we could actually just go ahead
+and write uh 10 and three here and uh it
+will work you can see that it gives us
+no errors and uh when we play here it
+says false if I change this to 10 it is
+going to say true and you can see I can
+put in uh the a Boolean value there and
+it's of course going to say false uh I
+could also put in a string here and it's
+still going to say false but it doesn't
+give me an error uh if I then put in
+another string here that is different
+it's still going to say uh false on
+until it is exactly the same so we have
+hello and hello here and now it it says
+true and we could of course expand upon
+this create another method that will
+compare types so we could make a public
+static buol here that instead of
+comparing the value simply check if the
+two values we put in are of the same uh
+data type so we have the T1 and T2 here
+and uh it's going to take uh let's now
+call this type one and uh type
+two and it's going to return and uh now
+we can simply take the type
+of type one could uh go ahead and do it
+like that or we could simply use the T1
+and uh T2 so we don't actually need to
+do uh any uh values in here if we don't
+want to we can simply use those uh but
+I'm going to go ahead and say um type of
+type
+one just to make this very
+explicit uh do
+equals and then type
+of type
+two so it will simply take the type of
+type one which is of course T1 and see
+if it is the same as uh uh
+T2 so I think that should do it
+nope uh already defined some M called
+compare values okay that's because we
+need to rename this to compare types and
+let's see if we are error free we are
+not uh the Ty name could not be found
+are you missing a oh of course we need
+to put in uh T1 there and T2 there I
+think what is going
+on uh T1 T2
+like this okay so this is the way uh and
+then we do console. R line
+utility uh do compare
+types yeah there we go and uh then we
+simply uh check if uh let's
+say uh
+hello is the same as 10 so that's a
+string and an integer and now when we
+hit play here uh it's
+expecting a parenthesis of course and it
+has it now you can see it of course says
+false but if I go in and write hello
+here it's going to say true and the cool
+thing is that if I now change the value
+here it's still going to say true
+because it's no longer comparing the
+value it's simply comparing the
+type so uh that is kind of uh a way to
+think about uh generics and uh some
+pretty useful use cases um both for the
+generic class and the generic method and
+if you want to not um maybe not jump
+right into modeling your own classes and
+methods using generics you should
+definitely get familiar with a lot of
+the uh stuff inside of the system.
+collections. generic namespace I mean
+there are a bunch of useful things in
+there uh I mean if we just uh take a
+look at it here uh we can simply do uh
+generic
+collections uh so we have the
+dictionary we have the list we have the
+um maybe I should
+just do this so you can see that it's
+actually there so we have the list we
+also have the uh stack and uh a bunch of
+others so definitely play around with
+that look them up try and use this them
+in your program and uh maybe even try
+adding your own so uh that was kind of
+it for this video I hope you enjoyed it
+and I'll see you in the next one

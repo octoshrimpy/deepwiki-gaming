@@ -1,0 +1,110 @@
+hey so boss fights are fun however my
+whole game is a boss fight it's a game
+where you collect resources in front of
+a moving Wall of Death called a void
+Titan and build up enough to be able to
+kill it every Mission has more or less
+the same gameplay Loop but I wanted to
+spice it up a bit and and add some
+variety with different types of missions
+maybe ones that are harder or perhaps
+have a different goal and also one that
+could be considered a boss fight so I'd
+already come up with an alternate
+mission called a delay mission where
+instead of killing the void Titan you
+just need to delay it with special
+blocks that are denser and thus harder
+for the void Titan to I guess digest l
+wise you were doing this while other
+forces prepare somewhere ahead of you to
+deal with the void Titan themselves and
+if you can delay the void Titan a
+certain amount of time before it travels
+a set distance then you would win the
+round I came up with this because I
+wanted something in the demo where you
+could experience the core gameplay
+without giving you everything by the way
+the demo isn't out yet but when it is
+this is the game mode it will have also
+I found this game mode was helpful in
+teaching players because in play testing
+many people seem to forget that you
+could slow the void Titan down with the
+right block and most of the time it's
+something that you really need to do so
+in the full game I actually included the
+delay Mission as the first mission you
+unlock after completing the tutorial the
+next game mode I added also changed the
+objective where instead of killing the
+void Titan you would run ahead of it and
+try to save the people in its path it
+was an interesting challenge to add
+building spawning to my world generation
+I just need to add a bit more variety to
+what spawns and maybe fix a few things
+but I added the game mode partly for
+variety sake but also to add some
+important elements to the story which I
+won't spoil here but then I wanted to
+make a harder game mode like the normal
+game mode but you know harder the game
+is nothing but a constant boss fight and
+I need to make it even more of a boss
+fight I needed to make the boss even
+Bossier so I tried a bunch of things and
+in the end this is what I came up with
+lorewise when you go on these harder
+missions these are void Titans that have
+escaped you or other members of the Void
+watch in the past and understand that
+you were there to try to kill it and so
+what I decided on is to have the void
+Titan dispatch a drone and this drone
+would fly around you with the goal of
+slowing you down enough that you can't
+stay ahead of the Void Titan I give it
+the ability to drop walls in front of
+you as well as in case you in a box then
+I also made it zap holes that you might
+fall into it can either do this ahead of
+you or right where you are if you're
+holding still long enough and I also
+made it so it would Place ceiling blocks
+above you to trap you underground as
+well as create an emitter that generates
+a space that you can't build blocks in
+this could also stop you from climbing
+out of holes or otherwise keep you from
+progressing I'd love to give the Drone
+more things it can do to you all of them
+have to be non-lethal just aimed at
+slowing you down that is after all the
+main gaml Loop is staying ahead of the
+Void time and I want all these things
+that it does to be triggered by your
+actions to make the drone's AI seem a
+little bit more responsive to you if you
+have any ideas I'd sure love to hear
+them in the comments in the meantime
+though the way you can fight the Drone
+is by just ignoring it and hope you can
+keep making progress or I added these
+little doodads to the runes that spawn
+periodically and if you trigger one with
+a lightning strike it emits an EMP that
+shuts down the Drone this way you might
+have a little bit of time to get
+something done at least till the void
+Titan spits out another one so in the
+end to make my boss fight in a boss
+fight game I had to add a minion kind of
+interesting how that worked out I also
+added another secret game mode slle but
+that can only be discovered by playing
+the full game so don't forget to wish
+list on Steam anyway thanks for watching
+and have a beautiful
+day

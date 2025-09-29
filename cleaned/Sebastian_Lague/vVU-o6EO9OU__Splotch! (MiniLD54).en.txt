@@ -1,0 +1,66 @@
+Hey guys, welcome to Splotch. So, first
+off, I want to mention that the awesome
+music is by Thiego, who uh you may
+recall, also did the sound for Dave's
+Last Hope and recently This Little
+Piggy. So, um anyway, Splotch, I like to
+describe as a sort of um physics-based
+puzzle game. And uh as you can see, the
+basic objective is to get the ball uh
+into its colored gate. And uh you do
+this by sketching in lines to um to
+ricochet the ball off of. And uh in some
+cases you've got to first collect a key
+uh before the gate will unlock. Uh that
+sort of thing. So Scratch was created
+for the 54th miniLD. Uh the theme of
+which was race. So the sort of
+underlying goal here is of course to um
+get the levels to complete as uh as
+quickly as you can and ultimately to
+have the whole six level course uh
+finished in the shortest space of time
+possible.
+So, the last time that I created a game
+with high scores, which was actually
+Dave's Last Hope, um I created a video
+for it, and I was pretty pleased with
+the top score that I got of about uh
+16,000. And so, I challenge you guys to
+uh to see if any of you could beat it.
+And I believe the scores at the moment
+are somewhere north of 300,000.
+So, I guess I'm I'm somewhat tentative
+in saying that I think you guys are
+going to struggle to uh to beat the 29
+seconds that I got in this video. But
+anyway, if you do decide to check the
+game out, please let me know what you
+thought. Um, your feedback is greatly
+appreciated, whether it's positive or
+negative or both. Um, I know the physics
+can be a little bit weird at times. Um,
+so I apologize for that. Uh, since I
+started working with Unity a little over
+2 years ago now, I think, um, I haven't
+rarely had to handle my own physics to
+the extent that I am here. I've
+basically got an array of two million
+colors that make up the level and uh the
+position and and direction of the ball.
+See, I think my approach to the physics
+was a little bit inaccurate, but um
+anyway, it seems to work well enough uh
+most of the time. So, um yeah, I hope
+you guys will enjoy it. And uh just
+quickly before the video ends, for those
+of you who have followed me for my
+tutorials, um I'm going to start
+recording those again from today. So,
+um, if you've got any requests that
+you'd like to see me cover, um, just
+leave a comment with that and I'll see
+if I can get to that at some point in
+the future. All right, thanks very much
+for watching and, uh, I'll see you in
+the next video. Cheers.

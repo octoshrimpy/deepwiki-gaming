@@ -1,0 +1,690 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number five on making a
+multiplayer FPS in unity in this video
+we take a look at adding some really
+cool spring physics to our movement and
+uh also we're going to add a camera
+rotation limit which a lot of you have
+has been requesting and which is
+definitely something you need to do
+before release and uh finally we are
+going to add some thrusters uh to our
+players so that we can actually fly so
+going to script all of this um it's
+going to be a lot of coding and uh some
+physic stuff and it's going to be a lot
+of fun so let's go ahead and get started
+so let's start by adding these Cool
+Spring physics to our player in order to
+do this let's just hit play and go under
+land host in order to get our player in
+the game now in the scene view let's
+select our player and have a look at his
+components we need to add a new
+component and you can see I've already
+searched for joined in here but if we go
+under physics and uh scroll down you can
+see configurable joint which is the one
+that we are going to be using the effect
+that we want kind of resembles the
+spring joint effect but we need to tweak
+a few things that are only configurable
+in well the configurable joint so let's
+click that and you can see just why it
+is called what it is I mean we can
+pretty much change anything from in here
+and create any kind of join effect so
+therefore it also looks very frightening
+but don't worry we're only going to use
+a few of the settings and I'll explain
+everything along the way so the tab that
+we kind of want to look under here is
+the Y Drive Tab and in here we can set a
+mode and uh we want to set this to
+position and that means that our ball
+will now try and reach a certain
+position and the position that it tries
+to reach is what it's uh spawned at up
+here so you can see our uh Cube was at
+position one when it was spawned a y
+position of one and therefore this
+becomes kind of the Anchor Point the
+point that this object will uh apply
+forces in order to reach so therefore
+the point of uh the spawn position
+suddenly becomes very important and uh
+this is something that we are going to
+need to change later in order for uh our
+ball to be able to land on other objects
+and have that kind of the position that
+it wants to reach uh so that it doesn't
+stand on a cube and applies a lot of
+force in order to get down to the ground
+plane well we want that to be become the
+new ground plane uh but that's something
+that we're going to add in the future uh
+for now we are just going to have him
+float at uh the one
+point so um if we uh now that we know
+that that's the position that we're
+going to strive for well then we would
+think that if we drag this up he's just
+going to bump down down there but he
+stays the same and the reason why we
+need to bump up this position spring
+amount and this is the amount of force
+that we want to apply to our spring so
+if we set this to something like 20 you
+can see that now we get this spring
+effect however at the moment it's a very
+loose string uh spring and it's it's
+very bouncy and the bounciness is
+definitely something we want but we want
+to limit this a bit then you would think
+that we would use the position damber
+but this has absolute no effect so we
+leave that at zero instead we go up and
+take a look at our rigid body settings
+under here we have a property called
+drag drag is different from Mass because
+if we increase the drag we are going to
+slow down quicker but it doesn't
+actually make our object heavier I like
+to think of drag as air resistance so
+how much much resistance do we me and
+therefore how quickly do we slow down
+after a force has been applied
+so if I change this to something like 10
+you can see just how effective this will
+be we slow down very quickly and this
+takes away all bounciness and that's way
+too high instead I found something like
+four to be a fairly reasonable amount
+you can see we still get that
+bounce but it's no we as no way near as
+crazy so I think that kind of resembles
+this Thruster force that we want to be
+applied under our object
+you will Al also notice now that when I
+do this we don't collide with the ground
+and the reason why is fairly simple
+there's no real collider on the ground
+at the moment so we are going to add
+that so let's just copy our actually
+let's add that in a second because we
+have one last uh thing that we want to
+set under our configurable joint and
+that's the maximum Force because right
+now if I drag this Cube up really high
+you can see just how much force is
+applyed
+this is not very realistic with gravity
+as gravity is a constant force of
+9.81 and therefore we need to set a
+maximum Force so that our um it doesn't
+act like a spring but instead acts like
+gravity is pulling it down therefore we
+set this to something like I don't know
+30 or 40 and this is not the same as
+gravity we don't set it to 9 81 or
+82 uh but still trust me this is
+normally a pretty good number so now you
+can see when I drag this up it's much
+more reasonable uh speed um it's falling
+down with so that becomes much much more
+realistic and now it looks like a
+constant
+force so now that we have these settings
+what we want to do is we want to uh copy
+this component exit play mode and
+remember we've been in play mode this
+entire time go go down here click here
+and hit paste component as new so now
+we've added it to the prefab and it's
+going to spawn with these settings you
+can see under your y Drive these
+positions are set in a moment we're
+going to set these through a script but
+firstly I want to go to the environment
+and add a box collider to a ground plane
+so let's just enter box collider there
+and that's pretty much all we need to do
+now when we hit playit select land host
+and go in here to mess with our
+player there He Is We can see that if we
+drag him up very far enough and let go
+he's simply going to collide with the
+ground
+there
+cool so now that we have these proper
+physics working I think it's time to add
+some kind of flying mechanic so we in
+order to do this we're going to edit our
+player motor and player controller
+script so first off let's look at the
+player motor so let's double click that
+and uh open it up in visual
+studio and we're going to open up the
+player controller too so I'm just going
+to double click that so actually let's
+start with the player controller now
+that it's already open so you can see in
+here we have a few variables we have the
+speed and the look sensitivity well of
+course we want to create a new one for
+the Thruster speed so let's also make
+this uh serialized
+field in order to be able to keep it
+private and still view it in the
+inspector and we'll call this Thruster
+force and we'll default that to a fairly
+High number and that's going to be a
+thousand now in the uh start method I
+actually want to do something but let's
+just stay away from from that for now
+and let's just implement the Thruster
+force and then I'll talk about how we
+can make sure that the spring uh ignores
+or or that the um player ignores the
+spring when uh we are using a Thruster
+because when we have the both applied at
+the same time um it's hard to get cool
+results but we'll talk about that in a
+second so let's just have a look at
+apply applying this Thruster Force so
+down here we can say that we want to
+apply the
+Thruster
+force and uh if we look at our movement
+script we can kind of see where we're
+going so we have this velocity uh
+variable that we uh put into a move
+method down here and that basically Tak
+takes care of everything well we can do
+something similar here so we can say
+that if we get a uh an
+input. get button so if the button jump
+is pressed and this is again one of
+those uh inputs defined in the uh Unity
+editor well uh then we want to kind of
+set our Thruster force uh variable on
+the player motor to the thrust of force
+variable defined in here so let's start
+out by making a vector 3 and uh we are
+going to call this underscore Thruster
+Force so this is going to be our local
+Thruster force and we want to default
+that to Vector
+3.0 so uh unless we get this jump button
+we are going to apply a force of 0 comma
+0 comma 0 meaning that we're not going
+to do a thing if we then get that button
+well then we want to set underscore
+Thruster force equal to Vector 3. up
+that's going to be a vector of 0 comma 1
+comma
+0 and then multiply that with our
+Thruster Force as defined uh above so
+that's kind of the logic that we need
+here and then we want to call something
+on uh the uh motor uh that uh will apply
+this Force for us so I'm just going to
+move this down apply the Thruster Force
+down here and we simply want to say
+motor
+do um apply
+Thruster and uh in here we want to
+set uh or we want to input our
+underscore Thruster Force so again this
+is going to be 0 comma 0 comma 0 if we
+don't get a new input and if we do it's
+going to uh be Z comma Thruster Force
+comma
+Z cool so here
+we calculate the uh Thruster Force based
+on player
+input awesome so let's save that and
+let's head into the player motor and uh
+in here we want to go up here and create
+a new private variable that will store
+our Thruster Force Vector
+3 and we'll just call this Thruster
+Force again and then it's going to
+default to Vector
+3.0 Because unless we get any uh input
+we want it to have a 0 0 0 value and
+then down here we uh we use some kind of
+get uh of Setter so public void and uh
+let's just call this Thruster force and
+it's going to take in a vector uh or
+what we we call this um apply Thruster
+is what we call this so apply
+Thruster and uh it's going to take in a
+vector three Thruster force and remember
+the underscore there and it's simply
+going to set our Thruster Force um
+variable equal to the value passed in so
+underscore thrusted Force there just as
+we've done with anything else and this
+is going to get a uh Force Vector for
+our
+Thruster
+thrusters cool and now under our perform
+movement I think it's fine if we do our
+um Thruster uh force in here since it is
+actually movement we're simply going to
+check just like we do with velocity if
+thrusted force is not equal to Vector
+3.0 because we can save ourself um the
+uh the move position call if we don't
+need to do anything at all and of course
+this is not going to be move position
+this is going to be add force and uh we
+do this because we actually want this to
+behave as a force not just a a RI rigid
+Movement we want this uh to uh calculate
+or to slowly speed up and all that so
+add force and it's going to take in a
+vector 3 force and this is of course
+going to be our Thruster force and uh we
+want to uh multiply with that with time.
+fixed Delta time just as we do up here
+and then in order for this to uh stay
+constant uh no matter our Mass because I
+I want us to be able to change the mass
+of our player without having to tweak
+this value all the time well then we can
+set Force Mode equal to force mode.
+acceleration so we can simply put that
+in as a second argument and you can see
+if I just hover over this it says adds a
+continuous acceleration to the rigid
+body ignoring its mass so that's simply
+uh all we have to do in order to make uh
+mass or take Mass out of this uh
+calculation so now it's uh actually
+going to perform this uh calculation for
+us and it should apply it to uh the
+rigid body and you can see now we have
+have this Thruster variable so if we
+were to go and hit play land host we can
+actually apply some Thruster Force
+however you will
+notice that the spring
+quickly forces us down and uh a solution
+to this would be going under the
+configurable joint and uh setting the
+maximum Force to something smaller uh
+than the force that we are applying and
+therefore and oh this would have to be
+really small maximum force of five maybe
+we almost there of
+two and you can see we can go f further
+now but it's still forcing us down so
+instead what we're going to do and we're
+going to set this back to 40 what we're
+going to do is we're going to disable
+the configurable joint while we are
+using our thrusters but as you can see
+the configurable joint can't just be
+disabled and um there are many reasons
+for these for this uh not something I'm
+going to go into uh but I'm going to
+show you how we can um work around this
+well basically we want to control our
+position spring uh so it equals zero
+while we have our thrusters applied and
+while we are not using them well then we
+want to go back to the uh amount that
+we've set and uh in order to do this
+let's uh actually strain away from
+setting anything in the configurable
+joint and then have some variables
+inside of the controller instead um or
+our
+motor um no let's have them inside of
+our controller that will configure The
+Joint so instead of setting all the
+values down here let's simply require
+that component and then set all of the
+stuff in here I think that works way
+smoother especially if other people want
+to use the same script or we want to use
+it on other objects well we don't have
+to set any custom settings we simply add
+the script that adds The configurable
+Joint giant uh component and sets it up
+all right so let's integrate this
+configurable joint into our script so
+let's open up the U player controller
+script here let's just expand that and
+uh up here let's make a reference to it
+first of all and uh if we make a
+reference well then we want to require
+it also because we're don't not going to
+do any kind of component checking so I
+require component type off and then um
+configurable
+joint and uh we want to add the
+reference down here so that's going to
+be a private configurable
+joint and we're just going to call this
+joint and uh in the start method we
+simply want to set joint equal to get
+component of type configurable
+joint awesome and uh now down here all
+we need to do uh
+uh
+is right okay so I just had to think
+there for a moment well basically we
+want to set up this configurable joint
+with some different options and uh the
+first thing we have to do is well make
+these options available in the inspector
+so under the Thruster Force um here I
+want to create a new section and in
+order to organize this properly in the
+inspector we can create a header for
+this so in here we simply type um joint
+options or something like um you could
+also do spring settings whatever you
+want to do uh we'll just do spring
+settings now and a colon and uh that
+will just make if we save this and hit
+into unity and wait for this to
+update um we actually have to have some
+variables below it looks like so let's
+just make some we have a serialized
+field
+and this is going to be a private and uh
+this is going to be a
+joint um mode J drive mode there and we
+just want this to be called the mode we
+also want another serialized field and
+uh this is going to be a private float
+and this is going to be our joint spring
+and let's actually call this
+joint
+mode and uh a third serialized field
+because we don't want to change our
+dampening effect because D dampening
+amount because that has no effect so
+this is going to be our joint U Max
+Force and we are going to default that
+to let's say 40 and the joint spring to
+20 cool so now when we save that and hit
+into Unity we should be able to see this
+in the inspector and you can see the
+header there the spring settings and
+then we have these different uh settings
+here in the join mode we want to set
+that to position and we can also maybe
+set that to a default value so we'll say
+join Drive uh mode dot position is going
+to be the default value there cool so
+now uh we have the different settings
+well then we want to apply them to our
+joint component and let's do this
+through a function so let's make a uh
+private method down here because we only
+want to access it from within our
+control
+and we are simply going to call this uh
+set joint
+settings and uh in here because the
+joint settings is a struct u which which
+we haven't talked much about um this we
+need to use a certain syntax and the
+syntax looks like this so we access our
+joint and then uh we go to the Y drive
+because that is the uh Drive settings
+that we want to control so under
+configurable joint you can you can see
+the Y drive here and that is the
+settings that we've made so uh the Y
+Drive is uh a struct called a new joint
+drive so the joint Drive struct uh
+contains information about the mode the
+spring uh effect the max force and all
+that and we want to input that there uh
+you can't
+actually access these individually you
+cannot set position spring like this uh
+if we try and do that you can see that
+it throws an error here um because of
+the way that this is programmed so we
+actually have to make this a new joint
+drive and then we can fill that with
+information so normally here we would
+put uh an open and close parentheses uh
+well now we use these uh curly brackets
+and uh in here we can then Set uh first
+off we can set mode equal to Joint mode
+comma and then we can set position
+spring equal to Joint
+spring and we can finally said maximum
+force equal to Joint Max
+Force there we go and uh I don't want
+this on one line so we're just going to
+make some room here to kind of organize
+the code a little bit there we go that
+looks much cleaner and maybe actually
+also move this down there and that looks
+really nice and uh private uh void this
+is going to be we don't want to return
+anything and uh we want to actually be
+able to input a parameter here because
+the thing that we are going to be
+changing dynamically is the joint spring
+so let's uh create a FL float here and
+let's do underscore joint
+spring and let's set that uh into there
+so instead of just using the value up
+here we're going to use the value
+passed in and now up in the start method
+all we need to do is we want to say uh
+set joint settings and we want to input
+our joint uh spring so just the default
+amount that we've set in the inspector
+then down here when we are applying
+Thruster Force so if we get this button
+jump and we're applying the force well
+then we want to set joint settings and
+then we want to set a spring amount of
+zero we don't want the spring to affect
+anything at all and uh if we are not
+getting this button down well then we
+want to set some joint settings and we
+want them to set uh set the joint spring
+to the Joint spring pass
+in okay so if that makes sense to you
+great if not please just uh copy my
+settings here and pick up on what makes
+sense I mean the reason this might seem
+a bit clunky but that's because it's
+programmed as a struct and there are so
+many set settings so uh setting them
+individually can be kind of clumsy uh
+but once we have this set up here uh
+it's just going to work fine and I don't
+think we are going to have any need to
+change
+it awesome so now that we have that in
+place we should be able to go into Unity
+check if all of this is still working it
+looks like it and now hit play and
+select land host and uh now if we go
+into now if we try and use our thrusters
+here you can see that they actually
+completely
+ignore the uh joint there so and we can
+continue far above as we want to uh but
+uh we want to also set our drag here so
+I forgot about that before so we want to
+set that to four and uh we can also
+adjust the Thruster force and maybe the
+spring amount uh 20 is maybe a bit too
+much so let's try 15 instead and let's
+jump in here and we can see what that
+looks like and uh that looks a lot
+better I think so we get this much more
+smooth
+effect and I think we actually want to
+set our Thruster Force to something like
+12200 that feels a lot better but again
+this is something you can play around
+with uh just as you want to so I'm going
+to set that back up to 20 and maybe try
+uh 1300 here now oops
+1300 hit play
+land host and yeah this feels much more
+Snappy and and cool so that's basically
+all for the spring effect so the last
+thing that we're going to be doing here
+is uh clamping the camera rotation so
+that we canot look uh well at what is
+behind us so right now if we go in here
+and look down you can see we have an
+issue here we just want that to stop at
+something like uhga 85 degrees and the
+same if we look upwards we can do the
+same there we want to clamp that too so
+in order to do this let's open Visual
+Studio and uh let's look at the uh
+player motor because we want to do this
+where we actually performing the
+rotation here so first up let's uh
+create a variable and um I actually want
+to change how we are doing the camera
+rotation just a bit so first off let's
+just create a uh serialized field here
+and uh that's going to be a private
+float and this is going to be the uh
+camera rotation
+limit and we're going to default that to
+85 if because we want that to be a float
+and uh we want to apply that but the mo
+at the moment we are using this camera
+rotation which is basically our input
+multiplied with our look sensitivity and
+we're using camp. transform. rotate to
+apply this rotation to our current
+rotation but I want to kind of do this
+manually instead so we have control over
+um how the rotation is applied and
+therefore we can clamp the rotation
+correctly so if we just uh scroll up
+here and change this from a vector 3 to
+a float that will allow us to uh use
+this as an X rotation only and we're
+just going to default that to zero and
+we want to change this down here too and
+we're changing this to a float because
+that's going to make it a lot easier for
+us um to apply the rotation when not
+having to think about all of the other
+the axis so you will see what I mean in
+a second so we want to change that to an
+X that to an X that to an X and down
+here we want to completely replace our
+rotation code so new
+rotational uh
+calculation and uh then in our player
+controller we want to change this a bit
+to account for this so instead of making
+a vector 3 called camera rotation here
+we going to make a float called camera
+rotation and you can do an X there uh
+which we're going to do I think and uh
+instead of making a vector 3 here we
+simply do underscore X rotation
+multiplied with uh looke sensitivity and
+that's basically all we have to change
+in here so back in the player motor now
+uh we can take a look at actually
+setting this so basically we want to
+kind of track our current rotation on
+the xaxis and in order to do this we
+want to make a new private variable up
+here and that's also going to be a float
+and that's going to store our current
+camera rotation on the X and that's
+going to also def default to zero and uh
+then down here under the perform
+rotation uh we want to
+set uh let me just think about this we
+want to say that our current camera
+rotation plus equals our uh camera
+rotation on the
+X so whatever rotational um value we get
+we want to add that onto our current
+rotation and I've done this before so I
+know that this is going to be a minus
+equals but this will basically inverse
+uh the rotation so if if you get a a
+weirdness in in uh basically the camera
+being inverted well then you just need
+to change this from a plus to a minus or
+uh a minus to a plus so that's what you
+adjust there and then we basically want
+to set camera current camera rotation x
+equal to math. clamp and we want to
+clamp the current camera rotation X
+between a minimum and a maximum value
+and that's going to be our minimum
+camera rotation limit
+comma um camera rotation limit there so
+a negative camera rotation limit comma
+the uh positive camera rotation limit so
+um in our case 85° to
+85° and then we simply want to uh apply
+this to our transform so we simply say
+cam. transform. local UL angles equals a
+new Vector 3 and this is where it
+becomes really easy that we've only uh
+actually uh taking into account the
+rotation on the x-axis because our
+camera itself is not uh is a child of
+the player and therefore it's Al always
+going to have a rotation of whatever x
+amount and then comma 0 comma 0 and
+therefore we can simply put in here our
+current camera rotation comma 0 comma 0
+and we don't need to do any advanced
+calculations with cion or anything like
+that we can simply input it into the
+local angles after doing the clamp and
+that will do the trick so if if we um
+just want to uh kind of comment this out
+well uh we uh set our
+rotation and clamp
+it and then we apply our
+rotation to
+the to the
+transform of our
+camera so if we save this now and
+collapse that and look at our player we
+should see the camera motor has a camera
+rotation limit and we now press play
+land host and you can see that there's a
+limit when we look down and there's a
+limit when we look up so that's
+basically all we have to do we can now
+fly we have this spring bounciness
+effect we have working fix physics now
+because we've added a rigid body and I'm
+just GNA um end this video with showing
+you that and we have this rotational
+clam so just for fun let me um actually
+play the game again here let's let me go
+into the scene and spawn a 3D cube let
+me just move this up right above the
+player and let me add a rigid body to
+this Cube and let me show you how cool
+it is when these interact so add a rigid
+body and you can see that the physics
+here are working perfectly so that was
+basically it for this video I hope you
+enjoyed it and I'll see you in the next
+one

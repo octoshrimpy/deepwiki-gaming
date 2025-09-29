@@ -1,0 +1,388 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+this video on making a multiplayer FPS
+in unity today we're going to be adding
+the ability for us our players to host
+their own game so they will be able to
+go in and create a room using our own
+custom DUI so that's going to be super
+fun also if you've somehow been living
+under a rock I am now on Patron that's
+because I've gone fulltime with Brees
+and I really want to deliver as much
+content as possible but I am was a human
+being and I have to eat and live and
+sleep and uh therefore I need some kind
+of way of um making money through uh
+YouTube and AD revenue is really not a
+lot these days so if you want to support
+me in making as much content as possible
+for you guys you can go over to patreon
+it's a way for you to donate monthly and
+I offer some rewards uh in return and
+I'm I will just show you what it looks
+like here so this is the patreon page
+you can go here and uh you can see some
+of the goals that I've set up and some
+of the reward tiers here and you can
+just click the become a patron button
+this of this is of course completely
+optional and you can choose a custom
+amount if you want or cash in one of the
+rewards here and you can pay with pretty
+much any imaginable so a lot of thanks
+to the people who have already donated
+thank you to those of you who will maybe
+choose to donate after this video um and
+without further Ado let's just dig right
+into it all right so I'm here in unity
+and what I want to do is transition over
+to our lobby scene then I want to choose
+our network manager and add a new
+component called will host game and this
+is of course going to be a C sharp uh
+script and I just want to separate this
+out from the network manager U just to
+make things a bit easier to read because
+we could go ahead and do a custom
+network manager that had this
+functionality uh but I think it's easier
+to split this up especially because
+Network code can often be a bit more
+confusing confusing than uh the usual so
+first off I want to be using Unity
+engine do networking so we have access
+to the uh function that we need when
+creating a uh game on the matchmaking uh
+Network so what we want to do here is
+just delete those functions for now and
+then we'll create a few variables the
+first one is going to store the amount
+of players that can be in our room so
+this is going to be the private and you
+would know normally make this an integer
+but Unity takes in a uint it's just a
+slightly different data type that is a
+bit smaller so it takes in a private U
+and then we call this um room size and
+let's just default that to six you can
+pretty much go any size you want here as
+long as it's not ridiculously large of
+course and then we can uh have a private
+um string which is going to be the room
+name and we want to set this using an
+input field that we create in our GUI
+you could go ahead and do the the exact
+same thing with the room size but I'm
+just going to set that to a default
+value so far but again you should expand
+upon this if you want your game to have
+uh or if you want your players to be
+able to select how big their rooms could
+be you should definitely just make an
+input field for this and I'm going to
+show you the process right now so let's
+just for now Mark this as a serialized
+field so we can change it in the
+inspector instead and just have that be
+constant then of course we need a way
+for us to change the room name and that
+is done by letting the input field call
+some kind of function that will then set
+the room name equal to whatever the
+input field is equal to and we do this
+by making a public function because we
+need to access it from without the
+script or without the host game class um
+and it's going to be a public void and
+it's going to be called said room name
+and we take in here a string with the
+name and this string name if set up
+correctly will be equal to the current
+uh text of the input field and so if we
+set our room name equal to underscore
+name well then we will be setting room
+name equal to whatever is on the input
+field so that's perfect and you could do
+the exact same thing with uh the room
+size as long as you remember to pass it
+into uh some kind of uh integer so you
+need to uh change the data type there
+but we've done that before in other
+videos and it's just a quick look look
+up if you haven't done that before so
+next up we can go ahead and make the
+actual method for creating a room so we
+are going to do a public void and this
+is again going to be public because
+we're going to call it from the button
+that we're going to be creating on the
+guy and this is going to be the create
+room method and it takes in no arguments
+and first off we want to just make sure
+that our room name is valid so we want
+to say check if roommate room name is
+not equal to well just nothing and room
+name is not equal to no so it has
+actually been
+instantiated uh well then we can go
+ahead and maybe make a debug.log
+statement just to let us know that we
+are creating a room and uh we can input
+the room name there and we can say uh
+with uh room for and then uh room
+size and then players so it's going to
+say that we are creating some kind of
+room with a certain name with room for x
+amount of players so that's perfect and
+then we can go ahead and actually make a
+call here that will create the room and
+in order to do this we need a reference
+to our network manager and this is very
+easy because on the network manager
+there is a uh static variable called the
+Singleton and this this is our currently
+active network manager but for
+efficiency sake we can go up here and we
+can cash this out so we can make a
+private uh network manager and call this
+one Well network manager just with a non
+capital n and then in our start method
+what we can do is simply set network
+manager equal to network manager.
+Singleton and now we've cached that that
+just makes it a tiny bit more effective
+and what we can also do in the start
+method is that we can make sure that our
+Matchmaker is enabled because right now
+if I just save this we shouldn't have
+any errors if I just look over this and
+hit play and of course we have our
+network manager hard up here you can see
+that we first need to enable the
+Matchmaker and then we're able to create
+an internet match or find one and so on
+and that's what we need to do in code as
+well so in our start method we are going
+to just check if it's already enabled
+and we do that by asking if network
+manager whoops that was the wrong
+manager here so network manager do um
+and it's match maker is equal to null
+that means that we haven't enabled it so
+we need to set in that case we need to
+do Network manager. start
+Matchmaker and that will just do the
+exact same thing as we just did through
+the unity gooy then next up we can
+create the room now we have a reference
+we know that our matchmaker is enabled
+so we can go ahead and create a room
+down here and we do this by by simply
+saying
+networkmanager do create or
+matchmaker. creat match and this takes
+in a whole bunch of parameters
+especially because the one we're going
+to be using is this one so let's take
+them one by one so the first one is the
+red the match name and we just want that
+to be room name then is the match size
+we just want that to be of course room
+size then uh the match advertise we need
+this to be true so we can Discover it
+then the string match password this is
+just going to be empty for now however
+you can definitely go ahead and allow
+the user to choose a password just as we
+allow them to choose a name and you
+could allow them to choose a size so you
+could of course just input that there
+but I'm just going to leave this um so
+we don't have any passwords and the last
+one is a call back function that means a
+function that is that you want to be
+called when a match is
+created and in our case we just want to
+call a function already set up on the
+network manager for this P purpose so if
+we go on Network
+manager. on on Match created is there we
+go and now we can close this off and
+this uh method here will now be called
+when a match is created we can now save
+this script and it should actually be
+working just fine so if we hit play it's
+going to be very nonex exciting but
+hopefully error free so hit play and uh
+yeah no errors but again nothing happens
+except that we can see that it has
+automatically enabled the match so what
+we need to do now is get sketch out some
+kind of UI so if we go on our canvas
+here we have our image and that's fine
+and we can maybe go ahead and make
+rename this to background and then we
+can right click go under UI and maybe
+choose an uh I'm going to choose here
+actually Let's do an empty object and
+just reset that and let's rename this to
+um Host Game and let's uh drag that up
+here and size it to fit half of our
+screen and then let's alt or let's make
+it scale up and down on the center here
+so that when our screen is moved this
+way it will scale however it will not
+scale if we do this that's perfect and
+then what we can do here is add a um
+vertical layout group and to under this
+vertical layout group we could add a
+text object so we're going to do UI text
+and sometimes when you add it in
+directly it helps to just drag it out
+and drag it back in and then it will
+snap correctly I don't know why Unity
+does that and uh then we can scale this
+up because we need it to be quite large
+uh maybe something like 32 we can change
+the color here to just a complete white
+for now we can of course mess around
+with this to to make it more exciting
+then we can uh choose or change the text
+to uh host
+game and uh we can maybe make this bold
+as well then uh let's Center this on the
+screen there and there we go and maybe
+uh something we could do as well is
+disable the uh height stretching and uh
+then on the uh layout group we can go
+here and select U Middle Center so all
+of the different object uh objects
+parented to this all of the children
+will be aligned to the
+center great so I think that's all we
+need to do for the text here and we can
+maybe rename this to host game title or
+text or whatever you want to do and we
+can right click on this and create
+another UI object and this is going to
+be an input field and we can just do the
+same thing here drag it out drag it back
+in and this is going to look very well
+bad from the beginning but we need to
+all we need to do is add a layout
+element component go under preferred
+height and change this to something
+larger like uh 40 or maybe 30 I think uh
+30 is going to suit us fine here just a
+single line input field and uh what we
+can do here is maybe change this to the
+room name so we know what uh or and
+maybe room name input actually so we
+know this is an input field then we can
+find under this our placeholder text and
+change this to um room name dot dot dot
+so the user know what to uh knows what
+to input and um everything else on this
+place totally looks fine uh maybe the
+last thing that we could do and you can
+of course change the layout layout on
+this any way you want the last thing
+that we need to do is go down here to
+where it says onv value changed and make
+sure that we call the method that we
+created for changing the uh name on the
+script so we actually just need to call
+the this function here to make sure that
+our room name is changed whenever we
+change something on the input field so
+they will be synced up so let's go ahead
+and add an on value changed here and
+let's take our uh network manager and
+drag it in there and let's go down here
+and select Host Game and we want that to
+we want to select the set room name and
+that's going to be all I think so that's
+perfect and uh what we can do then is
+maybe just change the uh adding a bit
+here maybe just add 20 and 20 on the
+sides there so it doesn't scale uh and
+fill out the whole entire half of the
+screen so this is going to be fine and
+uh then we can add a button for joining
+the game so let's go UI button and let's
+drag again drag this out drag it back in
+let's add a layout element a preferred
+height of let's do 50 this time and uh
+we can change the text of this button to
+say uh join or um
+create room and we can uh bump up the
+size to maybe
+18 uh that all looks very fine and I
+actually don't think we need to edit
+this uh any further that's kind of all
+we need in here then we can rename the
+button to uh create room
+button and we can add down here an
+onclick event and this is what will
+happen of course when we click the
+button and we can then drag in our
+network manager once again and uh select
+our Network or our Host Game and select
+um create room perfect uh so that's all
+we needed to do there then we can just
+for uh just make this look a bit better
+by uh adding some spacing so I'm just
+going to add a spacing of 10 here just
+to give it a bit more room uh to this um
+gooey and the great thing here is when
+we get ready for that in another video
+we can simply add another half over here
+that says join game and with all of the
+settings for that so that's going to be
+very easy or we could uh simply uh
+stretch this over and then simply enable
+them uh depending on what we choose so
+uh there choose so there are many
+possibilities for uh using this and it's
+very easy to rescale it because of the
+vertical layout group so now if we go
+ahead and try this out so let's hit play
+and we can maybe uh type in a room name
+here and I'm going to type in test room
+and we're going to hit create room and
+we're going to wait for Unity and now
+you can see here creating room test room
+with room for six players matchmaking
+client create so it makes a create match
+request and we get a Json response that
+says success and the uh room was indeed
+created so now we are indeed uh
+available for other clients to join and
+for now we can just hit stop here to
+exit our room and other people will be
+able to join the room using uh the uh
+temporary UI we have up here and next up
+of course we're going to be adding some
+functionality for joining rooms we're
+going to have some kind of uh list that
+we can go through to select the proper
+room and a refresh button button and all
+that so it's not actually that high but
+it does take enough time that we need to
+do that in a separate video so I hope
+you enjoyed this one I definitely did
+and I'm looking forward to see you in
+the next video so thanks for watching
+and I'll see you soon so I'm going to
+start mentioning patreon supporters the
+following month after they donate so
+that there won't be any difference from
+donating at the beginning of the month
+to the end of the month this way
+everyone will get a full month of
+mentions and yeah everyone will be happy
+so uh just wait for uh the next month
+and you will see your name here so
+thanks for watching and I'll see you
+soon

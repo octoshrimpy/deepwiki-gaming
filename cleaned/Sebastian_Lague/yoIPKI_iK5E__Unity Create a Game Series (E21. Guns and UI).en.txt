@@ -1,0 +1,460 @@
+Hi everyone. Welcome to episode 21. It's
+been quite a while since the last
+episode, but uh trying to get back into
+the swing of things. So, let's start off
+by creating five different weapon
+variations for each of our different
+waves. So, I'm just going to drag this
+gun into the scene. And uh let's see. I
+just want to modify this model to make
+it look like some sort of uninspiring uh
+starting pistol. So, maybe I'll just uh
+scale this down a bit.
+Rotate the
+the handle.
+Delete this other cube over here. Um,
+it's a bit of an odd shape. Uh, let's
+see. How can we fix that?
+Yeah, that looks a bit better.
+Can maybe have some sort of
+uh suggestion of a underbarrel
+attachment.
+And yeah, okay, that that looks like a
+nice crappy pistol. Um, so just want to
+delete one of these projectile spawns
+cuz it's only going to fire one bullet
+at a time. And I'll just position this
+at zero on the X-axis. And give it zero
+rotation.
+Okay, put it there. Bring the muzzle
+flash in as well.
+And we can just modify some of these
+properties like set the fire mode to
+single. Um maybe give it a lower muzzle
+velocity, say 20.
+And say it's got,
+I don't know, 12 projectiles per
+magazine. All right. We can call that
+gun 01. That's our starting weapon.
+Create a new folder to store all of our
+guns in all this weapons.
+And we can drag this first one in. So,
+I'm just going to go ahead and repeat a
+similar process for the remaining four
+guns, but uh I'll spare you having to
+watch that in real time because it's
+going to be pretty tedious. Okay, so
+I've assembled this little uh arsenal of
+weaponry here, and uh I have played with
+the individual properties of the guns a
+little bit, but uh we'll we'll do most
+of the tweaking here once we get to the
+sort of balancing phase of the game in
+uh in a couple of episodes. So, I'm
+going to delete all these guns from my
+scene since they're of course saved as
+prefabs down here and uh going to go
+into my prefabs and just delete this one
+gun that we sort of used as our template
+at the beginning. So, now I'd like to uh
+like to be able to equip each of those
+guns at the start of a new wave.
+So,
+let us um let us go onto the player and
+open up the gun controller script.
+The uh latest version of Monvelop broke
+my old color theme. So, you can see I'm
+experimenting with a new one here. Not
+sure if I like it yet. Uh you might see
+it change a bunch during the next few
+episodes, but let me know if you
+particularly hate it or if it's hard to
+read or anything like that. Um, so now
+that we've got all of our guns, let's
+change instead of just having a starting
+gun, we create a public gun array of all
+of our guns.
+All right, we can just remove all of the
+starting gun stuff from the start
+method. Um, and if we just save, go into
+Unity, just open up all guns and uh,
+see, go into weapons. I'll just lock
+this for a moment.
+Select here. Drag these all in. Ah,
+they've gone in reverse order.
+Fantastic. I'll have to do it manually,
+I guess. Um,
+that's a shame. All right, gun one,
+gun two,
+four, and five. Okay, so we want each of
+these to be equipped at the start of a
+new wave.
+So, let's make our way into the player
+script, and we can create a new method
+on new wave.
+takes in an integer for the wave number.
+Okay. And we'll want to find our spawner
+object. So we can say find object of
+type spawner.
+We'll access the on new wave event and
+just add our own on new wave method to
+that so that this gets called with each
+new wave. Um,
+so we want to make sure that this does
+get called for the first wave so that uh
+so that our first gun gets equipped. Um,
+but at the moment it's kind of a race
+between this start method being called
+and our spawner start method being
+called uh so that we sort of um assign
+our method in time. So, in order to make
+sure that we win that race, uh, let's
+rather put this code in an awake method.
+All right, I'll just copy all of this or
+rather cut it into the awake method
+like so. And now in the on new wave
+method, um, maybe regenerate health with
+each wave. So, say health equals
+starting health. And then we also want
+to equip our next weapon. So we'll say
+gun
+controller dot equip gun
+and we'll pass in the wave number minus
+one as the index
+uh of the gun we want to equip. So at
+the moment um the gun controller equip
+gun method takes in a gun not an integer
+but we can make a another version of
+this method
+public void equip gun int uh let's call
+that weapon index.
+Okay. And this uh this version of the
+method will just call the other version
+but it will say uh equip gun and it will
+pass in
+the gun from the old guns uh array with
+an index of weapon index. Okay, so
+that should be working. Let's give it a
+try. Um go to
+full screen mode. Press play.
+So, got my little pistol. Um, and if I
+want to go to the next wave, we added
+that development mode thing where we
+just press enter. So, I can try that
+out. This is a a I fell off. Brilliant.
+Um, I have to try that again. Okay, so
+this is my three round burst gun that I
+made. Um, let's go to the next one. This
+should be a little automatic weapon. The
+next one's supposed to be some sort of
+shotgun thing. It fires three three
+shots at a time. Um, let's go to the
+next one. This final one is meant to be
+some sort of automatic uh automatic
+shotgun type thing. Okay, so there's all
+working. Um, they clearly need some
+tweaking and definitely some sound
+effects, otherwise they feel pretty
+lame, but uh we'll get to that. So, one
+irritating thing that I'm sure you've
+all noticed in previous episodes is that
+when you kill the enemies, um, their
+particle effects don't, uh, don't change
+to match the color of their of their
+skin, if you want to call it that. So
+what we can do uh since the
+the enemy death effect is using the
+enemy uh the enemy material. If we just
+go uh into the enemy
+and over here when we where we set the
+skin material um we're we're currently
+setting it material but what we can do
+is we can set its shared material rather
+and that way all instances of that
+material will be affected including the
+enemy death effect. So now if we play
+and I'll just skip forward to the next
+wave. You can see
+that uh the death effect is a nice blue
+so we can all be happy. Okay. So the
+last thing I'd like to do this episode
+is to create a little banner that uh
+pops up at the start of each new wave
+just saying like uh the the wave number
+and maybe the number of enemies in the
+wave. So let's go onto our canvas. I'm
+just going to create an empty child.
+Call this something along the lines of
+new wave banner.
+And uh can create an image. Just make
+that a child of the new wave banner. And
+let's go into 2D mode. And uh we can
+just make this sort of stretch across
+the screen
+like so. Maybe move it up.
+And I don't know, give it a
+dark transparenty
+material like so.
+Uh maybe we want to give it a slight
+trim.
+Something like that. Yeah, that looks
+okay. Um then let's create some text.
+So I'm going to change the size to best
+fit.
+just scale this up. Uh let's see. Can
+type in here maybe um
+wave
+uh wave one,
+right? Maybe make this white
+and just make it center aligned.
+Let's just bump up the max size.
+Okay, I think I just want to get a nicer
+font quickly. Um, I'll just grab
+something. Uh, let me see.
+Okay, I'll drag in this open source
+regular.
+Use that instead.
+Just a little bit more classy.
+Okay.
+Um,
+I think I want to make this image a
+little bit
+uh little bit bigger.
+So, below that
+in a slightly smaller font, we can have
+enemies colon
+and however many enemies they are. Why
+view disappeared? Come back.
+Okay. So, that's a nice little banner.
+Um, so I think at the beginning of a
+wave, it can just sort of, uh, come and
+then pause for a moment and then
+disappear again. So, uh, let's go onto
+our game UI script. Okay. So, let's
+create a public rect transform variable
+for our new wave banner.
+And let's also create two public text
+variables. One for the new wave uh let's
+call it new wave uh number or actually
+title I'll call it. Um and then the
+second one public text new wave
+enemy count. Okay. So once again we're
+going to want to be notified of the
+start of each new wave. So void on new
+wave
+intwave number.
+Okay. And I'm going to want a reference
+to my spawner. So just spawner spawner.
+And then in the awake method, we can
+assign that spawner equals that should
+be with a small s. Spawner equals find
+object of type spawner.
+Okay.
+And then we can say spawner
+grab the on new wave event and assign
+our on new wave method to that. All
+right. So on this on newwave event we're
+going to want to set the new wave title.
+So new wave title.ext is equal to start
+off with a dash because it's stylish.
+And then we can say wave followed by the
+wave number. Um, I'd quite like it if we
+have the wave number sort of written as
+a word. So, o ne as opposed to just the
+number one. Uh, so we can do that pretty
+simply. Just create a
+string array um called numbers. There
+only five numbers we need to type out,
+so it's not too tedious. Just open curly
+brackets. 1 comma 2
+3 4 and
+five. Okay,
+we can then say
+plus
+the number from our numbers array with
+an index of wave number minus one and
+then we just add a space and a closing
+dash. Okay, so for the new wave enemy
+count, we can now set that equal to
+enemies colon plus. And then we'll
+get our spawner. And we'll find our
+current wave by just going waves and
+getting the index once again wave number
+minus one dot. And it's got an enemy
+count variable right for us over there.
+So that's good. The only thing left to
+do now is to actually animate the rise
+and fall of the banner. So let's uh
+since that happens over time, we're
+going to use a co routine. So let's say
+start co- routine. Pass in a co routine
+called what should we call it? Um
+animate
+new wave banner should be good. Okay. So
+let's create that.
+I e numerator.
+Just copy the name animate new wave
+banner. All right. So
+what we'll have is a float
+uh for the animation percent.
+Okay. So that starts off at zero. And uh
+what will happen is
+um
+we'll
+have the animation percent going from
+zero to one. So that will be at sort of
+rising up to whatever height we want it
+to rise. And then it will pause for
+uh a few moments to sort of give the
+player time to read the text. And then
+the percentage will go uh from one back
+down to zero as this uh as this falls
+back off the screen. So
+we'll want a float speed. So maybe 2.5.
+I don't know. We'll see what works best.
+And we'll want to specify a delay time
+as well. Uh just sort of how long it
+pauses for at the top of its animation
+while it waits for the player to read.
+So we can say while the animate percent
+is greater than or equal to zero.
+So uh once the animation percent falls
+below zero then the uh then the banner
+will be off the screen and we can finish
+the animation. Um, so while that's the
+case, we want to say animate percent
+plus equals
+time dod delta time multiplied by our
+animation speed. And then we also want
+to multiply this by the direction. Okay,
+so once it reaches the top, we'll set
+direction equal to -1 so that it starts
+going down.
+Okay.
+So
+we can say that once the animation
+percent
+uh reaches one, so if it's greater than
+or equal to one, so that then means that
+the banner has gone as high as it's
+going to go and we want to wait for our
+delay time to finish before we start
+moving down again.
+So we'll create a float
+called end delay time.
+Okay. So that should be equal to the
+time that the animation starts plus how
+long it's going to take uh for the
+banner to reach its uh maximum height
+which will be the same as the time it
+takes for percent to go from 0 to one.
+And that is determined by the speed. So
+we'll say plus 1 divided by the speed to
+get the time. Um and then we want to add
+our delay time. So plus the delay time.
+Okay. So once the animation percent
+reaches one, we'll then say first of all
+that the animation percent um is equal
+to one since we never wanted to go too
+far above one. Okay. Um then we can say
+if the current time is greater than our
+end delay time then we've finished
+waiting
+and uh we can now set the direction
+equal to -1. So on the next pass
+animation percent will be below one and
+this if won't execute.
+All right. So that should be working. We
+should be getting an animation
+percentage that goes from 0 to one.
+waits for the delay time to pass and
+then goes back down uh and falls below
+zero at which point our animation ends.
+Okay, so now we just want to actually
+move the banner. So let's have a look.
+Um if we
+if we just move its position Y, we can
+see that it's off the screen at a value
+of about 170. And maybe we want we want
+it to go to a height of say
+I don't know maybe 35 is good. Maybe a
+little bit higher. I don't know where it
+looks best. I'll take it to 45. So
+between -1 170 and 45 is it sort of
+movement range.
+So we can say uh
+new wave banner. Position is equal to
+vector 2.up up since we're working with
+the yaxis and we'll multiply that by
+math f.lurp.
+So we want to go between the values -170
+where it's completely off the bottom of
+the screen to 45 where it's at our sort
+of ideal viewing height and uh we lurp
+between those using our animate
+percentage.
+Okay. Okay, so all we need to do now is
+say yield return
+null so that it waits a frame between
+running the while loop. And yeah, that
+should be working. Got a little
+error here. I need to say new wave enemy
+count.ext.
+Okay,
+let's go onto our canvas and just assign
+all these variables here. So, new wave
+banner.
+Um,
+the title and the enemy count. I'll just
+quickly name these to be organized. So,
+this is the title and this is the enemy
+count.
+And I'll call this banner image and call
+this maybe the banner trim or outline.
+Okay. So, let's save and let's give this
+a try.
+Okay, so wave one. The banner is popping
+up nicely. Says zero enemies, which is
+correct.
+Um, I think the delay is maybe a little
+bit short and maybe it'll increase the
+animation speed. Oh, it says enemies
+negative one for this last wave when in
+fact it should be infinite. I'd
+forgotten about that. Um, so we'll have
+to create a special case. So, let me
+just quickly say delay time is equal to
+1.5. And I'll maybe bump up the
+animation speed a little bit.
+Okay, so we're going to create a string
+here called enemy count string.
+And we want to check first if it's an
+infinite wave, which we can do um
+by saying
+uh spawner.waves the current wave and
+it's got an infinite bool. So we can
+check. So if it's infinite then we want
+to assign the string
+uh infinite
+to our enemy count string otherwise so
+we add a colon otherwise we just set it
+equal to the actual count.
+All right
+and now we can just replace all of this
+with the enemy count string. Okay. So,
+that should be working. Um, let's skip
+ahead to the last wave to check that.
+Okay, it's got some funny behavior there
+if we if we skip ahead too fast. Um, so
+we should probably just reset the co
+routine each time. So, we'll want to say
+stop co- routine. And I believe we can
+only stop a co- routine if we've called
+it with a string instead of uh with an
+iron numerator. So let's just replace
+the parameter like that. And let's give
+that a go.
+Yeah, that's working nicely now. Okay,
+fantastic. So that's everything for this
+episode and uh I'll see you in the next
+one. Cheers.

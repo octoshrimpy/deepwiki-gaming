@@ -1,0 +1,476 @@
+Hi everyone. Welcome to this little
+two-part field of view series. So, in
+this first episode, we'll work on
+setting up the system to be able to
+detect which of the targets are visible
+to the character at any given moment.
+And then in the second episode, we'll
+work on actually drawing a little
+representation of the character's field
+of view. So, just a quick outline of how
+the system will work. Uh we'll start off
+by finding all of the targets within a
+certain view radius around the character
+and any targets outside of that view
+radius we'll just consider too far away
+to be seen. Then we'll measure the angle
+between the direction the character is
+looking and each of the targets to
+determine which of them fall within the
+sort of view angle of the character.
+Finally, we'll take those remaining
+targets and perform a raycast from the
+character's position to the target's
+position to determine if the line of
+sight to any of them is blocked by an
+obstacle. So, in this little diagram
+over here, of course, the one on the
+left is blocked by an obstacle. So, we
+have only one target that can actually
+be
+seen. Okay, so with that in mind, let's
+jump into Unity and just uh set up a
+little test scene here quickly.
+So, just a plane and bunch of cubes to
+act as
+obstacles. Got some material set up.
+I'll just quickly apply
+these. And uh can just scatter a couple
+of these obstacles around the map. Just
+rotate, scale them
+randomly. All right, that ought to do
+it.
+Um, just going to create a little empty
+game
+object. Call this obstacles. And can
+just organize all of these different
+obstacle objects under
+that. And I'll just go into my main
+camera, rotate that
+90°. Uh, and just set it up so that it's
+looking down on the map. Maybe just set
+this to orthographic mode.
+Just zoom that out a tiny
+bit. And then let's maybe create a
+capsule for our character. Is uh quite
+big compared to the map. So I'm just
+going to grab the plane and the
+obstacles and just scale these
+up. All right, that looks better. I just
+want to zoom out the main camera now
+quickly. Something like that.
+Um, so I'll call this the character. We
+can duplicate that and call this the
+target. So just add a target material to
+that. And also just scatter these around
+the
+map.
+Okay. Once again, I'm just going to make
+a little empty game object. Maybe call
+this targets. And just keep everything
+nice and organized. Parent those to
+that. Uh, so we're going to want to have
+a separate layer for the obstacles and
+the targets. So let's go ahead and say
+add layer. Call the one obstacles and
+the next
+targets. So if we just quickly select
+all of our obstacles here, we can say
+layer
+obstacles. And likewise for the targets,
+select those all and choose
+targets. Okay. Okay, then we're going to
+want to create a new C# script. So,
+we're going to want something to just be
+able to move our character around so
+that we can test things out. We'll just
+call this the controller. And then we
+can create another C# script and maybe
+call this something like field of view.
+All right. And we can just select these
+both and drag this onto the character.
+While we're here, I'll just add in a
+little rigid body component so that we
+can uh collide with obstacles. And I'll
+just uh freeze the rotation on all three
+axes since uh don't want the character
+falling over. Um let's just make sure
+that these are all actually above ground
+level. Just move them up. Okay.
+And let's open the controller script and
+just set up something super simple. Um,
+going to want to get a reference to our
+rigid body. Rigid body. Rigid body. Uh,
+we also want a reference to the main
+camera. So we can just say camera. Call
+this the view camera. All right. And
+then the start method, we'll just assign
+those. So rigid body is equal to get
+component of type rigid
+body. and view camera we can set to
+camera.main. Then in the update method
+we'll want to find the position of the
+mouse in world space. So we can just say
+vector
+3 mouse position is equal to and here we
+use our view camera to uh get the screen
+to world point conversion method. So, we
+want to pass in a new vector
+3 with input dot mouse position.x for
+the x-axis. Uh, input dot mouse
+position.y for the y-axis. And then for
+the z axis, we just want to specify the
+distance of the view camera from the
+ground plane. So, just uh view
+camera.transform.position.y. Uh that's
+not necessary if you're using an
+orthographic camera like I am, but in
+case you want to use a perspective
+camera, we just add that in. Then we'll
+want to rotate the character to look at
+the mouse position. So we can just say
+transform dotlook at mouse position. Uh
+we want to make sure that the mouse
+position is level with the character
+though, so that the character doesn't
+have to sort of bend to look at it. So
+we can just add vector 3.up multiplied
+by the transformers position on the
+y-axis.
+Finally, we want to actually move
+around. So, let's create a little vector
+3 to store our velocity in. And let's
+also make a public float so we can set
+our move
+speed. And maybe just set that equal to
+six by default. So, we'll say velocity
+is equal to a new vector 3. And we'll
+just
+get
+input from
+the horizontal axis for the x- axis
+and input from the vertical axis for the
+y- axis. We'll want to uh normalize this
+and multiply it by the move speed. Okay.
+Okay. So since we need to move rigid
+bodies in the fixed update method, let's
+create that
+uh fixed
+update can just say rigid body dot move
+position and our new position will be
+our old position plus the velocity
+multiplied by time doix delta time.
+Okay, so for anyone who downloaded the
+starting file and skipped ahead, what
+we've got set up now is a character that
+can uh walk around the map. And the map
+consists of a bunch of obstacles, each
+with an obstacle layer applied and a
+bunch of targets with a target layer
+applied. Okay, so with that out of the
+way, we can begin work on the field of
+view script.
+So let's start out with two public
+floats. One to define the view
+radius and another to define the view
+angle. Now it would be very helpful to
+have a method which could take in an
+angle and then just spit out the
+direction of that angle. So let's make a
+public method returning a vector 3. Call
+this direction from angle. So this can
+take in a float and we can just call
+this angle. Maybe specify that the angle
+should be given in
+degrees. All right, we're going to be
+using trigonometry to figure this out.
+So one thing we should just uh keep in
+mind is that when we're doing
+trigonometry, we usually think of a unit
+circle with uh zero over here going
+around anticlockwise 90° 180° to 70°.
+uh whereas of course in unity 0° starts
+over here and we move around the circle
+clockwise 90 180 and
+270. So if we call our angle in unity x
+then in order to convert it to the angle
+that we'll be using for trigonometry
+we'll want to say 90 minus x. So we can
+see for example that 90 - = 90 90 - 90 =
+n and here it's the same sort of thing
+90 - 180
+=90 or in other words 270 and 90 - 270
+= - 180 which of course is the same
+thing as 180. Now since the s of 90 - x
+is the same thing as simply the cosine
+of x. All that this actually ends up
+meaning is that when we're using an
+angle of an object in unity, we're going
+to swap around s and cosine. So in our
+direction from angle method, we can say
+return new vector 3. And for the x-axis,
+we'll use math f do sine of angle in
+degrees converted to radians with math f
+degrees to
+radians. We'll leave the y-axis at zero.
+And for the z axis that will be math f
+dot cosine of the angle in degrees once
+again multiplied by math f degrees to
+radians.
+Now, it would be great to have a little
+visualization of our view angle and view
+radius in the editor. So, let's uh let's
+quickly go ahead and create an editor
+script for that. So, I'll make an editor
+folder, which remember is
+mandatory for editor scripts. And we can
+call this the maybe field of view
+editor.
+All
+right, open this up. And we can say
+using Unity
+editor. And this extends the editor. And
+we'll just want to add a little tag
+saying that this is a custom
+editor of
+type field of
+view. Okay. So, we're going to want to
+draw some handles into the scene window.
+So we'll use the onseen guey
+method. All right. Now we'll want to get
+a reference to our field of view script.
+So we can say field of view. Maybe just
+call this f for short. This is equal to
+and uh we can get the object that this
+is a custom editor of with the target
+variable. And uh we just want to convert
+that to a field of view object. Okay. So
+to draw our view radius, let's say
+handles doc color is equal to color do.
+Then we can say handles dot draw wire
+arc. We want to give it the center. So
+that will be the position of our field
+of view object. So field of view dot
+transform.position.
+position. Then it wants a normal in
+other words the direction around which
+the angle is going to rotate. So that
+can be vector 3 dot up. Then it wants a
+from vector. So that's where the angle
+will start. So that can just be vector 3
+dot
+forwards. And then it wants to know how
+many degrees it must rotate. So we want
+it to rotate all the way around.
+360°. And then the actual radius will be
+our field of view dot view radius. Okay,
+let's see if that's working. So just go
+into Unity and we'll go onto our
+character and and let's just drag out
+our view radius. You can see in the
+editor over here we've got this nice
+little uh wire circle being drawn to
+visualize that. So let's add in the view
+angle as well. I'm quickly going to hop
+into the field of view script and just
+clamp this to a range
+of 0 to
+360. Another thing that might be nice to
+have is just a little boo parameter in
+our direction from angle method saying
+angle is
+global. And if the angle is not global,
+so let's just say if not angle is
+global, then uh we're going to want to
+convert it to a global angle by adding
+the transform's own uh rotation to it.
+So we'll say angle in degrees plus
+equals
+transform dot uler
+angles.y. Okay. Okay, so now let's go
+into the field of view editor and let's
+say vector 3 view angle A is equal to
+field of view dot direction from angle
+and we can give it an angle of negative
+field of view dot view angle divided by
+two and we can say that this is
+not a global angle. All right. And then
+we can say vector 3 view angle B is
+equal
+to the same thing except positive field
+of view angle. All right. So now we can
+say handles dot draw
+line from the field of views
+transform.position to the field of view
+transform.position
+plus view angle A. and we can multiply
+that by the field of view view radius to
+set the length of that line. Okay, so
+let's just copy that
+quickly. And for this one, we just say
+view angle B. Okay, let's test this out
+quickly. So just go into the character
+and we can mess around with the view
+angle variable. And as you can see, the
+sort of view segment is being drawn
+nicely in the scene window. And uh since
+we said that the angle is uh not a
+global angle, that should mean that if
+we now rotate our character, that angle
+should remain relative to the
+character's rotation, which it is doing.
+So, yay. Okay, so remember those three
+steps from the beginning. Let's quickly
+whiz through those. Just open up the
+field of view script. We're quickly
+going to want to create a public layer
+mask for our target mask as well as a
+layer mask for
+our obstacle mask. And let's make a
+little method to say find visible
+oops added an extra s find visible
+targets. So I want to start off by
+getting an array of all of the colliders
+of all of the targets within our view
+radius. So we can say collider array
+targets in view radius is equal to
+physics do overlap
+sphere and we can give it a center of
+transform.position position a radius of
+course of view radius and to make sure
+that it only returns targets we will use
+our target mask so we'll want to loop
+through all of these so let's say four
+into i equals not i less than targets in
+view radius.length length I
+++ we can say transform let's call this
+target is equal to targets in view
+radius with an index of i transform. Now
+we'll want to check if the target falls
+within our view angle. So if we imagine
+that this is our character and he's
+maybe looking this way and we've got our
+target over here. If we find the
+direction from our character to the
+target, we can then use the vector 3.
+Method to find the angle between these
+two
+directions. So let's say vector 3
+direction to target is equal to the
+target's position minus our own
+position. And we'll want to normalize
+that. Then we can say that if vector 3
+dot angle between the direction we're
+looking so
+transform.forward and the direction to
+the target if that angle is less than
+the view angle over two then we'll know
+that the target is within our view angle
+and we'll just want to perform the last
+step which is to see if there's an
+obstacle between our character and the
+target. So let's start by calculating
+the distance to the target. So we can
+just say vector 3.d distance pass in our
+position and the target's position. And
+we can say
+if we don't collide with anything when
+we perform a
+raycast from our own position towards
+the target with a distance of distance
+to target and a layer mask of obstacle
+mask.
+then that will mean that there are no
+obstacles in the way and thus we can see
+the target. So since we're not actually
+creating a game yet here, um we don't
+have anything in particular that we want
+to do with a target once we see it. But
+perhaps we can just maintain a list of
+all of the targets that are currently in
+view. So we can say using
+system.colctions.generic
+generic and we can have a little public
+list of type uh
+transform. Call this visible
+targets. So that equal to a new list of
+transforms. And
+uh when we see a new transform, we can
+just say visible targets do
+add
+target. Okay. And each time we run this,
+we'll want to just start off by clearing
+all of the targets from the visible
+targets list so that we don't end up
+with tons of duplicates. So we can say
+visible targets
+doclear. Okay. So all that remains to be
+done is to actually call this method. So
+we may want to do that from a co-
+routine. So let's make a little iron
+numerator. Call this find targets with
+delay.
+can have a float parameter for the
+delay. This can just say while
+true, we'll want to yield for however
+many seconds the delay
+specifies and then we'll want to call
+the find visible targets method. Okay.
+And then from the start
+method we can just initiate this co
+routine. So we can say start
+corine pass in its
+name and the argument let's say
+every should be pretty quick. So every
+point 2 of a
+second. Okay. At the moment of course
+we're not going to know if this is
+working or not because uh nothing
+happens when we see a target. So
+maybe we can just quickly go into the
+field of view editor and say for each
+transform visible target in field of
+view dot visible
+targets handles dot draw
+line
+from fieldof view.t
+transform.position to visible
+target.position. position and let's make
+that line red. So before we start that
+for each loop, we can just say handles
+doc color equals color. red. Let's see
+if this is working. So press
+play. And it is not
+working. Probably got something to do
+with the fact that we haven't
+actually assigned these layer masks yet.
+So let's say targets and obstacles. I
+don't really want the visible targets to
+show up in the field of view. uh
+inspector. I didn't even know lists did
+that. Is that new? I'm not sure. Um so
+let's just
+say hide in inspector. It needs to be
+public so that our editor can access it.
+Okay. So let's try this out again.
+Hopefully with more success this
+time. Cool. So our little red line is
+showing up there. Let's just quickly
+walk around. Test it out for these other
+guys. All seems to be working. Once we
+go behind an obstacle, we lose our field
+of view, which is good. And uh let's
+just see if I rotate my character. As
+soon as the angle passes the center of
+the target, visibility is lost, which is
+what we
+want. And if it's outside of our view
+radius, we can't see it. And as soon as
+it gets into our view radius, we can see
+it. So everything seems to be working as
+intended. So I'm going to end this
+episode here. Don't forget to join me in
+the next episode where we'll look at
+creating that little field of view
+visualization. Should be pretty
+interesting. Uh but until then, cheers.

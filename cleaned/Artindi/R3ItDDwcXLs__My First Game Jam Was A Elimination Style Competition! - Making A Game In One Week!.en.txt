@@ -1,0 +1,206 @@
+hey everyone my name is art Indy and I
+just finished the first round of an
+elimination style game jam first of all
+if you don't know what a game jam is
+it's a challenge to make a game within a
+certain amount of time most game jams
+are done in only two days this one
+however is a little bit different there
+are eight indie game dev youtubers who
+were invited to participate I was one of
+them we were given a theme and then
+could pick seven consecutive days within
+a three week time span to make a game
+based on that theme there will be three
+rounds just like that in the first round
+we make a game and then the second two
+we add something to the game based on
+new themes like a new mechanic or
+something each round half the
+contestants will be eliminated until
+only one remains this game jam is called
+the ultimate game jam and is hosted by
+my tabulous and seikar and all the
+participants are really cool creative
+people so links to their channels are in
+the description so the first round just
+ended and I made a game in one week and
+this video is going to talk about all
+the things that I learned so stick
+around the first thing I did was get a
+short video from metabolites old me what
+the theme was okay I was nervous because
+I this was my first game jam ever and I
+knew it took a lot of effort and time so
+after getting the theme I did nothing
+okay not really I spent the whole first
+day doing little more than brainstorming
+and thinking about how I would execute
+my plan I work full-time and do I have
+to plan things out very carefully after
+work I spent all the time I could coding
+I had heard time and time again to
+prototype first and polish later so it
+was time to put that to the test
+protip here for you it works I made some
+simple shapes and colors and started
+work on player movement including coyote
+time jumping which I forgot how to do
+man there is nothing weird than watching
+your own tutorial and I also worked on
+the core mechanic which is that the
+player can shoot a kind of bolt of light
+out that would unda K any decayed things
+when it touches them however on this
+first day of coding my mind would not
+stop and I worried that I wouldn't get
+enough done on that first day and I'd be
+behind schedule for the rest of the week
+so I tried to go to sleep around 1:00 in
+the morning which was already pretty
+late but I I just couldn't sleep and so
+I got up again and coded long into the
+night and probably went back to sleep
+three or four it was a long day at work
+during even with all the coding that I
+did the night before there was still
+more that needed done which I did simple
+as that
+at that point I could not do much more
+without adding graphics and we all know
+that I'm a pro at making graphics I made
+graphics I created a simple towel set
+and player animation I decided it would
+be cool if the world was kind of set in
+a fantastical type and decaying was
+something evil that was going on and so
+some magical forces had summoned a stone
+golem to restore things and pretty much
+save the day seemed pretty solid so this
+is what I ended up with and I thought it
+looked really cool I worked all day on
+pixel art I made a fairy that had a
+decayed form of an imp
+I made platforms that you could not
+stand on unless they were whole I made
+parallax backgrounds I made well just
+one parallax background I made a turret
+that when healed became a statue I made
+a goal for each level I created another
+tile set as kind of a sort of close
+background for when the player went
+underground and maybe some other things
+that I haven't shown here this was kind
+of fun I've never had it sounds to any
+Godot project before so it was pretty
+easy to do i just went on freesound.org
+and found a bunch of stuff that I liked
+changed them a little in audacity and
+made them play when they needed to I
+also started writing music using Bosca
+Co or however you pronounce it and I had
+an idea to make an adaptive soundtrack
+but realized it would be a little too
+hard to make so instead on
+I just wrote a song the last day I
+didn't have to go to work so around
+eight or nine in the morning I started
+working on the additional assets I would
+have to add such as walls grass a
+hanging turret flowers that decay into
+spikes stones for the tutorial bit I
+added a lot of polish such as lighting
+particle effects and tons of bug fixes I
+wanted to add a boss as well but didn't
+have enough time finally with all the
+assets completed I started making the
+levels I spent about three or four hours
+making levels and I wish I had spent
+more time on that because I feel like
+they could have been better there is a
+link in the description of the games
+page if you want to play it by the way
+you can download it and play it let me
+know what you think I'd appreciate
+anything that you any any feedback that
+you have you can check it out yourself
+but really quick here are a few things
+that I think I did good and some things
+that I think I did that I think I had a
+cool unique mechanic that the game
+revolved around given more time I think
+I could have done it better but with
+only a week I think it was still pretty
+good with such a small game I didn't
+feel the need to have a menu it just
+seemed too pointless so I think it is a
+good thing that I just skipped it I feel
+like there is some great story in the
+game that is not shoved in the face of
+the player instead it was just kind of
+hinted at this opening shot looks really
+awesome I should have planned time to
+let some people play test it there are
+little things that I'm sure I could have
+fixed and noticed if other people had
+played it and they would have been easy
+to fix and change and in but it made the
+game just a little nicer because I made
+many assets without testing them in a
+level the core feel of the game ended up
+something different than I planned but
+that's ok I guess because no one would
+would have really known that except me
+except I guess I'm telling everyone
+currently the game feels like a
+difficult precision platformer and I was
+aiming for something that simply felt
+thoughtful and I guess less skillful
+after my submission which happened
+around 11:00 at night I pretty much died
+for a whole week all my thoughts and
+efforts were focused on this game jam
+because I'm a little obsessive and a bit
+of a perfectionist any time I was not at
+work or sleeping or other things I was
+working on the game I was exhausted and
+even a week later I still feel like I'm
+recovering mentally so yeah I guess I'm
+kind of it was I got third place which
+means I've made it to the next round
+however while I feel like I have gained
+so much by participating in this first
+round after weighing it out I message
+one of the hosts and bowed out giving my
+spot to the runner-up I just don't have
+the time that I would like to commit to
+the game jam I wish I did because I
+would love to go on but instead I feel
+good about the progress I made and I'm
+going to leave the withering in its
+current state so if you want to download
+it there will be no updates at least not
+for the foreseeable future
+maybe one day either way it feels
+amazing to actually have a completed
+game out there it gives you a sense of
+accomplishment and a feeling that you
+can do pretty much anything if you
+haven't participated in a game jam I
+suggest you do just so that you can feel
+that so you can have something completed
+and out there find one that's a bit
+longer if you feel like you don't have a
+lot of time to commit to it and who
+knows maybe one day I'll be jamming
+against you in a future season of the
+ultimate game jam overall I do feel like
+I learned a lot I feel like I've gained
+so much knowledge I'm actually going to
+be making a video on a principle in
+gadot that I think will help a lot of
+people so look forward to that otherwise
+thank you so much for watching this I
+hope you enjoy it and I hope you play my
+game and enjoy that as well have a
+beautiful day

@@ -1,0 +1,408 @@
+hi everyone welcome to episode 8 So
+today we're going to be working a little
+bit more on our moving platforms uh
+essentially what we want to do is to be
+able to add in a bunch of waypoints and
+have the platform move between those
+waypoints rather than using this move
+Vector so let's go into the script I'm
+going to start off by creating a public
+array of vector 3s called my local
+waypoints and uh so these will basically
+just be a bunch of positions relative to
+the platform that make up our waypoints
+it would be really nice to be able to
+visualize these waypoints as we're
+adding them in the inspector so let's
+create a undraw gizmos function to do
+this so void undraw
+gizmos and we only want to draw the
+gizmos if local waypoints is not equal
+to
+null and let's start off by setting the
+color of our gizmos um gizmos doc
+color pick a color I'll choose red and
+let's also create a float to set the
+size that we want to draw our gizmos at
+so we can easily modify that um so just
+say float size I'll set that equal to. 3
+and then we want to go through each of
+the way points so we'll do a little for
+Loop for in IAL 0 I less than uh local
+way points do
+length um
+i++ now we need to convert the local
+position into a a global position in
+order to draw our Gizmo so let's say
+Vector 3 Global Waypoint position is
+equal to um the local Waypoint I plus
+our platform's position so transform.
+position all right so now we want to
+draw our Gizmo centered at Global
+Waypoint
+position now I think it would be nice to
+draw a little cross so let's uh draw two
+lines
+first let's start by drawing the uh
+vertical line so we'll go from Global
+Waypoint position minus Vector 3. up
+multiplied by
+size
+to Global Waypoint position plus Vector
+3. up multiplied by size all right and
+I'll just uh copy that for the
+horizontal line and just replace Vector
+3. up with Vector 3.
+left all right so
+now in theory if we were to go to our
+local waypoints and set the size say to
+two Okay you can see we've got a little
+Gizmo cross being drawn and uh if I move
+the second wayo up on the y- AIS you can
+see uh it's being nicely visualized and
+since these are our local waypoints if
+we were now to move the starting
+position of the platform around the uh
+the way points move with it
+but uh one problem with this of course
+is that if we were to now actually uh
+play um at the moment of course this is
+just moving with the move Vector but say
+it's moving between the waypoints um
+since the waypoints are moving with it
+it's never going to actually reach the
+Waypoint so it's a bit useless so we are
+going to create a another array of
+vector 3s called our Global
+waypoints and in the start method we'll
+say
+Global waypoints is equal to a new array
+of vector 3s with a length of local
+waypoints do
+length and we'll go through each of
+these in a for Loop for in IAL
+z i less than local waypoints do length
+i++ we want to
+set uh we want to set Global waypoints I
+equal to local waypoints I Plus our
+position at the start of the game all
+right so these are the waypoints that
+we'll be using to actually move between
+and it would be nice to use these Global
+waypoints uh for the gizmos when the
+game is running um so that while the
+game isn't running we can move these
+around and the gizmos will move with it
+but when the game is running we'd like
+these to stay still so we can see
+actually how it's moving between them so
+the way we'll do this is uh when we're
+setting the global Waypoint position
+we'll first check if
+application dot is
+playing all right so if it's playing
+then we want to use our Global Waypoint
+position so we'll say question mark
+which means the statement is true and
+we'll follow it
+with
+global waypoints I and then if it's
+false which we indicate with a colon
+we'll set it equal to this so
+now as you can see we can still move
+this around but if we press play they
+stay in place cool so now we actually
+have to get it so that it's rarely
+moving between the waypoints so let's go
+back into the script and go right to the
+top and let's delete this move Vector 3
+that we have and instead going to create
+a method which returns a vector 3 I'm
+going to call something along the lines
+of
+calculate uh platform
+movement and what we'll do is instead of
+setting velocity equal to move
+multiplied by time. Delta time is we'll
+set it equal to the result of this
+calculate platform movement Method All
+right so in here we're going to want to
+know which Waypoint we're moving away
+from and which Waypoint we're moving
+towards and the percentage that we've
+moved between the
+two so let us start off by creating a
+public float just to store the speed of
+our platform then an integer for our
+from Waypoint index so this is the index
+of the global Waypoint that we're moving
+away from and then we also want a float
+for the percent that we've moved between
+the two way points and just to be clear
+this is a percentage between 0 and one
+not uh 0 and 100 all right so inside the
+calculate platform movement method let's
+start by creating an integer to Waypoint
+index which is simply equal to from
+Waypoint index + one since it's the next
+one in the array then we're going to
+want to know the distance between the
+two waypoints so float distance between
+way points is equal to and we can use
+the nice vector 3. distance method now
+we just need to pass in our two Global
+waypoints
+so Global waypoints at from Waypoint
+index to Global waypoints to Waypoint
+index that will give us the distance
+between the two and now we want to
+increase our percentage each frame so
+percent between waypoints plus equals
+time do Delta time multiplied by speed
+now of course this is increasing at a
+constant rate
+so if the uh if the way points are
+further apart the percentage between
+them is still increasing at the same
+speed and so you'll move much faster
+between way points that are further away
+so that's why we calculated the distance
+and we'll divide the speed by the
+distance so that our percentage
+increases more slowly the further away
+Way points are all right so
+now let's create a vector 3 to store our
+new position and for our new position
+we're just going to do a vector 3. lurp
+to find the point between our from wayo
+and our two Waypoint based on our
+percentage so we pass in global
+waypoints from Waypoint index Global
+waypoints to Waypoint index and finally
+our
+percentage all right so at the end what
+we'll do is we'll return our new
+position minus our current
+position in order to give the amount
+that we want to move this
+Frame all right but before we return we
+first need to consider what happens when
+percent between way points is greater
+than or equal to one in other words
+we've reached the next
+Waypoint well of course the first thing
+we want to do is we want to reset the
+percentage so it starts again at zero
+and then we want to increment our from
+Waypoint index by one so we can just say
+from Waypoint index Plus+ so that we
+move to the next set of waypoints but
+then we want to check that uh when we
+get our over here when we get our two
+Waypoint index which is remember from
+Waypoint index plus one we want to make
+sure that that's not going to be outside
+of the array so we'll say if from
+Waypoint
+index is greater than or equal to the
+global waypoints do length minus1
+once again since this is plus one then
+we know we've reached the end of our
+array so we're going to first of all set
+the from Waypoint index equal to zero so
+that it starts again at the beginning
+but we really want to move backwards
+through our waypoints now um so that we
+sort of retrace our steps so the
+simplest way to do this will be simply
+to reverse our array of waypoints so we
+can do this by calling system do array
+do reverse oops not resize reverse
+and passing in our Global waypoints
+array all right so if we save and go
+back into Unity let's select the moving
+platform and just give it a speed of
+something other than zero I'll set it to
+two let's press play and it's moving
+nicely between its two little waypoints
+so I'm going to give it a third Waypoint
+and just move that a little bit along
+the x-axis run it
+again and it's still working nicely cool
+so there are three more things that I'd
+like to do first of all I'd like to be
+able to specify whether or not the
+platform's movement is cyclic and what I
+mean by that is if it's cyclic once it
+moves along and reaches the last
+Waypoint instead of now retracing its
+steps back like it's doing at the moment
+it will go to the first Waypoint and
+continue like that um also like to be
+able to specify some sort of little wait
+time um so that once it reaches a
+waypoint it sort of pauses for however
+many seconds before carrying on to the
+next one and finally like to make some
+smoothing or rather easing so that
+between each Waypoint it sort of
+accelerates reaches its maximum speed
+and then decelerates as it approaches
+the next Waypoint so let's look at all
+of that um starting with the cyclic
+thing so this whole cyclic thing should
+be easy enough we just need to create a
+um public bull to specify whether or not
+we want it to be
+cyclic and uh over here where we reverse
+the whole array and set the from
+Waypoint index equal to zero we only
+want to do this if not cyclic let's
+encapsulate that all in the if
+statement and now uh of course we need
+to be wary that we're not resetting the
+from wayo index to zero if it is cyclic
+which means that this is going to go out
+of bounds um so what we'll do at the
+beginning is we'll say from Waypoint
+index percent
+equals Global waypoints do length so
+that just makes it reset to zero each
+time it reaches Global wayp points.
+length and uh we want to do the same
+thing for from Waypoint index plus one
+we want to say
+percent um
+Global Way points. length all right so
+let's play first of all without cyclic
+turned on let's make sure that this is
+still working seems to be fine so let's
+now turn cyclic on and run it
+again cool that's working so next up let
+us add in a wait time um so just a
+public float weight time and we'll want
+to store a float here next move
+time and uh in the calculate platform
+movement right at the beginning we'll
+say if
+time.time is less than the next move
+time then we're just going to return
+Vector 3.0 so we mustn't move at all and
+each time that we reach a new Waypoint
+we can finish off by saying next move
+time is equal to the current time plus
+the amount of time that we must wait so
+that should be working let's try it out
+uh give it a wait time of maybe well 1
+second 2 seconds is very long so it
+should move up wait one second Move
+Along wait one second and so on okay
+cool
+I'm going to set that back to zero now
+that we've seen that it's working and uh
+let us move on to the
+easing so I'd like to draw your
+attention to this wonderful little
+equation Y = X to a over x to the a + 1
+- x to the A and the reason it's so
+wonderful is given a value of x between
+0 and 1 essentially our percentage it
+will give us back a y value also from 0
+to 1 but it will be eased depending on
+our value for a now if we set a equal to
+1 this is going to give us a straight
+line essentially no easing at all it
+will be exactly the same as we have it
+at the moment but if we increase the
+value for a uh let me put it up to two
+for example you can see that now some
+easing is occurring and the higher the
+value for a is the more easing we'll
+have so if I set a to something dramatic
+like 20 uh you can see we get this very
+intense ease curve which is not really
+of much use to anyone because it's
+essentially pausing um at the two ends
+and then moving really fast in the
+middle and we could just use our wait
+time for that obviously so generally I
+found that a value for a between one and
+about three a little bit less than three
+gives pretty nice results so we'll sort
+of be experimenting within that
+range all right let's go ahead and
+actually implement this easing so I'm
+going to create a method called ease
+which returns a float this we'll take in
+a float
+X and we can Define the variable a of
+the equation just set it equal to one
+for now and so we want to return the
+result of our equation so it started x
+to the power a so we'll use math f.
+power x comma
+a uh a and all of that was divided by a
+bunch of stuff so let's just open some
+brackets um it started with x to the a
+again so math F do power x comma a plus
+1 - x to the a so once again math f.
+power 1 - x to the power a all right now
+we'd want to be able to uh change the
+value of a from the inspector so let's
+create a public float um let's call it
+ease amount now just intuitively when
+ease amount is equal to zero we'd expect
+there to be no easing but as I showed in
+the equation when a is equal to 1 that's
+when we're actually getting no easing so
+what we'll do is we'll set a equal to
+the ease amount + 1 So that obviously
+when it's equal to zero our a value will
+be equal to one and uh let's clamp this
+uh variable by just saying range we can
+clamp it between say 0 and two so our
+actual a value will be clamped between 1
+and three as I mentioned above three
+you're not really getting very usable
+results so yeah that's why we'll do that
+and then over here we've got our percent
+between waypoints being increased um we
+want to make sure that we're actually
+clamping this um between zero and 1 so
+we can just say math f. clamp 01 and
+pass in the percentage uh just because
+if it's outside of zero or one um we
+might get strange results from our ease
+function and then we can create a float
+Eed percent between way points is equal
+to
+ease and pass in the percent between the
+way points so now for our new position
+we'll use the eased percentage instead
+of the normal percentage
+okay so let's save and try that
+out I'll start off uh with the ease
+amount at zero which means we should see
+no easing which is the case and let me
+increase it a
+bit and you can see we've got easing
+pretty
+cool I think I like at best at about a
+value of pretty much exactly one which
+of course is a equal 2
+yeah it seems about optimal and let's
+put a little bit of wait time maybe 0
+five of a
+second and let's see if we can actually
+hop on board of this without any
+problems yeah so it all seems to be
+working pretty nicely okay so that
+brings episode 8 to a close uh let me
+know what you'd like to see in future
+episodes I haven't actually got anything
+planned for episode 9 yet I'm thinking
+maybe wall jumping um but also if you
+have any requests for future series or
+any questions um just leave that in the
+comments and I'll get back to you
+cheers

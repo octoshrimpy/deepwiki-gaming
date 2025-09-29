@@ -1,0 +1,694 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 24 in the how to make a 2d
+platformer course in this video we're
+going to be making a main menu for our
+game so if we look around you can see a
+lot of stuff has changed here and my
+face is also in this now um so I just
+quickly want to talk a bit about what's
+going on with this before we get started
+with the video so it's almost a a new
+year now 2016 is coming up and at some
+point point during the year I plan on
+going fulltime with brais that also
+means that I want to start doing some
+live streams and therefore I've set up
+this kind of live streaming setup I
+which I thought would also be pretty
+cool to have in the video so if you
+don't like this or if you have something
+that I want to change about this please
+be vocal about it I mean if there's
+something you absolutely hate well then
+it's gone um and that's why I've created
+a survey which is in the description
+that I suggest you uh answer some
+questions in there and uh that will help
+me improve the for format of these
+videos such as um whether or not we
+should have a face cam while I'm coding
+of course keep in mind that I can't uh
+keep all of you satisfied maybe because
+you don't always know what you want guys
+uh but I'll try and do my best so let's
+jump into today's
+video here cool so you can see I've left
+the project exactly as uh we did in the
+last video and uh one thing that I
+noticed and you guys also pointed it out
+was that our lives uh don't reset uh
+whenever we hit the restart button so if
+we go ahead and die a few times here
+I'll just recreate the bug just uh jump
+down a few times they correctly uh
+decrement as we die um but when we die
+the last time there and it says game
+over and we hit retry it still says Z
+and the reason why is uh well if I
+remember correctly and we go under our
+uh DM objects I believe we had our lives
+onto the game master here let's just
+double click that we're probably going
+to have to open it anyways in Visual
+Studio here so we can just boot that up
+and I'll just uh find my player also
+okay this is frozen so I don't hope the
+video will be lagging but I'm currently
+running with fewer cores than normally
+because I've had some computer issues
+okay so uh in here yeah there the
+remaining lives well this is a uh static
+variable and static variables are not
+reset when we uh reload a scene they
+carry They carried on from scene to
+scene uh and that means that we have to
+kind of manually reset this and we could
+do that uh in the restart method or uh
+something like that I mean we have this
+uh respawn player that of course we
+don't want we have this endgame here um
+where we set the UI and all that uh and
+then through the UI we call a method to
+restart uh the game which basically
+loads a new scene and that means that we
+could easily just have it let's say in
+the uh start method
+here that we want our remaining lives to
+be equal to some kind of start amount
+and uh let's just make that a public
+variable uh that we then set through
+here uh I think that would work just
+fine and that would also allow us to
+customize it uh through the inspector so
+instead of making it public we'll just
+make it a serialized field and then make
+it a private um integer and then then of
+course a non-static and we'll just
+um uh call this I don't know lives or
+Max lives equals three and then we don't
+set this here and instead in the start
+method Here We Set uh remaining lives
+equals uh Max lives there we go so we
+simply reset it like that and uh that
+will allow us to jump into the inspector
+find our game master object oops it's
+already defined okay so we have it
+somewhere else yeah it was it was down
+here so uh let's just take that code and
+put it down here so this is one of those
+videos where um I haven't planned
+exactly everything that we are going to
+do at least I haven't done it before I
+have a good idea of what I want to do uh
+because I want to show you sort of the
+um process uh of figuring these uh
+things out as we go uh I don't want to
+just show you um what it looks like to
+uh develop a game when you know exactly
+everything that's going to be happening
+that that would be kind of boring
+actually uh so that was my great excuse
+for not being
+prepared okay so you can see that now we
+can set our Max lives here and if we
+just set those to three
+lives are going to be three uh and when
+we then jump down a few
+times uh this is not the best way of
+doing debugging but um it will suffice
+so uh it says one and the last time here
+our UI is going to pop up and we hit
+retry and now it says three cool so that
+will correctly
+reset awesome so now we can jump on to
+the actual uh theme of this uh tutorial
+which is the main menu of course so
+let's take the game over uui lives
+counter UI and uh drag those two scripts
+under the scripts folder let's take the
+game over and game over fade in anim
+animation and animation controller and
+drag under animation and uh that
+will basically be it and now we can find
+our scene here the main level scene save
+it and then uh duplicate it by hitting
+control D and let's rename this to menu
+or main
+menu and then double click on that to
+open it up and nothing will change of
+course because it's duplicate but just
+make sure that you are now in the main
+menu scene and uh now we can go ahead
+and delete the things that we don't need
+we don't need a GM object uh we don't
+need any UI overlay we're going to be
+creating our own in a second we don't
+need the uh player I just want to have
+some maybe uh the camera in here U but
+without the 2D follow script uh I would
+like we don't need any of the spawn
+points uh but I would like the uh Viet
+in here and all of the camera settings
+so we're just going to keep those um in
+here we also have some
+platforms um maybe I would like to keep
+one of the platforms we're going to have
+to kind of figure out how we want our uh
+main menu to look so maybe it would be
+fun if we had something uh uh like an
+enemy in here uh as I theme so let's
+just uh disable some of these
+for now and we can enable them dater if
+we need them we have the uh mountains
+here and the foreground I want to
+disable those so we just have this blue
+back uh drop to begin with and uh Asar
+can of course be deleted let's find our
+Sprites here and find our alien
+spaceship drag it in here and let's uh
+scale that up uh hitting alt and shift
+while scaling to uh scale uniformly and
+from the center
+and uh we can maybe position it like
+here uh so add position X at zero and
+then a bit up on the Y and uh that looks
+pretty fun I think here and then we can
+have some buttons down here or something
+uh we don't exactly have a name for this
+game yet so if you have any cool ideas
+definitely leave them in the comments
+and uh I'll think about including it um
+we could maybe also do a poll for that
+later but we'll see uh leave your uh
+name suggestions and if I'm torn uh I
+might create a poll uh for that so uh I
+think this looks pretty good and we can
+just overlay some UI on top of this so
+uh let's have a for now just a play
+button and a quit button and then later
+we can maybe have a settings button if
+that's something that you want to see uh
+that takes us to a separate scene where
+we can adjust our settings in game
+instead of using unity's pre- launcher
+of sorts uh so that's kind of a handy
+thing to have just some something like
+uh maybe a quality set setting uh you
+can dive into all of the different
+quality stuff and allow the user to
+change that but our game is not going to
+be taxing so just like one quality uh
+setting would suffice um then a
+resolution
+setting maybe some audio stuff just the
+most basic uh things would be pretty
+nice to have in here at some point but
+for now let's right click and go UI and
+then uh
+button and uh I actually would like to
+kind of use the same style of Button as
+we did in the last video uh so we could
+just save this and uh go under the main
+uh menu or main level scene find the UI
+overlay then onto the game over screen
+simply copy the quit button from there
+and uh go back into the main menu scene
+and paste it into the canvas here and
+remember to drag it under there in order
+for it to be visible and I actually
+think that fits the menu very well with
+the colors and everything and it
+definitely really pops uh so let's just
+drag this down and to the left a
+bit Yeah I actually really like that uh
+that design here uh so this is going to
+be the quit button so we want this to be
+to the right uh then we also want a uh
+play button uh but we also need to
+figure out kind of where we want to
+Anchor these so I want this to be
+anchored at the bottom center uh so
+let's just click there
+and maybe there will be good maybe a bit
+more to the left something like that and
+uh let's uh duplicate that and uh let's
+rename this to the play
+button and let's also rename the text to
+say
+play and uh we'll simply take the uh
+play button and then put a negative a
+minus in front of the X
+position and uh that looks pretty cool I
+think um we could animate this little
+guy if we wanted to just having like
+bounce up and down like a sinus curve or
+something um we could also maybe play a
+bit more around with the styling here so
+it's maybe just a tattoo red right now I
+think uh this might look a bit better we
+can also make it
+darker something like that is better I
+think the other red really took over the
+picture and was kind of unnecessarily uh
+distracting and we can also maybe change
+this to a three and
+A3 um yeah I like that better uh it's
+not as
+exagerated um maybe on the Y we should
+do a a
+four yeah I think that's super cool and
+uh why not animate this uh space guy a
+little bit too so uh whenever you're
+making a menu it's a very creative
+process so there's really no one
+solution to this we could definitely try
+uh bringing in our uh platform here so
+let's take platform two and um find him
+here and uh he needs to be scaled
+up I don't really know if I like this
+platform better than the others let me
+just find the first
+one I like the first one better
+definitely so let's just try that
+one scale him up
+oops like
+that and then space apart the buttons
+maybe maybe I don't know
+um something like that well this really
+puts my artwork on the
+spot so uh yeah I think uh that actually
+looks kind of nice
+puts a little more into the scene I
+definitely want him to be bouncing up
+and down so we can just make make that
+now and then think about how we want the
+buttons to be uh so we'll just delete
+all of these because I don't imagine I
+want any mountains to be in here yeah no
+they're just distracting for the eye I
+don't think we need them uh we can maybe
+take these uh Blue Mountains
+here and uh
+what am I doing and move those
+down just so they're barely
+visible that actually might not be too
+bad yeah I don't know I actually like it
+better without so let's just uh select
+all that and delete it um we can also
+delete the other platforms there's no
+reason for those to be there unless we
+want them to be put under the buttons of
+course uh we have to be careful when we
+do stuff like that that they follow the
+buttons correctly but we can just use
+them as a UI element instead uh nothing
+restricts us from doing so um but I
+think uh this is going to be fine uh so
+let's find our uh Alien here and I'll
+just remove the- o there and uh let's
+make a small animation for him and
+that's going to be a very easy one so
+let's just find the animations uh hit
+create here here and this is going to be
+the enemy uh
+hover
+animation
+yep and uh it's simply going to take his
+position here and then just wiggle it a
+bit up and down so um we're going to key
+frame him uh to
+begin right here so simply just wiggle
+this value to in order to Keem frame it
+so that was
+6.55 it's going to be our starting point
+then it's going to go uh
+up not too
+much and then uh down
+again to the same position
+here so he's going to go like this and
+uh then I would like to select all of
+this go and do curves right click and
+choose flat uh that will give the sign
+look there so
+and it's of course uh way too fast right
+now so let's just space this apart we
+could also just uh change let's go into
+the dope sheep seed in order to do this
+uh changing this through the curve s not
+exactly is not exactly ideal uh so
+maybe four times as
+slow something like
+that see how that looks in
+game I actually think that's uh kind of
+nice um it gives a pretty fun look to
+the game you can see the pixels wiggle a
+bit here and that's because we are using
+um if we find the Sprite uh we are using
+the point no filter filter mode uh but
+that's also very necessary for the uh
+pixel art look so that's there's not
+really much we can do about uh this
+happening I mean if we change this to
+bilinear you can see how bad that gets
+uh and I don't think that changing this
+to true color will affect it at all in
+fact uh might only make it worse so um
+there's really not much we can do about
+this um we'll just have to accept that's
+how it is so we just revert that and uh
+it's not extremely
+noticeable uh so I think this looks
+really cool let's uh just have another
+look at the buttons here so um we'll
+make sure that the enemy hover is uh
+looping and that the alien spaceship uh
+control controller here animation
+controller uh that it plays as soon as
+uh the uh
+um as soon as the scene starts U which I
+think it definitely does so um our alien
+here now has this controller and if we
+hit
+play you can see that working cool so
+our play and quit buttons uh I want to
+configure them a bit here so let's find
+the canvas and uh I think we should move
+them a bit apart
+now so something like that that's a
+pretty good position let's take that and
+do the same over here except
+reversed uh let's also maybe play around
+with the color a bit here I don't know
+if I like this uh very black color on
+top of the um blue one in this scene we
+could try something of uh a magenta
+color here and then of course we want to
+dis able the shadow um this might be
+more fun I don't know um can try a
+whitish color with uh some black text
+maybe don't know if I will like that I
+think we can stick to the black but we
+need to kind of make it a darker gray
+instead of the complete Black uh because
+that's just too harsh on the eye and
+maybe instead of a a red here we'll make
+a white uh so I think that will kind of
+tie it better into the scene we can also
+try making a um no no purple not in this
+scene so let's just make that white and
+I think that actually uh looks a lot
+better here um also if we take both
+buttons and just move them down a
+bit wouldn't hurt and uh maybe the last
+thing that we should do is make uh the
+hover uh animation on these buttons a
+bit more awesome and uh we can do this
+really easily I mean uh if we go into
+the button here it's currently set to uh
+color tint well instead we can make an
+animation a hover animation for each of
+these buttons uh so let's just try doing
+this because we have some time uh in
+this tutorial since it's not very long
+um or it's not very complicated to do
+this uh so we can have an animation in
+here and uh that can have a um now that
+I'm looking at this no uh okay so this
+can have some different uh triggers here
+a normal trigger highlighted pressed and
+disabled um so we can go ahead and make
+those or we can simply autogenerate it
+so let's just hit autogenerate animation
+and this is going to be the um play
+button controller but I think the play
+and quit button controllers can be
+shared but I'm not completely sure about
+it so for now we'll just make this
+the uh menu button
+controller uh there we we go
+so uh then all we have to do is inside
+of our menu button controller if we
+select this you can see that we now have
+have four states we have the normal
+highlighted and pressed and disabled
+States and uh we don't need to do much
+in these except select one of them uh
+and then uh you can see that we have the
+different animations in here so let's
+select the normal animation um we need
+to select this by selecting the play
+button and then finding it inside of the
+animation here uh so select normal and
+uh the property that we want to
+configure is inside of the r transform
+and it's the scale property uh you can
+go ahead and change kind of the size
+here by changing the width and height uh
+but that won't look very fluent because
+we're going to have some of the same
+pixel errors as we have have up here
+except worse U because our uh canvas is
+currently set to Pixel Perfect it is now
+uh which which we want it to be um but
+when we do that uh the uh the pixels
+might j a
+bit uh so our play button here is going
+to be uh normal and then add property
+Rec transform
+scale there and uh we can just move
+forward a bit uh inside of here and then
+change the scale or this is just going
+to be one of course uh then under
+highlighted uh we're going to add the
+same property R transform scale and uh
+this one is going to be something like
+1.1 and we can exaggerate this a bit
+uh and you can make the animation kind
+of uh like very uh quickly jump to the
+larger size and then slowly go inwards
+but I would like it to just stay large
+so I'm going to change these down here
+as
+well cool something like that
+and then for the Press I want it to go
+back uh to the normal state or maybe
+even smaller uh so we can uh simply add
+the same property here scale and uh we
+can maybe do
+0.95 oops so
+.95 that's a
+six uh there we go copy that over here
+and there simply copy those key frames
+down
+here and uh for the disabled I don't
+need to configure that uh right now
+because we're not going to be disabling
+uh these buttons right here um so now
+that we have that available we can go
+ahead and hit play and see if it works
+so you can see when I hover hover over
+here it automatically smooth out the
+transitions uh because that's how it's
+configured inside of the controller here
+uh so we really don't only need to
+create these button States and you can
+see how cool that looks and when we hit
+play you can see it makes that really
+cool awesome animation that you just
+love to see in games um so that's
+perfect and uh I actually really like
+the way that that is working uh so let's
+just copy that over to the quit anim uh
+quit Button as well so you can see here
+here uh that how we have a set up is we
+have an animator uh and that's the menu
+button uh so we simply need to do the
+same thing over here so we have the quit
+here we need to change this to animation
+and we can then copy from the play
+button the animator copy component and
+over here we can paste the component as
+new and I believe that it will just be
+working now so let's try that and you
+can see indeed it
+does so you will also notice that once
+we press a button it stays highlighted
+until we do something else and that's
+because uh Unity has this idea of
+navigation because when you are using uh
+the keyboard to change between Keys like
+the aror or buttons like you use the
+arrow keys to change between buttons or
+you have a joystick U where you need to
+um go between the buttons by uh pressing
+uh up and down and to the left and all
+that well then you kind of need to tie
+the buttons together so that each button
+knows uh where you need to press in
+order to get there however we don't
+really need this in our game because it
+just makes it look weird when we're
+using the mouse at something stays
+highlighted um and therefore what we
+want to do is we want to disable
+navigation so we can select both buttons
+and go under navigation and select none
+and that means that uh Unity won't do
+anything to try and uh create this
+functionality it means that you won't be
+able to use the arrow keys to change
+Keys uh change buttons but it also means
+that when we now hover over them with
+the mouse and click they go back to
+their previous state like they should uh
+so that's basically all you need to do
+there and it's much
+better good uh so that's kind of the
+look that I wanted to have for our menu
+and basically everything that I can
+think of that we need to do to it right
+now so let's delete the other platforms
+here uh and I think it's uh safe now to
+create a script that will handle our
+main menu so we can take our menu button
+our enemy hover and our alien
+spaceship
+uh I kind of want to rename this
+controller to
+alien I don't
+know to alien spaceship
+menu yeah so we don't confuse that if we
+want to add animation in the game so all
+of that goes under animation
+and uh we can now add a script here so
+let's just create a new mty game object
+and uh let's rename this
+to um
+menu Master menu manager we'll do that
+and reset that and drag it up here add a
+component called menu
+manager which is just going to have some
+very simple public functions reload all
+of this uh uh so we can remove system.
+Collections and we don't even need to
+have any UI references all we need to do
+is to have a public uh void which is
+going to be uh start
+gain and uh this is simply going to say
+application. load
+level uh and oh yeah this is where we uh
+now need to use the new scene manager so
+we can see how we did that I think it
+was inside of the uh game master
+um nope it U wasn't inside of the game
+master or was it destroy play remaining
+lives gm. endgame uh so when it ends the
+game it says our sets our UI active so
+let's just find our UI here so let go
+under our main
+level uh find our uh UI
+overlay here we probably had something
+over here a game over UI screen here
+that's what I was looking for so you can
+see here that it says scene manager.
+load scene and the scene it loads is the
+current active scene and then it just
+gets the build index because that's what
+uh load scene uses and of course just as
+we did with the game over UI we need to
+use Unity
+engine oh using Unity
+engine uh do scene management
+and now that will work so that will
+simply load the next uh scene if we go
+like this so it will take the index of
+the current scene and simply add one
+onto there meaning that it will load the
+next scene uh so that will be just fine
+you can also of course get a reference
+to the scene that we need to load um
+actually we should maybe do that I'm
+pretty sure that you can just drag in a
+scene as an uh as a variable now let's
+try and do that actually I think it's
+just scene like this and then uh we'll
+do um main level scene or scene to load
+or something we can just do scene to
+load
+um here and and of course make this a
+serialized field or a public serialized
+field and then in here we'll put the
+scene to
+load and then dot build
+index do do this work this would be
+awesome if it
+worked um so it's obsolete yeah okay
+that uh so let's go back into our main
+menu and find the canvas here and the
+um uh no the main
+menu and nothing is there okay so you
+might be able to do this um but not this
+easily it looks like what if we made
+this public just one wondering if it
+would work we could of course cast an
+object into this but that would kind of
+complicate things
+um it says something here it had a
+warning uh no that's in restarted blah
+blah blah okay nothing is for this all
+right uh we'll do it the other way that
+would just been uh really neat if you
+have a cool way to do that definitely uh
+show me other than casting an object
+into this stuff that would be
+yeah dangerous to do uh we'll have a
+public void
+um quit
+game which is simply going to say
+application.
+quit easy peasy and we'll uh debug.log
+game
+uh yeah we quit
+the
+game something like that and uh there
+start the game good so now inside of our
+UI elements we can find our quit button
+we can uh add an event onto here find
+the button there on click we have a
+reference to our menu manager in a
+special function called quate game and
+uh under do play again reference the
+menu menu manager function menu manager
+and then start
+game and I believe that's all we need to
+do especially if we just go under file
+build settings and then uh add open
+scenes so that's the main menu and we
+also need to drag in the main level and
+of course we need to make sure the main
+menu is at the top here with a index of
+zero so that's the first scene that
+loads and uh now when we hit play uh
+let's just maximize this in all of its
+glory and hope that it works we can see
+this guy hovering up and down and we
+have two buttons with awesome hover
+animations we can hit quit and it says
+we quit the game and we can hit play and
+it loads the new scene so that's really
+awesome if you wanted to have a cool
+transition from the main menu over to
+the uh game I suggest you check out my
+tutorial on fading in unity we can
+create this C fading between scenes by
+uh changing the opacity of a image
+object and just have one Central script
+that takes care of that so you can
+simply just tell it to fade and it will
+do so so um I definitely suggest you
+check that out it's also to be found on
+the unity website so uh that was
+basically all for this video I hope you
+enjoyed it and I'll see you in the next
+one

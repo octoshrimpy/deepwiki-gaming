@@ -1,0 +1,536 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 13 in how to create a 2d
+platform of course in today's video
+we're going to make some cool effects
+whenever our character
+respawns also I'm really sorry that I
+didn't upload a video last weekend but I
+attended dream hack which if you don't
+know is this huge digital Festival in
+Sweden uh it's really awesome and while
+I was there I also made a game with a
+good friend of mine which I hope to soon
+finish up so I can upload the full
+source code and all the assets and uh
+maybe even make a video about it and
+that's my phone going out there so but
+until then what we're going be going to
+be doing today is of course effects that
+means audio and a particle system also I
+will shortly tease that in the next
+platformer video we'll be doing enemies
+I just quickly Drew this in Photoshop
+and uh we're going to make him move
+around in the next one
+cool so as always I've opened up unity
+and what we're going to do here is we
+are going to first off make a particle
+prefab that we can instantiate whenever
+our uh player respawns so right now when
+we have a set up uh with a a GM object
+that hosts a game master script and if
+we open this up in myo develop you will
+see that we've put some debug.log
+statements in here saying that we should
+add a waiting for uh spawn sound and a
+uh spawn a particle prefab so actually
+all we need to do is add an instantiate
+statement in here so that's what we're
+going to do so first off let's create a
+variable where we can put in our
+um uh our particle prefab so let's write
+public
+transform and let's do uh
+spawn
+prefab and then down here all we want to
+write right above the debug.log
+statement is instantiate to spawn
+something and that takes in three
+arguments first the object which is
+going to be our spawn
+prefab next up a position which is just
+going to be spawn point. position
+remember we did all of this in the last
+tutorial and then a rotation and for
+that we can do spawn point. rotation or
+maybe the just Quan do identity which is
+just going to be 0 0 but I'm I'm going
+to do spawn point. rotation so we have
+the ability to uh rotate the spawn point
+and therefore also rotate the particles
+so now we can just remove our debug.log
+statement hit save and hit back into
+unity and you will see that we now have
+a variable that is currently empty that
+should be populated with a prefab so now
+we can go up under game object and hit
+particle system to create a new particle
+system let's reset the transform here so
+it's 0 0 0 and also in the rotation 0 0
+0 and uh if you disable 2D mode you will
+notice that this particle is system is
+three-dimensional but it should work
+just fine with our two-dimensional
+assets so what we can do with this is
+first off maybe change the shape of a
+mission because right now it's a cone
+pointing inwards and that doesn't make
+too much sense because we're making a 2d
+game so let's go under shape and instead
+of the cone shape let's just do we could
+do a sphere which would work just fine
+but I like whenever you're doing 2D
+games to make a hemisphere and then make
+sure it P points out towards the camera
+I just think that that makes
+uh logically more sense than a sphere
+because then it can be trickier to
+comprehend when are particles going
+inwards and outwards and all that so
+what we're going to do with this
+particle system in order to rotate it is
+not to just rotate on the X or the Y
+180° this will work in the scene but
+remember whenever we are then
+instantiating the prefab uh what will
+happen is we set a a certain rotation
+which is of of just going to be 0 0 0 so
+what we're going to do instead is we're
+going to make an empty game object and
+put this under the mty game object and
+then make the empty game object into the
+prefab and therefore we can rotate this
+just the way we want to so if that
+sounds complicated it's really not all
+we're going to do is hit control shift n
+or command shift n if you're on a Mac
+then rename this to let's do spawn
+particles
+and then we can drag the particle system
+onto there then let's reset the
+transform of the spawn particles and
+then again reset the transform of our
+particle system and now we can rotate
+our uh particle system 180° on the y or
+the X and what uh you will notice is
+that we when we now select the spawn
+particles they are still z0 Z and that's
+because our particle systems rotation is
+relative to its parent so that's really
+awesome so we can basically move this
+around and rotate it just the way we
+want to and we will uh and it will make
+sure that that's uh this rotation and
+this transform is relative to its
+parent cool so now we can go ahead and
+actually make this uh do something so
+first off let's just move this uh
+hemisphere in so just changing the
+radius to something like
+0.2 or actually I'm going to do one I
+just want this to be very small dot uh
+then we can move it up a bit so we can
+see it a bit
+better like this and um yeah that looks
+pretty cool you will notice that right
+now our emission is like continuous it's
+it's uh instantiating a certain amount
+of particles each frame uh and that is
+defined by the emission rate what I want
+to do instead is set that to zero and
+then Define a burst so let's just hit
+the plus sign here and you will see that
+our particle system now makes one single
+burst and then it just Loops that so but
+right now each burst has a duration of
+five and a lifetime of five so if we
+decrease the lifetime to something like
+two you will see that the particles only
+live for 2 seconds and then we might as
+well make make the duration to so it
+Loops as soon as the particles
+die something like
+this right now it's also spreading out
+quite a lot but I like the fact that it
+has this explosion feel to it so what we
+can go ahead and do is simply bump down
+uh or or leave the speed as is but then
+change the force over or the velocity
+over lifetime but I don't want it to uh
+be affected in a certain dire Direction
+I just want it to be damped down a bit
+so I want to select the limit velocity
+over lifetime so turn that on and you
+can see right now what it does but
+currently it's set to a fixed amount the
+speed is just set to one so what we can
+do is we can head over to the arrow on
+the right hand side here and we can
+select curve and this allows us down
+here to adjust the curve of the speed of
+the particles system over time so I'm
+just going to select one of the prefabs
+down here you can Al always right click
+to add a key and then just shape this
+just the way you want it to but instead
+I'm just going to select the one that uh
+increases over time or I'm sorry
+decreases over time because this is
+speed and you can see that it slows down
+as time
+goes but right now this effect is is
+quite a bit too much so let's change the
+damp amount down to something like maybe
+0.3 that's a bit too small uh too much
+still so let's do maybe
+0.2 or maybe even
+0.1 actually I like 0.1 quite a bit and
+we can also uh bump up the start Speed
+uh to make it even more explosive like
+something like eight and I think that
+looks pretty cool actually what I will
+also go ahead and do is give it just
+just a tiny bit of gravity we are in
+space but we at pretty low gravity so
+I'm just going to change the gravity
+multiplier here and just give it a tiny
+bit something like
+0.15 just so it drops down a bit maybe
+even
+0.2 I think that looks pretty cool uh
+next up you can see that at this stage
+the particles just disappear and then it
+Loops that's not particularly pretty
+so what we can do instead is we can make
+them Fade Out so in order to do this uh
+enable the color by or color over
+Lifetime and then we can expand this and
+you can see that it gives us a color but
+this is actually not a color this is a
+gradient and what this gradient editor
+allows us to do is first off we can
+change the color that our particle
+system has as time goes so we can maybe
+select the key down here at the bottom
+and make that black and you can see that
+now it fades from white to uh to Black
+um from uh as as time goes but I
+actually don't want to affect the color
+instead I want to affect the alpha and
+that's the keys up here so if we just
+select the uh Alpha key uh over to the
+right and then change the alpha to zero
+you can see that it starts fading out as
+soon as they appear That's maybe a bit
+too extreme so let's add in another key
+here just by pressing and then then
+let's bump that Alpha up to the maximum
+value so that we only have this slight
+fade out at the end I think that looks
+pretty cool what we can also do is
+shrink or grow these particles over
+lifetime so simply enable size over
+Lifetime and you will have another curve
+down here that you can adjust um let's
+try shrinking them a
+bit that looks pretty cool you we we can
+also try growing
+them that's also a pretty fun effect uh
+smoke for example often grows while
+something like Sparks will often just
+shrink I'm just going to shrink these
+but not too much that looks pretty cool
+next up we can adjust the amount of
+particles and that's done under the
+emission tab right here instead of 30
+let's maybe do 50 so we have this plenty
+amount of particles you will notice that
+right now these particles always emit in
+this beautiful um evenly distributed
+shape but instead we can go on the shape
+and check random Direction and this will
+just give us a bit more Randomness what
+we can also do Under the uh speed and
+lifetime uh parameters and you can do
+this with basically the all parameters
+is we can make it a tiny bit random just
+how quickly these spread so let's uh do
+the start speed for example let's uh
+click the tiny Arrow to change the start
+Speed and that's instead of a constant
+choose random between two constants so
+now we can see that it's set between 0
+and8 let's just do maybe uh six and
+n and you can see now that it has this
+more random feel to it we can uh add to
+it with the lifetime also so let's again
+do random between two constants and
+let's do
+0.7 whoops
+1.7 and
+2.3 you can see that they don't all Fade
+Out at the same time which looks just a
+bit cooler now let's do the same thing
+with the start size random between two
+constants and let's maybe do 0.7 and 1.
+three so now they also have different
+sizes cool so that's just a the basics
+of making such particle system next up
+let's change the color a bit um so I'll
+just quickly check how long we've been
+running
+here yeah we are coming up on quite some
+time already so uh let's move on a bit
+quickly here so in order to change the
+color we could just uh adjust the start
+color here and you can change it to
+whatever col color you would like but we
+can also change its material properties
+and even give it a texture right now it
+just has this dot texture which comes
+with the default particle but let's go
+ahead and create a uh custom material so
+go on Create and then material let's
+call this uh particle
+glow and then let's change the Shader to
+particles
+additive and again change it to uh one
+of the these particle textures um you
+can import some of them under the
+standard assets I've already imported
+the particles I think we used them
+earlier um but again go under import
+package and then the particles and it
+will give you a lot of of starting
+presets um you can also of course make
+your own or search for them on Google
+there are lots and lots of freeo use
+particle
+presets uh or textures I should say
+cool so let's find our material where
+did it go um the
+material am I
+blind um I'm pretty sure I made
+it just here particle glow there okay um
+so what we can do here is we can uh
+change the texture to maybe color flare
+let's try that um and then let's choose
+the particles system and now drag in the
+particle glow and you can see that they
+change their layout this is pretty
+sparkly maybe a tiny bit too much uh we
+can try with another one um maybe even
+the sty one wow that's that's pretty
+extreme we also have this steam blur um
+actually I actually might just go with
+the default particle but then play
+around with the tin color here to make
+it look a more like fire or we can do a
+a crazy color like
+purple um and I'm I'm I'm going through
+this pretty quickly because I just want
+to demonstrate the basic concepts but
+you should really just give yourself
+some time and play around with this
+because you're going to be needing it in
+a lot of different projects and it's
+really something that's that's good to
+to know uh in and out so you can create
+these awesome Graphics so I'm just going
+to go with this very um washed out uh
+glowy feel and uh now that we've made
+this prefab make sure to select the
+particle system and turn off looping
+looping is definitely not something you
+want whenever you be instantiating in
+particle system like this so now we can
+drag this onto the project panel to make
+a prefab and we can delete it from our
+scene then we can select our GM object
+and then drag in the spawn particles to
+the spawn prefab variable and now you
+can see that we filled it out hit apply
+on our GM uh object and when we hit play
+now and jump
+down and wait we can see that our uh
+particles are spawning though they
+aren't spawning in the right location so
+let's see what's going on here so we
+have our spawn point and let's change to
+the default Navigator here and it's set
+right here uh let's try try and drop our
+spawn particles into the scene and let's
+try and drop them onto the spawn point
+and set their position to the spawn
+points we can see that they are actually
+up here so that's because we've moved
+our particle system so let's just delete
+that nested prefabs are never a good
+idea make sure not to Nest your prefabs
+it it will just hurt you in the end so
+let's just drag the spawn particles
+inside of the scene here and then select
+the spawn the particles system and you
+can see that our transform is all kinds
+of wrong so simply reset that we can go
+into this scene and remove T 2D view I
+just want this to be facing the camera
+so let's rotate this
+180° and now it's much better so it was
+simply a problem with our uh prefabs
+being offset so now let's hit apply and
+that's a really cool way of doing it
+this way is is if that if you have some
+kind of kind of uh offset or if you want
+to make it offset for some reason you
+have full control over how it's
+positioned so now let's delete that
+again after hitting apply and we can hit
+play and when we jump down and wait for
+it to respawn you can see the particles
+spawning and then fading out and that's
+basically it you will notice though and
+this is not always an issue but it might
+be if you're making a larger game or if
+you're spawning lots of particles um a
+second like we did with our bullet Trail
+is that our spawn particles currently
+just stay in the scene you can't see
+them because the particles have faded
+out and currently have an alpha of zero
+but they are in our hierarchy so let's
+get rid of them so inside of monod
+develop what we want to do is we want to
+store a temporary reference to our spawn
+partic uh to our spawn particles prefab
+so in order to do this we simply type
+game
+object and it's standard naming
+convention in the unity forums to just
+call a short reference like this a clone
+because we are basically making a clone
+of our prefab so I'm just going to do
+that you could also just call this uh
+maybe spawn uh
+particles uh or spawn particles with u
+with non- capital letters of course uh
+or just SS whatever you want to do I'm
+just going to name these clone and then
+we want to cast this to make sure that
+we get it as a game object so simply
+type as a game object at the end and
+then we can do
+destroy and simply put in our clone and
+then maybe an offset time of let's do
+three seconds so should we change the
+prefabs uh so they uh it fades out
+longer or anything like that we have
+this error margin so now it will destroy
+after 3 seconds cool next next up we are
+quickly going to add a respa sound and
+that's going to be it for this video so
+uh what we're going to do is we're going
+to head in to our 2D assets pack which
+can be downloaded from bra.com also if
+you have any questions please head over
+to forum. bra.com where you can uh get
+your questions answered uh but again
+bra.com you can see the 2D platform re
+course right here simply click on that
+and click on download 2D assets and you
+they will be downloaded and uh
+everything inside of this pack uh or
+almost everything is free if not it's
+listed inside of the read me here uh but
+this that I'm going to be showing you
+now is definitely free and then go under
+audio and you can hear that I've added a
+respawn countdown so let's just have a
+quick listen to that respawning 3 2
+1 cool so now let's drag the respawn
+countdown into the unity
+scene there and we can see it appearing
+here and I've made sure to I cut this
+off so it begins respawning three whoa
+that was loud and ends uh right after
+just turning the volume a bit down here
+cool let's change this from a 3D sound
+to a 2d so disable 3D sound uh you could
+also Force this to Mono um don't
+recommend it I've made it as a stereo
+sound on purpose and uh let's just do
+the native wav V now let's hit apply and
+this is going to be just fine um if you
+want to be really good with your sounds
+you should look up the differences
+between load into memory and stream from
+disk I've covered it in other tutorials
+so I'm just going to ignore it for now
+uh there's plenty of documentation on
+all that and all of the audio uh system
+is basically going to be changing in
+unity uh five anyway which is awesome so
+okay let's add this onto our GM object
+just drag it on there and it's going to
+add an audio source with the respawn
+countdown and uh let's just uncheck play
+on
+awake actually I changed my mind uh even
+easier than this no let's do this yeah
+okay uh I know what to do so uncheck
+play on awake and make sure that it's
+not looping then let's put the volume at
+something like 0.5 so it's not going to
+blast us away and um what we want to do
+here is we want to trigger this sound
+from playing uh whenever the respawn
+countdown begins uh so if we open up
+mono develop you can see that we have
+this debug.log statement right before we
+wait the spawn delay amount of seconds
+so let's just have a look at how long
+our clip is it's currently uh I bet
+that's about 4 seconds so let's set the
+uh respawn delay to 4 seconds inside of
+unity just to begin with and we can
+always adjust it later and then what we
+want to do is instead of this debug. log
+statement we simply want to say
+audio.
+playay and we can can uh be explicit
+here but let's just uh leave the uh uh
+parameter let's not give it an argument
+and it will play the the audio Source
+right here so when we now hit play and
+jump down respawning 3 2
+1 and you can see that it counts down
+and then spawns us I'm just going to
+turn off Up the Volume here so you have
+a better chance of hearing it through
+the microphone and then I'm also going
+to tune the spawn delay that was just a
+bit too long so let's try 3.5 instead
+maybe oh I noticed that our spawn delay
+has been set as an integer let's change
+that to a float because it's just
+annoying um and I think that wait 4
+seconds will take a float anything else
+would be weird y that's all we needed to
+do so let's try uh
+3.5 now and let's hit
+play and jump down respawning 3 2
+1 and that was actually perfect so a
+spawn delay of 3.5 should work and it
+sounds awesome with the sound and we
+have the
+effect made it all into one video so
+thanks again for watching I hope you
+enjoyed this video again next time we're
+going to be taking a look at making some
+enemies which is going to be great I'm
+looking forward to it uh it's probably
+the most requested topic and yes I am
+going to cover it next time so again
+thanks for watching and I'll see you in
+the next video

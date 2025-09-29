@@ -1,0 +1,492 @@
+a while back a long while back at this
+point
+i did a video on win states it was one
+of those barely researched but
+nevertheless theory heavy videos that
+had me inventing game design terms and
+vocabulary from thin air because
+hey who else is going to do it someone
+who isn't a 26 year old white guy with
+no experience in game development or
+academia
+i got this in the video i mentioned what
+i called at the time
+boolean win states which i define as a
+win state or
+fail state for that matter that could
+either be true or false
+you reach it or you don't this was in
+opposition to what i proposed were more
+complicated and ambiguous when in fail
+states
+like high score rankings that aren't
+absolute wins or absolute losses
+or the way a game can imply a game state
+is desirable through metaphor
+like collecting coins or other items
+that don't really do anything in the
+system
+and while looking at the way games ask
+players to push game systems towards or
+away from certain states is interesting
+and there's a lot of edge cases we could
+talk about that pose all sorts of
+engaging questions
+most games focus on that standard
+win-loss approach
+complete the story or collect the most
+points or be the last ones standing by
+the end of the match and you win
+lose all your health or let the timer
+run out or fail your objective
+and you lose try again i'll send you
+back as often as it takes
+and lately i've been thinking a lot
+about how these win states make it
+difficult for games to engage with the
+real world
+or more specifically how this rigid
+model of wins and losses fails to
+represent life
+because life is messy and
+ugly and complicated games like sith
+deal in absolutes you win or you lose
+you make progress in the story or you
+die and have to start over
+you get more points than the other team
+and are victorious or you're a
+loser more often than not the things you
+do in games get chalked up to either an
+achievement worth celebrating
+or a failure to be ashamed of games with
+win states
+suck at dealing with mediocrity
+disappointment
+an unexpected twist or even just an
+outcome more complicated than
+good or bad it's why the only real
+subversion of the form is
+what if the good thing were a bad
+thing but life isn't that simple most of
+the things we do are just
+the things we do shopping for groceries
+isn't a win
+and getting some cavities filled at the
+dentist isn't a loss
+trying to look at them in that light
+sort of imposes a framework of value
+judgments that
+simply shouldn't be there and that goes
+for the things you create as well
+for example with the benefit of almost a
+decade of hindsight on that video
+i realized i should have called them
+binary win states not
+boolean win states because boolean as an
+adjective
+means relating to logical algebra like
+using ands and ors
+logical math to determine if a thing is
+true and binary means
+dealing with just two things and this is
+why you do not let youtubers invent game
+design terms
+and combined with the fact that i did no
+real research for that old video and can
+cite no sources
+does this mean that that video was kind
+of a failure
+in being actively flawed or even simply
+imperfect
+does it need to be scrubbed away and
+counted as a loss in my ledger
+or is there value in ideas expressed
+even awkwardly or incorrectly
+is it enough to get people thinking
+about games and how win states and lost
+states impact play
+even outside of its value as a video to
+be consumed by an audience
+is its existence validated as a stepping
+stone in my own growth as a video editor
+critic
+whatever the answer i think is both
+it is an old video made by a kid who
+didn't know what he was doing
+with terrible production values and it
+gets a lot wrong
+but it also may have sparked some
+interesting conversations between
+friends about how games are designed
+and it helped me become better at this
+whole
+whatever this thing is i do it's not a
+terrible failure and it's not some
+unassailable triumph
+it's a thing i did
+almost a decade ago
+sometime in june of 2011 i uploaded a
+grainy video of myself yelling into a
+webcam about deus ex invisible war of
+all things
+to the now defunct video service blip.tv
+i don't know the exact day in june
+because that website and all of its
+records were lost after they were sold
+to maker
+and then makers sold to disney and the
+whole thing was shut down because
+disney remains bad at interactive media
+but the point is 10 years ago in june i
+started doing errand signal
+and i've kind of had this date hanging
+over me for a while now
+it's loomed off in the distance for
+months do i do a celebration video
+a q a do i just let it pass quietly
+and now that it's here i'm not sure how
+to process it
+so i'll do what i always do over analyze
+my response to the thing
+then turn those thoughts into hashtag
+content because the internet has killed
+my ability to process my emotions
+without having the experience validated
+by an audience
+this anniversary has been so imposing to
+me because
+10 years is a long time i've been doing
+this show longer than i was a college
+student
+and a high school student combined i've
+been doing the show longer than i've
+been married
+since 2011 i've had three different day
+jobs had to say goodbye to three dogs
+and changed addresses twice i did a
+video early in my career where i said
+i'd never really experienced depression
+and then i got depressed i mentioned in
+a video how no one i knew had ever had
+cancer and then that summer
+my mom got cancer my life has changed
+repeatedly
+and profoundly over the past 10 years
+but this
+this show this one thing has been a
+constant
+and if i'm being completely honest it
+really hasn't gone the way i thought it
+would
+like i'm a childless 36 year old who
+makes youtube videos about video games
+in his spare time
+with each passing year that starts to
+feel a little less like
+cool hobby my guy and a little more oh
+that's that's sad especially if you step
+back and look at other youtube channels
+that have recently celebrated 10 years
+like red lighter media and game theory
+and more
+that support multiple full-time creators
+across millions of subscribers and views
+and
+i'm back here struggling to make one
+video a month and recently failing at
+that
+but hey socialblade says i'll hit 200k
+around october of 2023 so
+stay tuned for that q a special now
+they're going to be people that say this
+video is just complaining about a lack
+of subscribers or whatever but they're
+going to say that no matter what so
+screw them
+that's not really what i'm here to talk
+about i cherish every subscriber and
+every random viewer this channel has
+and the fact that anyone would watch any
+of my nonsense rambling is humbling i
+am an idiot who fails to enunciate his
+words half the time
+and the fact that you put up with me is
+incredibly gracious on your part
+when i say the channel hasn't gone the
+way i thought it would i mean that when
+i started it 10 years ago as a naive 26
+year old kid
+i really believed i could do the youtube
+thing full time at some point in the
+future
+you know put in my dues invest in
+production values learn new skills like
+after effects
+buy a better mic setup get better at
+snappy editing and over time improve my
+writing and delivery
+and in five or maybe 10 years i'd be
+living the dream doing this full time
+it was some real if you build it they
+will come thinking
+and obviously for a variety of reasons
+too long to get into now that clearly
+didn't happen
+but despite that there's still a part of
+me that keeps thinking this is the
+before
+part of the show's history where i'm
+putting in my dues and at some point a
+critical mass will kick in
+or a video will randomly go viral and
+i'll finally get there
+i'll arrive i'll have validation and the
+ability to work on this show full time
+and my output will spike in volume and
+in quality and it'll get even better and
+it won't be just some weird hobby i do
+it'll be my job and i'll have a peer
+group of video creators who respect and
+know my work just as i respect and know
+theirs and i just got to keep hustling
+until that day arrives
+and and and and it's taken me a decade
+to realize it but that's
+not gonna happen at this point i'm
+almost certainly never going to be able
+to go full time with aaron signal
+it's just not feasible the content i
+produce and the rate at which i produce
+it don't jive with youtube's algorithms
+and honestly there's not as big an
+audience as you might think for games
+criticism especially of
+smaller games and that is why the 10
+year anniversary has bothered me so much
+as it's grown ever closer it's not that
+i'm afraid of getting old or the show
+aging or the world changing
+around me it's that i have to kind of
+face the fact that this is
+not some hypothetical before time where
+i train to be the video essayists i will
+eventually become
+this is it this is aaron signal
+we're 10 years in now the show is not
+waiting to bloom
+there is no next part where content
+production ramps up and everything gets
+taken to the next level
+there is no job or community or
+validation waiting for me on the other
+side of
+some hypothetical horizon and to bring
+this back to the original point of the
+video
+that realization makes it hard not to
+feel like i failed
+i had a goal an objective and i failed
+to achieve it
+in games that's a fail state i lost
+and it's been hard to reckon with that
+this feeling that the show isn't what it
+should be by now
+and therefore it's bad or a failure but
+the point of this video isn't to
+whine about failure the point is to talk
+about how viewing things in your life
+especially these sort of big
+multi-faceted projects in terms of
+failure and success
+is itself fundamentally kind of messed
+up if i was right about one thing in my
+old win states video it's this
+the power of win states is the power to
+shape player interaction with the system
+and drive them in specific directions
+you want to see the player go
+but this place shaping ability comes at
+a cost win states are so powerful when
+it comes to driving player motivation
+that any and all mechanics tend to be
+viewed through that lens
+so tertiary and optional stuff becomes
+at best a distraction and at worst a
+detrimental activity that has no value
+goals win states whatever you want to
+call them are a double-edged
+sword on one hand they can provide
+motivation something to strive for
+a direction to orient your making around
+a vision you can pull strength from in
+weaker moments
+or inspire you to continue when all
+seems lost they can be incredibly useful
+in getting you to push yourself
+to demand more and better from the
+things you do far be it for me to say
+that people having goals they set for
+themselves are a bad thing
+but just as easily they can twist the
+way you think about every aspect of the
+things you do
+in terms of whether it pushes you
+towards or away from some imagined
+future
+you moving in ways that lead
+to dying with you
+and they can dominate the way you look
+at things that are far more complicated
+than a simple success or failure
+while insisting you apply that lens to
+them and i think
+i think my desire for this show to be
+the thing it's never gonna be
+has blinded me to what it is for one
+it's utterly my own
+i am not at the whims of sponsors or
+even my audience really
+jim sterling for example has oft
+lamented that they need to go negative
+in their coverage
+because that's what sells the rare
+positive episode is an indulgence
+because people flock to sardonic
+negativity
+in a way they don't do effusive praise
+but because this isn't my job i can
+cover what i want how i want
+viewership be damned if i want a show
+that is a ton of positive things said
+about a bunch of obscure janky indie
+games
+i can do that without worrying i'm
+taking a hit to my income if i want to
+spend a whole 20 minute episode breaking
+down the themes and ideas of one weird
+game few people have even heard of
+i can do that too if i want to say
+popular thing bad i could do that
+i'm not driven by what's gonna hit i'm
+driven by what interests me what i'm
+passionate about
+and that's a freedom that not a lot of
+people doing this stuff professionally
+can really say
+and maybe i could even start exercising
+that power to do whatever i want
+more i've been trapped in this box of
+game analysis for so long
+hoping desperately to make this whole
+channel work with that branding
+but i'd love to be able to talk about
+movies or books or theme parks or maybe
+branch out into shorter experimental
+videos
+did you know i released a riff of a
+universal studios promotional video to
+my patrons this month
+it's cringy and bad because it's
+something new i've never done before and
+i'm not good at it yet
+and i'm terrified to release it publicly
+but maybe i should maybe that's how you
+grow
+i also don't have to worry about burnout
+the way other creators do i'm not
+obligated to feed the black hole of the
+algorithm that hungers ever more for
+content
+you may have noticed that the past few
+months have been a little spartan in
+terms of videos
+that's because i've been working on a
+lot of stuff but not able to release any
+of it yet
+and also just working on myself for
+obvious reasons and it's a major
+accomplishment just to stick to
+something this long
+the act of enduring itself gives the
+show meaning
+and it's given me so so much in return
+thanks to the show i got invited to fly
+out to sweden for the gotland games
+conference and give a speech about how
+the platforms we operate games on
+shape the forms they take it was a
+really cool experience i'm super
+grateful for and i'd never have gotten
+to do that without this weird little
+youtube show i do
+without the show i wouldn't have met my
+friends at the spoiler warning crew and
+by proxy about two-thirds of my online
+social circle
+a lot of people i respect have seen my
+work from game academics to game
+creators to fellow critics and video
+producers
+and i've heard from at least a few
+people that said i helped inspire them
+to get into game development
+game studies or video production and i
+genuinely sincerely think that that's
+amazing
+that there are any creators of any kind
+or size out there working
+even in part because i made a silly
+internet show about my inner thoughts on
+video games
+is utterly humbling and i am grateful to
+have been a small part in some people's
+lives
+my point is i don't think errant signal
+is a failure just because it didn't turn
+into this thing i envisioned as a naive
+26 year old kid who
+had stars in his eyes and honestly to
+keep pace with current trends going full
+time at this point
+probably means moving my 36 year old ass
+my wife and my dogs into a hype house
+with some 18 year old tic toc stars
+which would be hilarious but i don't
+really want that what i want now is to
+keep this thing going
+but not necessarily growing i want it to
+be what it's going to be
+whatever that is i'm sick of worrying
+about success that likely will never
+come
+and if there's a general lesson to be
+learned in this meandering naval gazing
+10 year anniversary video it's this
+goals and win states can be powerful
+motivators
+and can push us to do great things but
+games treat win states as absolutes
+because they're formal systems that
+struggle with subjectivity and nuance
+and train us to do the same and
+sometimes it's worth stepping back and
+reevaluating whether the goal you're
+chasing is viable or
+even something you still want especially
+if chasing it has caused you to overlook
+the richness of a thing that's
+right in front of you this show has
+weathered 10
+long years good times bad times and in
+between
+here's to another decade of
+self-deprecation toiling and relative
+obscurity
+video game criticism and maybe some
+other weird fun stuff too
+thank you to anyone who has watched any
+of this over the past decade
+and here's to the next 10 years there's
+plenty more where this came from
+unfortunately or not
+you

@@ -1,0 +1,529 @@
+This video is brought to you by our own
+Meta. Thank you so much for donating. If
+you want to support Brachie yourself,
+you can go to
+patreon.com/brachies. Thanks for tuning
+in at
+brackchies. Hello everyone and welcome
+to this video on creating a tower
+defense game in Unity. Today we'll be
+adding currency to the game along with a
+cost for each turret so we can't just
+build them infinitely. We'll also be
+tidying up how we um build turrets in
+the build manager and how that is
+connected to each individual node. So,
+we'll make it a bit safer and definitely
+easier to use. So, without further ado,
+let's just jump right into it. As you
+can see, I'm here in Unity and what I
+really want to begin with is our shop.
+So, over under canvas and then shop, we
+can see that we have the shop script
+that the two buttons are linked to and
+they just called uh call purchase
+standard turret and purchase missile
+launcher on that shop script. So, let's
+double click that to open it up in
+Visual Studio. And here we can see what
+is actually happening. All we really do
+is we call set tart to build on the
+build manager and then we pass in some
+prefab that is actually also sitting on
+the build manager. I think we should go
+ahead and clean this up quite a bit
+because instead of uh setting the turret
+to build using some prefab that is
+located under the build manager. What I
+thought that we would do is create a
+separate class that has u called
+something like um turret um blueprint
+where we would have a prefab and then a
+cost. Uh and then what we will do is we
+will simply set that on the build
+manager so that the build manager can
+then be responsible for uh subtracting
+that cost in our amount of money and uh
+actually building it using the prefab.
+So, let's just go ahead and create this
+class right away. And this is just going
+to be a C script. And we'll call this
+turret
+blueprint down here. And let's double
+click on that to open it up. And just
+reload all here. And let's try that one
+more time. There we go. And we don't
+want this to be a MonoBehavior because
+we don't want it to be a component in
+Unity. We won't want to need to attach
+this to any game object. But we
+definitely do want to be able to uh see
+the fields here inside of the inspector.
+So therefore, we are going to go ahead
+and mark this as
+system.izable. And I will show you why
+we need to mark this in a second. All
+this really means is that Unity will go
+ahead and save and load the values
+inside of this class for us. Uh and that
+means that they are visible uh in the
+inspector and therefore we can edit
+them. So let's just go ahead and create
+a public uh variable here. And this is
+going to be a game object. And this is
+going to be the prefab of this turret.
+And then we'll also have a public
+integer uh storing the course uh the
+cost of this turret. And we can
+definitely add more things in here, but
+for now we'll just add these two values.
+Then what we can do inside of our shop
+is that we can now create a
+public variable. And as the type, we'll
+now put in turret blueprint. So, we just
+created a class here that we are now
+using as the type. And uh this is going
+to be our standard
+turret. And we'll also have a public
+turret blueprint for our missile
+launcher. There we go. And uh you can
+see that if I save this now and then uh
+head into Unity here and select our
+shop, we now have a standard turret. If
+we open that up, we have a prefab where
+of course we need to drag our uh
+standard turret prefab and a cost that
+we can just go ahead and set to
+something like 100. And we also have a
+missile launcher and we need to drag
+that in as well. But I will just quickly
+show you what happens if I remove this
+system. Well, that means that Unity
+won't know how to serialize the data.
+meaning they it won't know how to save
+the data and therefore it doesn't know
+how to show it in the inspector either.
+So it doesn't show up there. So
+therefore we need to uh every time we
+create a class that we want to uh show
+up in the inspector um with multiple
+fields we need to mark it as systems
+serializable. Uh so we can see that it's
+it's back here and we lost the
+information here. So, we're going to set
+the cost of the first one to 100, the
+second one to maybe um 250, and then
+we'll drag in the two prefabs here, the
+standard turret and our missile
+launcher. There we go. Cool. And now we
+can go ahead and use utilize the fact
+that we have these two blueprints. So,
+instead of uh calling everything on the
+build manager here, we can simply go
+ahead and remove all of this and maybe
+rename it a bit as well. So instead of
+having this um uh the name of this
+method be purchase standard turret,
+we'll have it be select standard turret
+instead because the transaction only
+happens when we actually place on the
+turret and therefore we aren't
+subtracting any money yet. So let's just
+call this the select standard turret and
+select missile launcher. And then we can
+go ahead and rename this as well. So,
+we'll rename this to select um turret to
+build. Turret to build. And we'll do the
+same down here. And we can go ahead and
+now remove these two. And then instead,
+let's pass in let's pass in the standard
+turret and the missile launcher. So now
+we need to go into our build manager, of
+course, and allow ourselves to do this.
+But you can see how this makes sense. we
+have a a method that just tells the
+build manager to select the turret that
+we have up here. So now we can find our
+build
+manager and we can go down here and
+instead of having this set turret to
+build here, we'll create an entirely new
+function and this will of course say
+public void and we'll call it select
+turret to
+build and it's going to take in a turret
+blueprint which is just going to be the
+turret here. You could also call that
+turret blueprint if you want. And then
+our turret to build currently has the
+type of game object. Let's go ahead and
+change that to a turret blueprint as
+well. So that is as well aware of both
+the prefab and the cost. And so now we
+can just say turret to
+build equals the turret blueprint that
+was passed in uh to this select turret
+build function. Cool. So that will
+change that correctly. And now what we
+can do is we can go ahead and have a
+look at how we actually purchase or
+actually place down these turrets. So if
+we go into our node script and remember
+this sits on every single node uh that
+um and a node means a buildable place
+means a a platform that we can build
+something on top of. You can see here
+that um if we get a mouse down, it's
+going to uh get the turret to build and
+it's going to build it right in here.
+And I thought it would be a lot cleaner
+to have the build manager actually do
+the building of the turret. So let's
+separate this code out and let's do that
+by first getting rid of the get turret
+to build method. So inside of our build
+manager here um what we are going to do
+is we're simply going to remove this
+method entirely and we still need a some
+kind of way to check if we have a turret
+selected. So previously we would say if
+build manager get turret to build was
+equal to null then we didn't want to
+highlight on the um the node when
+hovering over it and we didn't want to
+be able to build anything of course
+because we can't build null. Uh but
+instead what we'll do is we'll go into
+the build manager here and create a
+nifty little uh or use a nifty little
+trick here where we uh type in public
+and then we're going to do
+bull can
+build like that and then we open up and
+close these um curly brackets. we we
+type in get return and then we do uh
+turret to build is not equal to null and
+then remember to close that off with a
+semicolon. So this syntax might be
+really new to you or it might just be
+trivial. I will try and explain what
+we're doing here. This is called a
+property and it's called a property
+because we only allow it to actually get
+something. We only allow ourselves to
+get something from this variable. this
+variable can never be set and it's
+pretty much the equivalent of writing a
+small function that will just check if
+tart to build is equal to null and then
+or is not equal to null and then return
+the result. So what we're really doing
+is we are saying that we want a public
+bull variable called can build and when
+we try to use that say if we can build
+then it's simply going to check if to
+build is not equal to null and if it
+isn't equal to no it's going to return
+true so we can't build and else it's
+going to return false so we can't build.
+So that is the idea with this uh
+property. Uh but you could also make
+this as a function as well. So in here
+we can now just write if build manager
+can build. And it was that easy. So this
+that just makes more sense syntax- wise.
+And we're going to go ahead and do the
+same thing up here. So build
+manager.can build. And then we will
+return if we can't. So let's just put an
+exclamation mark in front of those two.
+Of course, if we can build, we want to
+proceed uh down
+here. All right. So I think we are
+getting there slowly. So now we can take
+all of this code here and let's move
+that into the build manager. So let's
+instead make a function on the build
+manager called something like u build
+turret uh let's just say build turret on
+and then we'll pass in this node. So if
+we go into our build manager here, let's
+create a function and this is going to
+be a public void build turret on. And
+the reason why I'm saying on is we want
+to build it on a particular node and
+we'll have that passed in as an argument
+here. So we'll have the node passed in.
+And what we can do here actually I'll
+just write all of this code here once
+again so we make sure we don't you make
+any errors. So we want to instantiate
+our turret to build prefab. So that's
+the current turret that we have
+selected. We want it to be instantiated
+at
+node.transform.position. So the node
+that we have specified this is where we
+want to build the turret. We want to use
+that the position of that
+node and we want to add onto that node
+dot um and it's I think it's offset
+position offset. There we go. So we want
+to add that value onto that or we could
+simply go into the node here and create
+a little helper function uh which I
+definitely think that we should do. And
+this is just going to be a public um
+vector 3. And uh we'll call this uh get
+built
+position. And this is just going to
+return
+transform.position plus our position
+offset. So now in here instead of doing
+all of this, we can simply say node.get
+build position. There we
+go. And finally we want a rotation. And
+we're just going to use quturnian
+identity. So we won't rotate it at all.
+And what we can now do is we can do game
+object and store this in a temporary
+variable. We'll just call that one
+turret. And we'll cast it as a game
+object as well. Remember we've done this
+before. We've cast it into a game object
+and called it turret. And now we can
+simply say
+node.turret except we need to go into
+the node here and we need to change this
+to public. And this actually makes a lot
+of sense for us because you might want
+to have some nodes with a turret already
+placed when you start the game. In some
+levels, you might want to restrict the
+user or help the user depending on what
+you choose to uh have built on top of
+that turret. So, what we'll do in here
+is we'll uh just mark this and just put
+a disclaimer here inside of the um
+editor uh that we will uh just saying
+optional. So, this is just an optional
+parameter. And that just means that if
+we go into Unity now,
+uh,
+and I think we might have to just wait
+until we, uh, finish it all here. So,
+we'll just wait a second here. So, we'll
+say
+node.turret. We are now able to do that
+equals the turret that we just built.
+And I believe that is all. So, now we
+are actually ready to do some currency.
+But let's just see if this is working.
+So, we should see this error disappear
+here. And now if we select uh if we
+select a node here, you will see that we
+are able to optionally put a turret in
+here. So it's it just says optional. And
+that is really the only function that
+this has here. The header only displays
+a bit of text here in the editor to help
+ourselves. Uh but it is definitely
+usable. Uh especially because if you
+just see this game object and you
+haven't put optional here, it looks
+scary. It looks like something should
+definitely be there. Cool. So, uh,
+everything should be working now and we
+should hit play and we should be able to
+select a turret. Except we can't. And
+that's because we've lost the connection
+of these buttons. So, we need to select
+standard turret item and we need to go
+shop and then instead of purchase
+standard turret, it is now uh select
+standard turret and the missile launcher
+as well. So, we'll go shop and then
+select missile launcher. Cool. So, now
+we should be able to hit play and select
+the turret and place it around and do
+the same with the missile launcher.
+Okay, so that's awesome. And if we go
+into the code here, I just want to walk
+you through what is happening. So,
+inside of our shop, we uh these methods
+are called when we click something and
+they call a method on the build manager
+called select turret to build and then
+we pass in the turret that we want to
+build. in our case either the standard
+turret or the missile launcher which are
+defined by these turret blueprints which
+is basically just a prefab and a cost
+and then we uh go into the build manager
+here. So this is the function that is
+called and it just sets the turret to
+build here which is a private variable a
+private turret blueprint equal to that
+turret that we passed in. And then later
+when we want to actually build it when
+we want to place it uh that happens on
+the node whenever we click the node it's
+going to say if everything is of okay of
+course if we can build and all that then
+it's going to call build turret on that
+node on the build manager. So it just
+passes itself onto the build manager
+that then builds the turret turret to
+build on top of that node with the
+correct position and all of that. And
+make sure to set node.turret equal to
+that turret. So the node itself is aware
+of what turret is on top of it. And if
+we go in here and hit play and uh I will
+show this here and I will just hit
+escape here and find a node here. Let's
+just find uh let's say use the third one
+from the left here. If we go and place a
+note or a turret on top of that, you can
+see that the optional turret here now
+says standard turret. And that is if we
+click on it, a reference to that
+specific turret here. So it's a
+reference to that turret that we can
+then um do stuff with such as maybe sell
+at a later point or upgrade or whatever
+you really want to do
+there. Cool. So I believe that that was
+uh all of the changes to how we do this
+stuff that we needed to make. And now
+it's really really easy to add the
+actual currency in here. So, uh, now we
+can just go on our game master here and
+add a component. Uh, you could put it
+under the build manager. You could make
+a separate one called currency. I think
+I'm going to go ahead and make one
+called maybe player stats. And then
+we'll have stuff like currency in there,
+the money, of course. And we'll have u
+maybe the remaining lives left that the
+player has. And uh, you can keep track
+of other stuff as well. the amount of
+damage the player has done. If you want
+the player to have a level or um a a
+base that you could upgrade or whatever
+related to the player, any statistics
+here, we're going to put them in
+here. And uh now we can simply go public
+um static int and this is going to be
+our money. And then we'll go public uh
+integer and this is going to be our
+start money. And again remember we make
+this a public integer uh because we want
+to edit this inside of the inspector and
+we make this a public static integer
+because we want to uh this to be
+accessible u with using only the player
+stats type without requiring an instance
+or a reference to any particular object
+in the scene. So public instart money we
+we'll just default that to something
+crazy like 400. We'll be able to afford
+a lot of turrets. And then we'll create
+a start method here. And when we start
+the game, we just want to set money
+equal to start uh start
+money. And you might now say, why don't
+we just set money up here equal to 400
+and then remove all of the other stuff.
+And the reason why is that static
+variables will carry on from one scene
+to another. So if you were to reload the
+uh scene and use that as a way to reset
+the game, money would the amount of
+money that we have would carry over. And
+so if the player is broke, he will start
+off with no money left. So that is kind
+of important to do. Cool. So now we can
+uh set that in here. We have the start
+money in here. And that also makes it
+very easy to edit inside of the
+inspector doing it this way. And then
+we'll find our uh build manager. And
+under the build turret on what we want
+to do here is we want to now check if
+player
+stats do money is greater or is less
+than
+um turret to build cost. So if we don't
+have enough money, what we want to do is
+we will simply want to return. And then
+we might display something on the screen
+at a later point. But for now, we'll
+just say uh not enough uh money or not
+enough gold, whatever you want to call
+it. Let's just say not enough money to
+build
+that. Uh cool. And if we do have enough
+money, we're just going to proceed down
+here. And in that case, we want to say
+player stats.m money minus equals turret
+tobuild dot cost so that we remember to
+subtract the cost of our turret from our
+money amount. And what we will do here
+is we just want to say
+debug.log money uh
+turret build
+um money left and just display our
+amount of money that we have left. So,
+we're just going to go player stats.m
+money. At a later point, maybe already
+in the next video, we are definitely
+going to display our uh amount of
+currency uh on the screen, but I have
+some different UI changes that I want to
+make. So, I think I'm going to pack all
+of them into one video. I have some
+really cool ideas about how we can
+overlay the text here and make things
+look a bit better. And we might also
+want a price tag for the turrets down
+here as well. So, if we now go in here
+and hit play, you can see we can't do
+anything until we click a turret here.
+And we're going to purchase it. And it
+says turret built, money left 300. And
+that is correct. 400 minus 100 is 300.
+And if we now build a a missile launcher
+here, you can see missile launcher
+selected. Turret built, money left 50.
+And now we can't actually go ahead and
+place anything because it says not
+enough money to build that. And one
+really really cool thing that we could
+add at a later point is so that when you
+select a turret and hover over u one of
+these um uh nodes here that it might
+show um the turret that we want to build
+and maybe make that turret red if um if
+we don't have enough money to build it
+or something like that. At least change
+the color of our hover over or um yeah,
+you get the idea. So that is definitely
+something that could be added in and
+something that you might experiment uh
+with on your own and uh until the next
+video you can of course go ahead and add
+the currency on the UI here just as we
+did with our timer up here. It shouldn't
+be very different. So that was basically
+all I wanted to show you in this video.
+I thought it's really exciting and um in
+the next one again I hope to do some UI.
+So without further ado, thanks for
+watching and I will see you in the next
+video. Thank you so much to all of the
+awesome Patreon supporters who donated
+in August. And a special thanks to Aaron
+Meta, Robert Rose, James Calhound, Vixen
+P, and Andrew K.

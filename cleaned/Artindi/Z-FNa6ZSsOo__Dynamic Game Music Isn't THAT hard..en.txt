@@ -1,0 +1,106 @@
+for many games out there especially in
+the games and especially level based
+games the music is relatively easy just
+make a song and slap it on repeat then
+if you want to be extra cool depending
+on the type of level play different
+types of music for example a calm Puzzle
+level could have a very chill relaxing
+song and a boss fight level would have
+something much more dramatic and
+energetic other types of games have more
+Dynamic soundtracks that React to what
+the player chooses to do especially open
+world games like in Skyrim you can
+always tell there's a dragon fight
+coming up because the battle music
+starts playing
+or any game where the action just isn't
+predictable a good example of this is
+Dota 2 or other mobas the music is
+relatively chill till the fight breaks
+out I suspect the game detects if
+multiple players take a high amount of
+damage from other players and if so then
+battle music starts playing for my game
+I felt like I had a somewhat unique
+situation where the player's proximity
+to the void Titan would determine the
+excitement in the music if you are far
+ahead just Gathering resources the music
+should be calm but if you are about to
+be run over the music should be a little
+bit more dramatic help me help so I
+needed a dynamic sound check that could
+smoothly transition between calm and
+exciting frequently back and forth and
+still sound good first of all I needed
+to learn how to use some more advanced
+music software
+I was going to hire someone to make the
+music for my game mostly because I just
+didn't want to take the time to learn
+new software I mean I know how to write
+music and stuff it's just the task of
+learning the ins and outs of a music
+editor just seems so daunting but don't
+let that hold you back like it did me
+because I eventually gave in and learned
+lmms and it is a lot easier to learn
+than expected and it's free so yeah
+anyway After figuring that out I got to
+work writing some music I wanted to give
+my game a recognizable main theme song
+or Melody Star Wars does so why couldn't
+I I came up with this tune
+foreign
+than that but you get the idea I wanted
+this theme to have many variations in
+most of the music and I even included it
+in the trailer of the game
+next I spent about a month and a half
+writing 40 songs based on this theme I
+first wrote 10 songs then for each of
+these I wrote a com version
+foreign
+middle intensity version
+and a high octane version
+I wrote each set of three to have the
+same progression and the same length
+this was important for the next part
+where I uploaded the songs into Godot
+and made it so that each set of three
+would be played simultaneously and wrote
+some code that could adjust the volume
+of each depending on the distance the
+player is from the void type here you
+can see I made some like really high
+quality debugging UI that displays the
+volume of each of the three tracks the
+idea is if you are far enough ahead of
+the Void Titan the commas track plays
+then as the distance closes the middle
+track starts and the calm Fades away
+the void Titan is right on top of you
+the Epic track fades in and the
+mid-track Fades out
+all of this can happen in Reverse
+resulting in a song that seems to write
+itself and magically matches the
+unpredictable intensity of the game once
+I got it all set up and tested it really
+seemed to work great each song felt
+really good
+thank you
+whatever game you're working on doing
+something like this isn't a bad way to
+set up a dynamic soundtrack it takes a
+bit of work but I think it's worth it in
+the end so thanks for watching and if
+you want void Titan is available to
+wishlist on Steam even if you don't plan
+on buying the game I would sure
+appreciate the wish list as it really
+helps the algorithm get my game noticed
+but thanks again for watching and have a
+beautiful day

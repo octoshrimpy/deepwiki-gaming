@@ -1,0 +1,489 @@
+- It all started with a tweet.
+I was sitting in our office,
+just about to finish up work for the day,
+when my brain whispered an
+oh so familiar question.
+"I wonder what's happening on Twitter?"
+Now, perhaps if Silicon Valley
+hadn't spent the last decade
+carefully sinking its claws
+into the most compulsive
+parts of my personality,
+I could have fended off such a thought.
+Perhaps then I wouldn't
+have seen what I saw.
+Perhaps then it wouldn't be me
+who was burdened with this responsibility.
+I don't wanna be the one who
+tears down a myth, a legend,
+but here we are.
+It was 4:41 p.m. on
+the 18th of June, 2019,
+when Kevin Schultz, the marketing
+manager for Firaxis Games,
+that's the studio best
+known for the "XCOM"
+and "Civilization" series,
+tweeted the following.
+"In a couple of hours,
+"I'll be on my way to
+China for a few weeks.
+"Before I go dark online,
+"let me leave you with one question...
+"What if the widely
+shared and reported story
+"about Gandhi's love for nukes
+"in the original 'Civilization'
+"being caused by a bug is totally false?"
+Some people just wanna watch
+the world burn, don't they?
+And I'm not talking about
+Nuclear Gandhi in this case,
+to cast doubt upon something as well-known
+and as well-loved as this,
+how dare you, Kevin Schultz?
+The shame of it.
+There are a few video game bugs
+more infamous than this one,
+but if you hadn't heard it,
+here's how the story goes.
+In the original "Civilization,"
+each nation is assigned a
+threat level between 1 and 10.
+And this dictates how
+aggressive it will behave
+when controlled by the AI.
+Now, India, led by the
+notoriously non-violent
+Mahatma Gandhi, was given the
+lowest threat level possible.
+Just one.
+This meant that when the
+game was working as intended,
+India would only ever use force
+to defend itself from other aggressors,
+and would never declare war unprovoked.
+However, as the game progresses
+and India inevitably unlocks
+the democracy government type,
+something sort of peculiar happens.
+You see, when an
+AI-controlled civilization
+establishes itself as a democracy,
+its threat level is reduced
+by a further two points.
+And that's not usually a problem,
+but for India with its
+original threat level of one,
+this ends up being shifted
+across to negative one instead.
+And apparently when that happens,
+everything just goes to hell.
+The problem here is that
+negative one is a smaller value
+than "Civilization"
+can actually represent.
+The game's code just wasn't written
+to handle negative threat levels.
+And so thanks to what we
+call integer overflow,
+that number wraps around
+to its maximum possible
+value instead, 256,
+and then, reduces that by one instead.
+In short, this means that in a game
+in which your civilization's aggression
+should typically range from 1 to 10,
+Gandhi's India quite suddenly finds itself
+with a preposterous threat level of 255.
+That's more than 25 times
+the supposed maximum value
+players should be
+encountering in their games.
+And things don't usually go very well
+from this point onwards.
+And there are many, many stories
+of players finding themselves
+on the receiving end
+of Gandhi's nuclear arsenal
+as a result of this.
+Hence the name, Nuclear Gandhi.
+This bug is so well-known that even now,
+almost 30 years since the
+release of "Civilization,"
+there'll be people watching this video
+who have never even
+played the original game,
+yet despite that, already
+know this story beat by beat.
+It's more memes, comic
+strips, parody videos,
+and perhaps most impressively of all,
+is now an intentional
+part of India's behaviour
+in every "Civilization" sequel since.
+Take Civ 6, for example,
+when AI-controlled Gandhi has a 70% chance
+of adopting the hidden agenda, Nuke Happy.
+Are you telling me that
+these memes aren't true,
+Kevin Schultz, is that what you're saying?
+I slid into his DMs to find out.
+4:42 p.m., one minute
+after his original tweet
+had been sent, "WHAT" I write in all caps.
+"KEVIN, IS THIS TRUE?"
+I received my response
+just a few minutes later.
+Kevin had replied with an
+animated GIF of a smiling dog.
+He then boards his flight to China
+and stops responding to my messages.
+I see, that's how you wanna
+play it then, let's play.
+Often my first port of call
+when I wanna get in touch with a studio
+about a story I'm working
+on is the PR department.
+They usually handle interview requests,
+and get you talking to the right person.
+So that's where I started.
+Now, Firaxis Games is part
+of the 2K publishing label.
+And so I emailed the PR team over there,
+asking if there might be anyone
+I could talk to about Gandhi.
+Here's what I got back.
+"Thanks for reaching out on this.
+"I've done some digging
+and I'm afraid to say,
+"we've not been able to
+find anything concrete,
+"so we won't be able to offer an interview
+"on this occasion."
+Damn, okay.
+Clearly I was gonna need
+proof before I'd get a shot
+at talking to Firaxis.
+As far as I was concerned,
+there were really three people
+who might hold the answer
+to this mystery of ours,
+Sid Meier is obviously one of them.
+Now, the game is called
+"Sid Meier's Civilization,"
+let's not forget, but more than that,
+he was its lead programmer.
+But 2K wasn't interested in setting up
+an interview with him, so yeah,
+let's rule him out for the time being.
+Aside from Sid, there's
+the game's co-designer,
+Bruce Shelley.
+He left the team about a year
+after "Civilization" launched
+and went off to lead
+development on "Age of Empires."
+I sent him an email asking whether or not
+we got it wrong about Nuclear Gandhi.
+"I don't remember this
+coming up," he responded.
+"This was really 30 years ago.
+"I do recall that people
+broke the early version
+"by building lots of tiny cities,
+"and that was fixed in an early update.
+"And I vaguely remember
+an issue with Gandhi,
+"but the guy you'd have
+to speak with is Sid."
+Okay, this, this was not going well.
+At this point,
+the doubt was starting to
+creep in just a little.
+What if Kevin Schultz
+was toying with us here?
+I followed him on Twitter for a while now,
+and the guy enjoys a good joke, he does.
+Perhaps this is exactly
+what he'd hoped for.
+What if he's on holiday
+in China right now,
+with a big grin on his face thinking,
+"That'll get him, they'll
+be puzzling over this
+"on the subreddit for weeks."
+I thought back to his
+smiling dog GIF once again.
+The third and final person on
+my list was Brian Reynolds.
+Now, Brian hadn't worked directly
+on the original "Civilization,"
+but was at the studio during this period,
+and worked very closely with
+Sid Meier on a few projects,
+including "Civilization 2," in fact,
+he was that game's lead designer.
+If anyone other than Sid or Bruce
+knew the truth about Gandhi,
+it was going to be him.
+I got in touch with
+what was, in hindsight,
+a somewhat desperate-sounding email.
+A few hours later,
+his reply would change
+absolutely everything.
+"Hi Chris, although it's
+been roughly 20 years
+"since I've seen the Civ 1 code,
+"I can still tell you
+with 99.99% certainty,
+"the Gandhi Bug is completely apocryphal."
+At this point, I did need to
+Google the word apocryphal.
+Apparently it means, "of
+doubtful authenticity,
+"although widely circulated
+as being true," oh, shazam!
+You can pause the video
+here and read the rest
+of his email for yourself if
+you'd like, but to summarise,
+he says that, although Gandhi did have
+a low aggression rating
+in the original Civ,
+so did a third of all the game's leaders.
+He doesn't remember the threat level code
+allowing for this idea
+of integer overflow,
+but even if it did, a 255 threat level
+wouldn't have been treated
+any differently than a 10.
+And most damning of all,
+every civilization tended to have moments
+in which they'd act aggressively,
+especially once they gained
+access to nuclear weapons.
+And in fact, let me just read
+this last line here for you.
+"It's just that the behaviour seemed
+"that much more surprising
+coming from Gandhi,
+"and I'm sure that it was thus
+that the legend was born."
+This was it.
+This right here was the proof I needed
+to take this all the way up to the top.
+It was time to talk to Sid Meier himself.
+And I sent another email
+to 2K's PR department.
+And if truth be told,
+I did let my excitement
+get the better of me here.
+It was about double the
+length it needed to be.
+And at one point included
+the word amazing in all caps.
+But what can I say? I was on a high.
+They needed proof and I found it
+from the lead designer of
+"Civilization 2" himself.
+"Cheers for the insight
+and background on this.
+"I can see you've done
+some investigating,"
+read the reply from 2K.
+"I'll put the inquiry in with the team
+"to see what access as possible.
+"It may be something we need to park
+"until a suitable window
+comes up for access,
+"but let me see.
+"Back to you when I can.
+Brilliant," I emailed back, "Thanks."
+I had barely an hour in the
+end to enjoy the possibility
+that I might soon be able
+to interview Sid Meier
+about Nuclear Gandhi
+before this second reply
+arrived in my inbox.
+"Hi, Chris, I've heard back.
+"I am afraid we can't provide
+any access to Sid Meier
+"or the Firaxis team at the moment.
+"So we'll have to decline this request.
+"I'm sorry about that."
+It was like a dagger through the heart.
+This must've been how
+Amber felt on "Love Island"
+when she found out that
+Michael had been cracking on
+with somebody else while
+she was over in Casa Amor.
+It's impossible to know
+what happened, really.
+Perhaps the PR team didn't see the value
+in a YouTube channel
+with 51,000 subscribers
+putting together a story on a game
+that came out nearly three decades ago.
+I mean, that is one possibility,
+but allow me to present another theory.
+Perhaps I've been asking the wrong sort
+of right questions here,
+perhaps 2K is wary of
+what the truth will do
+when it's out there,
+but that's not their
+decision to make, it's not.
+And so I figured I owed it to myself,
+also to anyone who's ever feared the wrath
+of Nuclear Gandhi for themselves,
+to get to the bottom of this,
+with or without their help.
+And so I got in touch with
+someone I knew at Firaxis Games,
+and I managed to get hold
+of Sid Meier's email address
+for myself.
+Whew, I contacted him.
+I even sent this quote from Brian
+about how he thought the
+original code worked,
+in case that sparked any kind
+of long forgotten memory.
+And here are my hands is the
+response from Mr. Sid Meier,
+the original creator of
+"Civilization" himself.
+It reads, "Hi Chris, thanks
+for your interest in Civ.
+"I honestly don't know
+the answer to this one.
+"And in some ways, it
+may be best not to know.
+"Given the limited technology of the time,
+"the original Civ was in many
+ways a game that took place
+"mainly in the player's imagination.
+"Each game was an original story
+"with the player as the leading character.
+"I'd be reluctant to limit
+what that player can imagine
+"by introducing too many of my thoughts.
+"Stay Civilised, Sid Meier."
+I won't lie to you.
+When I received this email,
+initially I felt dejected.
+After all this work,
+we still didn't have a definitive answer,
+and it seemed we may
+never have that answer.
+But then, I read this email
+again, and again, and again.
+And you know what?
+Something stood out to
+me, two words in fact.
+Let's see if you can see them,
+they're right here.
+"Stay Civilized."
+That's how he ended the email.
+"Stay Civilised, Sid
+Meier, Stay Civilised,
+"Sid Meier.
+Stay, stay civilised.
+There's meaning in those
+words, I know there is.
+I think he was trying to say
+that we should respect one another,
+that we should respect the
+memory of "Civilization,"
+but most importantly of all,
+we should respect the story
+that is Nuclear Gandhi,
+because at its heart,
+that's what it is, a story.
+Is it true or false?
+Well, we don't know the answer to that,
+and maybe we don't need to.
+The story itself is the prize.
+I think that's what Sid is trying to say,
+or maybe more than that,
+sharing the story is.
+The tale of Nuclear Gandhi allows us
+to delight in the fact
+that video games can, well,
+recreate the rise and
+fall of civilizations
+and allow us to experience firsthand,
+literacy being discovered,
+all the way up to adventuring into space.
+They can do all that really,
+really well sometimes.
+And then, simultaneously make
+these really daft errors.
+A tiny programming mistake, easily missed,
+can mean that suddenly, abruptly,
+the most peaceful leader in
+the world is obliterating
+your capital city with a nuclear weapon.
+That's the message we're
+meant to take away from this,
+stay civilised because, well,
+even Sid Meier gets it
+wrong sometimes, we all do.
+Well, that video went places, didn't it?
+Hopefully you enjoyed watching it
+as much as we enjoyed making it.
+The stop motion sort of self-construction
+of the conspiracy board
+bit took like 1,500 photos,
+which is not something I
+would have ever thought
+I could even attempt before
+starting "People Make Games"
+and working so closely
+with Anni, who is great.
+And yeah, a huge thank you
+if you're one of our Patrons
+for supporting us and letting
+us do weird stuff like this,
+'cause it is really weird.
+Sorry, Kevin Schultz, Sid
+Meier, Firaxis Games, 2K,
+we got, we got a bit
+carried away with that one.
+And before we wrap up,
+I should tell you that this video
+is sponsored by Skillshare,
+an online learning community,
+which offers 1,000s of classes on things
+like video editing, photography, writing,
+bookkeeping, and game development.
+Right now, they've got
+a class on how to shoot,
+and then, edit video using just an iPhone,
+which I think is super cool.
+We filmed quite a bit of stuff
+for PMG using just phones.
+And I love the idea that
+you don't need a full set
+of camera kit to start and have fun
+making some video of your own.
+Although I will warn you,
+it does often involve holding
+it up like this in public
+and looking like a bit of nob-head.
+Yeah, a premium membership for Skillshare
+costs around $10 or seven
+pounds per month, but hey,
+if you use the link we've
+been provided with right here,
+it's also in the video description,
+you can have two months free of charge.
+And yeah, see what you think first.
+I really should have
+brought some sunglasses.
+Thanks for watching, and we'll
+see you next month, goodbye.

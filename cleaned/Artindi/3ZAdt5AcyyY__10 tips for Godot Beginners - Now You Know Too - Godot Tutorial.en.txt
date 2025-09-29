@@ -1,0 +1,77 @@
+hey stick around I'm going to show you
+some helpful tips for using the Godot
+game engine
+hey everyone my name is art indy and
+this is a quick show of 10 things that i
+found useful to know about the Godot
+game engine these are mostly beginner
+tips and talk about some of the basic
+features of it doh but even if you are a
+longtime user of the game engine you
+might still find some of these things
+listed here as useful so let's get going
+for debugging purposes under the debug
+tab you can toggle on collision boxes
+that they can be seen in game after
+adding a particularly large note to your
+game or just anything that you don't
+want to move because you know you have
+it where you want it hit this lock
+symbol and you won't be able to
+accidentally click on it if you have a
+bunch of one thing in your notes for
+example in my game I usually have a
+bunch of lights that I have copied and
+pasted then by using a normal node with
+a good name you can make all your items
+children of that node and organized you
+know it's much like a file system where
+things are collapsible save some space
+and stuff great snap can be turned on
+with this button and you can change its
+parameters with this button for much
+more precise positioning with your grid
+snapping it may be useful to know that
+you can toggle on and off an offset
+attribute for most nodes this will
+decide whether the position of your node
+is in the center or in the upper right
+hand corner of the image that may
+represent your node once you have a nice
+asset created with tons of nodes making
+it what it is it can be useful to turn
+on this tool on the parent node so that
+if you need to move it you can do so
+without having to move every node one at
+a time by right-clicking on the node you
+can change what kind of note it is with
+this change type option this can be
+useful because then you don't have to
+move all of its children around with the
+leading and making new notes if you have
+more than one scene in your game and
+you're working on a scene that is not
+the default starting scene then you can
+hit the play current scene button to
+play the current scene kind of obvious I
+guess I did say these were simple tips
+you have a really large scene with lots
+of stuff in it and you want to find a
+particular one you can double click on
+the image of the note and then we'll set
+focus on that note also for really large
+scenes infinite scrolling instead of
+doing this you can do this at least
+until your mouse cursor falls off the
+edge of the table let me know if you
+would like to see even more beginner
+tips or maybe some more advanced tips
+I'm down for whatever otherwise as far
+as these 10 tips go
+hey thank you so much for watching if
+you enjoyed that and you want to see
+more you know what to do otherwise feel
+free to leave a comment question or
+suggestion down below or you can even
+shoot me an email any feedback is much
+appreciated thank you so much

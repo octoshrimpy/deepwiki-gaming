@@ -1,0 +1,686 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number seven on making a
+multiplayer FPS in unity in today's
+video we're going to take a look at
+damaging our player so we'll be
+introducing a health variable and a cool
+system for kind of keeping track of
+players in our game we'll have this
+dictionary that Associates a player ID
+with an actual player component but
+before we get started I quickly want to
+apologize for not making a video last
+week um but I got sick um but I'm fairly
+healthy now so that's good and uh also
+next week you might not see a video
+either because I'm attending dream hack
+in Sweden if you don't know it's this
+huge land event um it's really awesome
+and I'll probably tweet a bit about it
+um while I'm down there so stay tuned
+for that and uh also as always if you
+have any questions go to form. bre.com
+so you can basically go ahead and uh ski
+right here use The annotation on the
+screen to the actual video video but I
+quickly want to answer some questions
+that you've got you guys have left in
+the comments about preventing cheaters
+uh in the game so in the on the last
+video you guys wrote that it would be a
+good idea to um kind of shift the
+raycasting the shooting mechanic from
+the client side to the server because
+clients well they can't be trusted and
+uh you're actually very right about that
+um but uh and I I did write to you that
+I wanted to just change it in this video
+however I thought about it some more and
+u a lot of problems kind of arise
+because we can't just change the ray
+cast over and that would be a fairly
+easy process um we would have to do some
+layer management and and that but we we
+could do that um but there would still
+be a lot of issues because the some
+important variables like our damage
+variable and the future we're going to
+have a rate of fire and stuff like the
+range and and all that would still be
+very exposed to cheaters so it wouldn't
+really prevent anything and uh we would
+have to move all of that logic over to
+the server and things start getting
+really uh comprehensive and uh difficult
+so uh and kind of without um the scope
+of this tutorial uh so what I suggest we
+do instead is we continue making the
+game um with a minimal amount of
+security and what I would really
+recommend you do is uh if you find your
+game to be fun and you want to publish
+it and uh expect to get some uses and
+maybe some that want to cheat well then
+I suggest you check out a um find some
+kind of um acid that will uh prevent
+cheating and there are a bunch of
+solutions for this out there I mean uh
+these guys have um put their uh lives
+work into preventing cheaters and the
+one that I would recommend is what is
+called anti cheat anti cheat toolkit and
+it's on the asset store it costs uh $30
+but it's very easy to implement so it's
+not something that you need to buy right
+now but it's something that you can
+think of buying once you feel that your
+game is ready to be launched um and uh
+this the most important functionality I
+believe in here is uh the uh ability to
+kind of protect your types uh protect
+your variables so that it's not easily
+to insert a new uh value into them so
+you can protect the damage variables uh
+so players can do Insane amounts of
+damage uh and they also have stuff
+preventing um wall hack and speed hack
+and and stuff like that so this is a
+really good uh toolkit it's very easy to
+use and I suggest you check that out if
+you worry about cheaters or another
+solution um it's completely up to you so
+that's just my reasoning behind this and
+now I think we should move on to today's
+video so we're here in uh unity and uh
+the first thing that I want to do here
+is just take a look at the player and if
+we just double click on the player shoot
+script and open it up in Visual Studio
+we can kind of see where we left off in
+the last video here so move this over
+here and scroll down and we can see that
+we have this command which is of course
+course called on the server that takes
+in an ID and then says that that ID has
+been shot well now we need some kind of
+way uh for us to easily find the player
+with this ID and then uh call a method
+on that player um we could create a
+player script or health script that will
+subtract a certain amount of health and
+uh I think a good way to do this would
+be to introduce a uh kind of central
+game manager component that has a
+dictionary of players in it so what
+we're going to do is we're going to uh
+rename this from ID to uh player ID
+and do the same down here and uh we can
+just uh leave the debug.log statement
+here and this will only be called on the
+server and uh what we can then do is we
+can go ahead and create a uh new
+component so let's go under uh create
+and then CP script and let's name this
+this the game manager and uh while we in
+here let's also create another C script
+and let's uh name this the the um oops
+the player so this is our Central player
+component you can also call it the
+player manager if you want and um let's
+just go ahead and open up the game
+manager here and uh the game manager is
+of course going to be of type uh Network
+behavior um but actually as I'm thinking
+about it I think we can go ahead and
+keep this as a mono behavior for now and
+then we'll add onto it later later if if
+uh needed so basically I want to create
+a static dictionary in here so we are
+going to be uh using uh system.
+collections. generic so that's something
+you want to type up here and then we are
+going to create a public actually I'll
+make the list itself private and then
+we'll access it uh through public
+methods so a private static dictionary
+and it's going to take in as the key A
+type string that's going to be ID and
+it's going to give us the value which is
+going to be of type player remember the
+component that we just created well
+that's a component that we want all of
+our players to have and therefore well
+it makes sense to use that component and
+not a game object or anything else
+because this then uh that way we
+restrict ourselves to only having
+players in our diction area not other
+game objects and then we call this uh
+players and we set it equal to a new
+dictionary of type uh string and player
+and then open close parenthesis and a
+semicolon so that's kind of the Syntax
+for creating a dictionary here I believe
+it's the first time we do this um on uh
+this series so then we need some uh
+methods that will actually uh interact
+with this dictionary and uh the first
+one is going to be a public void and
+it's simply going to register a player
+and uh of course we want some arguments
+here and the first one is going to be a
+string and we are going to call this the
+net ID we are simply going to be taking
+in the network ID from the player
+Network identity component and then
+we're going to be kind of transforming
+that into a player ID uh so we can give
+it any kind of format uh that we want
+and uh then we're going to also be
+taking in a player of course so a player
+player there we go and uh
+we could just uh say that uh well the uh
+player ID and net ID should be the same
+if you don't know when a player joins he
+gets assigned a number that's his net ID
+and um by default that's just going to
+be one two three so the first player is
+one the second player is two and you get
+the idea um but instead of um kind of
+just renaming all of our players to 1
+two and three uh we should maybe call
+them player one play 2 or player id1 or
+whatever format you want to kind of do
+for this so I want to just prefix uh
+this net ID uh with another string and
+uh instead of hardcoding it down here we
+could just say that the string uh player
+ID should be equal to player plus nit
+ID uh well then I I just want to kind of
+uh create a variable up here that's easy
+to spot and change and uh we're simply
+going to to call this uh we're going to
+make it a private constant string
+because it's not going to be changed and
+uh with constants the naming convention
+is all capital letters so we're going to
+call this the player prefix uh ID
+prefix like this and we'll simply do
+player like that and then we can simply
+take this down here instead so we can
+change it up here and it's easily
+visible
+uh cool so we get the U player ID here
+and uh now we can simply go in and add
+this to the dictionary so we can say
+players. add and you can see it takes in
+first a key and then a value and the
+play is going to the key is going to be
+uh player ID and the value is going to
+be player there we go and uh I also
+quickly want to rename uh the uh player
+uh transform to the player ID so that we
+can quickly see what players are what in
+the hierarchy and in order to do this
+we're simply going to say player.
+transform. name equals
+player
+ID there we go and I believe that's all
+we need to do inside of this method so
+now in the player setup you can see that
+we have this start method um that uh
+disable the components uh enables the
+camera or disables the scene camera
+camera and then it registers the player
+locally and all it does is it says sets
+are um transform. name equal to player
+plus the net ID so that's kind of the
+same that we've done here but uh now we
+can remove it here and uh know that the
+uh game manager takes care of this for
+us so um I'm actually going to move this
+completely out of the start method and
+then instead create a another method a
+new method um we're going to say say
+public override board and it's going to
+be
+onst client and uh OnStar client is uh a
+method already in the network Behavior
+uh um class and uh it's basically called
+every time uh a client is set up locally
+uh so what this will allow us to do you
+can see it calls its own base here is we
+can simply add the r register player
+onto this so we can now say game
+manager. register
+oops did we not do this correctly game
+manager this of course needs to be
+static
+too game manager. register player there
+we go and then we give it uh first off
+the uh net ID and and then the player
+itself so we need to get some components
+here the first one is going to be the
+net ID and that's going to be equal to
+get component
+uh network
+identity. net ID and the second one is
+going to be the player itself so that's
+going to be underscore player equals get
+component uh
+player there we go and we can simply put
+these in here so we give it the net ID
+and the player
+reference whoops cool and uh we know
+that the uh of course we need to convert
+this to to a string so we call the two
+string method we know that the network
+ID is always going to be sit on this uh
+because it's oft type uh it deres from
+Network behavior and therefore it
+requires a net ID
+um but we want to make sure that it
+always has the uh player component and
+therefore we should require it up here
+so we'll call require component type of
+and then
+player there we go so now we'll always
+uh get a um a valid component here and
+not a null type uh so this will just
+work and we don't need to do any error
+checking now uh down here in the on
+disable method well we want to of course
+also deregister players uh once uh they
+are killed so on the under the game
+manager we can now say uh do unregister
+and we'll create this uh in a in a
+second unregister player and we'll uh
+give it the ID of the player with this
+which is equal to transform. name we
+could also pass over the
+um uh the player component and search
+for that but we'll just give it the ID
+it uh the ID because that would be
+easiest so um of course registering and
+deregistering players is something that
+we will do once a player joins and
+disconnects and this will do it every
+time a player joins
+and then when he is destroyed and that's
+not the same as him disconnecting right
+now it is because we don't have any way
+to destroy our player other than if we
+disconnect but at some point we're going
+to have to make a dist uh a distinction
+there um but for now we'll write it in
+like this and we'll handle things as
+they come so now we can make a public
+static
+VI called unregister player
+actually this should probably
+deregister unre
+de your English talkers are going to uh
+probably correct me on that but I'm
+going to write unregister and face the
+facts it doesn't matter okay so we'll
+take in a uh net ID oh no a player ID of
+course and um we'll basically say that
+uh
+players. remove and then give it the key
+which is player ID and it will be
+removed from the dictionary and it's
+it's that easy so um when it comes to
+dictionaries they can be kind of hard to
+work within Unity because Unity doesn't
+have a way to actually visualize these
+in the inspector uh so you have to kind
+of create your own uh UI if you want to
+do that and we could go down here and
+create a onui method uh that lists all
+of the registered players but I don't
+really think it's something that we
+should be spending time on right now
+I'm thinking about
+it okay you know what let's do this so
+we'll create a void on
+DOI and uh in here uh we simply going to
+be uh using guy layout so we'll say um
+guy
+layout. begin
+area and uh we're going to give it a new
+rectangle this is by no means something
+that you need to do this is just
+something I'm doing to visualize what is
+going on and uh you can just copy off me
+here I'm not going to be explaining too
+more much so we creating an area for guy
+to reside in and that's going to be at
+200 200 and with the width of 300 uh 200
+and a height of uh
+500 and uh of course when we begin
+something we have to end it so end
+area and um go layout. begin
+in
+vertical gu
+layout. end
+vertical and uh so now we will list
+things like
+whoops like
+this and uh then we can Loop through our
+uh dictionary here so uh
+four each
+um what are we going to do player
+in uh and we'll just call this player in
+players is this going to work I don't
+remember how the proper way to Loop
+through a dictionary is uh give me just
+a moment and I'll check what we are
+going to do here so of course I was
+being a bit stupid here uh well we want
+to Loop through the keys so um we are
+going to create a string here for each
+uh player ID in players do keys that's
+going to be the array storing all of our
+keys uh with then we want to create a
+DOI layout. label and uh this is going
+to store our ID first so we're going to
+say uh player ID plus and then we'll
+just create some space here and then the
+uh players and then we're going to input
+the key in order to get the value so
+we're going to say player ID here and
+then uh dot uh transform do name so
+we'll give it the name there um and that
+should be fine I believe cool so we'll
+just create a bunch of labels here and
+lay them out I think that should work
+and we'll test this in a second um but
+also I want to create uh one last method
+which is uh kind of just a utility
+method for uh getting a certain player
+with an ID so we'll create a public
+static board get player and it's going
+to take in a string player ID and of
+course its return type is going to be
+player and not void and uh it's simply
+going to return players and then input
+the player ID and we'll get the uh value
+there we go and uh that's basically all
+for our game manager so now under our
+player setup we can see that we are
+setting up the player we're registering
+him and we are deregistering him down
+there and then in our shoot script we
+can use the get player but we're going
+to do that in a second for now let's
+just check that these players are appro
+appropriately added to a list so you can
+see here that uh something is going
+wrong and
+uh what is going wrong here so um
+reference not set to instance of an
+object um well first off we need to make
+sure that our player here actually has
+the uh player script attached attached
+and uh he might not because uh well
+remember we um we added the require
+component after actually having added
+the scripts and therefore that sometimes
+won't work um so yeah we'll simply drag
+that in so all we need to do is find our
+player lock that on there take our
+player script here and add it onto there
+and uh now that that is added we also
+need to uh
+create actually right now everything is
+static with this um game manager so we
+don't need to add it but I don't think
+everything is going to be static so
+therefore I'll create an empty game
+manager component up here and we don't
+need that locked anymore and we'll reset
+that and add the game manager onto there
+for now it's just going to sit there and
+do nothing because we don't instance
+this in any way but at some point we
+probably will so now let's clear this
+out and hopefully we will get no
+errors land host and you can see here
+that it says player one that's the ID
+and it's Associated here uh the player
+one up here and I know it looks stupid
+that it just sets player one and player
+one but it means that it's actually
+working and of course we had to add this
+here because we've uh done the uh gooey
+stuff so um it's a great thing that we
+remember to do that so now if we just go
+ahead and build this it's not going to
+be uh kind of
+especially impressive in any way uh but
+we are going to see the fact that we
+have this Central manager component that
+keeps track of our players uh so let's
+hit play there go under host here select
+client over here and you can see that we
+have the two players in here in the
+dictionary so that's just a way for us
+to visualize what is going
+on cool so that was all we needed to do
+uh now we can actually go ahead and use
+this so uh I'll just go under the game
+manager here and comment out this uh on
+guy method we might be needing it at
+some point but not for now so under our
+player shoot script um you can see that
+we are currently just writing out what
+player has been shot well we can use
+this information uh much much uh for to
+do much more so we're going to call game
+manager. getet player and this will of
+course return a player object and uh
+we're going to input the player ID
+and therefore down here let's create a
+player object and let's just call this
+player and set it equal to that now we
+can call methods on that player
+component so let's go ahead and make a
+method for this we can say player don't
+take damage and uh we can give it the
+damage amount but in order to give it
+the uh and this is a method we're going
+to be creating in a second in order to
+give it the damage amount we of course
+need need to pass this on so down here
+when we call the command we give it the
+um ID which is the collider's name and
+we also want it to want to give it the
+player or the weapon. damage variable
+and uh I've changed my mind I don't want
+this to be a float I want it to be an
+integer so uh up here we're just going
+to say in damage and we're going to pass
+it on down here because we we want to
+pass it into the take damage method and
+now we need to go under the the player
+weapon script and change this from a
+float to an integer and just remove the
+F here there we go so now all damage is
+calculated with integers and so will our
+health so now we can go under our into
+our player uh script and uh actually
+configure that so let's open that up and
+uh in here this is of course going to be
+of type uh Network
+Behavior behavior and we need to uh be
+using Unity engine
+networking as always and uh we are going
+to need to create a couple of variables
+here so the first one is a public
+actually I don't want it to be public I
+just want it to show up in the inspector
+so we're going to make it a serialized
+field and we'll mark it as private and
+that's going to be an integer storing
+our Max health and let's just default
+that to a
+100 uh then we're going to have another
+variable and uh this one is definitely
+going to be private and this is going to
+be our current health and we don't want
+to set that equal to anything yet
+however our current health needs to be
+synced across all the different clients
+so it would be really stupid if we
+damaged the player and the only one who
+knew we damaged the player was the
+server the clients were never notified
+of this and if we just go in and change
+this
+uh by uh uh using this command and
+calling a take damage function on the
+player well then it's only going to be
+changed on the server so in order to
+sync this information about the value
+being changed out to the uh all of the
+different clients so they that so that
+they can update their goey or kill off
+the player if he died and all of that
+well then we need to create a sync
+variable and all we have to do in order
+to mark this as a sync variable is
+simply use an attribute so we just type
+in sync VAR and now every time the value
+changes it will push be pushed out to
+all of the clients it's that easy and
+this is an amazing feature uh in uh unit
+so that's all we needed to do there and
+then uh we can maybe say in the start
+function here or uh we could do this in
+awake even uh we can simply uh call some
+kind of method that will set our current
+health equal to Max health and all of
+the other stuff that we might want to
+reset in the future so let's create a
+set defaults method uh and uh it's not
+going to take in any uh arguments at all
+here and uh we're just going to create
+that down here and we're going to make
+it public because I imagine uh that
+we're going to be um calling this this
+from outside the script and uh it's
+going to be called set defaults
+and it's simply going to say that
+current health equals Max health and
+it's that easy cool and next up a
+public void take damage that takes in a
+amount and simply says well we want to
+subtract our current health with the
+amount and again we don't need to do
+anything here it's going to be synced
+out because we mark this as a sync
+variable and then we can just uh
+debug.log and this is only be uh going
+to be done on the server of course so um
+you're going to send out a debug.log
+statement saying that um
+transform. name plus um H now has plus
+current Health Plus
+Health there we go so we can see the
+health updating in the inspector and of
+course this is again only called on the
+server so only the host will be able to
+uh see this in their console log but
+that's okay for us so now we actually
+have this structure in place where our
+player checks all of the different
+players check locally if they hit
+something if they do they CH they send
+our over information uh or an ID of what
+we've hit and some
+damage the this is called on the server
+so the server now takes the information
+about this ID and finds the player
+component by using a utility method on
+our game manager that tracks all of our
+different players it then takes our
+damage variable and puts it into a take
+damage method that we call on that
+player we jump over here the player
+locally on the server applies this
+damage to the current health variable
+and unity recognizes that this variable
+has changed and then syncs it over out
+to all other the clients so that's kind
+of the route that um uh that's kind of
+how the networking is is working in this
+case and uh I hope that you can follow
+along here uh if not don't worry you'll
+get a hang of this in no time uh by just
+playing around with it and uh if if this
+is working well uh I hope it is let's
+test it out so let's build this actually
+I just build it locally here so we can
+see if there's any errors there aren't
+so let's build this to a stand alone and
+see if it's actually uh working for us
+we'll also build it
+here I'm going to select host here and
+client here we'll move up here and shoot
+the guy you can see here that it says
+player now player has been shut player
+one now has 90 Health remember we start
+at 100 and we subtract 10 and we can
+actually view this if we select our
+player one and you can see that this is
+indeed uh the uh first player to join
+this is the
+host we can then actually inspect the
+private variable here and this is a
+fairly handy feature if we go up here in
+the inspector we can change to debug
+mode and a bunch of of information is
+going to be uh appearing but this will
+allow us to view private variables so
+you can see down here now that current
+health is indeed 90 on player two it's
+still 100 because we haven't hit that
+player yet let's try and actually do
+that so let's try and shoot that player
+so I'm going to shoot him here click you
+can see player two has been shot player
+two now has 90 health I'm going to do
+this a few more times bring him down to
+60 and you can see here that current
+health on player two is indeed 60 and
+this is going to work regardless of uh
+who is hosting so um you can see here
+that we got a timeout error that's
+because the host disconnected there we
+can simply close the developer console
+let's now host on this
+system let's host on and uh join us a
+client on this system and you can see we
+don't get any errors because we are
+properly registering and deregistering
+players uh into the dictionary well you
+can see that I can shoot this player two
+times and I can shoot this player three
+times nothing is appearing in the
+console because this is the one this
+client is uh or um this game instance is
+the host and therefore uh all console
+logs are uh being sent over here uh on
+the server but we can see that it's
+still updated so down here this guy now
+has 70 health and this guy has 80
+so that was basically it for uh damaging
+a player sinking damage over uh the
+network kind of keeping track of players
+in a intuitive way using uh IDs and uh
+yeah I don't have any more to show you
+today I hope you were able to follow
+along and uh maybe I'll see you at dream
+hack until then
+enjoy oh

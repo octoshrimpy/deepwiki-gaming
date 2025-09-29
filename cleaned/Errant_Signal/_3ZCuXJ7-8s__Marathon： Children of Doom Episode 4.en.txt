@@ -1,0 +1,799 @@
+in the early 90s there was a seminal
+first-person shooter set on one of the
+moons of mars where a lone soldier with
+a ridiculous arsenal
+stood strong and fought an invading
+force of grotesque aliens
+also in the early 90s there was a
+first-person title where the player is
+awoken from suspended animation
+when the space station they're on
+encounters an accident an ai in charge
+of doors and security and other systems
+has gone insane and now runs amuck
+through the ship's systems in a
+story-driven adventure where the
+computer logs catch you up on much of
+what's going on
+and these games are the same
+game
+that's right today we're looking at
+marathon the 1994 release from bungie
+and look i know this is how the game
+looked at launch but i don't think
+anyone wants to see a whole video that
+takes place in a tiny little screen
+is there any way we could render this
+without the kai's power goo ux
+ah there we go much better and yeah i
+know it's 16 9 but there's not really a
+chocolate doom equivalent for this game
+and it's not a game i can just pop into
+dosbox so
+just roll with it anyway i have to
+confess up front
+until researching this video i had never
+played any of the marathon games
+i bring this up because we're coming off
+of three videos on id software's games
+and those games i very much grew up on
+and have spent my entire adulthood
+replaying and reading about
+and i don't have that with marathon but
+lots of other people do
+as i learned when i said i was going to
+be covering it it is their doom
+their gateway shooter an icon of
+childhood nostalgia that had outsized
+influence on how they interact with and
+understand games
+and because of that i want to be careful
+and point out that i cannot compress an
+entire adolescence playing the game
+and an entire adulthood looking back
+fondly remembering the game and learning
+trivia about its development
+in the month or so i've had to make this
+video
+so just keep in mind that while i'm
+trying to be thorough and fair i'm not
+going to be able to cover
+everything people are going to want me
+to say nor have i been able to sit down
+and play during doll or infinity
+this is not a comprehensive
+retrospective of the marathon series as
+a whole
+per the rules of the show it is looking
+at the 1994 release of the original
+marathon
+what it did and how it was important so
+because marathon was a mac
+exclusive until its open source release
+a decade later let's go over the basic
+outline to make sure we're
+all on the same page in marathon you are
+a security guard who arrives on the
+spaceship uesc marathon
+the marathon it turns out is actually
+mars's moon deimos
+converted into a colony ship centuries
+ago and sent to tau ceti to colonize a
+new world
+the colony down on tau city 4 had been
+going for almost 30 years
+when suddenly and without warning an
+alien ship arrives bombards the colony
+and sends an emp blast at the marathon
+that disrupts both the security systems
+and the onboard ais
+the hostile aliens known collectively as
+the four
+begin to board the marathon as a
+security guard it is your job to push
+back against the invasion and save the
+ship's crew
+but it turns out that's going to be a
+little bit more difficult and less
+straightforward than it might seem
+when you arrive you begin taking
+marching orders from lila one of the
+onboard ais
+she tells you that of the three ais that
+control the ship she was the only one
+left intact
+tycho who controlled the science and
+engineering systems seems to have been
+destroyed outright
+meanwhile durondal who controlled the
+life support systems doors and other
+general onboard operations
+has gone rampant rampancy in the
+marathon universe is
+basically an ai that has through abuse
+or provocation
+realized its constraints and begins
+pushing back against them in
+increasingly violent ways
+it is effectively the process by which
+an ai self-actualizes
+but it's a process that takes years
+might never finish
+and tends to result in the deaths of
+anyone depending on the systems that ai
+controls while in the process
+in short durendall has pulled a showdown
+and has decided to surpass his creators
+and become
+as a god or if you want a different
+comparison durndahl has decided he's
+going to become the joker which is just
+a great thing for the software that
+controls your doors life support systems
+to go and do
+for the first bit of the game leela
+tries to take over for the missing ais
+while also guiding your resistance to
+the incursion and being attacked by the
+forest hackers
+but it's too much and she's ultimately
+pushed out of the way by durondal
+you become his puppet as he teleports
+you from locale to locale to complete
+various
+chores it's clear he doesn't like the
+four but he also doesn't seem to be
+operating out of a sense of altruism or
+interest in humanity's safety
+leela had us sending warning messages to
+earth or saving civilians in the
+recreation deck they're everywhere
+during doll has a scouting of the enemy
+ship and looking for specific human
+survivors from his past
+for reasons that aren't immediately
+obvious but in time through messages
+from durandal and various other computer
+logs
+a picture emerges durandal still seems
+to be holding a grudge against the
+scientists that originally operated him
+and having recently decided to fight
+against his subjugation at the hands of
+mankind
+doesn't want to just switch one master
+for another if the four were to take
+over the ship
+and it seems he's found a way to not
+just avoid that fate but to escape the
+marathon itself
+it turns out the invading aliens are
+actually a collective group comprised of
+different species
+there are the tall skinny bug-like four
+themselves
+but there are also various insectoid
+species big brutish hulks they keep as
+heavy hitters
+and thus fit that are a tiny bit of
+biological brain matter housed in a
+robotic body
+this fit are of particular interest to
+durndall they're cybernetic beings who
+are the ones attacking the ship's
+computer systems through their various
+interfaces
+you actually encounter them in front of
+terminals quite frequently
+and this coalition isn't held together
+by ideology the four
+are slavers who use their advanced
+technology to conquer other species and
+civilizations
+and this fits treatment is particularly
+cruel the robotic bodies are being
+controlled against their will by a
+cybernetically enhanced four
+somewhere on their ship durandal
+realizes that if you freed this fit
+they would fight against the four in
+time he has you destroy this cybernetic
+mutant controller 4
+freeing this fit to help the human
+rebellion and save the marathon
+and while the four are scattered and in
+disarray and with you back on the
+marathon finishing things up
+durandal uploads himself to their ship
+deletes himself from the marathon's
+network
+and uses the four's ftl engine to jump
+away free to seek his godhood
+unrestrained by mankind
+so if you couldn't tell through the
+awkward video edits there
+most of the story proper is conveyed
+through text-based terminal entries
+and while that makes for a flat largely
+uninteresting presentation on my end
+it actually allows marathon to do a fair
+bit because it isn't doing the whole
+exposition through someone's dying words
+that happen to include a key code thing
+that system
+shock does at least not often there's
+nothing necessarily wrong with that
+but most of the time it's not forwarding
+the current story directly
+so much as providing gameplay hints
+through tangentially related vignettes
+and maybe laying down some exposition in
+marathon it's leila and durendal
+addressing you directly
+going off on monologues about their
+priorities and how you fit into them
+occasionally supplemented with news
+publications that try to fill in a loose
+picture of the past
+it's still kind of a clunky way of
+delivering exposition and i'm kind of
+torn on its implementation
+on one hand if it was done today it
+would be much more seamlessly integrated
+into the game space
+welcome welcome to city 17.
+you have chosen or been chosen to
+relocate to one of our finest remaining
+urban
+centers but also if it was done today it
+would be voice acted and all of the
+ambiguity of the text would be
+streamlined
+six away times on your mobile phone and
+a uac
+representative will be glad to assist
+you
+i mean the fact that leela and durandal
+don't even get a face like showdown and
+xerxes do in system shock
+or even just a computer icon is
+remarkable
+they are wholly abstract literary
+characters that exist
+just as words on a page in what is a
+very visual medium and
+even a very visual genre and that's just
+not something that would fly today
+that abstraction leads to a lot of
+ambiguity and one of the things that was
+interesting to me in researching this
+episode
+was discovering that there's still an
+ongoing blog documenting marathon
+durndall and infinite
+that still gets updated in some ways it
+feels like a really early version of
+lost or the way five nights at freddy's
+drops hints to its lore
+except in those scenarios there's some
+mystery box nonsense at play
+some big mystery waiting for the truth
+to be revealed marathon feels ambiguous
+not because it's dropping hints for a
+secret truth or clever twist
+but because it's mostly painting the
+universe through negative space
+providing just enough details to
+say give you the flavor of a mars colony
+besieged by economic woes and
+minimal representation back on earth or
+the exact nature of durhandal's abuse at
+the hands of bernard strauss
+it doesn't really fill in the details
+because the details themselves don't
+matter
+leaning into the written word also
+allowed marathon to establish themes of
+agency and control
+in ways that other shooters this early
+would really struggle to do
+durondal is constrained by his creators
+and longs to free himself
+the four are slavers and this fit are
+subject to their control
+until they become soldiers for durndall
+but one can question whether that means
+they're even really truly free
+the mars colonists mentioned in all the
+logs were far away from earth and yet
+dependent on them for their economic
+stability
+and even the player is a pawn of the
+uesc lila durandal and
+even their own nature see part of what
+you find out is that there were 10
+military cyborgs smuggled on board the
+marathon in stasis when it left our
+solar system 300 years ago
+and while you learned that nine of them
+saved the colony down on taos 84
+it's heavily implied that you're the
+10th cyborg sent to save the marathon
+itself
+which would explain why durondal taunts
+you about your inherently violent nature
+and inability to extricate yourself from
+combat you're as much a prisoner to your
+own impulses and predefined purpose as
+he was
+the whole of marathon is tied up in this
+question of what it means to be free
+and all the ways forces beyond our
+control and beyond ourselves
+define who we are and why we do what we
+do
+to be clear marathon is still an early
+90s shooter where aliens go splat while
+you shoot at them
+but unlike doom it very much wants to
+tell a coherent narrative with specific
+and defined themes
+and unlike doom it draws not just from
+pop culture but from a lot of history
+hard science fiction literature and
+philosophy i've been describing this
+tension for the last three episodes
+between what looking glass was doing
+with their ornately designed and complex
+mechanics
+and story-driven play in an attempt to
+create immersive role-playing worlds
+and what id were doing with their
+emphasis on near storylist twitch action
+games
+built on tone and adrenaline and
+low-level mechanic design and little
+else
+and marathon feels like the first game
+to try to genuinely bridge that gap to
+some degree
+it is unabashedly a first-person shooter
+in a way that system shock or
+ultima underworld aren't so much you
+circle strafe enemies to dodge fire
+there's a rocket jump mechanic
+your primary interaction with everything
+including switches is
+shooting
+but the levels aren't just mechanical
+explorations of combat scenarios like in
+doom
+the idea isn't okay well how you take
+out this combination of enemies with
+this layout and this ammo available
+instead they're playful in a way that
+uses the narrative as a launching point
+for some scenario
+dealing with depleting oxygen reserves
+on the exterior of the whole
+or exploring the bizarre layout of the
+guts of the alien ship without any clear
+goal that you can understand just
+because durndall sent you there
+or trying to save as many survivors as
+you possibly can its level design less
+as sculpting a world or as a formal
+exercise in mechanics
+and more as and i hate that i'm gonna
+say this
+content delivery and that approach feels
+shockingly
+modern actually about halfway through
+this game it occurred to me that it felt
+really really familiar and eventually i
+realized that marathon is not just the
+ancestor of the entire bungee cannon
+but also to a very large degree
+half-life
+and by extension the contemporary
+story-driven first-person shooter as we
+know it today
+there's the superficial stuff this is
+where half-life gets its healing systems
+from for example
+but there's also the outline of the
+narrative an invading alien army of
+various different species
+attacks a science facility but is pushed
+back by the player character acting as
+an avatar for some
+unknowable intelligence with
+questionable motives
+you'll witness the deaths of many mostly
+useless interchangeable civilians who
+champion your arrival
+because you are the chosen one with all
+the guns visit a greeny purply alien
+territory
+get some of their weapons and after
+doing about twice as much shooting of
+aliens as
+really terrible first-person platforming
+you'll kill the immediate big bad threat
+and save the science facility but the
+continued existence of the questionable
+intelligence that guides you
+implies there are other threats ahead
+but more even than just
+plot beats there's the framing of the
+narrative itself both half-life
+and marathon are games that never
+deviate from the first person
+perspective
+they are disaster stories told from one
+character's perspective
+as things get worse around them rather
+than using cut scenes or some other
+narrative technique
+the key difference is that half-life was
+able to do this without text blurbs and
+exposition to explain what a level
+represented
+it could just represent it god
+they're coming for us it's our only way
+out oh my god we're doomed
+marathon's low level of fidelity
+required the text to help you make sense
+of what was happening
+why are this fit now attacking the four
+because you freed them
+it's the sort of stuff you can't just
+tell through environmental storytelling
+but the implementation of storytelling
+itself between both half-life and
+marathon is still very similar
+levels that provide specific tones or
+scripted sequences or gameplay twists
+in service of delivering an overall
+narrative you are on the outside of the
+whole to send an emergency message to
+earth
+the narrative purpose and because you're
+on the outside of the hole your oxygen
+will be depleted which is the gameplay
+twist
+you're set to replenish ammo in an
+armory but durandal
+might have armed some drones to attack
+though he promises he didn't give them
+any grenades
+he lied it's storytelling and even
+character building through
+level design scenarios and enemy
+placement and that's how
+narrative-driven first-person titles
+told their stories through the late 90s
+and
+well into the early 2010s a linear
+structure where each level contributes
+some plot forwarding elements and some
+gameplay variations for pacing and
+emotional effect
+to reflect what's happening in the story
+in half-life you need to get through the
+rocket silo in order to get to the
+surface and escape
+which requires sneaking past those
+noise-activated tentacles
+in half-life 2 you need to escape the
+combine quick to eli vance's lab
+but the teleporter broke so now you're
+hoverboating down the canal
+or to pull from a more recent
+non-half-life title in titanfall 2 you
+and bt
+are separated in a combat training
+construction facility requiring you to
+run through said facility as it builds
+the level around you
+each level is designed to be a chapter
+or vignette that pushes the narrative
+forward
+but also provides its own twist on the
+core mechanics
+to be clear i'm not saying half-life
+done plagiarized the marathon
+so much as i'm saying that half-life was
+building on things that came before it
+and it didn't just arrive cut from whole
+cloth and marathon doing a lot of what
+half-life capitalized on and got famous
+for
+all the way back in 1994 is just really
+cool to see
+this script got a little bit out of
+control it turns out there's a lot to
+say about a seminal first-person shooter
+in a series about the history of
+first-person shooters and i ended up
+writing mostly about narrative stuff but
+i did want to take a moment to talk
+about the actual gameplay
+like half-life there's probably a smidge
+too much first-person platforming that
+the engine can't really support
+that tower puzzle in colony ship for
+sale cheap is particularly egregious
+you have to build some stairs and you
+have to eyeball the heights of platforms
+you set yourself
+and the switches are all over the level
+and this is a game with no jump button
+so yeah
+combat itself is mostly unremarkable
+basic circle strafing and aiming skills
+get you through pretty much anything the
+game can throw at you
+but what is interesting is the fact that
+the game uses terminals for both health
+and saving even across levels this
+fundamentally changes how you traverse
+the game
+if you are low on health the only way to
+get it back up is to find one of those
+charging terminals and if you don't know
+where one is on the level you're
+currently on
+you're in trouble especially if you
+haven't saved yet on this level
+which requires finding a different kind
+of terminal
+and typically there's only one or two of
+each kind of terminal per level
+this results in making new areas
+incredibly tense to explore
+with the same kind of oh god how long
+till the next bonfire feeling you get
+from dark souls
+combat itself is easy enough but this
+approach makes every mistake
+carry weight until you know how and
+where to fix it it succeeds in making
+the game scarier
+rounding a corner and seeing a hunter i
+didn't expect when i only have a sliver
+of health left and
+no idea where to run for safety is
+genuinely terrifying
+it also makes the game a lot harder not
+because combat is difficult but
+because you can't really save scum your
+way through encounters
+there's a lot of redoing the end of the
+last level and the start of the next
+level
+until you find a save terminal or at
+least get your bearings and that's at
+once frustrating
+and also kind of rewarding once you've
+got it down having finally worked my way
+through marathon all these years later
+i was amazed how much of a missing link
+it was in my understanding of the
+evolution of the first person shooter
+i had kind of always been vaguely aware
+of it that big macintosh fps franchise
+the predated halo that
+halo had a bunch of vague references to
+but that was largely it
+it was that shooter that bungie did
+before they did their famous one
+and it is interesting how many of
+bungie's particular fixations start here
+and carry through halo and even destiny
+artificial intelligences with nefarious
+intent or
+a different moral calculus than human
+beings is a recurring theme
+with durondal cortana and rasputin all
+playing major roles in their respective
+series
+also common are major disasters
+befalling a doomed mankind by the forces
+cosmic
+there's the collapse in destiny the fall
+of reach in the halo series
+and the destruction wrought by the four
+in marathon and the subsequent
+annihilation of both the marathon and
+the tau ceti iv colony in its sequel
+countering those disasters
+are faceless badasses and power armor
+whose stoic militarism is seen as a
+heroic force pushing back against the
+death and entropy
+whether it's the security guard and
+marathon master chief and his unsc
+troops in halo or zavala and the noble
+guardians of destiny
+and they tend to face alien armies
+composed of various species
+all working together or in destiny's
+case more of a loose confederation of
+aliens all jealous about the blessing of
+the traveler's light going to humanity
+right now but
+whatever and those aliens tend to for
+some reason have purple spaceships
+seriously the fallen covenant and four
+all feel like riffs on the same thing
+and there are techno aliens that are
+only a sliver of organic life
+insectoid bug monster aliens that swarm
+you and big old burly aliens and chunky
+armor
+references to european history myths and
+legends like mjolnir or
+durondal or roman legions are common and
+most of the stories told in bungie games
+are fascinating but
+often leave the details to either
+implication or some external text
+i feel like there's an entire essay in
+breaking down the bungee formula that's
+just waiting for someone who has more
+experience with their games than i do to
+make
+it's interesting to me how bungie's
+games have rift on the same core ideas
+for the past
+20 plus years but more than just being
+the first of the bungee shooters
+marathon feels like something of a
+rosetta stone to me opening up this
+whole other history of first-person
+shooter design that i didn't think
+existed until
+years later in 2020 doom is beloved the
+world over and system shock and ultima
+underworld are critical darlings
+but despite its contributions marathon
+is largely overlooked even though it
+heralded a lot of what the genre would
+become
+despite its jank and emphasis on
+terminal entries to drive its story
+it is very much a critical stepping
+stone in the development of the sort of
+shooters that dominated around the turn
+of the century
+and i don't think its praises get sung
+nearly enough if you haven't played it i
+would recommend checking it out the alif
+1 port is
+free elsewhere in 1994 doom 2 was
+released not as a shareware title but as
+a full boxed retail product
+it was huge and great but was at the end
+of the day
+more doom and i've said my piece on that
+speaking of which
+raven software released heretic which
+ran on the doom engine
+this series has been a little unfair to
+raven they'd been working in the first
+person space since their initial release
+of black crypt back in 1992 on the amiga
+and their 1993 dos release of
+shadowcaster actually used a modified
+wolfenstein engine
+it's a looking glass style rpg where you
+can shapeshift into different monsters
+to
+solve problems and beat up piranha
+plants with your cat claws
+it's pretty cool in some ways it's a
+mirror of marathon
+but instead of bringing the story to an
+id style fps
+it brought more intense action to a
+looking glass style rpg
+but back in 1994 heretic is the first
+time raven abandoned most of their
+first-person rpg inclinations
+and went full-on shooter unsurprising
+given the relationship with its software
+and the fact that john romero helped
+produce it
+and heretic is great it's easy to
+dismiss it as doom and larp
+cosplay because it kind of is but the
+gothic horror tone is
+just different enough from the vibe doom
+was going for that i'd argue it can
+stand on its own
+though one wonders what direction raven
+would have gone in if they had met up
+with looking glass employees instead of
+its software meanwhile rebellion
+released alien vs predator for the atari
+jaguar
+the first of so far three games from
+that studio to have that exact name
+it's not the most interesting shooter in
+the world from like
+a low level mechanics perspective
+but it did set the precedent for the avp
+games that you could play as all three
+species
+unlike the capcom beat-em-up of the same
+name that also released in 94
+and that's something that rebellion has
+adhered to every time they touch the
+series
+so it's kind of neat in that respect
+also released in 1994 and still being
+saved in case we ever do an immersive
+sims or role-playing series in this vein
+is the original system shock system
+shock is one of those games that has
+a lot of systems it's a game that
+simulates your physical body as you move
+has energy weapons that allows you to
+choose how much power they draw with
+each shot where you have to balance how
+much energy you have on hand how much
+damage you want to do
+and whether it's going to overheat the
+weapon it has entire cyberspace areas
+complete with software updates you can
+collect
+different hacking mini games for
+different devices in your hud
+a myriad of cybernetic upgrades that
+draw power from your rig you have to
+manage
+and a security level on each floor you
+have to erode by taking out various
+parts of shodan's ability to monitor it
+and you can either get on board with and
+nerd out to all of those crazy systems
+and gadgets and rule sets and think it's
+the coolest thing ever
+or you can end up bouncing off of it
+entirely due to its complexity
+i of course am a big fan its importance
+really can't be overstated
+it swings for the fences in ways that
+neither doom nor marathon did
+and has a legacy that stretches from
+bioshock to deus ex to dishonored to
+thief to pray and
+beyond and honestly if i didn't have an
+arbitrary no immersive sims rule so that
+i could save them for later
+i'd be covering that for this episode
+unlike previous years we're finally at a
+point where it feels like a genre is
+starting to coalesce across multiple
+platforms mac
+jaguar dos some first person games might
+be more story driven and some might be
+more action heavy
+but it's starting to look like there's a
+distinct genre here instead of some
+one-off games using the first-person
+perspective in experimental ways
+we have something of a formula corridors
+and ammo pickups and shooting various
+enemy types that have different rules
+for how you combat them in real time and
+key card pickups and more
+it wouldn't be long before people
+started trying to bend the rules of that
+formula
+and that's what we'll be looking at next
+time when descent gives us six degrees
+of freedom
+in 1995.
+you

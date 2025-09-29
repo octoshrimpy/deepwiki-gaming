@@ -1,0 +1,430 @@
+hey guys welcome to this tutorial on
+creating a touchscreen slider so this
+tutorial will be using a system that I
+had set up in one of my earlier
+tutorials which you can view over here
+but um yeah all the scripts will be
+provided in the starting file in the
+description so you don't have to watch
+that if you don't want
+to so over here in unity I have a very
+simple scene setup it's basically a
+light source the main camera and uh it's
+got the touch input script attached
+um you're welcome to download this
+starting file from the description if
+you wish and uh to start things off
+let's just create a simple um slider
+graphic so we can just make this out of
+our basic shapes
+um we can just add in a cube which can
+be the uh sort of Knob of the
+slider and a quad um which you can scale
+out
+and uh down a little bit on the Y AIS
+just to just to sort of be the bar of
+the slider so let's name that
+bar and um I'm going to give this a of
+grayish
+color
+um yeah so the um the actual appearance
+of the slider is really not the focus of
+this tutorial so just going to leave it
+at that um and we want to create an
+empty game object and we can just call
+this the slider
+and parent the bar and knob to it so now
+we can easily move this whole element
+around and um to the slider we want to
+add a uh a box
+collider and we can just resize this to
+sort of fit around the bar and
+um this box collider sort of defines the
+area in which the uh in which the slider
+can actually receive
+input so now let's go into our scripts
+folder and just create a new C script
+called
+slider and we can attach that to the
+slider object and open it
+up and let me zoom in a little bit one
+of the most frequent complaints on my
+tutorials is that the uh text is too
+small so there you go uh let's create a
+public transform
+uh knob just so we can move that knob
+around and I'm going to delete this uh
+annoying default
+comments um now to receive input on the
+slider we need to have a void ontouch
+stay and we can add a vector 3 point so
+that we know the position of the user's
+finger or stylus on the
+screen and you can see this method is
+being called from the touch input uh
+class it's been called over
+here
+um
+and basically we just want to have a
+private Vector 3 which is going to be
+our Target
+position and
+uh in the start method we want to set
+the target position to the uh knobs
+initial position so just knob doop
+position and so in this ontouch stay
+method we just want to set the target
+position equal to the the input position
+this uh Point Vector but um only along
+the xaxis because um of course we don't
+want our knob sort of uh jumping up and
+down along the y- AIS so we'll create a
+new Vector
+3 and just get the point
+dox and um for the Y and Zed values we
+can just use Target PA do x uh sorry doy
+and that's it so it just stays where it
+was initially on those two
+axes and in the update method we
+basically just want to smoothly move the
+knob from its current position to to the
+Target position so we can do that easily
+by saying knob do position is equal to
+vector 3.
+laap and as you most probably know lur
+takes in an initial position an end
+position and a sort of sort of
+um uh a percentage um between n and one
+uh between those two values so for our
+starting position we get kns the knobs
+position for our end position that's of
+course our Target position and we want
+it just continually moving towards the
+target position so we can just have
+time. Delta time multiplied by some
+value like
+seven and now if we run this
+this should actually be working fairly
+well already let's just assign the knob
+transform to our little box over there
+in the
+inspector and yeah it's sliding along
+quite
+successfully
+so um we'll get into a few refinements
+in a moment but let's actually make this
+functioning so what we what we want is
+basically a value called the slider
+percent which will go from n to one uh n
+of course being when the knob is on the
+far left and one when it's on the far
+right so we can calculate this fairly
+easily let's create a private float um
+slider percent for this and we need to
+know the length of our slider in order
+to calculate it so we can have a private
+float slider length
+and the length well that's quite simply
+the um the X size of the Box collider so
+we can get the box box uh box collider
+component just by saying get
+component box
+collider do size
+dox and um we're just sort of assuming
+that this object has a box collider
+attached to it and if it doesn't this
+will return an error
+um so it's always just good practice to
+make sure that this
+um any object the script is attached to
+does indeed have a box Collide and we
+can make sure of that by adding this
+require component statement in here we
+can say require
+component type of box
+collider and with this line we're just
+saying that um whenever we add the
+script to an object
+automatically add a box collider and
+don't let the user delete it because we
+need it
+um
+anyway we've got the slider length and
+now with that we can calculate the
+percentage so we can say slider percent
+is equal to and now we need to think
+about this so basically what how we're
+going to do it
+is um the local X position of our of our
+knob at zero is in the exact center of
+the bar so um to get
+it uh to get the position right at the
+end we need to add half the half the bar
+length and then if we just divide it by
+the bar length we'll then get its
+percentage from 0 to one along the
+bar so let's code that
+slider percent is equal to
+Knob local position.
+X plus the slider
+length for some reason it thinks it
+doesn't exist plus slider length over
+two and then divide all of that by the
+slider
+length Okay and um let's create a bit of
+text to go under um under the slider so
+that we can show the user uh exactly
+what value the slider currently has
+so we'll create a reference to this text
+which we'll create in a moment public
+text mesh
+um we can call this uh uh just call it
+text mesh I don't really have a good
+name for it at the
+moment and
+um let's also create a
+public string for the for the name of
+the slider so we can call this slider
+name all
+right so
+now let's go back into unity and just
+create
+a 3D text
+object uh just wait a moment un is being
+a little bit slow for some reason there
+we go
+um and I have a simple font which I'm
+just going to drag onto it and you can
+see by default the quality of the text
+is absolutely awful um the way we can
+increase the quality is just by
+increasing the font size over
+here and then we can just scale down the
+character
+size and we've got a much crisper text
+now we set this
+to uh maybe
+middle
+left and I'll just put it over
+here I still want this a little bit
+smaller
+actually
+um and this is going to be my volume
+slider so just to test out how how it
+will look
+um yeah something like that and uh we
+can call this
+our value text whatever you want to name
+it and just put it under the slider
+parent and apply it and for our slider
+name well it's our volume slider so just
+call it volume and now back in the
+script um let's display the slider
+percent by saying
+uh text mesh. text is equal
+to the slider name
+and now let's add a little colon to the
+end of that so plus a colon and add a
+space plus the uh slider
+percent okay and now we can see if that
+is
+working okay so here it's equal to
+0.5
+and yeah it's working very nicely um one
+thing thing you can notice is because of
+the smoothing we we actually struggled
+to reach zero and uh and one on either
+side um and so one thing that's actually
+quite nice to do is when we're setting
+the slider length just subtract some
+small value from this so maybe
+um and then it just gives us a sort of
+bit of leeway on the start and end and
+you can in fact see here that it's going
+into negative numbers and uh past one so
+we want to clamp it within that range of
+N and one um so if we just go into the
+script and uh go over to where we're
+setting the slider percent we can just
+add um math f.
+clamp1 and uh dis encapsulate this all
+in parentheses so that clamps the value
+between 0 and one
+obviously and now
+um now you can see that it it has this
+little range over here where it will be
+equal to one and the F range at the end
+it's equal to zero just a sort of little
+buffer
+area
+um so what's
+next let's um get some way for a another
+script to actually get this slide of
+percent value so it can be used in some
+meaningful way so we can create a method
+a public float get
+slider get slider
+percent um and this will return the
+slider percent obviously okay so before
+we go any further with um improving the
+slider
+Let's uh let's just create a script that
+will actually use the slider percentage
+so you can see um how you actually apply
+apply the slider to work in your in your
+game or whatever it is you're
+making
+um so I'm going to create
+a new script which I'm going to call my
+music
+manager and I'm going to create uh an
+empty game
+object this will be my music game object
+and so of course it will have a uh an
+audio Source
+component and and I've got this little
+track that my friend played the other
+day on on um my keyboard when is here
+and can just set this to Loop and apply
+the
+uh apply the Music Manager script to
+this music uh what's going on to the um
+to the music
+empty and if we open this up
+um we can basically just have a
+reference to the slider so public
+slider and we can call it
+volume
+slider and in the update method we can
+just say audio. volume is equal
+to volume slider
+dot get slider
+percent simple as that it's now
+integrated into our game so
+just to demo this let me drag my slider
+in here and press
+play okay so it works as expected and um
+now let's just add a few refinements to
+the slider basically this um value over
+here uh first of all we don't want all
+those ugly decimals um we want to be
+able to Define how many decimals how
+many decimal places we wanted to uh to
+display and
+um
+also we want to be able to give it a
+custom range so internally we'll always
+use the values 0 to one um for working
+with our slided just because they're
+very logical values but um in your game
+you might want it from 1 to 10 or from 1
+to 100 or anything um
+so in uh in the slider
+class let's create
+a public int
+array for
+our value
+range and we can also create
+a public in uh decimal oops
+decimal places
+and so we want the text to be set to the
+uh not a slider percent but rather a a
+slider display value we can call it um
+so let's create that a private float
+slider display
+value and
+um so we quite simply want to set
+slideer display value equal
+to
+um equal
+to somewhere between the minimum and
+maximum value range that we've defined
+so we can just use uh math
+F.L so from will
+be decimal uh sorry value
+range zero so the first sort of index
+and uh value range one the second
+index and um for our percentage well
+we've got our slider percent for
+that and now to
+um to display it to the correct number
+of decimal
+places we can first of all let's change
+this to slider display value and now we
+can just say dot to string
+and here we can pass in our format and
+the format basically goes like this um f
+plus the number of decimal places you
+want so 2 3 4 Etc so you can just say f
+plus decimal
+places so let's go into unity and set
+those values we've just created so we've
+got a value range we want it the size of
+the array to be two a minimum and a
+maximum so we can start from zero and
+maybe let's end at 10 and set the
+decimal places to
+two so
+now let me actually just um go onto the
+music thingy and uh maybe just disable
+play on
+awake and uh
+now you can see it's at five and it goes
+up to 10 and zero and it's displaying to
+two decimal places and you can see we
+can change if this is one decimal place
+five decimal places we can end it at
+100 and for whatever reason start at
+Nega
+five5 100 so it's very
+customizable
+um so the last thing that we maybe want
+to do is is to be able to set a custom
+starting point for the slider so maybe
+by default you want your volume to be uh
+to. 75 or 0.25
+um as a sort of recommended uh level or
+or whatever um so in our slider script
+let's create one last public float we
+can call this the initial slider
+percent and um in the start method we'll
+just set the slider percent straight
+away equal to the initial slider percent
+and here where we're setting the target
+position
+to the knob position we'll now
+add um Vector 3 do left oh actually
+let's make this Vector 3. right so
+Vector 3. right is just a vector with um
+a value of one on the x axis so from the
+noob position which remember is the
+center of the bar we want to first of
+all move it all the way over to the left
+um just as a sort of starting point so
+we add Vector 3. right multiplied
+by
+um by the slider length divided by
+-2 so that um this value here is now the
+far left of the of the
+slider and now we just want to add
+slider
+length multiplied by slider percent
+so when slider percent is one for
+example so it should be on the far right
+we're adding slider length Time 1 so
+that of course moves it all the way from
+the far left to the far right and we can
+just straight away now set the knob
+position knob do position equal to the
+Target
+position so
+now we can set an initial slider percent
+say
+0.25 and there we go it's at
+0.25 anyway that's all the basic
+functionality we really need for this
+little slider um I hope you found this
+tutorial to be useful and if you have
+any questions feedback whatever uh just
+leave a comment or send me a message on
+Twitter cheers

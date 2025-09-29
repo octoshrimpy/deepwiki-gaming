@@ -1,0 +1,326 @@
+hi everyone in this episode we're going
+to be finishing off this stealth mini
+project so the first thing I'd like to
+do is make so that if the player enters
+the guard's field of view then the
+spotlight turns red over a certain
+duration and if the player is able to
+escape the spotlight uh before that
+duration is up then the spotlight will
+turn back to yellow and the player will
+be safe so let's enter the guard script
+and I'm going to create a public FL
+called something like time to spot
+player and I'll set this to maybe half a
+second and then I'm also going to create
+a private float called player visible
+timer all right so now in the update
+method if the player is visible then I'm
+going to update the timer so player
+visible timer plus equals time. Delta
+time and if the player is not visible
+then that timer will count down so minus
+equals time. Delta time and then outside
+here I'll just clamp the timer between
+zero and the max value the time to spot
+player so I'll say player visible timer
+is equal to math f. clamp so we pass in
+the value or clamping that's play a
+visible timer the minimum value is zero
+and the maximum value is time to to spot
+player all right we can then set
+Spotlight do color equal to color. lurp
+between the original Spotlight color and
+color. red with a percentage of player
+visible timer divided by the time to
+spot
+player so when player visible timer is
+zero then the color will be the original
+Spotlight color and when it's equal to
+the uh time to spot player then the
+color will be completely red so then we
+can just say if the player visible timer
+is greater than or equal to the time to
+spot player of course it should never be
+greater than because of this clamp but I
+think logically it makes sense to just
+have that anyway um if that's the case
+then the guard has spotted the player
+and will'll want to trigger some sort of
+event so so going up to the top of the
+class I'm going to create a static event
+that a guard can call when it spots the
+player so public static event and then
+use system
+doaction which as I mentioned back in
+episode 12 I think represents a delegate
+with no parameters and a void return
+type and I'll call this something like
+on guard has spotted player
+and then over here as long as the event
+is not null we can invoke the event just
+with a pair of parentheses like so all
+right so let's save that and then I'd
+like the player to be notified when it's
+been spotted and when it's spotted we're
+going to disable the controls so that it
+can no longer move
+around so I'm going to create a
+bu called
+disabled and and in the update method
+I'll start by saying Vector 3 input
+direction is equal to Vector
+3.0 and then only if the player is not
+disabled will we actually set input
+Direction equal to the input so I'll
+just cut that in there like so all right
+now I'm going to make a method called
+disable which is simply going to set the
+disabled pool equal to true and we want
+this method to be called when the player
+has been spotted by a guard so in the
+start method we can say guard do on
+guard has spotted player plus equals
+disable so that is subscribing the
+disable method to the onguard his
+spotted player
+event now it would be a good idea to
+unsubscribe the disable method from the
+event uh if the player object gets
+destroyed which will happen for example
+if uh the scene gets reloaded at the end
+of the game so uh let's create a void on
+Destroy method which gets called
+automatically when the object is
+destroyed such as when scenes are
+changed and here we can just say guard
+uh do onard has spotted player minus
+equals the disable
+Method All right so if we save this and
+quickly Run the game should see that if
+we get spotted so just run into the
+spotlight here then the controls are
+disabled and I can no longer
+move okay now another thing that we want
+to have happen when the player is
+spotted is uh the game over screen
+should pop up so let's create a quick
+game over screen I'll start with a UI
+canvas and I'm going to set this to
+scale with the screen size and I'll give
+it a slightly higher reference
+resolution something like 1920 by 180
+and then I'm going to create an empty
+child object which is just going to hold
+the game over UI elements so we'll first
+want a bit of text which can say
+something like you've been
+spotted and I'm going to set that to
+best fit let's just go into 2D mode here
+and press F so we can see
+this scale it
+up Center it and give it a Max size of
+something
+big all right something like that looks
+good make the text
+white and let's maybe make
+a raw image just as a background for
+this just make this a strip that goes
+across the
+screen and it's maybe black and slightly
+transparent and we want the text to be r
+on top of that so let's just change the
+order
+here all right something like that looks
+good and I want to duplicate this text
+have it be slightly smaller and this can
+just say something like press spacebar
+to play
+again all
+right so I'll take all of those elements
+and just parent them to the game over
+empty so we can now easily show or hide
+that and while we're here I'll just
+duplicate that and I'll hide the one and
+I'll call
+this game
+win and the text here can just say I
+don't know
+congratulations you
+won and still you can press space bar to
+play again all right
+so we'll then need a cop script called
+something like game
+UI and I'll attach that to the
+canvas and this will have a
+reference both to the game lose
+UI and
+the game win UI
+object okay so then we can have a meth
+method called something like
+show game win
+UI I will simply say gamewin UI dot set
+active
+true and we'll have similar method Show
+game lose
+youi which will of course just set the
+game lose youi to
+active and uh let's see let's also have
+a buol called game is over and both of
+these will set game is over equal to
+true and then in the update method if
+the game is over then we'll wait for
+keyboard input to reload this in uh
+arguably this shouldn't really be done
+in the game UI script it's not RAR its
+function but uh I'm just going to stick
+it in here since this is such a small
+project so we're going to want to access
+the scene manager which is inside Unity
+engine. scen management so we'll just
+add that Nam space there and we can now
+say scene
+manager. load scene with an index of
+zero uh that happens if
+the space bar is pressed down so if
+input. get key down key code do
+space all
+right now we need these methods to be
+called from somewhere so we don't have a
+game win condition yet but we do have a
+game lose condition so we can say guard
+do on guard has spotted
+player has the show game lose UI method
+subscribed to it but then of course once
+either of these uis have been shown we
+no longer care whether the guard spots
+the player or not so we can say guard do
+Ard has spotted player minus equals Show
+game ly Y and the same thing over here
+now we're getting quite a lot of
+duplicate code in these two methods
+which is a good sign that we need a new
+method I'll call this something like
+oname over and it can take in a game
+object argument for the uh game over UI
+and it'll just copy this code over from
+there and it sets the game over UI to
+active and then this method can now just
+call on game over and pass in the lose
+UI and this method can call on game over
+and pass in the win
+AI okay
+so rename this to game
+lose and then I'll assign these two
+objects so if I now play this and run
+into the guards Spotlight you can see
+you've been spotted is displayed here
+and if we press space bar the level does
+reload but we've got this lighting bug
+and I'm not sure if this has been fixed
+in the latest version of unity but uh
+whatever that is when you're watching
+this but uh for now what you can do is
+go into the lighting settings here and
+you can turn off auto and just say build
+and that will take a moment
+here all right and now if we play
+this and try it again press space bar
+the lighting is still
+correct okay let's make a quick win
+condition
+so I'm going to make a little Cube
+object and that's just going to sit
+somewhere over here and this is going to
+be the Finish
+point so I'll give it a trigger
+collider and set the tag to
+finish and also just rename it to finish
+point and then in the player
+script we can have a void on
+trigger
+enter takes in a collider call that
+the hit
+collider and we just say if hit collider
+do tag is equal to
+finish then we have finished the game so
+once we finish the game I'm going to
+start by disabling the player and then
+we want to trigger an event saying that
+we've finished the game so let's make a
+a public event once again system. action
+called
+on reached end of level or something to
+that effect and then we can say
+if unreached end of level is not null
+then we will invoke the event un reached
+end of level and a pair of
+parentheses okay so we want our game UI
+in the start method to first of all find
+the player
+object and get the on reached end of
+level event And subscribe the show game
+wi UI method to
+that and
+then uh on game over we will unsubscribe
+the
+method just using minus equals instead
+all right so what should happen when we
+play this is if we manage to navigate or
+I don't actually want to get caught out
+now but if I navigate around to this
+game over uh point then congratulations
+you win uh get uh displayed
+there all right so at this point we
+basically have all of the pieces in
+place we just need to design the level
+one last technical detail I want to note
+is
+that uh if we duplicate a couple of
+guards uh not sure exactly how many I
+need to show
+this all right you can see once I get to
+five the quality of the lighting goes
+down over here and if I make another one
+then these drop in quality as well and
+so on so if we want to have more than uh
+four guards but still display high
+quality lights well obviously there's a
+performance trade-off but we can go into
+the quality settings here and we can up
+the number of pixel lights so if we want
+to have 10 guards we should set that to
+10 and then all of them are being
+rendered at full
+quality okay uh I'm going to delete
+these extra guards for now though and I
+am going to create an empty game object
+called a guard
+holder and this is going to hold both
+the guard object and its Associated uh
+path object
+and before I make a prefab out of this I
+just want to delete all but two of the
+waypoints since we'll always want at
+least two waypoints but if we have more
+and then we need to delete extras that
+we don't want then that's going to
+disconnect the prefab so I want to now
+make a prefab out of this uh guard
+holder so I'm going to create a folder
+called
+prefabs and in there I'm going to add
+the G holder object and then I'll delete
+it from the
+scene all right I'm going to fast
+forward a little bit as I move some
+cubes around to make a simple level
+layout and place in uh some guards and
+set their
+patrols so here's what I came up with
+it's not particularly challenging or
+well thought out but this is the kind of
+thing that you could
+do anyway uh that concludes this stealth
+game mini project so until next time
+cheers

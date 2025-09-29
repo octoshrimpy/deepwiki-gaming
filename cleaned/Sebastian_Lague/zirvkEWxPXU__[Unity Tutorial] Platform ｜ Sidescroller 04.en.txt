@@ -1,0 +1,582 @@
+hi guys welcome to part four so um today
+we're going to be taking our character
+and setting up two more animations
+the uh the jumping animation and also a
+sliding animation
+so um if you're using the same character
+as i am
+then go ahead and download the new
+character with all the new animations
+from a link in the description
+and then to import them into your
+current file
+open the
+the file that you have in your in your
+unity project
+and just press shift and f1 to go to the
+link and append menu
+and then just navigate to where the new
+file is on your
+on your hard drive
+and go into action
+and import all the new animations which
+are the um jump idle jump run land idle
+land run
+the
+slide and get up
+okay so then you can just hit link and
+append
+and you can see all of these new ones
+have been imported and you just need to
+go through each of them
+and just press this f button over here
+to make sure that has a user so that it
+doesn't get deleted
+just go ahead and do that and
+if you're using your own character then
+i'll just go through and play all of
+these animations so you can see what
+sort of thing you need to create
+um
+so
+the first thing that i have is the
+jump idle
+so this is just jumping from a standing
+position
+and it just sort of lifts up and slowly
+falls down to the ground and it ends at
+the point where the player sort of about
+to contact with the ground
+um
+and then we have the land idle which is
+that um contact with the ground
+it's just very short just like that
+um then there's the
+jump run which is just jumping from a
+running position like so
+and once again it ends this is about
+contact with the ground and we have the
+land jump
+um i mean the
+land run over here
+and that's just like that
+and then the last two are the slides
+that's just
+going down
+and the get up animation from the slide
+just like so so once you've imported or
+created those animations save your file
+and
+just wait for blender to import them
+and now we just need to go on to our
+player and into the animations tab and
+we need to set up these new animations
+so we'll just add
+six new animations
+and go into the source and just add
+these one by one we have the
+jump idle
+land idle
+the jump run
+was at seven um the land run
+not six i just put in five my bad
+um
+the
+slide
+and finally the get up
+and then we can just apply this
+and now we're going to go into our
+animator and as you can see we have this
+um movement blend tree already set up
+and now we're going to want to create a
+new blend tree
+and we can just call this something like
+jumping
+and if we double click on this um
+we're going to add in two motion fields
+and here we're going to be blending
+blending between the um
+the jump idle and the jump run
+so first the jump idle and then the jump
+run
+and um
+we can turn off automate thresholds and
+we want to be playing the full jump run
+um
+if we're going at our maximum run speed
+which in my case is 12. and um so yeah
+we'll just be blending between these two
+animations
+and
+now
+let's go back to our base layer by
+clicking over here and let's create a
+new blend tree
+and this will be
+landing
+okay
+and in here
+we're gonna have exactly the same setup
+two motion fields
+um only here we're going to have our
+land idle and our land run as the
+animations being blended
+and once again set this to your run
+speed over here
+and um so yeah you must remember if you
+ever modify your run speed
+just
+make sure that you change it here as
+well
+um
+and now going back to our base layer
+we're going to set up a new parameter
+which is going to be a boolean which is
+going to be jumping so obviously this
+will be set to true or false from the
+script
+and we're going to make a transition
+from our movement to our jumping blend
+tree
+and
+this will transition if jumping is true
+and we're going to transition from
+jumping to landing
+if jumping is no longer true
+and we're going to go from landing to
+movement
+if um
+say the landing animation is played
+more than
+50 50
+okay
+um
+and actually let's also have a
+transition
+straight from the landing to the jumping
+um if jumping is true again
+so this is just in case um the player
+hasn't even finished landing before the
+before the player um starts jumping
+again so
+just a sort of immediate jump
+um
+now let's work on these transitions a
+bit um between the movement and the
+jumping we want to
+make this transition a little bit longer
+give us a sort of smooth um
+cross fade between these two animations
+and now from the jumping to the landing
+um what's important is that you can see
+we've set this exit time to
+50 percent
+um
+now we don't want this landing animation
+to be played twice
+and if this transition lasts for more
+than 50 percent of this animation then
+this won't execute the first time and it
+will loop and only happen the second
+time
+so um if we zoom in over here um which
+you can do just with your scroll wheel
+um you can see it shows a percentage um
+at the bottom there it's currently 71
+percent
+and we just want to make sure that
+that's less than 50 so put it 49 so that
+this
+transition will occur the first time
+okay
+now let's go into our code
+and let's create
+a new set of variables which will be our
+states
+and the first state we're going to have
+is a private bool jumping
+okay
+and you can see we have a um a jump
+input over here in the
+if playerphysics.grounded block of code
+and inside of here if we start jumping
+then jumping is of course going to be
+set to true and we also want to set our
+animator component the um
+the
+jumping parameters we'll say set boo
+and call it by its name which is jumping
+and we're going to be setting it to true
+okay
+now
+over here above it we're going to say if
+jumping
+okay now keep in mind that this is
+inside of the if grounded code so if
+you're jumping and you're grounded that
+means that you've obviously landed
+so now we can we can say that jumping is
+no longer true
+and we're going to set the animator's
+parameter
+jumping
+to false so now the
+landing animation is going to be playing
+okay let's see how that is looking
+let's click play
+and jump
+and there we go it's um
+it's working quite well
+uh the jumping animations themselves
+could probably do a little um
+improvement but uh
+yeah they'll suffice for now
+so um we're going to get into the
+sliding now
+so um
+the way we're going to do this is let me
+just close this it's annoying me we're
+going to have a new state
+a private
+bull
+sliding
+okay
+and we're going to create a new input
+below the jump input or above it if you
+want you can say slide input
+and we're going to say if input
+dot get button down
+slide
+then
+we're going to set the sliding to true
+and we're going to say animator dot set
+boo
+sliding
+is also true
+and of course this is something we could
+have to set up so back to unity
+oh can you hear the drain whistle in the
+background that's really loud
+um
+press
+a
+press the plus button and create a new
+parameter also a bool called sliding
+and we're also going to go into edit and
+project settings input and
+we'll create a new button
+and this is going to be called slide
+and you can choose what button you want
+to trigger it but i'm going to have my
+up button trigger it because my
+alternative button is going to be sorry
+not my up button that doesn't make any
+sense my down button for sliding
+and for my positive button that's going
+to be s
+and
+okay that's everything we need there
+um now let's continue with this um
+so the first thing that we want to think
+about is
+how do you stop sliding and
+the way i'm going to do this is uh by
+making so when you start sliding
+your character will just um start to
+slow down and then when it stops
+um
+then
+you'll come out of the slide
+so
+we're going to do this is we're going to
+immediately set the target speed
+to zero
+okay and um
+while you're sliding we're gonna make
+sure you can't actually
+um change your direction or your speed
+or anything so we're going to say
+in this input here we're going to say if
+not sliding
+and i'm going to pause for a moment
+because those dogs are really noisy
+okay they seem to have quietened down
+for the time being uh where were we um
+so
+if you're not sliding
+then
+you're able to
+change your speed
+and also
+same thing applies with the um
+with the um face direction so actually
+i'm going to
+copy this or rather cut it
+and i'm going to put it in here as well
+okay and let's just um
+format this correctly
+all of this needs to go there
+okay
+um otherwise we'll say else
+so this is if you are sliding
+now we still want our current speed to
+be
+um incrementing towards the target which
+we've set to zero so we want it to slow
+down
+but um
+we don't want to we don't want it to
+slow down as fast as this acceleration
+um variable would allow
+because um we've set this very high at
+least i have because i want the controls
+to feel quite tight so we're going to
+create a
+another float
+public float called um
+slide deceleration
+and we can set that to 10
+and
+so in this else here we'll be
+incrementing towards target speed
+by slide deceleration
+and over here
+um
+just below this jumping bit of logic
+perhaps we can have the sliding logic so
+if sliding
+then
+if the absolute value so math f that abs
+of um
+of the current speed
+is less than i say 0.25 if it's less
+than 0.25 then um
+we're going to come out of this slide so
+sliding equals false
+and
+animator dot set bool
+sliding
+also false
+okay
+and i need an extra
+bracket there
+um
+i think that's everything for the code
+for now um
+hold on i've
+made an error apparently
+um
+oh
+that's of course not meant to be inside
+of the um
+absolute thingy um you can say less than
+0.25 f
+okay
+and um
+now
+we want to
+go to our player model
+and open it up so we've got all these
+animations here and we want to import
+the
+slide animation
+and also the
+get up animation
+okay
+so the slide animation will trigger of
+course if uh sliding is true
+and it will transition to get up if
+sliding is
+not true
+and this will transition to
+movement once the exit time has gone
+past say 0.6
+okay
+now let's look at these transitions here
+once again this transition is not long
+enough let's
+give it a bit more
+um and the transition into here well we
+want this to be less than sixty percent
+which it is um you can just make this
+um well it doesn't really matter what
+the length of this is as long as it's
+less than 60 because
+the animation of get up um starts
+exactly at the end of the slide
+animation so
+um it doesn't need a transition actually
+now
+let's see how this looks
+so sliding you go down and you get up
+that looks pretty good
+now the only problem
+with this is that uh
+if for example let's just drag one of
+these little background blocks that i
+created just to give sort of reference
+point to judge speed and whatnot
+um say this were actually a collision
+block
+and um you know i wanted to slide
+underneath it
+you can see that doesn't really work
+you just stop as soon as you
+come into it and that's because
+if we look at our collider that's
+detecting the collisions as we slide
+it's still sticking way up into the air
+so um the way we're going to
+deal with this is by um
+by sliding and while we're sliding we're
+just going to pause the game
+and let's find our player over here you
+can just press f to
+move the camera to it
+and now we want to see um
+what these size incentive variables must
+be for the collider when you're sliding
+so say set this to about um
+i'd say 1.5 is probably good and for the
+y it needs to be half of that so that
+should be 0.75
+and for the size on the x um that looks
+right at about
+um
+probably a little bit bigger than 10
+10.3
+and for the z that can just be three um
+now
+the way we're going to change the
+collider size is you can see in our
+player physics we had this
+nice method set up earlier called set
+collider which just takes in a size in
+the center
+and so now
+what we can do is when we detect the
+slide input
+we can say player physics dot set
+collider
+and a new vector 3 for the size
+and a new vector three for the center
+and now let's just move this across so
+we can see our values here that we want
+to pass in
+um
+so for the x it's uh
+ten
+three
+for the y it's 1.5
+and for the z it's three
+and now we do the same thing for the
+center
+so
+0.35
+0.75
+and zero
+and now um
+when we stop sliding so in this block of
+code here we want to reset the collider
+to how it was originally
+so over here we'll say
+player physics dot reset with the
+capital r reset collider
+and now we just need to create this
+reset collider method in player physics
+and this is quite easy because
+we have this original size and original
+center
+these two variables set up for us
+already
+so if we just create a public
+public void called reset collider
+then
+we can just call set collider
+and we can call this with our original
+size and our original center
+okay
+now
+if we um
+just start this and
+focus on our player with f
+we can see that as we slide
+the collider changes to reflect our
+players on our player's size
+and
+now
+we can slide right under that
+oh
+i didn't notice it and press and turn
+um yeah just like so
+and we can jump over it
+and have all sorts of fun with it
+so um
+yeah
+one last thing that i want to do for
+this tutorial
+well this part of the tutorial is still
+a lot of things i want to do for the
+series um
+is to make the headband wave
+um
+so
+the problem with this is we can't just
+put it in here because
+it needs to be playing all the time
+um so what we're going to do is we're
+going to create a new layer over here
+and we can call this headband
+and in this headband layer we're going
+to put the um the headband wave
+animation that we had set up in the
+beginning
+and um
+now if we press play you can see that
+nothing's changed it's not actually
+playing and this is because by default
+the base layer has got the all the
+weight and the headband layer or your
+other layers will have no weight
+so in the play controller in the start
+method we just want to say animator
+let's set layer weight
+and
+the layer index is one because it's the
+second layer and it starts at zero since
+it's an array
+and we want to set the weight to one
+which is a hundred percent
+so now both layers both layers zero and
+layer one
+have a hundred percent um so you can see
+that the headband is waving
+but now none of our other animations are
+playing
+and this is because um you can see the
+headband layer is
+completely overriding everything
+um now
+we only want to override the uh the
+headband
+so if we go into the player and we find
+the headband wave animation
+and go down here to the transform mask
+and here we can see all the bones that
+that this animation is affecting
+and we can just turn them all off and go
+down here to the cloth
+and we only wanted to affect the cloth
+bones and we just hit apply
+and now if we press play as soon as it's
+done its thing
+now if we hit apply
+you can see it's waving
+and
+we can still
+play all our animations
+so um that's everything for part four um
+in part five i have no idea what we're
+gonna be doing but uh hopefully it'll be
+fun see you then
+you

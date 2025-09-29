@@ -1,0 +1,615 @@
+hey guys welcome to this uh Unity
+tutorial on how to create a Zelda style
+health bar so uh this is what we're
+going to be creating uh through the
+course of this tutorial you'll be able
+to add in Heart Take damage and uh
+regain health so let's get
+started okay so I have a new project
+here and I'm just going to quickly
+change the background color to white
+just out of personal preference and uh
+let's create an empty game object and
+call this health so everything to do
+with health is going to be contained
+within this game object and then we can
+also quickly create a c script called
+health and attach it to there and we'll
+create a new folder called images so
+you're going to need a couple of images
+of a heart uh just going from empty to
+full or full to empty and and
+uh drag those in
+there all right now need to create a GUI
+texture and we can just call this
+heart and to this we will
+apply the full image of a heart and you
+can see that's distorted so just under
+pixel insert just change this to 50 8X
+58 all
+right now we're actually going to turn
+this into a prefab so we'll create a new
+prefab call this heart and drag the
+gooey texture onto the prefab and now
+that we have it saved we can delete
+it okay let's open up this health script
+just wait wait a moment for mono develop
+to
+load so um when we start scripting we
+need think about what does the script
+need to be able to do okay so the first
+thing that we can think of is that you
+need to be able to either take damage
+add health or add Hearts you know if the
+player picks up an upgrade gets hit by
+an enemy picks up a bit of food or
+potion or however it works in your game
+so we are going to create some empty
+methods for those
+um we're not actually going to need the
+update method so let's just go ahead and
+delete that and we'll create a public
+void add hearts and of course we're
+going to want to know how many hearts do
+we need to add so we'll have an integer
+let's call it n or amount of Hearts to
+add whatever you want and we'll have a
+another method and we can call this
+modify
+health and then an integer for the
+amount there so if you're taking damage
+that will be a a negative amount and if
+you're healing it will be a positive
+amount
+okay now we also are going to need an
+initial
+health
+so we'll make that quickly
+um and we're going to need to know how
+much health does each heart represent so
+we can just call this health per
+heart so now if we go over into the
+inspector here you can see we can set
+these variables so we set this to 30 and
+10 now we know that at the beginning we
+want three hearts to appear because
+there's three bits of 10
+health so we're also going to need a
+reference to that prefab that we just
+created
+so we can
+say public GUI
+texture and we can just call this heart
+GUI
+okay and we know that in the ad heart
+we're going to want to instantiate this
+and we're going to want to instantiate
+it however many times n is so what we're
+going to do is we're going to create a
+loop here and loop through our
+instantiation code that many times so
+we're going to say four and set an
+integer I to zero and then while I is
+less than
+n and incrementing I by One each time
+repeat this block of code which is
+basically going to be
+instantiate and then heart gooey do game
+object all
+right and in the
+beginning how many hearts are we going
+to want to instantiate obviously we want
+to get the starting
+health and then divide that by how much
+heart I mean how much health each heart
+represents so we'll basically do that
+now if we were to run this let's quickly
+um drag this prefab into
+here if we were to run this you can see
+we've got a h
+but just one now over here we can see
+we've got three hearts but they're all
+being stacked right on top of each other
+so obviously we want them to go nicely
+in a
+row and the other thing that we're going
+to need is to be able to um to reference
+all of these later when we want to
+change their image to a half health or
+empty
+heart so we're going to need to store
+all of these in a variable but the
+problem is we don't know how many we're
+going to need so we can't use an array
+what we use is a resizable array called
+an array
+list so we can just say public I mean
+private array list uh heart equals new
+array
+list
+okay and we also want to be able to
+modify the values of this new heart so
+we'll just call this
+transform for now new heart equals now
+the problem here is that instantiate
+doesn't return a transform it returns
+like an object or something so we're
+going to need to cast this first to a
+game
+object okay we need to cast this entire
+thing and then we want to get the
+transform component of that since this
+is a
+transform
+okay now I want all of those hearts to
+be a parent I mean to be children of
+this health here so they should all
+appear underneath
+this so we can simply do that by saying
+new heart do parent equals this
+transform. parent just like that and um
+at the end we are going to want to
+say Hearts this is the array list that
+we created do
+add and then um new
+heart okay so now to worry about the
+spacing issue so let's create um two
+floats and call them spacing X and
+spacing
+y okay now in the start method we're
+just going to set set these to
+um excuse me
+equals and we want this want to set
+these to the uh to the
+width and the height
+respectively of the
+um of the gooey
+texture
+okay and we also want to know what is
+the maximum amount of hearts that can
+appear on one row before it it um goes
+down onto a new onto a new row so we can
+just call this Mac Max Hearts per
+row
+okay now um this part gets a little bit
+complicated so just bear with me we want
+to
+say
+int
+Y is equal to math f.
+Flo uh what floor does is it takes a
+float and um it Returns the lowest
+integer uh excuse me I want to change
+this to floor to int uh so say you've
+got
+5.8 uh it will return
+five
+so now we want to get
+Hearts do count okay now what this is is
+the amount of Hearts
+currently in the array list
+okay and we want to divide that by Max
+Hearts per
+row
+okay and
+um what that's doing is
+is basically if
+there's say say Max Hearts per row is
+equal to 5 and there are four hearts in
+here then
+um then it won't be uh it won't be
+greater than one so y will be set to
+zero and if it's if it's say
+7even and we divide by five it will be
+set to one because that gets us the
+amount of rows or which row we want this
+heart to be added
+onto okay and then with
+X we want to set that equal
+to Hearts do
+count okay and from there we want to
+subtract y multiplied by heart per
+row okay and what that that is doing is
+um it's
+saying if there's
+a a new row then basically reset X to
+Zero so um when a new row starts we want
+the EXP position to start again as
+well all
+right and
+now we'll worry about how the the new
+har is positioned
+so we'll say um we'll get the new heart
+and we will
+um we'll get we want to get it its gooey
+component from it so we're going to call
+get
+component GUI
+texture and we want to get the pixel
+inset and set that to a new
+rectangle which is just going to be
+our
+X multiplied by spacing X and our y
+multiplied by spacing
+Y and then the scale that we defined at
+the beginning which if you remember was
+just 58x
+okay
+and let's see is that
+everything let's see do we have any
+errors n everything seems
+good okay we're getting a problem
+division by
+zero ah yes we didn't set
+our Max Hearts per row which um let's
+just set that to five okay we're going
+to have to set that to five again cuz it
+resets when you come out of play mode
+and then we can see it's uh it's working
+nicely now we can't test the uh the rows
+yet because um we've got no way of
+adding in hearts and I don't want to
+implement an entire sort of upgrade
+system now so I'll just quickly create a
+c script and call this
+test drag this onto the main
+camera and in here we're going to create
+a bunch of buttons so the way you create
+buttons is um you call unities on guy
+method and uh you basically call them
+with an if statement so the if is saying
+if this button is pressed and inside the
+if statement you actually create the
+button so GUI do button and then you've
+got to define a new rectangle with its x
+y and width and
+height we need to create a reference to
+the health class so we'll just say
+public health
+health and now we'll just call those
+methods from here Health do add Hearts
+one Health
+dot modify health and because we're
+taking damage we'll just say
+-3 and to heal same method and we'll
+just call it with
+five
+okay and let's just go in here and we
+will drag that into
+there okay going back into our health
+class let's take a look at some things
+um first thing that we want to do is
+when this gets created we want to
+instantiate it at uh
+at the uh at its
+parents um
+position and at
+a rotation of zero which you do just by
+saying catonian do
+identity
+okay and let's just see where these are
+being
+instantiated okay that's quite nice up
+there okay now when we add hearts these
+are being added in all nicely we want
+them to be added in below each other
+rather than above so let's just go into
+the health code here and change spacing
+y to negative height just like that and
+now when we
+look that's all working
+nicely and you can see if we were just
+to change this to say
+fre it all just
+works okay let's go in and start coding
+the modify health so we're going to want
+to know what the current health of the
+player is so we'll create
+a private integer current
+health and
+um right at the beginning current health
+will of course be set to starting
+Health okay and now we can just say
+amount no excuse me um current health
+plus
+equals um
+amount and so if you're taking damage in
+amount as negative obviously that will
+be
+subtracting and then we don't want
+current health to be able to go into
+negative numbers or above the maximum
+amount so we're going to say it equals
+math f. clamp so this is going to um you
+input a value in this case current
+health and then you also say what is the
+minimum it can be in this case zero and
+the maximum which will be Max Health
+variable that we're going to create
+right
+now say private int Max
+Health okay now what we want to set max
+Health to is in this add Hearts function
+at the end we'll say Max
+Health Plus equal n
+* Health per heart so each time you add
+Hearts um your max health is going to
+increase along with them so you don't
+have to worry about that that will
+happen
+automatically okay
+okay
+and now um if we just put a debug.log
+here to check that everything's working
+we can uh we can print out current
+health
+okay so now we take damage and we can
+see if you just look over
+here the current health has gone down in
+threes like we wanted to but obviously
+the heart images haven't updated so
+we're going to have to make them update
+now so the first thing that we want is
+an array of all those images that we had
+so we're going to create a public
+texture array since those are textures
+and just call this
+images and let's quickly go ahead and
+assign all these images in
+there so we'll just open this
+up and we just going to have to drag
+this all in one by one unfortunately I
+don't think you
+can um just drag them all in at once if
+you can please let me know cuz this is
+very very
+frustrating especially when you have a
+large number of them okay so once you've
+drag them all
+in then we can go back
+here and we're going to want to create
+a new method and we'll just call this
+update
+Hearts okay so basically we want to call
+this every time that um that your health
+is modified so we'll say update
+Hearts okay
+and we might want to call it every time
+you you add in a new heart as well we
+can say update Hearts because maybe you
+want functionality where when you gain a
+new heart you know all your health is
+restored so you can just say current
+health
+equals Max health and then update
+Hearts okay so now we just need to write
+this update Hearts method and we're done
+okay so what we're going to be using in
+here is a new type of loop called a for
+each Loop
+okay and um I'll explain this in a
+moment
+um let's call This Heart
+in
+heart okay so what this is is if you
+remember Hearts is the array list of
+transforms you see we added in the
+transform new heart into it okay so
+we're basically saying for every
+transform that is inside of that array
+list repeat this Loop and set the
+transform heart to that specific
+transform what we want is we want to
+know now how many times has this Loop
+gone so we're going to just create an
+integer called I and we can just set
+that to one at the beginning that'll
+basically be our
+index and uh we're also going to want a
+boin which we'll call rest are
+empty and that is false at the beginning
+okay
+so what the rest are empty is is
+basically um if we find
+that one of the hearts is either empty
+or partially empty we then know that all
+the hearts after that are going to be
+empty okay so what we're going to say
+is if the current
+health is greater than or equal
+to I multiplied by Health per
+heart okay so what's that what that is
+saying is
+um for for the current heart say we're
+working on the third iteration of this
+Loop now and we're on heart three then
+we know Health per heart has been set to
+10 so if the current health is greater
+than or equal to 3 * 10
+30 that means that this heart is still
+full it's
+um it's completely full so we want to
+set heart dot guey
+texture.
+texture will be equal to and remember we
+had an array list of the images now and
+it's the zeroth image that is the full
+one so obviously you change that to the
+last or if you create it the other way
+around but for me it's the zeroth one
+that is the full
+image okay otherwise if that's not the
+case then we know that it's
+either it's either empty or at least
+partially empty in which case we know
+that all the rest are also going to be
+empty so rest empty equals
+true and inside the loop we can just say
+if rest are
+empty then do that
+otherwise you know keep on doing this
+long sort of um verification type code
+thing here so if the rest are empty then
+we simply need to say heart do gooey
+texture do image sorry
+texture is equal to images and the empty
+one is the last one so how we get the
+last one is we get images and we get the
+length of it and um now we want to
+subtract this by zero and the reason for
+that is because an array starts at zero
+so if there are five elements in an
+array the fourth element I mean The
+Fifth Element is um has got an index of
+four so while it's got a length of five
+there's no element five because it
+starts at
+zero okay so now we need to work out
+which image needs to be displayed for
+the current amount of Health that the
+heart
+has okay so let's split this into a
+number of um of sub
+problems
+first let's get
+um get the health of the current heart
+that we're working
+with okay now um let me just type this
+out and then I'll explain
+it um so this must be equal
+to health per heart multiplied
+by sorry subtracted by Health per
+heart time I minus current
+health okay and we need to convert this
+all into an
+integer
+um what's the problem
+here oh forgot forgot my minus it would
+s oh I put an i instead of a
+minus okay now the easiest way to
+explain this is uh just with an example
+so let's say let's say this Loop has
+gone through three
+times
+and so you let's say you have a Max
+Health at the moment of 30 and a current
+health of 28 okay
+so
+now let's look at this first we say
+health per heart time I so as you know
+that will be equal to 30 and then from
+that subtract the current health so you
+have a current health of
+28 so that will be equal to two then we
+get the health per heart which is 10 and
+from that we subtract two and that's
+equal to 8 and that is how much health
+the current heart will have oop I I said
+current heart heart that should
+definitely be current heart health okay
+I I hope that makes
+sense um now we want to know how much
+health does each image
+represent okay so obviously this will
+vary based on how many images you
+have so the way we'll do this is we'll
+say um
+Health uh per heart
+over
+images.
+length uh what's the problem here
+images doesn't want to give me a length
+for images that's interesting it's
+definitely an
+array images Dot
+okay that's very strange I'm just going
+to go ahead and ignore it and uh do it
+anyway and just hope it comes around to
+my point of view
+eventually
+um okay so that will say how how much
+health does each image
+represent okay and now we want to have a
+new integer the image index so um what
+we're going to do is over here we're
+going to
+say heart. gooey texture
+texture is equal to
+images and we'll get the image index um
+of
+that okay so this will be equal to the
+current heart health divided by Health
+per image
+so we now know that
+um that's the index that we want
+basically so if you
+have five images and you have um 10
+Health per heart then we know that each
+image represents two two health because
+it's 10 / 5 so
+um then the current image that we
+want will simp simply be um the current
+heart health so say eight divided by how
+much health it represents so say it's
+eight then we want the fourth
+image okay I see I've actually ordered
+these the wrong way if you've got eight
+health you obviously don't want it to be
+empty so I'm just going to rename these
+and add them to the images array again
+and uh I'll skip ahead to
+that all right so you want your your
+hearts going from empty to full okay so
+now as I was saying um say you've got
+eight health then we divide that by the
+amount of Health per image which is two
+and we get four so obviously 8 out of 10
+Health isn't exactly full but since we
+only have five images um this one here
+would be the closest representation of
+that okay let's go back into the health
+class and um of course we want to change
+this around round to zero and this one
+to -1 because we changed the order of
+the
+images um we also want to just set this
+to zero actually and each time this runs
+we want to increment that so plus equals
+1 okay um
+finally what we want to do is um we only
+want with we only want the the empty
+image to be displayed if you have
+absolutely zero Health you don't want
+the empty one to be displayed when you
+actually have one Health remaining so um
+we'll say if image index is
+uh is equal to zero so that's
+empty
+and
+um the current heart health is greater
+than
+zero then we just want the image
+index to be set to
+one okay so only when the current heart
+health is
+zero then it will display an empty
+heart
+um there was one mistake that I made up
+here
+um where I said I had this this is do
+parent just um take that away it must
+just be this do
+transform and I think that that is
+everything uh yes let's run this and see
+if it
+works okay this is looking promising
+take
+damage
+heal yes so you can see everything works
+as it should
+so we are done thanks for watching I
+hope you learned something and uh yeah
+leave a comment if you have any problems
+and I'll try help you as soon as I
+can uh yeah
+cheers

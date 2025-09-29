@@ -1,0 +1,216 @@
+hi everyone welcome to episode 4 so our
+goal today is to create some color maps
+from the noise we've been
+generating okay so we're going to need a
+way to assign colors to specific height
+values so let's go into the map
+generator script and let's create a
+public
+struct for our different terrain
+types and this can contain a public
+float for the height value of this type
+of terrain
+as well as the color that this terrain
+will have so just call that color and
+then maybe we can also add a public
+string just so that we can label the
+type of terrain as being water grass
+Rock whatever so I'll just call that
+name and then we'll want to make sure
+that this is system. serializable so it
+will show up in the inspector and then
+over here we can just create a public
+array of these terrain types I'll call
+this maybe the regions
+so if we save now and go onto the map
+generator
+inspector I'm just going to create two
+regions to start with I'll call the
+first one water and the second one land
+I'll give this a blue
+color and maybe this one a nice
+green then I'll give water a height
+value of4 and land a height value of one
+so this will mean that from 0 to 4 will
+be the water region and then from0 4 all
+the way up to 1 will be
+land so let's go into the map generator
+again and implement this so we'll want
+to Loop through this noise map that we
+receive so we'll say 4 and Y = not y
+less than map height Y
+++ and then for in xal not X less than
+map
+width we can now say that the height at
+this point so float current height is
+equal to the value of our noise map at
+coordinates X by
+y all right we'll then want to Loop
+through all of the regions so that we
+can find which region this current
+height Falls within so we'll say 4 into
+I equal 0 I less than regions. length
+i++ if the current height is less than
+or equal to the regions height so
+regions I do height that means that
+we've found the region that it falls
+within so we can break since we don't
+need to check the other regions we can
+just move on to the next coordinate but
+uh before we break of course we want to
+save the color for this point so just
+like how in the map display class we're
+generating a one-dimensional color map
+from our two-dimensional noise map we'll
+want to do the same thing here we'll
+create a
+uh a 1D color
+map set this equal to a new array of
+colors with a size of map width
+multiplied by map
+height and then again like in the map
+display we'll say color map
+with an index of Y multiplied by the map
+width plus
+X is equal
+to the current
+region do
+color all right so now we should have
+all of our colors saved in this array
+and uh we just need to get those
+displayed onto the screen now we still
+like to be able to draw our noise map if
+we want so we don't want to overwrite
+that code let's instead create a
+enum just at the top here public enum
+draw mode so this will determine which
+thing we're going to draw so at the
+moment we've got two different things we
+might want to see either we want to see
+the noise map or we want to see the
+color
+map okay so we can say public draw mode
+draw
+mode and then down here when we say draw
+noise map we'll say if the draw mode is
+equal to draw mode. nois map then we
+draw the noise
+map
+otherwise if it's equal to draw mode.
+color map we'll of course be drawing the
+color map
+instead before we do this though I'd
+quite like to separate this texture
+creation code from the map display class
+so I'm going to create a new script
+called the texture
+generator let's open this up so this is
+going to be another static class so it
+won't extend from on a behavior so this
+is going to have a method to create a
+texture out of a one-dimensional color
+map so let's create public static method
+returning a texture 2D we'll call this
+texture from color map and it will take
+Tak as an argument the color array for
+the color map as well as the width and
+the height of the
+map we can then say texture 2D texture
+is equal to a new texture 2D with a size
+of width by
+height we can then say texture do set
+pixels pass in the color
+map then
+apply all of that and then finally
+return the
+texture we can then have another method
+for getting a texture based on a 2d
+height map so let's say a public
+static texture
+2D call this texture from height map and
+this just needs the 2D array of floats
+making up the height
+map all right so in here we're going to
+basically copy all of this code that we
+had previously in the draw noise map
+method so let's cut that out and let's
+paste it in here instead I've just
+changed the name from noise map to
+height map so let's just replace all of
+those and now since the result of this
+is a 1D color map we don't have to
+actually create the texture here we can
+rather just return the result of the
+texture from color map method where we
+pass in the color map that we've just
+created oh and I just forgot that we
+need to pass in the width and the height
+to this texture from color map method as
+well okay so things are just a little
+bit neater now uh let's head over to the
+map display class so instead of this
+being a draw noise map method this is
+just going to become a general draw
+texture method for drawing a texture to
+the screen so it we take in
+a texture 2D called text
+texture and then we can get the width
+and the height of that texture just by
+saying texture do width and texture do
+height so let's save that and we'll have
+to change this in the map generator as
+well so instead of display. draw noise
+map we have display. draw
+texture and instead of passing in the
+noise map we pass in texture generator
+dot texture from height map and we pass
+our noise map into
+there all right if we then want to draw
+the color map then we can do the same
+thing except we instead say texture from
+color map and we pass in the color map
+we generated earlier along with the map
+width and the map
+height okay so let's head into Unity to
+check this out so our draw mode is
+currently set to noise map let's just
+quickly hit generate to see that that's
+still working and it is so then we can
+change our mode to color map so this is
+nice we've got our water and our land
+regions being drawn um they're being
+drawn quite blurrily however I'd quite
+like to just make these uh sort of more
+crisply defined and another thing you
+might notice is that uh since the wrap
+mode of this texture is by default set
+to repeat uh we can see a tiny bit of
+the other side of the map uh over here
+so let's go into our texture
+generator and let's first of all fix the
+blurriness by saying texture. filter
+mode is equal to filter mode. Point
+instead of bilinear and then we can fix
+the wrapping by saying texture. W mode
+is equal to text WP mode. clamp okay so
+if we save and regenerate
+this we will now see that it's nicely
+defined in crisp blocks and we can no
+longer see the other side of the map
+sort of uh seeping through here I'm just
+going to a fast forward the video as I
+play around with the
+regions okay so this is looking quite
+nice I think uh one giant problem with
+this region system though is that if for
+example I wanted to add in a new region
+right in the middle here say a second
+variant of sand then uh I'd basically
+have to manually shift all of these one
+down which is a gigantic effort so what
+we're going to do later on is create a
+custom Editor to make the handling of
+regions much
+easier anyway that is everything for
+this episode so until next time cheers
+is

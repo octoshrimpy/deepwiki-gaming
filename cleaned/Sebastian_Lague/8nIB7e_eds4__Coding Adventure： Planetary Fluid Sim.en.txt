@@ -1,0 +1,684 @@
+hello everyone and welcome to another
+episode of coding
+Adventures at the end of the last video
+I mentioned a number of improvements I
+want to make to the visuals and behavior
+of this fluid simulation and today we're
+going to be tackling none of them
+because I keep seeing suggestions to try
+putting the simulation on a planet and I
+have no idea if that will work out or
+not but it sounds like a lot of fun so
+let's just give it a go all right this
+is our gravity function currently not
+much of a function really at all Returns
+the same Vector pointing downwards so
+let's spice it up by allowing the
+gravity to vary based on the position of
+each fluid particle then if we Define
+the center of some planet we can
+redefine down to now mean the direction
+towards that Center Point and for the
+time being let's say that gravity still
+accelerates the particles at a constant
+10 m/s every second just in that new
+downwards
+Direction okay let us try running this
+and see what happens
+that is looking suspiciously similar to
+how it looked before hang on I think I
+forgot to save the file all right here
+we
+go so we have our fluid moving around in
+a massive Mount in the middle which
+looks interesting for sure but while we
+have allowed the direction of gravity to
+change we still need to allow its
+strength to change as well so let's
+recall Newton's observation that the
+gravitational force between two objects
+is equal to the product of their masses
+over the squared distance between them
+and multiplied by some
+constant we also know that Force equals
+mass time acceleration so these masses
+cancel out showing of course that one's
+own Mass has no effect on one's
+gravitational acceleration it's all
+about the mass of the other
+body okay in the code I've now
+calculated that acceleration for each
+fluid particle and we could also
+calculate how the planet accelerates in
+response but I've just ignored that here
+since the particles have very little
+mass of Their Own by the way I've set
+the mass of the planet to a completely
+arbitrary value of 5,000 I have no idea
+if that's reasonable but let's find
+out okay apparently it's a little high
+so we can reduce the mass or tune our
+gravitational constant doesn't really
+matter which and then let's try this
+again all right that is looking better
+this time although we do have some
+particles zooming about very
+energetically and this because we're
+making the simplifying assumption that
+the mass of our invisible planet is
+concentrated at the center point but
+since there's no surface for the fluid
+to collide with the at some particles
+pass by very close to the center where
+the acceleration is of course enormous
+and so between one frame and another
+they're flung off into the
+distance just for fun though I want to
+quickly see how this looks if we run it
+with our screen space rendering
+technique and that's looking kind of
+cool I
+think but anyway I reckon our next step
+should be to create a surface for the
+particles to bounce off of and let's
+keep our life super simple for now by
+saying that the planet is perfectly
+spherical that makes Collision detection
+nice and easy of course we just test of
+a particle is inside the radius of the
+planet and pop it up to the surface if
+so we can also look at how much of the
+particle's Velocity is directed down
+towards the center and add that on in
+the upwards direction to cancel it out
+otherwise the particle would keep
+accumulating downwards velocity until it
+eventually phases right through the
+planet anyway let's try that out so I'll
+just set the planet's radius here
+quickly and then let it
+run okay we can see the fluid smashing
+into it and quickly enveloping the whole
+thing before bursting into a fabulous
+fountain on the other end there's also a
+big wave going back across and we can
+just make out some splashes on the far
+side there now the wave is returning
+again so we should get yet another
+Fountain here and presumably this is
+just going to keep repeating back and
+forth until the fountains finally fizzle
+out once that happens there's nothing to
+make the fluid ever move again which is
+a little dull so I'd like to set this up
+so we can have multiple bodies orbiting
+about in a sort of endless tug of
+water so we can define a little
+structure for these celestial bodies
+storing their position velocity radius
+and mass and then we can just Loop over
+each prare to calculate the force that
+they exert on one another and apply that
+to their
+accelerations once we know the total
+acceleration for each body we can then
+Loop through once more to update their
+velocities and
+positions let's then quickly set up
+something simple like how about a red
+planet over here with a little blue moon
+orbiting around
+it okay how does that
+look well the moon just slams straight
+into the planet right now so we'll need
+to adjust its initial velocity somehow
+to get it into a nice orbit and to help
+with that I've set up some code here
+that runs the simulation a few thousand
+steps into the future so that we're able
+to draw out the paths that the bodies
+will take and that of course makes it a
+lot easier now to tweak the initial
+conditions and get something that we're
+happy with at the moment the moon has
+basically no mass by the way so the
+planet barely budges but if we increase
+that a bit we can see the moon now
+pulling the planet towards it as well
+so if we run this we can watch as they
+wobble their way off together into the
+vastness of
+space all right now we're going to cover
+this red planet in water but what I'd
+like to do first is just quickly try and
+visualize how our little blue moon is
+going to affect those water
+particles so using this little function
+here which just generates points around
+a sphere we can plaster our planet with
+some number of chest points and at each
+of these I'd like to draw little arrows
+indicating the gravitational influence
+of the
+Moon that's exactly what I've been
+working on over here so we Loop over all
+of these test points calculate the
+acceleration due to the mass of the Moon
+and draw in little arrows to represent
+that okay let's see how it's stand out
+and it's a bit hard to see some of these
+because they're pointed right into the
+planet so I did add a little padding
+parameter so that we can give ourselves
+some breathing room here and we can also
+scale up their length so that we can see
+them properly but obviously all these
+arrows are just pointing directly
+towards the moon so it's not terribly
+fascinating still we can at least note
+that the arrows on the far side from the
+moon are a bit stubbier than those on
+the near side since of course over here
+the pull of the moon is just that little
+bit stronger but I guess what I'm really
+interested in seeing is how the water
+will accelerate relative to the planet
+as a whole so back in that little
+function let's compute the planet's
+acceleration and simply subtract it from
+the accelerations at each of those test
+points is that were left with their
+relative accelerations and let's see how
+that's looking
+now okay so we can see the arrows on the
+near side still pointing towards the
+moon but on the far side they're not
+pointed away from it since they feel the
+pull of the moon slightly less than the
+planet as a whole and aside from that we
+can also see over the rest of the planet
+how the fluid gets kind of smooshed
+inwards and directed towards one of the
+two ends aligned with the moon meaning
+that ultimately we we should hope to see
+a little bulge of fluid forming on
+either end giving us two regions of high
+tide but that's enough mucking about
+with arrows let's see if it actually
+works in the
+simulation hey no eating my cable I need
+that all right now currently we're
+spawning the fluid in as a big cube of
+particles which does look quite dramatic
+as we've seen but it takes quite a while
+to settle down which I don't want to
+have to wait for every time we run the
+simulation so I guess a decent solution
+is to just spawn the particles in a sort
+of shell around the planet
+instead by the way this is about 2.2
+million particles we're looking at here
+which I hope will cover our tiny planet
+deeply enough that we can actually see
+some tidal effects because I'm not sure
+my computer can handle much more than
+this anyway for this new spawn setup
+I've just reused that function for
+generating points around a sphere and
+randomly scaled each of those vectors to
+have their magnitude be within a minimum
+and maximum spawn
+radius so let's just Define those values
+quickly and then we can spawn in our
+fluid shell and that is suddenly
+settling down far less
+theatrically all right with that done
+I'll turn on the moon and then let's run
+this again and see if we can spot any
+tides
+so the water does seem to be moving a
+little bit but it's purely in the
+direction that the planet is moving as
+far as I can tell it looks like maybe a
+sort of ripple effect from the planet
+colliding with the innermost layer of
+particles as it moves but I don't see
+why that would happen unless I forgot to
+set the initial velocities of the fluid
+particles aha so they should inherit the
+initial velocity of the Planet were
+spawning them around of course and with
+that done it looks like that weird
+Rippling is no longer occurring but
+we're also still not seeing any sign of
+the
+tides well I suppose I'll just crank up
+the mass of the Moon really high and see
+if that does
+anything all right so we can see our
+little Moon peeking out on the left
+there and let's maybe go into more of a
+bird's ey view so we can see this better
+and I believe I see a little bulge
+starting to form here quickly turning
+into quite a big bulge or more of a
+giant wave actually racing after the
+moon and reaching out with a long finger
+to wrap itself rapidly around
+it in a sense I suppose we could call
+this high tide but that might be
+downplaying the gravity of the situation
+somewhat anyway after leaving this for a
+while we can see that the moon has
+sucked most of the the planet dry I
+think it'd be cool perhaps in the future
+to try construct the moon and Planet out
+of particles themselves because I
+imagine they'd be deforming a lot or
+perhaps even disintegrating at this
+distance which would be fun to see for
+now though I'm just going to tone down
+the gravity settings a little and in the
+planet shade by the way I also want to
+temporarily set it to render on top of
+everything that way when we run this
+again we can more easily gauge the level
+of the
+water and we can now see a more subtle
+tidal bulge over here and on the other
+end as well and our regions of low tide
+are over on the side here and over here
+of course obviously the strength of this
+effect is still hugely exaggerated over
+what we experience on Earth for example
+but it would be tough to see
+otherwise anyway I'm just going to watch
+this for a little while because I'm
+curious to see how stable it is
+okay I am noticing these bulges growing
+rather suspiciously over time I'm not
+quite sure why that's happening it might
+be an issue with the fluid simulation of
+course or maybe this moon is still
+simply too massive and it's just slowly
+but surely whipping the water up into a
+bit of a frenzy until eventually it
+can't hang on anymore and it starts to
+spray out into
+space all right now that we've seen some
+Tides however briefly they might have
+lasted before before getting slightly
+out of control I think it would be nice
+to replace our perfectly smooth sphere
+planet with a tiny version of planet
+Earth
+instead happily I have this old
+geographical Adventures project that we
+can grab the Earth from so let's just
+open that up and while we're here we
+might as well collect this package from
+Santiago since it's nearby it'd be rude
+not to IR reckon I'd really like to get
+back to this project Someday I'm just
+not entirely sure what I want to do with
+it
+anyway we're here for the Earth let's
+not get distracted but if I remember
+right I've split the world mesh up by
+country which is a little inconvenient
+for our purposes today so let's actually
+rewind time all the way back to
+somewhere near the start of
+development I think maybe around here
+would be good so let's check that out
+another day another detached head all
+right so in here we can specify a height
+multiplier along with a base radius this
+and we get this single little mesh of
+the earth what I'm currently trying to
+figure out though is how we're going to
+get the fluid to actually collide with
+this I think the best approach might be
+to generate a signed distance field from
+the mesh and I don't actually know how
+to do that efficiently but doing things
+inefficiently well that's my specialty
+so what I'm thinking is that to
+approximate the distance to the mesh at
+any point in space we can simply shoot
+out loads of rays in all directions and
+keep track of the closest intersection
+this way we'll also know when we're
+inside the mesh based on whether we're
+hitting the front or back side of the
+triangle in which case we just negate
+the distance value to indicate that by
+the way I'm borrowing the bv8 structure
+that we implemented in the ray tracing
+project for handling the intersection
+queries here so that we don't have to
+test the Rays against every single
+triangle in the mesh that would be too
+painfully
+slow all right let's try this out so we
+can increase the number of rays until
+we're content with the accuracy of the
+estimate and I think somewhere around
+500 is probably reasonable for our
+purposes okay this seems to be working
+so we now want to run this process for
+all points in a 3D Volume around the
+mesh let's say with a resolution of 70
+cubed maybe and write the distance
+values to disk so that we can just load
+them up in the future since I imagine
+it's going to be a pretty slow
+process and indeed it's taken a few
+minutes to compute but now we have a big
+file with with all the answers in it so
+at runtime we can just read those values
+in of course and I have a little
+computor that then moves them into a
+three dimensional texture since that's
+going to be the most convenient for
+actually sampling the values in the
+simulation just to quickly verify that
+this is all work correctly though let's
+hand the volume texture over to that
+little stf Ray marcher we wrote in the
+fluid rendering video and see what that
+looks
+like and okay that is looking pretty
+good out of the box the only thing I I'm
+not happy with is these strange little
+floaty bits hanging around in the
+sky my best guess for what's happening
+there is that when we're shooting Rays
+out at the mesh if the nearest triangle
+happens to be almost exactly parallel to
+the direction of the ray there could be
+some Precision errors where it thinks
+it's hitting the backside for instance
+when in fact it should be hitting the
+front side to try get around that I've
+just tweaked the r casting code slightly
+to now count up the total number of
+triangles that we hit the front or back
+of so that instead of Ling on a single
+value we can do a majority vote to
+decide whether we're inside or outside
+the mesh okay running that again it
+seems like the floating bits have
+disappeared so I reckon we're ready to
+try colliding our fluid against it so
+over in the fluid simulation I've added
+two little functions one for reading the
+distance value from the SDF and one for
+computing the direction in which the
+distance values are most rapidly
+increasing using those we can then make
+a new version of the Collision handle
+function where if a particle finds
+itself beneath the surface we simply
+push it up along that optimal Direction
+so that it should now be lying on the
+surface I did have some minor issues
+with this at first like the Earth had a
+troubling tendency of shooting these
+giant Oceanic death Rays into space or
+other times the fluid would form into
+these strange long spikes that would
+fall down and cause the Earth to start
+exploding but after some tweaks and Bug
+fixes I believe it should be working now
+so to try out properly let's plop the
+Earth model into the scene here and slap
+on a normal map and some satellite
+imagery we might as well also bring in
+an atmosphere while we're at it and I
+always enjoy playing with the parameters
+of this so let's try setting the
+wavelength of green light first of
+all then next let's adjust the
+wavelength of blue light and finally to
+get something more plausible looking
+let's set the wavelength of red
+light all right that's looking good I'd
+say but I think we should maybe render
+the Earth color in Gray scale just
+because we're going to be flooding this
+with fluid particles in a moment and I
+think having too many colors could be a
+bit
+distracting but last thing before we
+bring in the water let's give the moon a
+quick makeover to so it doesn't feel
+left out and again we can just plop on a
+normal map for some lighting detail and
+then add in a color map as well I think
+it needs a bit extra brightness but
+otherwise that's not
+bad okay with that done let's finally
+press play
+and away we
+go all right so the continents are
+currently completely flooded of course
+but we can see the water starting to run
+off into the ocean basins it does look a
+bit ridiculous with the terrain so
+vertically exaggerated but it is nowhere
+near practical unfortunately for us to
+do this at anything approaching true
+scale anyway I see we have the moon
+zooming around the Pacific Ocean at the
+moment so let's quickly head over to
+meet it there and hopefully be able to
+catch the tide coming in along with
+it and indeed here it comes rolling in
+in the form of a giant wave crashing
+against North America at the moment and
+heading rapidly for the
+anes where we can see a huge impact with
+some of the water even spilling all the
+way over mostly though the wave seems to
+be rebounding now and heading down
+towards the
+Antarctic okay so realism is ly
+completely out of the window but I think
+it's still a lot of fun to look at at
+least so let's call it a success it
+would be cool though to try in for
+something more plausible looking in the
+future which I imagine would require a
+much larger and probably more accurate
+simulation with the moon's orbit further
+out since the effect is somewhat
+overboard at the moment and we need to
+include things like the spin and tilt of
+the earth maybe add in the subtle
+influence of the mass of the Sun and so
+on and so forth it turns out tides are
+really complicated with many
+contributing
+factors in any case we can see another
+high tide happening over here although
+this one is not quite as intense as
+before look at this measly wave not even
+making it over the
+mountains so in our simulation we get a
+much higher tide when the moon is
+directly overhead and just out of
+Interest I wrote some quick code to
+compute how much lighter we would
+actually feel if we were standing on
+this tiny Earth and the moon passed
+directly above us so crunching the
+numbers quickly the answer comes out to
+a pretty dramatic 15%
+just for comparison let's also plug in
+some rough values for the real world
+over here and run it again and reality
+is much less extreme of course we only
+feel lighter by about
+0.003% when the moon's above us it's
+kind of amazing to me actually to see
+just how weak the moon's influence
+really is and yet for it to still have
+such a profound effect on our planet I
+guess when you have such a vast volume
+of fluid as the oceans all those little
+contributions we saw kind of squeezing
+in at the middle and pulling out at the
+ends just add up to quite a
+lot anyway to move just slightly towards
+a more realistic setup I thought I'd
+experiment at least with making the
+earth spin on its axis it'd be nice if
+we could see it rotating through the two
+tidal bulges each day but everything
+just kind of exploded granted we might
+have better luck if I was more patient
+and ran it way way way slower I suppose
+but I think I'm going to leave all this
+for future
+experimentation what I rather feel like
+doing instead is putting the fluid on a
+little procedural planet with the
+ability to deform that planet at runtime
+so we can play around with creating
+little rivers or dams or
+whatever so I'm just going to borrow
+some code from this old terraforming
+project but I do want to make some
+tweaks like for example it currently
+does an expensive CPU readback every
+time we click so that it can recast
+against the mesh and figure out what
+part of the terrain we're clicking on
+this time I've instead just WR a little
+comy kernel where it steps through the
+terrain's density TCH texture along the
+mouse Ray until it finds itself beneath
+the surface at which point it exits the
+loop and directly modifies the density
+texture at that
+point to try that out let's first
+configure the settings for our new
+planet here quickly so we can set its
+base radius and then maybe play with the
+scale of the procedural noise add in
+some more layers and so on until we're
+roughly happy then I'll plop on a simple
+cartoony
+Shader and now we can test out the
+terraforming
+okay we just blasted a hole right
+through the planet so I'd say these
+settings need to be T down a
+little so I'll make some tweaks over
+here and that is certainly a lot easier
+to work with
+now all right with this set up let's
+spawn in some
+water I'm happy to see the collisions
+are working I was worried they might not
+since the TR density texture isn't
+rarely the same as a distance field but
+close enough in this case it
+seems okay let's try our hand at some
+more terraforming here perhaps we can
+take this little Lake and connect it
+down to this sort of larger Basin below
+so let's just carve out a little path
+and off the fluid
+flows that's pretty satisfying actually
+so let's maybe carve in a secondary path
+for the water to take over
+here come on this way and let's see if
+we can get this other puddle of water
+contrib buing as
+well all right there we go that's pretty
+nice let's then see if we can get a
+little waterfall going over here so we
+can just carve out some more rock and
+that's not too bad we don't only have
+the ability to remove Rock though we can
+also magically will more rock into
+existence and so let's try doing that
+over here maybe we can try extruding out
+some sort of giant Archway so let's lift
+this into the sky and then gradually
+begin bringing it back down to the
+ground I like the big splash that made
+so let's quickly just make one more over
+here okay I think the last thing I want
+to try is digging a
+hole so let's dig down for a while
+and then I want to extend out a little
+tunnel some ways under the ocean or
+whatever we want to call it and then
+finally let's dig down through the ocean
+bed to connect with that and we can
+watch as the water drains away and comes
+rushing in over
+here this is pretty fun to play around
+with so I might work on it some more in
+the future but for today let's end with
+something a bit more chaotic so far
+we've only dealt with two body systems
+but three body systems or higher of
+course are notoriously finicky with
+small changes to the starting conditions
+often resulting in quite drastic changes
+to the trajectories it takes a good deal
+of fiddling with the settings to get
+something where the bodies don't crash
+into one another too soon but also don't
+get flung too far apart because that's a
+bit boring of course but here's what
+I've ended up with after a few minutes
+of randomly messing
+about I think it'd be nice if we could
+actually freeze one of these bodies in
+place so we can see how the other two
+are moving in relation to it
+so in the gravity simulation I've set it
+up so we can choose which body is our
+main body and that just means that any
+acceleration that it experiences will be
+subtracted from all the bodies and so
+obviously that main body then remains
+emotionless I have also set it up to
+subtract that same acceleration from the
+fluid particles by the way so that they
+still behave correctly in whichever
+reference frame we choose all right
+let's have a look at that quickly so
+here are the paths relative to the
+universe I suppose as we've seen ready
+then here they are relative to the
+little purple planet and relative to the
+yellow planet and finally relative to
+the red
+planet okay let's set up a fluid spawner
+here and then press
+play it is a little slow though so I've
+spreed it up to around 10 times the
+original speed and we can see some
+interesting little waves is being formed
+already all right things are really
+starting to heat up over here so let's
+just watch for a minute and see how it
+unfolds
+okay I have no idea what the video
+compression would have done to this but
+for my end at least it was fun to
+watch overall I've really enjoyed
+messing around with all this stuff so
+thanks to everyone who suggested the
+topic and let me know if you have any
+ideas on how this could be expanded in
+the future or for anything else you
+might be interested in seeing that is
+all for now though so thanks for
+watching and until next time cheers

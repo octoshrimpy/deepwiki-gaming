@@ -1,0 +1,217 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number six in the how to program
+in C course I'm really sorry that it's
+been so long since the last one but I've
+been really busy with some important
+projects um so I haven't really had time
+to do uh that many videos no but
+seriously cool stuff coming um so in
+today's video what we're going to do uh
+is we're going to take a look at what is
+called for Loops which will greatly
+expand on what we can do with our code
+so important lesson today and uh yeah
+let's just sck right into it if my voice
+sounds a little weird it's because I've
+just been sick and um yeah so that might
+come through on the recording so as
+always I've opened up xamarin studio and
+uh if you have any question throughout
+this video you can head over to forum.
+bra.com so if you find this code here to
+be a bit difficult to understand or
+whatever uh just hit over there and uh
+people including me are ready to answer
+your questions so first off I'm just
+going to answer the uh question that I
+asked or the uh challenge that I gave
+you in the last video which was to uh
+create uh this program where you need to
+multiply two numbers and then give you
+uh give the user responses based on just
+how well you did so first off we have
+different um random uh messages for when
+the user answers correctly and then we
+have different messages for uh depending
+on how close he gets to answering
+correctly so let me just quickly walk
+you through this code this is not going
+to take too long so as always we are
+creating a random number generator and
+we are generating two random numbers
+then we are prompting the user to uh uh
+to write out the answer to this
+questions uh and we are collecting the
+answer in a int uh variable then we are
+checking if it's correct and if it is we
+are printing out uh some different
+responses based on another random number
+and if it's not correct we are taking
+the difference which I just called def
+storing it in an integer value and you
+can see that I simply take the answer
+and subtract subtract the correct answer
+so this is the user answer and this is
+of course the solution n one * n 2
+should hopefully give us the solution
+and then I'm wrapping this in an MA in a
+math. absolute statement and what this
+does it simply converts everything
+inside these two parentheses which means
+everything in here it simply takes that
+and takes the absolute value of that
+meaning that if it's a negative number
+it's simply going to uh multiply with
+minus one so this number will always be
+positive so now we have the uh absolute
+value which is our difference and we're
+saying that if it's simply equal to one
+we're going to write so close if it's
+more or or less than or equal to 10
+we're going to write you can do better
+than that or if it's more than 10 we can
+then write you're not even close cool so
+now we can just go ahead and delete most
+of this code I'm simply going to keep
+the main function and all of the uh
+class and namespace stuff and then the
+console. r key
+now what I'm going to go ahead and do
+here is simply show you what a for Loop
+can do so let's say that we want to
+print out uh some numbers each on a
+separate line so let's say we want to
+print out the numbers one through 10 on
+uh each on a separate line in the
+console so what we would do here is we
+would write four and then we would write
+in
+I uh equals 1
+I as is less than or equal to
+10 I
+++ and then inside of the brackets that
+we are now going to make here and simply
+type after me right now and I explain
+exactly what this means in a sec inside
+of these two brackets we're then going
+to write
+console. right
+line and then we simply going to give it
+I so if you go ahead and hit uh play
+right now you can see that it says 1 2 3
+4 5 6 7 8 9 10 so let me just explain
+you quickly why this is doing just uh
+the thing that it is so a for Loop is
+basically a way to iterate through to do
+something a certain number of times and
+uh we do this but first making a
+variable here we're calling it I and we
+are setting it equal to a starting
+number number let's in this case we're
+setting it equal to one then we are
+saying that we want to do whatever is
+inside these brackets as long as this
+condition is met so as long as I is less
+than or equal to 10 we want to execute
+this line here and then right here is
+what is called the increment or
+decrement stage and this is where uh we
+put in what we want to happen with I
+after the loop has gone through so after
+we've uh We've written out uh the line
+it it will then increment which means
+add on just one to the I here so this is
+basically the same as if we just leave
+that out and then down here whoops we
+still need the par uh the semicolon
+there I'm pretty sure and then we just
+down here say I + equal 1 that's exactly
+the same it's simply to make sure that I
+doesn't just stay one and it will never
+reach 10 it's to make sure that it's
+incremented so it we add one onto I
+every single time we go through the loop
+and then what we can do inside of the
+two brackets is we can then use I for
+different things so now we can just we
+have complete access to this I so in
+this case we simply writing it out on a
+line so again with all that in mind we
+are creating a for Loop which means that
+we can do an action a certain number of
+times we are creating a variable called
+I and setting it equal to one we're
+saying that we want this to run as long
+as I is not above 10 and then we are
+simply incrementing I uh after each
+iteration so now let's hit play and
+again you can see that that is indeed
+what's happening we have 1 2 3 and it's
+just incrementing each time all the way
+through up to 10 cool so let's say we
+want wanted to do something more with
+this uh we could go ahead and set in I
+equal to let's say zero and we could
+make this maybe run uh up to so let's
+say just I is less than and then 100
+this is another very common way to write
+for Loops that instead of starting in I
+at one we started at zero and then we
+simply say that as long as I is less
+than 100 so this is going to print out
+again 100 but it's different numbers but
+it's going to start at zero and this is
+a very common way of thinking about for
+Loops the way that we start at zero
+because that's what the computer uh
+often does and we're going to see that
+when we work with lists and arrays
+because then we're going to use for
+Loops to access different parts of
+arrays so let's say we have a list of
+students we can use for Loops to go
+through
+each student represented by an index
+which is here shortened by I and we can
+access their information so you're going
+to see that in a later video so what I
+want you to do until next video is to
+create a for Loop yourself that will
+print out all the even numbers and only
+the even numbers from one until 100 so
+in order to do this you're going to need
+a basic for Loop
+and also you need to know how to
+determine whether or not a number is
+even or uneven and the way you do this
+programmatically is say if you have two
+numbers let's say two and two and uh you
+want to check if uh this one here is uh
+even what we do is we use this
+percentage sign and uh this is a math
+Operator just like minus
+Plus or division uh but what this
+percentage sign will do is it will
+return the remainder of a division so
+it's going to say 2 / by 2 that's
+completely even to do so that's going to
+Simply return zero so uh if this was not
+an even number let's say this was three
+this is not going to return uh this is
+not going to returns zero so simply take
+the value that we're checking let's call
+this X and use the percentage sign which
+will return again the remainder of a
+division and the one the the number that
+we want to divide by is going to be two
+and then we can simply check if that is
+equal to uh is equal to zero well then
+indeed the number is even so with that
+in mind try and see if you can go ahead
+and create this uh for Loop or if not
+again head over to forum. bra.com where
+I am among many others are waiting to
+answer your questions so again I hope
+you enjoyed this video and I'll see you
+in the next one

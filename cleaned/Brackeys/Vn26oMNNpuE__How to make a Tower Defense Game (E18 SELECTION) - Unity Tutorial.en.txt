@@ -1,0 +1,630 @@
+so when I opened my computer today
+Windows decided to do an hourong update
+and what that did is mess up my mic so I
+just recorded a full video with no sound
+anyways here we go for a second try this
+video is brought to you by Aron meta
+thank you so much for donating if you
+want to support breis yourself you can
+go to patreon.com Brees thanks for
+tuning in at
+Brees hello everyone and welcome to this
+video on creating a tower defense game
+in unity today we'll be making some
+functionality for selecting turrets so
+whenever we uh click on a turret on our
+map we'll have a cool UI pop up right
+above that turret with uh some option
+for upgrading and selling the chart
+today we won't be making the actual
+functionality for upgrading and selling
+it we'll only be keeping track of what
+tart is currently selected and showing
+the UI in cool ways and then in future
+videos we can actually take a look at
+doing those two things the reason why I
+uh chose to do this video today is
+because in the last one I asked you what
+you wanted to see and an overwhelming
+amount of views set upgrades and a lot
+of views set selling as well so I
+thought this was a pretty important
+video to get out of the way in order to
+do all that stuff so without further Ado
+let's just jump right into it so as you
+can see I'm here in unity and what I
+want to begin with is just uh kind of
+sketch out the UI so in order to do this
+let's bring in a turret that we can use
+as a reference point so let's find our
+standard turret and just drag it into
+the scene and you can see it places it
+right here then let's create an empty
+object and uh we'll call this one our
+node UI so we could also call it select
+UI or turret UI whatever this is going
+to store our two buttons and you could
+definitely Implement information about
+the turret here as well so if you want
+to be able to inspect turrets to see
+more about them such as uh health or
+cost or stuff like that you can
+implement it into this UI very easily so
+what we'll do is have this sit right on
+top of our turret so let's find our
+standard turret copy the transform uh
+component of that and paste it onto our
+node UI and the reason why is whenever
+we want to select different turrets
+we'll have this node UI move to the
+position of that turret so right now
+when building it we want to make sure it
+lines up with our
+reference awesome so what we can do now
+is pretty much just uh shift into 2D
+mode and create a uh child object of
+this and this is going to be a canvas
+and right now you can see our canvas is
+huge that's because it's currently in
+screen space overlay we want this to be
+part of the world space so let's change
+it to World space and let's also change
+the scale to
+0707 and again on the Z then we can hit
+F to focus in on it and you can see that
+current currently it sits uh not really
+in the right place so let's just hit
+reset on the recton form and that
+actually modifies our scale here so
+we'll just change that very quickly
+again here and I keep hitting eight
+there so 07 and 07 there we go so now
+hit F and you can see it sits in the
+right place now let's move this up a bit
+to offset it let's also kind of make it
+not quite as uh tall and let's
+definitely widen it so something like
+210 and I'm just going to write it out
+here so I actually kind of like the look
+of this we might need it to be a bit
+taller then what we can do is right
+click on this go UI and then panel and
+uh this of course has an image and you
+can definitely keep this in case you
+want this uh panel to have some kind of
+background but since we'll only have
+like two buttons and then a arrow
+pointing to the turet I don't think it's
+necessary for us to have that so let's
+just disable the image for now one thing
+that we do want to add is another
+component here called the um horizontal
+layout group and this will just nicely
+lay out our two buttons when we create
+them we'll also make sure to rename this
+here to something like um buttons
+so let's now right click on this go on
+UI and create our first button and let's
+quickly duplicate this by hitting
+control D or command D if you on the Mac
+so now you can see it easily scales
+these uh so let's set up the first one
+so let's go into text and uh let's make
+this
+upgrade and we can also put an amount in
+here so let's say that it uh costs $100
+to upgrade it we'll of course make this
+um U change depending on what thir you
+have selected but that is probably for a
+later video so what we can do is then
+change the font here and I want to use
+the robotto medium and what I also want
+to do is have this upgrade part be a lot
+more um or a lot bigger or fat or more
+clear than on the actual cost so in
+order to do that let's just mark this as
+bold using uh these easy HTML tags
+inside of our text and you can see that
+will make only that text bold also right
+now focus on the scene View and don't
+look over at the game view it's looking
+a bit weird at the moment and that's
+because we haven't rotated the UI which
+I plan to do in a second it's just very
+much easier to build it out first um U
+with it being just in its standard
+position with its zero rotation and then
+rotate it
+afterwards so now let's make this
+completely white and let's also change
+the font size to something like
+18 and then let's change the background
+I want the background to be kind of gray
+blue and a bit transparent as well so
+we'll just add a bit of transparency
+there and I want it to be kind of like U
+what you see down here but I don't want
+to just copy the color you can do that
+but I want to be able to just fine-tune
+it here because you might need it to be
+more or less visible than what you have
+down here awesome so I kind of like the
+look of this so what we'll do is take
+our secondary button here delete it we
+call this one our upgrade button and
+we'll duplicate this that and call this
+one cell
+and we'll change the text in here to
+cell and the uh amount here to something
+like
+50 so this is already looking pretty
+good what we can then do is uh find our
+buttons here and drag these up because I
+want to be very uh very clear that this
+UI relates to this particular turret so
+let's make a uh small little arrow that
+points down towards that turret to do
+this we go under the canvas right click
+go UI and then image and let's change
+the image here to the drop- down arrow
+and this is included um with unity by
+default you can also find your own arrow
+on Google just make sure that you free
+to use it or you could of course easily
+make this in Photoshop or uh I'm
+just going to be using the default one
+here but you can do whatever you want I
+think this works pretty great the only
+thing is it isn't super high resolution
+it it's only 40x 40 so if you really
+zoom in on this you're going to notice
+that but I think for what we're doing
+here it's going to be just fine awesome
+so uh I like the look of that and then I
+just want to tint it a bit
+blue something like that and make it a
+bit transparent as well just kind of in
+line with the other uh with the other
+elements awesome and I'm going to rename
+this to arrow and what we can do now is
+pretty much uh position this correctly
+inside of um our world space so let's
+switch switch out of 2D now and let's
+rotate this so as you can see um my cat
+is joining in here look say hi hello
+yeah the light is blinding her awesome
+um so what we can do here is rotate this
+over and move it so that it's kind of in
+this uh 35° angle and pointing towards
+our turret because at the moment you can
+see it doesn't look super great so to do
+this um we can go and uh select our
+canvas and rotate this by
+35° and then we can easily offset this
+canvas because our node UI will stay at
+this position we can do whatever we want
+with this so let's now just move it over
+and maybe move it down a bit as
+well this way it points nicely towards
+our turret and it looks a lot better
+inside of our game view uh especially
+when we zoom in here so it it puts it
+inside of our world in a really awesome
+way so cool so what we can also do is
+Maybe I actually want to rotate this by
+even more I think no 35 is better all
+right we'll stick with 30 35 but you can
+choose whatever and of course fine-tune
+this stuff I just jump over it very
+quickly to uh demonstrate it so let's
+now delete our standard turret and let's
+take our node UI here and move it to the
+top just so we can easily find it let's
+also take our event system and move it
+to the Bottom now I think everything is
+nicely grouped and what we can do is of
+course make this interact
+so what we want to do is have some place
+that keeps track of what turret is
+currently selected in fact I wanted to
+work in such a way that we can only
+either have a turret selected that we
+want to build or have a turret selected
+in the world we don't want to have both
+things at once because it could quickly
+complicate our code and maybe even make
+it confusing for the user so what we'll
+do is implement this into the place
+where we select or where we keep track
+of what ter we want to build and we do
+that inside of our build manager so
+let's double click on that to open it up
+in visual studio and um we just want to
+add a few things in here it's not too
+complicated so at the um um place where
+we declare our variables you can see
+that we currently have a private turret
+blueprint called the Tet to build in
+here we want to create a private node as
+well called the selected node you could
+also call it the selected turret
+whatever you want to do but I'm going to
+select the actual node here and then
+down here at the bottom you can see we
+have a function called select chart to
+build we want to just make a separate
+one here called select node which
+instead of taking in a turret it's going
+to take in a node and it's just going to
+say set selected node equal to that node
+that is that was passed
+in however because we want to only be
+able to have either a node or turret
+selected at one point or a T to build we
+can easily go in here and set tur to
+build equal to null and go in here and
+set selected node equal to n this way
+when we enable one we disable the
+other great so this isn't actually
+implemented into the UI but it is um
+implemented uh into the build manager
+which means that if we go ahead and
+actually call this select node inside of
+our node we should be able to see this
+working in the game so to do that we
+find our no script so just find that in
+here and you can see under the function
+called on Mouse down we check do we are
+are we currently clicking a UI element
+in which case we just want to ignore it
+if we're not well then we want to make
+sure that we can actually build there
+that our build manager is ready to build
+and this is what I want to move down
+because we we want to do this regardless
+if uh we only want to do this in case
+there's no turret there so if there no
+tur there we want to try to build so we
+want to make sure to check if we can
+build and if we can we call build
+manager. build tur on and we pass in
+this node so we tell a build manager to
+build a turret
+here however what we want to change is
+this if statement so we say if the turd
+is not equal to null meaning if there's
+already a turd sitting on this object or
+on this node well so far we've just
+returned and said we can't build there
+what we want to do instead is simply
+select that node so um we do build
+manager and just like uh selecting or
+building turrets down here we go build
+manager do select node and we pass in
+ourselves so when we when we click on
+that node and if it has something
+something selected we're going to select
+that node awesome so the way that we can
+see this working in the game right away
+is if we hit play you can see currently
+right off the bat we don't have any
+hover animation if we then select one of
+these cards let's just select the first
+one we do have a hover animation and we
+can do we can keep on uh choosing these
+it's the same with the other ones so now
+we have this one selected we still have
+a hover animation but if I now select
+one of the turrets say this one that
+hover animation disappears and that's
+because we currently don't have a turet
+to build selected we have this node
+selected and the way that we can
+actually see this is if we just go over
+to our inspector select our game master
+and change from normal to debug mode on
+the inspector we can see that under our
+build manager the selected node it's in
+uh despite it being a private variable
+because we're inside of our debug mode
+we can actually see it and we can see
+that it points to node 37 so if we now
+click that and go here you can see that
+is that turret and if we select our game
+master you can see that that uh variable
+updates as we select the different turs
+so it is actually working but it's not
+really being showed anywhere and this is
+where our UI comes in so what we want to
+do now is kind of create a script on our
+node UI that is responsible for well
+hooking up our upgrade and sell buttons
+uh at a later point but for now we want
+this to be able to move around the UI
+and hide it when it's not necessary so
+let's create a node UI
+script like this and let's double click
+this to open open it up as well and I'm
+going to have to take a sip of
+water awesome and let's keep
+going um so the first thing that we want
+is of course to keep track of what our
+current Target is what is the node that
+is selected that we're displaying the UI
+for and to do that we just create a
+private variable here which we can call
+Target and it's going to be of type node
+then we are going to have a public
+function a public void
+that is uh resered for setting the
+target so U we want to be able to call
+this on our build manager in here we
+want to whenever selecting a node we
+want to be able to have some kind of
+reference to our UI so we'll go
+something like uh um node
+UI and then we want to go Dot and then
+set Target and then we want to pass in
+the node that is the target so in order
+to do this what we do is of course
+taking the parameter with that Target
+and of course we don't want to call this
+Target because then we don't know what
+is this Target and what is this target
+what you could do is then go this do
+Target which implies the field up here
+that is part of the class equals
+whatever past in which is this one and
+this would work but what I like to do
+instead is just rename this to
+underscore Target so to make it very
+clear that this is passed in here and
+this is the variable that says on the
+class just make sure you differentiate
+some people like doing really shorthand
+notation just writing T there and you
+can do that as well just do whatever
+suits you awesome so we have now set
+that Target and then we want to of
+course change our position so we can set
+our transform.
+position equal to Target Dot and then
+get build position and the reason why we
+don't just use target.
+transform.position is because that is
+the very center of our note
+and if we look at our notes here that is
+inside of the actual block and we don't
+want that we want it to be just at the
+top of our block where our actual uh
+turret is sitting so uh that is why
+we're using target. G build position
+because that takes the center of our
+node and just offsets it with I believe
+it was
+0.5 uh cool so that should actually make
+our uh UI update and move around the
+screen so if we now go into a build
+manager and make a reference to this
+node UI um and uh we already calling the
+function here so we simply need to make
+this variable here accessible so let's
+go in here and create a
+public um and we're going to make this
+of type node UI and call this one node
+UI and we can drag this in inside of the
+in inspector we can reference that in
+the inspector so now node ui. set Target
+node is going to go over here set the
+Target and move the UI so that's pretty
+much all we needed to do here so if we
+then go inside of our game master you
+can see we now have a field called node
+UI where we want to drag in our node
+UI
+cool and the selected node is assigned
+but it's not used not yet but it will be
+so uh let's now hit play and we should
+see that this just sits there for now
+but if we then go in here and build some
+different turrets and click on them the
+UI moves to show what uh what turret is
+currently selected and it does so
+beautifully so the next thing is of
+course disabling this UI whenever we
+have a turret to build selected then we
+want this to expire and what we also
+want to do is have some way of taring
+this UI on and off because in case we
+have multiple turrets like above each
+other the UI might get in the way and
+that's annoying so we want some way of
+toggling It Off by picking clicking the
+turet once again in in order to do this
+let's create a function in here called
+public void uh and then let's call that
+hide and all we need to do here is have
+a reference to our canvas which sits
+under our node UI so that we can easily
+just enable and disable that it's the
+easiest thing to do so we'll have it be
+disabled by default and then we can go
+into a node UI create a I'll do this in
+top of everything else uh and public and
+we'll just make this a game object and
+we'll just call this
+UI what we then do in our height
+function is we go ui. set active and we
+go false and inside of our set Target of
+course we want to enable it again so we
+go ui. set active and we go
+true awesome and then we need to uh call
+that height method inside of our build
+manager and we of course do that
+whenever we select the Tet to build so
+when we select the node we set we set a
+Target and it's enabled again and
+whenever we select the tget to build we
+go node UI
+do
+hide it's that easy so now we should see
+that oh we need to do that reference
+there so node UI and drag in the canvas
+there into the UI slot so if we now hit
+play we should see that it's disabl by
+default we do these three turrets and
+when we select one of them it appears
+and when we select one of the turrets
+down here it is gone however we still
+have the issue where we can't really
+toggle it on and off and so the UI might
+obstruct uh the user from doing
+different things that he wants to do so
+in order to do that and that is a super
+thing super simple thing is we just go
+in here and see if the note that we want
+to select so inside of our select method
+if the node passed in is equal to the
+already selected node well then we want
+to um simply hide the UI and set the
+selected node equal to null so uh we say
+if our selected node node is equal to to
+the node that we passed in well then we
+want to deselect the node so we want to
+go
+deselect deselect
+node and then return out of that
+function and then we create our deselect
+node and I'm just going to make this
+public so that you can deselect nodes um
+from other places as well and we might
+want to do nodes here let's just do node
+um uh so that if you have something that
+happens in your game say the user clicks
+on something else then you can easily go
+in here and deselect the node and all we
+want to do here is simply go uh selected
+node equals null and node
+ui. hiide and if you notice that's this
+exact same thing that we're doing down
+here so let's
+just turn that into this single function
+called so we'll just deselect the node
+awesome that that just makes everything
+really really simple
+um so I believe that was all we needed
+to do that was all the core
+functionality if we now just uh close
+that hit play we should see that if we
+go in here create some different turrets
+of different types that we're able to
+select these different turrets and if I
+double click of one of them it will hide
+it so I can toggle it on and off on the
+different turrets that's freaking
+awesome and we can go in here and build
+all the different sarts and it will just
+work immediately because we are using
+the same uh Central script which is our
+not script no matter what TD we're using
+and this is why object-oriented
+programming can be so strong is because
+we can have this idea of different
+instances and different types even
+sharing another script sharing a type
+called the
+node awesome so uh the last thing that I
+wanted to do is just create a quick
+little animation for whenever this UI
+element first appears so I think when it
+switches from one tet to another that's
+fine that it's just instant and when
+it's removed again I think it should be
+instant as well however when it is first
+introduced into the scene so the first
+time you select the
+turret uh or if you uh say uh so here we
+have two turrets here we select one of
+them uh I want it to fade in and if we
+then go back here and you can see it's
+removed again and then we select another
+one again I want it to fade in I don't
+want things to just magically appear so
+this is a very quick and easy thing to
+do all we need to do is utilize the fact
+that our canvas is only enabled um when
+we want our UI to be um displayed so we
+simply create an animation here just the
+the exact same way that we did with our
+game over window that will play Whenever
+this object is enabled so let's just
+enable it for now hit create go under
+animation and let's rename this to node
+UI and all we need to do is add a canvas
+group add a canvas group here and we'll
+set the alpha equal and look she's
+disturbing again she wants to be on
+camera so U we set um so we have the
+canvas group here and let's move forward
+uh to uh
+say half a second actually I want it to
+be there somewhere around here uh and so
+that's 10 steps and we can do an alpha
+of uh zero and then we want to flip
+these two key frames so that it will end
+at one and start at zero and then when
+we hit play now you can see that's just
+a very quick
+fading uh then we can find our animation
+find the node UI animation and just
+remove Loop time so it doesn't Loop
+let's also rename this from canvas to
+something more descripted like uh node
+UI canvas or just node UI is going to be
+fine awesome so I believe that was
+that's all we needed to do so now let's
+uh preview this in full screen and
+hopefully it recorded my audio this time
+so oh of course we need to uh disable
+the canvas from the beginning here
+awesome you can automate that but it's
+fine I think we can just do that
+ourselves so now we go in here we select
+some different
+turrets uh or build some different
+turrets here of different types we
+select one of them and you see should
+see it quickly fade in awesome it
+quickly shifts and then when it's
+removed again that's perfect and you can
+see it fades in once again the next time
+we do it so I think that is a really
+nice uh blend between uh Snappy controls
+and a bit of Animation in there just to
+make it uh look a bit cooler and I
+really like the fact that we have these
+opaque or uh partially transparent
+buttons uh that allows us to see the
+action that is going on uh behind uh
+them as well so that is pretty much all
+I wanted to do the one thing that I kind
+of noticed here is just I want a bit
+more color in these two buttons here so
+let's just add that in just make them a
+bit brighter and I think that just looks
+tiny bit cooler we want that really
+sci-fi uh slick uh look which you only
+get by making things transparent and uh
+super
+vibrant awesome so that was pretty much
+all I wanted to show for this video I
+hope you enjoyed it and without further
+Ado I will see you in the next one thank
+you so much to all of the awesome people
+who donated in September and a special
+thanks to Aon meta Robert Ro James Kell
+Hound Kim rugos B andand dang and Vixen
+P thank you so much for donating you
+guys are awesome if you want to support
+breis yourself you can go to patreon.com
+breis

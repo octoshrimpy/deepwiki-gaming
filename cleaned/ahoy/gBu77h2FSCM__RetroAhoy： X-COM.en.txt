@@ -1,0 +1,2361 @@
+fear of the unknown is quite a natural
+response what we don't understand we
+can't predict and
+unpredictability is
+dangerous perhaps that's why aliens make
+a compelling
+enemy an unknown threat with mystery
+motive has formed the basis for many a
+science fiction
+story it turns out they're also a good
+fit for video games from Space Invaders
+to Halo they are a flexible addition to
+any canvas of
+conflict but where they really Excel is
+when the obscurity of intent becomes an
+integral part of the game and at this
+intersection of strategy and Aliens
+there lies one gleaming
+example XCOM is a long-standing series
+that started with 1994's UFO Enemy
+Unknown also known as XCOM UFO
+defense it tapped into an
+extraterrestrial Z gist and brought
+tone-based strategy to a new audience
+and even retains a cult following
+today it spawned quite a few sequels and
+although the series stumbled into
+uncertainty by the end of the '90s XCOM
+has enjoyed a successful Revival in
+recent years under the stewardship of
+fire axis
+so how do you adapt the complexities of
+tabletop strategy games for a computer
+that only has 48 Koby of
+ram why would any publisher take a
+chance on a turnbas game when Real Time
+games were the next big
+thing and of all series worth
+saving why choose XCOM
+if we're going to talk about UFO or XCOM
+we should probably start with the main
+man behind the series Julian
+gollop he's a British game designer born
+in
+1965 which meant that the emergence of
+the 8-Bit microcomputer coincided with
+his teenage years a coupling of a
+passion for tabletop games incited by
+his father and the boundless free time
+afforded by youth led to the perfect
+condition for a budding game developer
+to
+grow with his early work for the a bit
+machines he quickly established a
+reputation for consistently highquality
+strategy games many of which from this
+era are remembered fondly today and many
+of which reveal the seeds of the XCOM
+series goop's first game design credit
+is time Lords programmed by a school
+friend of his and released for the BBC
+micro in 1983
+it was the inaugural release of a new
+strategy game publisher called
+redshift time Lords is a tone-based
+strategy game based on a pen and paper
+concept with its theme drawing rather
+heavily from Doctor
+Who it's a thoroughly confusing game
+involving up to five players in a
+galactic game of
+Conquest you can travel across five
+planets and 15 time zones and the goal
+is to ensure the proliferation of your
+chosen civilization
+by influencing the outcomes of wars and
+thwarting the chronological skull
+duggery of other time Lords but beware
+as actions carried out in the past will
+propagate through later time
+zones it's a very novel concept I've not
+seen many strategy games where creating
+an infinite time Paradox will result in
+a game over but even here we can see a
+Hallmark of hidden action the
+uncertainty of what your opponent is up
+to
+goop's next game was Islandia again for
+the BBC it's a risk- likee strategy game
+with Naval Combat set across a cluster
+of randomly generated
+Islands players take turns across
+economic and movement phases and the
+winner is the player with the greatest
+accumulated wealth after the set number
+of turns has
+expired the game play is a little slow
+but it's otherwise straightforward and
+despite its simple mechanics the there
+is quite a degree of strategy
+involved the only downside is you need a
+human opponent goop's early strategy
+games lacked an AI to play
+against a little while after his debut
+on the BBC micro Julian bought himself a
+zx81 followed by a ZX spectrum and he
+got into programming himself making some
+games for the platform the first of
+which was
+nebula it's a galactic stry game played
+on a nebula shaped grid you'll notice
+one recurring theme in his work is
+science
+fiction again it's turn based with each
+sector accumulating Force Points each
+round you can spend these on development
+or expand to new sectors
+instead the winner is the faction with
+the greatest total of force points at
+the
+end not all his games were so Galactic
+in scale however Rebel Star Raiders was
+more grounded featuring Skirmish level
+Squad
+combat the game came with three
+scenarios a moon base a Starship and a
+fortified
+bunker two sides deploy their forces and
+then take turns in attempting to destroy
+each other the soldiers have names and
+different loadouts grenades laser
+pistols rifles amongst other more exotic
+options again there was no AI so you had
+to play a human opponent
+but in Rebel Star Raiders the foundation
+of goop's later strategy games was now
+apparent the turn-based Squad action
+with movement points chance to hit and
+destructible
+terrain none of this was his Innovation
+particularly it came from tabletop
+games sbi's sniper is cited as a direct
+influence but gollop was one of the
+first to bring such strategy to the home
+micro with all the potential IAL
+advantage that
+confers no expensive models or lengthy
+setup required all he had to do was load
+the
+tape by 1985 his publisher red shift had
+lost their main investor and
+consequently had to
+close Julian along with a few other ex
+red shift staff moved on to Games
+Workshop the wargaming company best
+known for their Warhammer tabletop
+games Red shift had a working
+relationship with them having previously
+developed apocalypse under
+license when red shift closed a band of
+former employees who called themselves
+slug maintained this relationship and
+along with Julian they developed battle
+cars an adaptation of one of gamees
+workshops board
+games in 1985 Julian released chaos
+under the gamees workshop Banner a
+tactical fantasy combat game of his own
+design in which between two and eight
+Wizards Square Off in a magical Battle
+Royale this was a departure from
+Julian's normal science fiction theme
+but fantasy is a well trodden setting in
+strategy ever since Dungeons and Dragons
+It's been staple fair for war
+Gamers you start with a random selection
+of spells and can cast once per turn
+these spells range from simple creature
+summoning to destructive or defensive
+options Wizards take turns through
+casting and movement phases and attempt
+to leverage their magical ability to
+destroy their
+opponents it's a simple enough game but
+the sheer variety of spells keeps things
+interesting there's also alignment to
+consider as certain spells will skew the
+world towards chaos or law which impacts
+later
+casting unfortunately shortly after
+Chaos's release Games Workshop pulled
+out of software development presumably
+to focus on the Core
+Business no matter the reason Julian was
+left without a publisher once
+more he turned to Firebird which was a
+budget label from Telecom soft a
+division of the recently privatized
+British Telecom and in 1986 they
+published the sequel to rebelstar
+Raiders which was simply called Rebel
+Star it expanded on the earlier games
+mechanics and perhaps most importantly
+added an AI to play
+against it also introduced different
+firing modes aimed shots and snap shots
+the latter costing fewer action points
+but with a lower chance to hit and
+opportunity fire which meant that you
+could save your actions for the enemy's
+turn should they emerge from
+hiding your units are affected by morale
+and there's also a rudimentary inventory
+system you could pick up items from
+Fallen comrades and some units could
+have multiple weapons to choose
+from ammo levels are tracked and weapons
+would eventually require reloads if you
+had any
+spare the graphics were more detailed
+too with a closer view of the
+battlefield although this did mean
+scrolling The View was necessary to
+remain aware of distant
+enemies Allin Rebel Star feels like a
+very complete single player strategy
+game and it's no wonder it reviewed well
+you could experience the thrill of
+tabletop gaming right on your spectrum
+with no friends required nor lengthy set
+up or expensive outlay the only real
+downside is there was only a single
+scenario a sequel in 1988 brought a
+fresh one however in Rebel Star 2 the
+Raiders face off against a horde of
+aliens the aliens themselves are gigar
+esque clearly inspired by the Alien
+films and they scramble to defend their
+Fortress as you cut through Vines and
+Traverse a river Delta to reach them the
+objective is to survive kill as many
+aliens as possible including the queen
+and make off with their eggs in an
+escape shuttle it's tense stuff and the
+dense cover and probability based hits
+means you can never be sure you'll make
+it out
+alive the refined strategic action and
+budget price point meant that the Rebel
+Star series proved quite popular
+garnering critical Acclaim and setting
+the standard for turnbas strategy games
+on 8 bit
+machines however by the end of the'80s
+16 bit machines were starting to become
+dominant and with their new potential
+came new
+opportunity Julian had been burned quite
+badly during his experience with
+firebird and Rebel
+Star despite being a top selling game
+shifting thousands of
+copies he had only earned ,000 for his
+trouble a poultry sum for 10 months
+work clearly there wasn't much room for
+royalties at the 199 price
+point so in March 1988 he along with his
+brother Nick decided to set up their own
+company Target games the idea was to
+self-publish their own software cutting
+out the middleman and reaping greater
+reward for their
+work Target's first game was laser Squad
+which was released very much in the
+midst of the transition to 16-bit
+machines
+it came first for the Spectrum and
+Commodore 64 in
+1988 with an Atari St and a mega version
+following in
+1989 sadly the intent to self-publish
+the game fell flat while laser Squad was
+initially offered VIA mail order direct
+from Target games soon after they
+realized there were some advantages to
+delegating manufacturing and
+distribution a retail release could
+reach many more
+people so they signed with blade
+software a sublabel of generically named
+the software
+business and soon after laser squads saw
+release through conventional
+channels laser Squad is definitely cut
+from The Rebel Star cloth with its
+turn-based Squad
+combat but it's a far more ambitious
+game with multiple scenarios and with
+many earlier mechanics expanded
+on one new addition was that of hidden
+movement enemy turns were now obscured
+from The players's View so you'd have no
+idea where they were
+lurking this made gameplay quite a bit
+more suspenseful as when breaching a
+room you'd have no idea what was
+inside opportunity fire was streamlined
+too automatically enabled if you left
+enough action points at the end of your
+turn this was useful but it cuts both
+way ways even passing by a window
+required caution as if you wander into
+the line of enemy fire it can spell
+quick
+Doom another major change was the
+control scheme earlier games had
+keyboard Le controls with specific hot
+keys for various
+actions however by the late 1980s
+joysticks were standard issue for gamers
+so laser squads controls was streamlined
+for a typical one button
+controller actions and invent management
+were handled through menus and movement
+was now based on the direction your
+character was facing instead of Simply
+pressing the way you want to
+go in fact ensuring your squad is
+looking in the right direction is
+exceedingly important as now they could
+only see enemies in front of them so
+failure to properly cover a doorway
+could lead to an unexpected Ambush one
+and unprepared Squad might have no
+answer
+for both the a bit and 16-bit versions
+of laser Squad reviewed very well with
+many praising the accessibility in a
+genre that was often left to the Die
+Hard a successful implementation of a
+deeply strategic game that could still
+charm Thrill Seekers looking for arcade
+action in fact I'd say laser Squad is
+the Pinnacle of 8bit strategy games
+perhaps the finest such game available
+for the Spectrum amstrad and
+c64 for the 16 bit machines however it
+was a starting point a faithful
+conversion with a few visual niceties
+but there was a feeling that these small
+powerful machines could do
+more by 1990 Target games was renamed
+becoming Mythos games
+instead it's not clear why but it may
+have been to avoid confusion with a
+similarly named Swedish
+company the publishing deal with blade
+software remained for their next game a
+followup to the earlier
+chaos Lords of chaos was released in
+1990 a more ambitious take on the
+original with a larger map instead of
+the single screen
+Arena rather than a straightforward
+fight to the death the main goal is to
+reach a portal that appears in a random
+location you can of course use the
+variety of spells at your disposal to
+hamper your opponent's progress and
+victory points are awarded for enemy or
+creature kills and any treasure collect
+it's a more complex game that has a
+capacity for deep strategy and it works
+either as a single player experience or
+versus real
+opponents gollop was always best known
+for his Sci-Fi games but his fantasy
+offerings are worth a look as
+well with the previous success of laser
+Squad a sequel was on the cards one with
+enhanced Graphics purely for the benefit
+of 16-bit
+systems isometric Graphics were planned
+replacing the earlier top down views and
+painting a more realistic battlescape
+one with the prospect of
+verticality a prototype was made for the
+Atari St by late
+1991 and it was even listed in mail
+order adverts around this time this was
+a little premature however as the game
+would be in development for some time
+yet Mythos once again seeking a new
+publisher a big name a worldwide
+operation to ensure their newest title
+would get the distribution it
+deserved three Publishers were on the
+short list Chrysalis
+doar and micro
+Bros Chrysalis had handled the MSX
+conversion of laser Squad and by 1990
+were publishing their own titles such as
+the Manchester United series of football
+games
+they were relative newcomers but had
+demonstrated good
+capability doar were bigger having
+established themselves with a number of
+high-profile games for the 16-bit
+machines arcade conversion such as
+zybots tubin APB and hard
+driving however at this time neither
+chrysis nor doar were particularly known
+for strategy
+games on this front both pale in the
+shadow of the mighty micro Bros
+Michel Bros were a huge name in strategy
+and simulation a presence in both the US
+and UK and a string of hits Pirates f19
+stealth fighter railroad Tycoon Formula
+1 grand prix and the biggest strategy
+game of them all sidm
+civilization when Mythos approached
+Michael Bros with their prototype of
+laser Squad 2 Michael Bros expressed an
+interest but they had a few
+suggestions as good as the Tactical
+combat was they wanted a big game
+something much much broader in scope
+than a series of
+skirmishes in Civilization you can
+conquer the world why not magnify the
+consequence of each battle collectively
+fighting a war for the entire
+Globe micel Bros wanted a more relatable
+setting too rather than some far-flung
+space Outpost they wanted it grounded on
+Earth another aspect taken from
+civilization was its technology
+tree aspects of the game gated behind
+research progress so the game would
+evolve slowly drip feeding new weapons
+and equipment as the war progresses this
+technology would be collated into
+something like Civ
+civilopedia under microprose's Stern
+guidance laser Squad 2 would become a
+much broader more ambitious game and
+with this change of scope came a new
+name
+UFO it's perhaps not a coincidence that
+much inspiration was drawn from a
+television show of the same name a 1970s
+British science fiction series called
+Jerry Anderson's
+UFO it features a cover multinational
+organization called shadow that fights a
+hidden war against an alien
+invasion in the game you take control of
+a similar
+organization extraterrestrial command or
+XCOM there are similar shades of Cold
+War era Espionage sub diffusion
+secrecy the introduction of an exotic
+element called aium used as a power
+source by the aliens stems from a book
+by UFO researcher Timothy good in which
+he postulates that the then undiscovered
+Element 115 could be used to generate
+gravitational waves
+the alien designs Drew quite heavily
+from Popular Science Fiction
+depictions sectoids are the archetypal
+gray alien mutons are little green men
+on
+steroids and chrysalids are gigar esque
+Xenomorphs with lobster
+claws in the concept art you can even
+see a few that didn't make the final
+game giant bunnies
+Terminators even
+RoboCop some aspects of UFO's artart
+style takes inspiration from comic books
+this is most apparent in the intro with
+its manga likee framing but it bleeds
+through into other aspects some of the
+ridiculous haircuts for
+instance as the concept solidified on a
+fairly modest budget of
+£15,000 Julian and his team got to
+work UFO's development was far from
+plain sailing the original contract
+spanned 18 months but it was extended to
+30 with the final few a grueling
+crunch in fact the game was very nearly
+cancelled just barely surviving a cull
+after the sale of micros to Spectrum
+holit in late
+1993 but finally by March
+1994 the game was
+finished in Europe the game was called
+UFO Enemy Unknown the subtitle added to
+distinguish it from the TV series
+in North America the game released as
+XCOM UFO defense with completely
+different cover
+art come to think of it the European box
+art doesn't reflect the game
+particularly well at all neither the
+alien nor the weapons shown resemble
+anything
+featured still the game had long last
+hit shelves but it had been 5 years
+since laser Squad and UFO or XCOM was
+effectively a new
+IP tonebase was a tough cell too
+realtime strategy games were gaining
+traction
+instead goop's games had a certain cache
+and he no doubt had the necessary
+experience to make a great tactical
+game but would it be
+enough when the game starts you're
+presented with the geoscape a view of
+the entire Earth in Globe form and it's
+your job to protect
+it the first decision you're presented
+with is where to build your first
+base exactly where doesn't matter but
+you'll want to ensure coverage of as
+many countries as possible particularly
+those which offer the greatest
+funding once your initial base is
+established you can purchase supplies
+start research projects and change your
+craft
+loadouts but for a little while nothing
+really
+happens this initial piece is inevitably
+broken after a short while as you
+receive an alert
+a UFO picked up on
+radar a red dot appears on the geoscape
+indicating the UFO's
+location it's time for Action scramble
+the
+interceptors airto aair combat is fairly
+simple designate a target for one of
+your craft and it will depart your base
+and fly towards
+it assuming it's fast enough to catch it
+upon reaching close proximity with the
+UFO the air-to-air combat window will
+display showing a radar view of the UFO
+and a number of buttons to issue
+commands your crafts weapons and range
+is indicated on the radar display and in
+order to fire the UFO must be within
+this
+range clicking on one of the attack
+buttons will order your Interceptor to
+get within engagement range cautious
+attack will keep the UFO as far away as
+possible only firing your longest range
+weapons until
+depleted standard attack will bring the
+UFO with within range of all available
+weapons and aggressive attack will get
+you as close as
+possible the cautious approach is better
+against larger better armed UFOs as you
+might be able to stay out of range of
+their fire but for smaller UFOs you want
+to get closer to maximize the amount of
+damage you do before they decide to
+flee if you take too long to down the
+enemy craft they will accelerate away
+rapidly in fact all UFOs are capable of
+a higher top speed than your
+interceptors so they can quite easily
+escape the first UFOs you encounter are
+weaker smaller craft so they can be
+downed or destroyed quite easily later
+in the game you'll be dealing with
+larger much more powerful UFOs and
+you'll need to research better ships and
+weapons to have a hope against
+them it is possible to tackle UFOs with
+multiple crafter once so you can tilt
+the odds when technology is not in your
+favor but alien battleships hit hard and
+if you don't disengage quickly enough
+it's very easy to lose your
+Interceptor if you emerge Victorious
+there are a couple of potential outcomes
+if you down the UFO over land a crash
+site will appear to which you can send a
+squad to mop up any
+survivors smaller UFOs hit with the more
+powerful weapons may be destroyed
+outright in which case there's nothing
+more to do although you do lose any
+opportunity to capture alien equipment
+should the UFO Escape it may later land
+of its own valtion and in a similar
+manner to crash sites you can send a
+ground team as the UFO is undamaged you
+will recover more resources particularly
+the valuable alien fuel source aium
+115 but the aliens will be at full
+strength so the mission will be
+tougher in any case once the UFO is on
+the ground you can dispatch your sky
+ranger and launch yourself into the
+Tactical meat of the game
+the
+battlescape UFO is a game split in two
+in fact the geoscape and battlescape are
+located in different executables
+although this is invisible to the
+P the game simply passes the scenario to
+the battlescape and once the Tactical
+portion is played out the results are
+relayed
+back the battlescape portion of the game
+is essentially equivalent to laser squad
+or Rebel Star without the broader scope
+of the G Escape their single skirmishes
+lack the consequences of poor
+performance micr bro's vision of a big
+game upped the stakes and also provided
+a more dynamic range of missions to play
+the alien races you face and the
+technology they wield is governed by
+your progress in the G
+escape the map itself also reflects
+location if you down a UFO in the desert
+you'll be fighting in Sandy terrain if
+it's over jungle there'll be dense
+foliage the maps themselves are randomly
+gener ated assembled in blocks from a
+library of pre-fabricated Parts this
+means you won't immediately know where
+the UFO is relative to your landing
+craft nor where there might be buildings
+or other cover for alien
+Ambush eventually these prefabs will
+become familiar but it's unlikely for
+two locations to be identical so there's
+always the potential for surprise when
+you
+land upon Mission start your troops
+arrive loaded aboard your sky ranger or
+later more advanced Crow
+and you're immediately faced with one of
+the more dangerous
+procedures
+disembarking as your soldiers emerge
+they are exposed to Potential Threat
+from multiple
+angles seeing an alien immediately is
+not uncommon and they're primed for
+reaction fire right from the
+start in fact it's often best to wait a
+turn before deploying at least then the
+aliens might have expended some of their
+time
+units but you'll want to secure the
+landing Zone Z as quickly as possible
+with your entire force enclosed in a
+confined space you don't want to give
+the aliens an opportunity to lob a
+grenade in the midst of your entire
+Squad once your troops are out in the
+open the next step is to track down the
+aliens and eliminate them it's best to
+take a cautious approach reserving time
+units for shots in case you need them
+otherwise the idea is to spread your
+troops out and sweep the map
+methodically it's likely you'll
+encounter some aliens before too long if
+you're lucky you'll spot them before
+they see you and if you're unlucky your
+first warning will be a hail of hot
+plasma it's entirely possible to wander
+straight into a trap and instantly lose
+your
+soldier without armor the odds of
+surviving an accurate shot are
+slim if Fortune is in your favor and you
+survive you'll have the opportunity to
+fire at the aliens and hopefully kill
+them when your currently selected unit
+can see an alien a red number appears in
+the bottom right of the screen if there
+are multiple aliens there'll be multiple
+numbers if you click on them it will
+recenter the view on the corresponding
+alien once the aliens are in your sights
+the next logical step is to destroy them
+clicking your solders equip weapon will
+bring up the available fire
+modes aim shots are the most accurate
+but cost the most time units snapshots
+sacrifice accuracy for Speed and auto
+shots fire three rounds but with much
+lower
+accuracy if ammo isn't a concern and
+there's no friendlies in your cone of
+fire then Auto shots tend to be the most
+effective with some weapons you can fire
+three bursts of three rounds each for
+nine shots vaguely On
+Target conversely you can generally only
+fire one aimed shot per turn although
+you might be able to follow up with a
+snapshot fire modes and time unit
+requirements vary with each type of
+weapon some weapons lack the water sh
+ability but generally speaking spray and
+prey tactics work
+well the other fire modes do have some
+situational use sometimes the gamble
+isn't worth it it's wise to aim with
+single shot weapons such as rocket
+launchers for
+instance once you've cleared most of the
+map and eliminated any aliens in the
+open it's then time to secure the UFO
+and its
+occupants this can be dangerous as the
+alien Interiors call for close- range
+fighting and if it crash landed there's
+a good chance visibility will be
+compromised due to
+smoke the UFOs also tend to be a major
+congregation spot for aliens too
+particularly the higher ranking leaders
+who can be a little tougher to deal
+with it's a necessary step however and
+there's at least some comfort in the
+metallic clang of the alien Alloys
+underfoot as you're likely to be
+approaching the end of the
+mission a methodical approach works best
+stacking up and doorways and clearing
+rooms one by one but the alien turns are
+always risky as you never know when an
+angry sectoid might burst through a door
+and make their last
+stand if all goes well with minimal
+losses you should see the mission
+debrief screen at the end of your turn
+if not well there's some mopping up to
+do time to play hunt the alien and check
+every last corner of the
+map once all the aliens are dead the
+battlescape will wind up and your see
+how well you did with your mission score
+alien kills captures corpses and
+artifacts boost your score and XCOM
+deaths and civilian casualties count
+against
+you if things go really badly and your
+entire Squad is wiped you'll also incur
+a penalty for losing your craft coupled
+with the cost of replacement it might be
+wise to consider Retreat if such an
+outcome seems
+inevitable as long as you can get one
+unit aboard the sky ranger you can abort
+the mission and avoid the penalty
+although you're score will never be
+great in such
+circumstances some of the most dangerous
+missions are those that take place at
+night if your sky ranger arrives in a
+mission when it's dark you'll find the
+battlescape reflects this at night your
+visibility is greatly reduced down to
+just nine
+tiles the aliens are entirely unaffected
+which means an unseen enemy can pick off
+your troops while you desperately
+scramble to spot them
+the best thing to do is ensure you have
+Electro flares equipped which are tossed
+like grenades and illuminate where they
+land this does come at a cost of time
+units however so the safest thing to do
+might be to defer Landing until
+dawn this is viable with less time
+sensitive missions like crash sites but
+Terror missions demand immediate action
+so sometimes night Ops are
+unavoidable every so often the aliens go
+out of their way to wreak havoc and
+cities slaughtering their inhabitants
+and worse threatening your performance
+score Terror missions are perhaps the
+most difficult you'll face in all of UFO
+not only are there more aliens than
+usual there are Terror specific aliens
+along for the ride to make things worse
+civilians are present and the aliens are
+intent on killing
+them so time becomes more of a factor as
+the quicker you can secure the area the
+more civilians you're likely to
+save they don't exactly help themselves
+much they're happy to wander into the
+line of fire so you've got to be careful
+and make sure you don't shoot them
+civilian deaths at the hand of XCOM come
+with a particularly steep
+penalty Terror missions are always
+tricky as they're an exercise in
+minimizing losses rather than avoiding
+them entirely but one alien threat in
+particular poses a unique
+challenge a few months in you might be
+feeling pretty comfortable perhaps you
+got upgraded weapons and personal armor
+you're familiar with sectoids and
+floaters and have become pretty adep at
+dispatching
+them perhaps by this point you'll have
+encountered a UFO or two filled with
+snake men a reptilian species that
+slither about quite Hardy and resistant
+to fire but otherwise straightforward to
+deal
+with you will not be prepared for your
+first snake man Terror
+Mission it's here that you'll be
+introduced to the most terrifying alien
+in the game the
+chrysalid kitous black creatures with
+huge claws fast moving and immensely
+tough to
+kill as they close in you realize with
+some relief that they don't have a
+ranged attack but you might not yet know
+how dangerous they can
+be they can quickly cross open terrain
+and Shug off a couple of shots with
+ease and if they make it to within Mele
+range your soldiers are in real
+trouble a single swipe of their claws
+will cut your troops down but worse
+still they'll be reanimated as a
+zombie zombies aren't much of a threat
+in themselves but when
+slain another chrysalid will
+emerge left unchecked they can multiply
+rapidly and overwhelm your squad they
+strike fear into even the most seasoned
+player and with good reason UFO is a
+game full of surprises but you'll never
+forget your first encounter with
+chrysalids causing chaos in cities is
+just one of the aliens agendas and they
+engage in less overt action if
+permitted over time the aliens will
+attempt to infiltrate countries coercing
+governments to pull funding from the
+XCOM project and starving you a vital
+cash flow you can prevent this by making
+sure the aliens don't gain a sufficient
+Foo
+shooting down their infiltration UFOs
+and keeping participant Nations
+happy eventually the aliens will
+establish bases on Earth to facilitate
+their infiltration efforts the location
+of these bases is initially hidden but
+you can discover them by sending
+aircraft to patrol
+nearby a major clue to the appearance of
+these bases is an increase in UFO
+activity nearby particularly alien
+Supply UFOs which will make regular runs
+to the base
+these can be a great source of alium if
+assaulted on the ground but it's wise to
+locate and Destroy alien bases where
+possible to limit alien
+activity alien bases are dangerous
+places dimly knit and full of high
+ranking
+aliens once that marker appears on the G
+Escape you can dispatch a craft to
+assault the alien
+facility the bases are constructed of
+alien Alloys with twisting metallic
+corridors linking a variety of rooms
+again a methodical approach is best
+clearing rooms one by one to make sure
+there are no aliens left
+behind in every base you'll find a large
+control room normally well protected
+this is where you'll find the base
+commander who will make a valuable prize
+if you can capture them
+alive be warned however the aliens don't
+take to your interference too kindly
+frustrate their efforts too much and
+they'll divert attention to you direct
+directly launching retaliation missions
+against your
+bases these attempts can be delayed by
+shooting down Scout UFOs on retaliation
+missions as the aliens won't launch an
+assault until they know where your base
+is eventually they'll come at you with
+full force launching battleships to
+assault
+you even if you manag to shoot these
+down it won't be long before they try
+again and if they reach your base it's a
+fight to
+survive on the plus side you have the
+Home Advantage and if you've designed
+your base layout well you can contain
+the threat
+efficiently the aliens enter your base
+through the main access lift and hangers
+so it's possible to design a base that
+forces them through a single choke point
+which can simplify
+things you'll have every single soldier
+stationed in your base at your disposal
+which is a double-edged sword you'll
+have plenty of troops but many of them
+might be rookies un armored and equipped
+with whatever weapon was going
+spare if you win and repel the Invaders
+your base will be safe and the aliens
+will leave you alone for a while but if
+you lose you'll lose everything all your
+soldiers equipment and aircraft will be
+lost for
+good it's not a desirable outcome and if
+it's your last Pace defeat will mean
+game
+over as the game progresses the missions
+you face will ramp up in difficulty your
+first encounter will be with a small
+number of sectoids but the game slowly
+drip feeds new aliens and increases the
+challenge with game
+progress just as you become comfortable
+with the threat you're facing a new
+alien race appears each with slightly
+different abilities forcing you to fight
+in new
+ways first is the floaters their ability
+to hover midair then the tough Snake Man
+their deadly cohort of
+chrysalids then mutons a heavily armored
+Soldier race rarest of all are the
+ethereals frail figures disguised by
+cloaks but with terrifying psionic
+ability to keep Pace with the scale of
+difficulty you'll need to make sure you
+stay on top of research new technology
+not only increases your understanding of
+the aliens but will give you new weapons
+and equipment to use on the
+battlefield laser weapons provide a
+sizable upgrade over the initial Arsenal
+and also benefit from unlimited
+ammunition useful if you favor Auto
+shots plasma weapons are even more
+powerful and while they use ammunition
+derived from The Rare Element alium you
+can recover the alien's equipment to use
+against them perhaps the Ultimate Weapon
+is the Blaster launcher an alien rocket
+launcher that fires guided rugby
+ball-shaped projectiles capable of
+following a complex series of way points
+before
+detonating it's immensely powerful
+capable of wiping out entire clusters of
+enemies at
+once but the aliens have them
+too researching Advanced armor types
+will improve your solders life
+expectancy giving them a far better
+chance to survive incoming
+shots this can help make your troops far
+more valuable as they gain experience
+and improve their
+stats but if anything this only raises
+the stakes and a single heavy plasma
+shot can still cut them down
+it doesn't feel fair at times even your
+best soldiers are always vulnerable and
+sometimes you can do everything right
+and still
+lose but it's not about the individual
+dice rolls it's about playing the
+averages your tactics should minimize
+your risk but your overall strategy
+should compensate for the inevitable
+losing
+streaks it's the nature of the game hire
+some more rookies and maybe you'll do
+better next time
+expanding your base over time is also
+wise as these starting Arrangements
+won't prove sufficient for
+long you'll need extra living quarters
+and storage space for your soldiers
+scientists and engineers and at some
+point a second base should be a
+priority these facilities come with
+additional monthly costs however
+everything requires upkeep so it can be
+wise to leverage your excess
+manufacturing capacity for profit
+churning out Advanced Weaponry from the
+global market can prove quite lucrative
+and helps to reduce your long-term
+Reliance on Government funding in the
+late
+game the ultimate goal of the game is to
+stop the alien threat entirely although
+at first it isn't exactly clear how to
+achieve
+this the key to understanding the alien
+motives is to interrogate live
+suspects if you're able to stun an enemy
+and keep them stunned until the end of
+the mission
+you can keep them in an alien
+containment facility and they'll appear
+as a research
+project this Shields a more detailed
+ufopedia entry for these species in
+question and can also reveal details
+about alien missions UFO types and where
+the aliens are coming
+from to complete the game you'll need to
+capture high ranking aliens alien
+leaders and commanders these elite units
+will reveal the alien's base of
+operation a facility in Sidonia on
+Mars equipped with this information and
+with an Avenger to reach them you can
+begin the final assault on the alien
+Central
+Command the mission to Sidonia spans two
+parts and poses a significant challenge
+to your squad you'll need your best team
+and it's not likely all will
+return as soon as your craft touches
+Martian soil the assault begins
+a mad scramble to the access lift as you
+endure psionic attack and bursts of hot
+plasma the Sands of Sidonia are studded
+with alien pyramids and a mix of alien
+races stand between you and your
+goal you can either make a beline for
+the exit and take what troops you can or
+you can methodically eliminate the
+defending aliens and clear the landing
+Zone the second phase is the alien base
+which plays out in a similar fashion to
+the alien bases you'll find on Earth
+expect strong resistance and no reprieve
+from psionic Attack there are plenty of
+ethereals amongst the top ranked
+aliens the base is home to the alien
+brain and your mission is to destroy it
+it's the central source of alien
+leadership and without it their entire
+campaign will
+collapse so all you have to do is locate
+the Central Command room dispatch the
+Ethereal guards and destroy the brain
+if you succeed you
+win the alien pathetic attempt to
+negotiate silenced in a burst of hot
+plasma the XCOM
+project
+Victory ultimately the interplay between
+the geoscape and battlescape is quite
+complex and to succeed in UFO you'll
+need to master
+both I think it's fair to say that micro
+Pro's desire for a big game
+definitely enhances the overall
+experience transforming goop's core
+tactical skirmishes into a more complete
+campaign one where everything carries
+consequence and events knit together
+into an emergent
+narrative it's a game that stands up to
+multiple playthroughs despite a fairly
+uniform progression each
+time it's the small details the
+randomized missions chance to hit and
+sheer Misfortune that the game can throw
+at you
+all of these factors compound into
+something which is quite exciting and
+where there's always the prospect of
+surprise critical reception of UFO was
+good great even scores of 89 90 plus
+almost across the
+board most criticism was levied at the
+Amiga version alien turns could take a
+long time to play out on a larger
+Mission and playing direct from floppy
+disc was suboptimal but a hard disk and
+accelerated machine solved both these
+issues the PC version benefited from
+better hardware and the only real
+criticism was of the unrelenting
+difficulty but that's
+XCOM surprisingly for a strategy game it
+sold quite well it released right at the
+start of a PC gaming boom and a large
+number of people had freshly bought 486
+machines with a thirst for
+entertainment the p version eventually
+sold 600,000 copies with little
+marketing strong performance driven by
+word of mouth and alignment with the
+Extraterrestrial Zeitgeist of the era
+the xfiles was rampantly popular after
+all aside from the Amiga and PC XCOM was
+also ported to the PlayStation in
+1995 it was largely the same as the PC
+version saved for some additional
+Graphics CD audio music and some
+concessions for controller
+input perhaps not the best fit for a
+console although you could play with the
+PlayStation Mouse but nevertheless this
+version shifted an additional 60,000
+copies there was also a version for the
+Amiga cd32 which added the intro from
+the PC version and a cut down A500
+version that supported earlier ECS
+Amigas the reduced number of colors
+meant that it wasn't pretty but at least
+owners of older rigz could play the
+game overall micro Bros must have been
+fairly happy with UFO's performance and
+they wanted a
+sequel there was only one
+problem they wanted it within 6
+months this was a big ask UFO had taken
+3 years and had proven a tough SLO
+towards the end Julian didn't think it
+could be done at least not properly and
+so micos decided to tackle the sequel
+inhouse in order to fit the time frame
+the new game would have to be heavily
+based on UFO some new graphics new
+scenarios effectively taking the core
+game and reskinning it into something
+else the sequel was called XCOM Terror
+from the deep and it released in
+1995 just one year after
+UFO set four decades after the original
+the destruction of the alien brain
+triggered the Awakening of a long
+dormant alien threat under Earth's
+oceans and thus begins a new Campaign Of
+Terror seaports Cru ships and
+submersible Craft on the ocean
+floor most of the new features are
+cosmetic new graphics and sound but the
+standards are kept high and there are
+some flourishes that elevated above the
+original animation is noticeably
+improved with neat touches that help
+sell the underwater missions Darkness
+Fades to Blue shots leave lingering
+trails and underwater explosions have a
+different appearance with muffled
+sound there's a new aesthetic to the
+whole game kind of
+lovecraftian the idea of some ancient
+Terror Awakening deep Beneath the Sea is
+taken straight from the cthulu Mythos
+the new alien designs definitely take
+this inspiration to
+Heart despite the fresh code of paint
+the similarities between UFO and Tera
+from the deep are obvious it could have
+been sold as an expansion pack but it
+works well enough as a standalone game
+and if nothing else it's a pleasant
+change of
+scenery it is significantly harder than
+UFO however Everything feels as though
+it's geared towards more experienced
+players your starting weapons are much
+weaker some of the missions are grueling
+in length the laser equivalent Gauss
+weapons now require ammunition and some
+alien types are incredibly resistant to
+most of your
+Arsenal this perhaps wasn't helped by a
+difficulty bug in the original
+UFO the first game would revert to the
+easiest difficulty after a single
+Mission anyone attempting a superhuman
+run in Terror from the deep would be in
+for a nasty
+surprise critically Terror from the deep
+performed quite well many welcomed the
+prospect of more UFO although there was
+acknowledgement that it was more of the
+same it sold quite well at least a
+couple of hundred thousand copies by
+1997 Terror from the deep and UFO
+combined had sold over a
+million another sequel was on the cards
+and in fact while micros were producing
+Terror from the deep Mythos games were
+working on something entirely new
+something more ambitious a further
+evolution of golop strategy
+lineage it would be called XCOM
+apocalypse by 1997 turnbas games were
+pretty old school realtime strategy was
+hot games like commanding conquer from
+Westwood Studios and Warcraft from
+blizzard represented the
+state-of-the-art in
+strategy the new XCOM game would feature
+realtime tactical
+combat set in 2084 with the Earth's
+biosphere damaged by the previous Alien
+Wars Humanity has taken refuge in mega
+cities the geoscape of previous games is
+replaced with a cityscape and when a new
+alien threat appears in the form of
+Dimension Gates that appear in the sky
+overhead it's your job to protect the
+city from Alien
+incursion the city Mega Primus is ruled
+by corporations and you'll need to keep
+them happy to ensure continued
+funding this this means responding to
+alien alerts promptly and minimizing
+collateral damage to their
+property the aliens will attempt to
+infiltrate corporations depositing
+troops in buildings with
+UFOs the alarm is raised and you
+dispatch your squad to tackle them
+before each Mission you're given the
+choice of either real time or turn-based
+combat apocalypse's development was
+troubled much like
+UFOs the need to support two combat
+modes proved quite a headache so the
+design was scaled back and some features
+removed the intercorporate Espionage was
+the largest casualty in the original
+design you could tail VIPs arrest and
+interrogate them for Vital Information
+and assassinate them if they were
+causing too much
+trouble multiplayer a scenario editor
+and a procedurally generated alien
+Dimension were also
+C what remained was functional
+but on some fronts Half Baked
+microprose's insistence on handling the
+graphics with their in-house team meant
+that the visuals are a mixed
+bag the terrain looks great but the
+units and particularly the aliens not so
+much they were designed as 3D models
+with great detail in higher resolutions
+but when scaled down for the battlescape
+and coerced into the 256 color palette
+they looked a bit Goofy
+bright pink spitters Blobby blue
+anthropods and lemon yellow
+skelets despite the flaws the critical
+reception to XCOM apocalypse was
+generally favorable with review scores
+in the 80 to 90%
+range the new real-time combat was
+praised but some of the rough edges hurt
+its potential leaving some
+disappointed still it solded pretty well
+120,000 units were sh shipped in the
+launch
+window Keen to keep the XCOM train
+rolling micros released XCOM Interceptor
+in
+1998 it's rather a bold departure from
+the earlier games as a space combat
+simulator that puts you in the seat of
+an Interceptor craft versus squadrons of
+alien
+UFOs there is an element of resource
+management and Base building similar to
+the previous games but the G Escape is
+replaced by a view of the frontier a
+cluster of star
+systems UFOs appear on the scanner to
+which you can send squadrons of
+Interceptor craft when in range you're
+dropped into the cockpit of one of your
+interceptors and the mission begins
+playing out in a similar way to win
+Commander the combat is robust enough
+chasing down UFOs and attempting to
+either destroy or disable them but it
+doesn't really compare to the Tactical
+section of previous games nor does it
+have this same lasting
+appeal review scores were above average
+but below par for the
+franchise it wasn't the game most XCOM
+fans were looking for but a reasonably
+welcome
+extension it only sold about 30,000
+copies which certainly isn't
+spectacular but it kept the XCOM brand
+on the shelves while the next Mainline
+entry was in
+development the series had a sizable fan
+base and there was a certain amount of
+anticipation for the
+future a true squl would likely be a
+reliable seller and micros knew this in
+fact they had two in
+development but micros were in
+trouble they had a great reputation for
+their simulation and strategy games on
+the PC but they struggled to break out
+of this Niche a failed attempt at
+marketing arcade games left them with
+significant debt and in August 1991 they
+filed for an initial public offering to
+raise
+funds in 1993 micropro merged with
+Spectrum holit resulting in the closure
+of two micropro UK Studios and the loss
+of 40 staff at their main branch in
+chipping
+sryy the original XCOM only barely
+survived this cull and many of the
+uk-based artists designers and
+programmers joined nearby signosis
+instead
+Studio co-founder Bill Steely left
+around this time
+too in 1996 there were further cost
+cutting measures as Spectrum holite
+Consolidated under the micropro banner
+at this point many micropro staff
+including co-founder Sid Meyer left for
+greener
+pastures by
+1997 micros were a shadow of their
+former
+glory a failed buyout by GT Interactive
+weakened them further tanking the stock
+price micos was eventually acquired by
+Hasbro in August
+1998 and in the inevitable wave of cost
+cutting that followed the offices in
+alamida and Chapel Hill were both
+closed one of the casualties of these
+Cuts was an XCOM sequel titled XCOM
+Genesis unlike Interceptor Genesis was
+designed to conform to the classic UFO
+formula tactical squad-based combat with
+a new engine designed to take advantage
+of modern
+machines it was to be a fully 3D game
+with pausable real-time combat The
+geoscape Returned as well with Earth
+rendered in higher detail stars moon and
+sun in the
+background The Familiar alien races
+returned sectoids mutons ethereals
+chrysalids along with some new
+threats the campaign was one of
+Liberation an allout War for the
+survival of Earth culminating in a final
+fight on board the alien Mother
+Ship despite the project showing great
+promise and even running ahead of
+schedule when Hasbro took over the
+studio was closed and everything written
+off as restructuring
+losses XCOM Genesis would never be
+released
+Hasbro did publish one XCOM title at
+least although it was a budget sideline
+rather than a fully fledged
+release email games XCOM was a
+simplified tactical game designed to be
+played against a human opponent via
+email you would take your turn email
+your move and wait for a
+response sadly the servers for the game
+are long offline and the slower pace of
+play by mail means it's not something
+you can play for hours but it does offer
+up a slice of pure strategy and the
+ability to play against a real
+opponent Hasbro's foray into the video
+game Market wasn't as successful as they
+hoped and the gutting of micropro didn't
+help so in 2001 micros were once again
+sold this time to
+infograms by this time micros only had
+two Studios Hunt Valley in Maryland and
+the UK office in chipping
+sodbury there was one XCOM project that
+had survived the turmoil and it had been
+in development since
+1995 it was called XCOM
+Alliance it was originally a project at
+the chipping sawur studio and was
+announced in 1998 for release the
+following
+year under Hasbro's Reign however the
+project was
+transferred briefly to Chapel Hill and
+then to Hunt Valley in
+1999 as they picked up the pieces the
+release date slipped further and further
+back9 it was perhaps controversially a
+firstperson shooter but very much a
+tactical one based on the Unreal Engine
+you take control of a squad of Four
+soldiers with a focus on Team
+Management the story is based around a
+ship the ugs pattern on a mission to
+Sidonia in the wake of the first Alien
+War but way laid by Wormhole XCOM finds
+itself far from home and once again at
+odds with the
+aliens there is a friendly alien race
+this time called the
+aidans hence XCOM
+Alliance the game was 60 to 70% complete
+when the plug was finally pulled and
+there are some playable early builds out
+there the previews looked promising its
+appearance at
+e3200 garnered quite a bit of
+Praise but it wasn't to be Alliance was
+finally cancelled in
+2002 from its Embers HED from recycled
+assets there would be one more XCOM game
+of this
+era it wasn't a very good
+one at some point towards the end of
+Hasbro's tenure a decision was made to
+salvage whatever value they could from
+the doomed Alliance
+project XCOM enforcer was the
+result it's a 3D third person shooter
+built on the Unreal Engine and without a
+trace of strategy my it's a
+straightforward Alien Blaster where you
+control enforcer the ultimate robot
+Warrior the aliens weapons levels are
+all taken from Alliance and are hastily
+stapled together into something that
+could be sold area discovered
+unsurprisingly the reviews were not
+kind infograms slowly phased out the
+micropro name with Grand Prix 4 in 2002
+being the last to Bear the
+logo the micropro UK Studio shut down in
+September that year and the founding
+location in Hunt Valley closed in
+2003 this was the end of
+micos and for now it was the end of XCOM
+amidst The Misfortune at micropro Mythos
+games cut ties with the publisher
+shortly after the release of XCOM
+apocalypse they had surrendered the
+rights to the XCOM IP in exchange for
+greater
+royalties Julian and his Studio were
+still intent on making games however and
+in 1998 they released magic and Mayhem a
+followup to chaos and Lords of
+chaos it's a real time I symmetric
+action RPG featuring spells and wizard
+on- wizard combat very much a
+continuance of the earlier chaos games
+with some very nice clamation character
+models in the single player campaign you
+Dawn the Robes of the wizard Cornelius
+on a quest across the land of three
+Realms each Loosely inspired by a
+different
+mythology magic and Mayhem reviewed
+quite well but flew under the radar for
+most in the shadow of bigger hitters
+like balers gate and
+Diablo goop's reputation was still worth
+something but by this point he was best
+known for the XCOM series his next
+project would appeal more on that
+front the Dreamland Chronicles Freedom
+Ridge was announced in 2000 it was a 3D
+tone-based tactical shooter moted for
+both the PlayStation 2 and
+PC it was set in the near future with
+the Teran Liberation Army taking on an
+alien threat the
+saurin it was to be deep complex and
+looked
+promising unfortunately the project ran
+out of funding early in 2001 when Virgin
+interactive
+withdrew and it was put on hold while
+Mythos games sought another
+publisher Bethesda expressed an interest
+but a fundamental disagreement me that
+deal fell through once again leaving the
+project in limbo
+when Titus interactive took a
+controlling interest in virgin they
+canceled the project outright and held
+Mythos to their contract forcing the
+liquidation of Mythos
+games so left once again without a
+publisher or even a company Julian and
+Nick gollop started again founding codo
+Technologies in
+2001 coto's first game was laser Squad
+Nemesis a play by email Revival of their
+classic tactical
+shooter it's turn-based but turns occur
+simultaneously you won't know the
+outcome until both play
+out instead of time units you have 10
+seconds per turn to play with issuing
+movement and fire orders and setting
+Rules of Engagement for any unexpected
+encounters it's a proper strategy game
+that works well against human opponents
+but it's for a niche shience
+reviews were mixed for this reason but
+for fans of slow paced tactical battles
+it has quite a lot to
+offer kodo's second game was a little
+different a sequel to Rebel Star for the
+Game Boy Advance called The Rebel Star
+tactical
+command the presentation is radically
+different to goop's previous games the
+CC Sprites and character portraits make
+it feel like a
+jrpg but at its core it's a turnone
+based strategy game for the handheld
+with action points on an isometric grid
+with different fire modes OverWatch and
+even alien enemies that resemble the
+classic
+sectoid it's slightly simplified to suit
+the controls and limited resolution and
+the story line takes place over a linear
+series of missions rather than a broader
+geoscape but otherwise it's pure pocket
+golop this would be coto's last game a
+pitch for a sequel to Rebel Star
+tactical command fail to
+materialize and instead Julian moved to
+Bulgaria and spent the next few years
+working at Ubisoft
+Saia the demise of micros and XCOM was a
+disappointment for many there remained a
+large body of fans eager for more alien
+action there are a number of games
+created in an attempt to fill this void
+particularly of note is the UFO series
+from Czech developer alter
+interactive alter purchased myth's
+unfinished Dreamland Chronicles game
+from Virgin interactive with the intent
+of completing it this proved unworkable
+however so little more than the core
+concept
+remained UFO aftermath released in 2003
+and the style of gameplay should be
+familiar to fans of
+XCOM the Tactical portion plays out in
+real time pausing to allow you to issue
+orders and there's a geoscope where you
+can build bases equip squads and embark
+on
+missions it plays well enough but there
+is a certain amount of jun that limits
+enjoyment the combat isn't particularly
+engaging and the missions are
+anticlimactic couple this with a
+confusing interface and you can see why
+it didn't review particularly
+well there was a sequel in 20 5 UFO
+Aftershock in which you revisit a
+ravaged Earth via aace space station
+there were some improvements some
+changes but it handles and plays in
+quite a similar way to
+aftermath like H in 2007 there was
+another sequel UFO afterite this time
+set on
+Mars in all alter's UFO series isn't
+really a worthy successor to the
+original XCOM
+games there are some neat ideas and much
+of the gameplay is
+sound but you have to be willing to
+forgive the flaws and annoyances to get
+anything out of them
+en there's also the similarly named UFO
+extraterrestrials although this isn't
+part of alter's series it was developed
+by chaos concept and released in
+2007 it's another game that's very much
+inspired by the original UFO with the
+Tactical portion in particular bearing a
+very close resemblance
+it does a fairly good job of replicating
+all the essential features but It
+suffers from a lack of
+Polish shooting manages to be a
+frustrating affair with most of your
+shots going
+Wayward Allin it's in a similar class to
+Alters UFO games receiving mediocre
+reviews not a great game by any means
+but a dose of strategy and a classic
+mold for the XCOM starved there was a
+glimmer of hope Circa
+2010 when xenonauts was first
+announced it was a faithful reimagining
+of the original XCOM games with classic
+gameplay but a presentation suited for
+modern
+machines the game was successfully
+funded on Kickstarter fueled by a desire
+for a true XCOM spiritual Sequel and
+eventually released on Steam in
+2014 it's modeled closely on UFO
+with the G escape and tactical sequences
+playing out in largely the same way but
+there are a few
+enhancements air combat is improved over
+the original with support for squadrons
+of up to three craft you issue commands
+fire a radar display and this opens up
+new potential tactics for
+engagement loadouts are streamlined
+slightly with the introduction of rolls
+which makes equipping new soldiers much
+quicker and the Tactical interface is
+leaner and slightly easier to understand
+than the
+original xenonaut feels very much like
+XCOM as was the
+intent and while it is imitative
+essentially a remake it satisfies on the
+Strategic and tactical fronts and
+presents its own novel challenge for
+fans of the
+genre alter's UFO series and xenonauts
+were both born out of a longing for more
+XCOM a long fermenting sentiment amongst
+fans of the
+series however there was hidden movement
+of foot activity behind the scenes that
+would lead to an official Revival of the
+XCOM
+franchise micropro were long gone their
+studio shuttered and while much of the
+talent there had
+dispersed there were some who sought to
+continue one of the biggest names at
+Michael proos was Sid meire and when he
+left in
+1996 he founded a new studio along with
+Jeff Briggs and Brian
+Reynolds they call themselves fire
+axis their goal was to continue
+microprose's initial commitment to
+excellent strategy games free from the
+restraint often applied by
+Publishers it's a noble goal although
+perhaps risky financially considering
+they no longer had the rights to micro
+brosis intellectual property
+so fire axis didn't have
+civilization but they did have Sid Meer
+whose name adorned many of his micros
+releases so of course they took
+advantage of
+this fire ais's first release in 1997
+was Sid Meers
+Gettysburg a realtime American Civil War
+strategy game published by
+EA it sold well 200,000 copies and
+enjoyed Universal Acclaim from critics
+it was a promising start and proof that
+strategy games were still viable on
+PC fire axist followed up with Alpha
+shur in
+1999 a Sci-Fi 4X game very much of the
+civilization mold but with a novel
+setting and several
+enhancements it was a great game but it
+didn't sell in the same numbers as the
+previous Civilization games Civ was a
+powerful brand in its own right but
+having proven themselves capable fire
+exis managed to negotiate a license to
+produce a new civilization game with
+their previous employeers at micr Bros
+then under Hasbro
+interactive this game would be
+civilization 3 although by the time it
+released in 2001 micro Bros were under
+infograms control who would serve as the
+publisher fexus had established
+themselves as a leader in games and a
+worthy successor to micro
+Bros the only issue was that the rights
+to micro bros' biggest games were still
+with
+infograms and their position was looking
+increasingly
+tenuous infograms stock price was
+tumbling as their recent bout of
+Acquisitions failed to make meaningful
+returns and their ability to exploit the
+properties they owned was
+diminished there was a real risk that
+the micros IP would end up with another
+publisher enter take two
+interactive they were founded in 1993
+and subsequently developed a few fairly
+successful titles earning around $10
+million per year by
+1996 but from here that growth was
+meteoric an IPO in
+1997 the acquisition of BMG interactive
+in
+1998 which included the right to Grand
+Theft
+Auto the formation of Rockstar Games the
+same year and the huge success of the
+GTA
+sequels by 2003 take two interactive
+were earning a billion dollar a year a
+100-fold
+increase Keen to continue this expansion
+a large number of Acquisitions
+followed in 2004 they bought the rights
+to a number of micros games from infog s
+in
+2005 they bought fire
+axis at this point take 2 had ownership
+of both fire AIS and the XCOM
+IP with their newly established 2K
+publishing label they were perfectly
+poised to bring about a triumphant
+return of the XCOM
+series at E3
+2010 quite out of the blue there was an
+announcement
+a long awaited
+Revival a new XCOM game this time
+without a hyphen and with a Roswell era
+setting as you might expect it was
+developed by 2K
+Marin and it was a firstperson
+shooter the XCOM fans were not
+pleased why would they be people were
+expecting a strategy game and the
+existence of excom enforcer further
+soured the reception of a
+shooter so the response wasn't great and
+word must have reached 2K as they
+changed their
+plans the XCOM FPS was delayed
+reworked and instead we got something
+more
+faithful early in 2012 XCOM Enemy
+Unknown was
+announced it was a strategy game it was
+developed by
+Faris and it claimed to re-envision the
+original the XCOM fans were cautiously
+optimistic compared to the original game
+the new XCOM is
+streamlined the base building Logistics
+and combat have been paired down strike
+one this was not an effort to make the
+game simplistic however but one to
+preserve the essence of the original
+while eliminating micromanagement
+needless
+complexity perhaps the most major change
+is the removal of time
+units instead your soldiers get two
+actions every
+turn movement counts as a single action
+with range delineated on the map or you
+can Dash which consumes both actions but
+permits farther travel reloads abilities
+and firing also o generally count as a
+single action although firing will end
+your
+turn it's not quite as flexible As Time
+units were but it works well and
+eliminates the anxiety of preserving
+just enough tus for reaction
+fire another major change was the cover
+system in the original terrain could
+block enemy fire so it was wise to
+position your soldiers behind something
+and pop out to
+fire but a new XCOM with the revised
+action point system cover Works slightly
+differently tiles adjacent to terrain
+objects confer a cover bonus which makes
+your unit more difficult to
+hit full cover indicated by a filled
+Shield is best but partial cover like
+half Shield is far better than nothing
+excellent work the cover bonus only
+applies when the enemy is on the other
+side if they manage to flank you the
+shield appears yellow and confers only
+minor prot
+ction and if they get behind you the
+shield appears red and your unit is
+exposed the Reliance on cover does limit
+your option sometimes particularly as
+cover can be destroyed but it does
+change the dynamic of gunfights to focus
+more on positioning and flanking is a
+very powerful strategy if you can use it
+well another change is the way combat is
+phased not all enemies are active from
+from the start of the mission and only
+start to move once you've spotted them
+this helps keep a consistent pace of
+action during a mission with a sequence
+of encounters regularly punctuating
+progress they're on the this rewards a
+more methodical approach as rushing in
+too quickly might activate multiple
+squads of
+aliens but some missions impose time
+restrictions and others introduce
+reinforcements so there's often a need
+to strike a balance
+overall the combat plays out quite well
+it's different to the original games but
+it flows and does eliminates some of the
+flaws of the
+original there's no more hide and seek
+looking for the last lurking enemy and
+even in the times where there's no
+obvious threat the game does drop Clues
+as to the enemy's
+location in fact the whole game is well
+polished and
+enjoyable it's not a replacement for the
+original but it saved more than worthy
+game in its own right it's a new XCOM
+and there are changes but it's
+respectful there's even a homage to the
+original creators there's a base
+facility called The gollop
+Chamber an expansion followed in 2013
+called XCOM enemy
+Within this adds a few new features to
+the base game including a new resource
+called
+meld it can be found on most Mission
+types but must be captured quickly to
+secure it incentivizing a more
+aggressive approach but with all the
+risk that
+entails researching it unlocks a number
+of new technologies that revolve around
+improving your
+soldiers Gene mods Grant superhuman
+abilities and cybernetic Mech suits turn
+your soldiers into walking
+tanks Enemy Within offers some new and
+interesting ways to play along with New
+Missions to tackle it also introduces a
+new faction the alien collaborating
+exalt a paramilitary human organization
+intent on working against
+XCOM 2013 also saw the release of the
+bureau XCOM
+Declassified which was the result of
+reworking the XCOM game initially shown
+in
+2010 it's very different to the mainline
+XCOM games being a tactical third person
+shooter
+set in 1962 with a Cold War era
+Espionage aesthetic the combat is much
+more Hands-On in an attempt to appeal to
+more action oriented
+players it's clear they wanted to
+preserve a tactical element however so
+much of the combat revolves around
+issuing orders to your squadmates and
+using Bioshock esque
+abilities it's clumsy at times and it
+feels a little
+undercooked it's not a terrible game by
+any means and I like the the setting but
+it doesn't gel together quite as well as
+it should and the use of the XCOM name
+rather sets up different
+expectations it's clear where the series
+strength lies and the success of the
+turn-based reboot led to a sequel XCOM 2
+in
+2016 it set 20 years after Enemy Unknown
+with the bad ending being Cannon XCOM
+have failed to prevent the alien
+incursion and Earth is subject to the
+alien rule under the puppet
+administration of
+advent excom is driven underground as a
+resistance force operating from a mobile
+Base called the
+Avenger Time is probably a most
+important resource perhaps more
+important than money or
+materials retrieving supply drops
+Gathering Intel and attending missions
+all cost valuable days so much of the
+geoscape strategy revolves around how
+best to expend your available time
+inging part of this avar the aliens have
+similar plans naturally and they will
+strive to complete something known as
+the Avatar
+project its precise nature isn't made
+known to you initially but it's clear
+that permitting them to complete the
+project would be a very bad thing for
+XCOM indeed it will spell the end of
+your game should you allow it to
+happen this puts continuous pressure on
+you forcing you to divide your available
+time between Gathering resources and
+thwarting the alien's
+progress there are plenty of
+interruptions too you'll have to contend
+with time sensitive missions and
+retaliation attacks on the
+resistance the soldier classes in XCOM 2
+have been revised to support a broader
+range of tactics snipers for instance
+can lean more heavily on their pistol
+with Gunslinger perks is done support is
+replaced with the specialist who Fields
+a drone which can either serve as a
+medic or confer combat bonuses to
+teammates the alien forces have evolved
+too you'll often encounter Advent
+soldiers who are human alien
+hybrids sectoids are bigger and scarier
+than in the first encounter and
+supplement advent's Firepower with
+psionic
+abilities the thin men from the first
+game have no need for their disguise any
+longer so they're revealed in their true
+form as the
+Vipers essentially the snake men from
+the original game although they sport a
+more feminine
+look Missions play out in largely the
+same way as the first although there are
+new objectives and extraction isn't
+always automatic sometimes you'll have
+to get your troops to the Evac Point
+within the time limit or risk losing
+them you can in fact Evac at any time if
+a mission isn't going well G it's
+sometimes better to take a mission
+failure than it is to incur heavier
+losses you'll also start some missions
+from a concealed position your units
+will be hidden from the enemy until
+detected which means you can maneuver
+into an ideal position for an ambush
+before
+striking on some missions it can be
+beneficial to remain undetected as long
+as possible if you can sneak in and
+complete your objective without being
+seen it can make a mission much less
+risky for your squad
+an expansion for XCOM 2 arrived in
+2017 War of The Chosen it adds three new
+resistance factions and a new enemy
+faction called The Lost hordes of zombie
+like husks left from the aliens initial
+Invasion it also adds The
+Chosen devastatingly powerful alien
+adversaries who work against you often
+turning up during missions to make your
+life more difficult they can be defeated
+in battle but simply Retreat to lick
+their wounds in order to destroy them
+completely you'll need to locate their
+stronghold and assault them directly you
+surprise The Chosen add character to an
+enemy otherwise devoid of it taunting
+you for your losses and serving as an
+antagonist for an otherwise faceless
+threat they make an interesting if
+sometimes frustrating addition that
+definitely impacts the base
+game where the original XCOM was often a
+game of numbers rookies for the meat
+grinder your soldiers in the later XCOM
+games are much more valuable there's a
+very large incentive to keep your higher
+ranking soldiers alive as they often
+have very valuable skills losing them
+can be
+devastating the addition of enhanced
+customization and Soldier bonds as they
+work together all serves to make the
+player more attached to each individual
+Soldier beyond the investment in
+developing their skills the game wants
+you to form an emotional attachment to
+your strongest team
+members equally though the game forces
+you to put them at risk in order to meet
+an escalating challenge if you don't
+field your best troops some threats you
+face will be
+challenging so the key strategy in XCOM
+is striking a balance between risk and
+reward Gathering resources versus tax
+the alien threat training up rookies
+into valuable Squad members versus
+Fielding a team of experienced
+Warriors the optimum route is somewhere
+in the middle and it's up to you to find
+it 2020 brought XCOM Chimera Squad
+neither a sequel nor expansion to the
+mainline XCOM games for an exploration
+of some new mechanics in a campaign with
+a slightly more limited scope clear it
+takes place in City 31 an experimental
+Metropolis with aliens and humans living
+alongside one another in a sightly
+uneasy Harmony supp an your squad is
+composed of preset characters rather
+than the randomly generated ones in
+previous games this does allow for a
+more crafted narrative and each of the
+characters benefit from dedicated Back
+stories and writing along with unique
+abilities that was me I knew You' get
+the combat mechanics have changed as
+well the is designed as a sequence of
+faster paced encounters initiated with
+the new breach
+mechanic prior to each encounter you are
+presented with a choice of available
+entry points Each of which confer a
+certain advantage or disadvantage and
+may require specific equipment or
+ability once your squad is stacked up
+the entry begins and you get a free shot
+on the targets
+inside targets have different states
+upon entry and it's wise to tackle the
+most pressing threats first as the more
+alert enemies will return
+fire once you're in your units will take
+cover and the turn-based action
+ensues these turns work slightly
+differently to the previous games as
+actions are
+interleaved your squad won't move and
+fire at the same time each enemy unit
+may have an opportunity to do the same
+before your next Squad member is
+ready you can see the order of turn
+turns on the right side of the screen
+and this does have a significant impact
+on tactics and places a greater emphasis
+on
+teamwork if one of your units won't move
+until after a nearby enemy unit it
+becomes important to intervene with
+another Squad member in order to protect
+them for instance
+isor with the fixed character roster
+it's less likely that any will be killed
+outright in fact if that does happen
+you'll need to restart the mission
+instead your squad member will bleed out
+and need recovery if their health is
+depleted once stabilized they'll remain
+unconscious but will be able to return
+in future
+missions you should surrendered Chima
+Squad is an interesting take on the XCOM
+formula that introduces some novel ideas
+it doesn't feel as complete as the main
+series and given the choice I'd prefer
+the original
+mechanics but as an experiment I think
+it works
+the prospect of more XCOM seems likely
+under the stewardship of 2K and fire
+axis but quite how they'll evolve the
+series remains to be
+seen the games have proven popular with
+healthy sales figures so it's a fair
+assumption that an XCOM 3 is at some
+stage of
+incubation given the typically
+precarious development situation of the
+XCOM series over its lifespan things are
+surprisingly positive for the time
+being so the series is in good health
+and so is the fan base there's a sizable
+modding community and scores of content
+packs to extend the
+games long war is perhaps the most
+notable mod for the new XCOM games and
+it adds a long list of new features and
+tweaks even more existing
+ones it's designed as a more hardcore
+experience closer to how the original
+games played out
+the pace of the campaign is much slower
+and you're forced to rely Less on
+individual
+soldiers a new fatigue mechanic forces
+your troops to rest after each Mission
+and any injuries take much longer to
+recover your squad size is larger too
+starting at six soldiers instead of four
+but the aliens field larger numbers as
+well and have more Health points to
+boot everything about this mod makes
+things feel much more like a struggle
+which may not be to everyone's taste but
+for veterans it's a worthwhile
+extension the classic games have
+received some attention too in the form
+of mods bug fixes and Source Sports
+perhaps the most comprehensive is open
+XCOM an open- Source clone of the
+original which adds better support from
+Modern machines and Screen resolutions
+mod support and a host of bug fixes and
+quality of life improvements over the
+Doss
+original it's probably the best way to
+experience the original games today and
+it's how I recorded the footage for both
+UFO and Terror from the
+deep so Against All Odds the XCOM
+franchise was brought back from the dead
+not something that happens often but
+what about the man who gave it life in
+the first instance what about
+Julian in 2013 after his stint at ubis
+soft he founded a new company snapshot
+games his first title with this new
+studio was a sequel to chaos called
+chaos
+reborn it was part funded through a
+successful Kickstarter campaign in 2014
+and entered Early Access by the end of
+the
+year it's quite true to the original
+wizard on- wizard combat with a deck of
+spells and summons although the
+presentation is obviously quite a bit
+more refined than the 1985 game
+action takes place on a hexagonal grid
+this time with variable elevation and
+terrain features and there's an
+extension to the role playing elements
+with equipment upgrades that can enhance
+your
+abilities it's about a faithful remake
+as you could hope for and its strategy
+is
+timeless the reception was encouraging
+enough for Julian and snapshot games to
+tackle a more ambitious
+project Phoenix point was first teased
+in 2016 following chaos reborn's release
+and its crowdfunding campaign
+successfully raised 3/4 of a million
+dollar the following year with the game
+eventually releasing in
+2019 it's a turn-based strategy game
+upon which the XCOM reboot has clearly
+had an influence as Phoenix Point plays
+in a very similar way there are plenty
+of differences
+however for instance instead of two
+actions per turn soldiers have
+four however most weapons take two
+actions to Fire and heavy weapons take
+three but the finer subdivision of each
+turn does sometimes give you more
+options I think aiming is slightly more
+advanced too you can Target specific
+body parts to
+enemies and Mist shots don't disappear
+harmlessly Friendly Fire is very much a
+possibility although this goes both ways
+there are also many more status effects
+and damage types to contend with and The
+evolutionary nature of the pandorans
+means they often have new tricks up
+their
+sleeve overall Phoenix Point
+reintroduces some of the complexities of
+the original into a newer formula it's
+perhaps not quite as polished or as
+accessible as the new XCOM games but its
+strategy pedigree is without question
+and the additional elements are
+appealing to fans of deep
+strategy a long career in video games is
+not easy to forge it's a turbulent
+industry that can turn on you in the
+time it takes to make a game a lesson
+Julian is no doubt aware
+of dollop made strategy games work on
+home
+computers inspired by the board games he
+loved he took their complicated rule
+sets and distilled them into mere cyes
+of
+code despite these constraints by the
+time he made laser Squad his game has
+boasted some quite Advanced features
+destructible terrain line of sight and
+enemy
+AI what's more impressive is how well
+everything works together not only as a
+rich strategy game but as a rewarding
+experience for the
+player even though the fundamental
+mechanics are simple moving and shooting
+the consequent interactions can be quite
+complex getting everything just right
+requires a deaf
+touch golop carefully designed a set of
+simple systems that worked and over the
+course of the Rebel Star series and
+Laser Squad he iteratively tuned them to
+work in
+harmony it's a style of development that
+takes time and patience and one that is
+less compatible with most Publishers
+project management
+the perceived lack of progress often
+difficult to
+understand but micros understood they
+built their business on a commitment to
+strategy and they knew that quality took
+time unfortunately micros remained a
+business and were still beholden to
+financial
+concern strategy games were Niche and
+while they had established themselves as
+leaders of the genre
+their position was ultimately
+fragile a single mistake started a chain
+of events that led to their eventual
+demise but in their time they delivered
+some amazing games amongst many others
+railro Tycoon
+civilization and
+XCOM the original XCOM Games stand as a
+high Watermark and turn-based tactical
+strategy they were an evolution of goet
+strategy formula that had been honed for
+over a
+decade they are games that manage to be
+challenging and deep but at the same
+time simple to understand and play with
+an accessibility that many other Town
+based games
+lack that's the trouble with strategy
+games they're difficult to make and even
+more difficult to sell as the industry
+shifted towards realtime strategy
+instead suddenly turnbas games were
+deemed unfashionable
+unmanageable
+unprofitable but such games have their
+merits where real time is a constant
+stream tone-based abs and
+flows the slower pace of play means the
+game is governed by thought rather than
+reaction the moments of temporary
+disempowerment as your enemy takes their
+turn allow reflection on mistakes and
+Resolute consider duration of your next
+move when your planning pays off it's
+all the more
+satisfying when you
+lose it's
+devastating it's a formula that works
+and perhaps that's why XCOM can consider
+itself one of a very short list of
+franchises that have undergone a
+successful
+reboot Doom Tomb Raider Fallout maybe
+they have been a few but Reviving a
+series that's lay decades fallow is no
+easy
+undertaking but Fire aists have managed
+to embark on a new era of
+XCOM perhaps There's Hope for strategy
+games
+yet Perhaps There's Hope for
+XCOM there's something compelling about
+its alien setting wrapped around its
+solid strategy
+core a future fantasy about finding our
+place in the
+universe An Enemy
+Unknown and the means to overcome
+them thank you very much for watching
+and until next
+time farewell

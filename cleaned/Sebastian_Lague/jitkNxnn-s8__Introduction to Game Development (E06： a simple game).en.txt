@@ -1,0 +1,357 @@
+hello everyone in this episode we're
+going to be creating a little game to
+practice some of the stuff that we've
+learned up to this point so how the game
+works is the computer will print out a
+random number of seconds and then you
+have to sort of count down those seconds
+in your mind and when you think the
+time's up you hit the space bar and it
+tells you how you
+did okay so in unity I'm just going to
+head over to the project window and
+right click create new cop script and
+I'll call it something like time game
+and then maybe we can just quickly
+create a new empty object in our scene
+and just add the time game script to
+that let's just double click to open
+this up so before we get started here I
+just want to introduce a concept called
+method
+overloading so what this is is say we
+have a method called Fu which is just a
+sort of nonsense name used in
+programming examples and say this takes
+in an integer X and then all it does is
+it prints
+out
+integer plus the integer was given and
+then say we have a another method with
+the exact same name this one takes in a
+different parameter say it takes in a
+float X
+instead and this one can print out float
+plus the value it was given so now if I
+want to call Fu say from the start
+method so I write Fu you can see in this
+little popup it says one of two and
+there are these little uh left and right
+arrows so if I just press the right
+arrow
+on the keyboard you can see that I can
+cycle through these two different
+versions and uh once I actually start
+writing this this changes to an up and
+down arrow so we can cycle through like
+that um so if I pass in say five which
+is an integer value let me save that and
+just quickly run you can see it will
+print out integer five but if I just add
+an F onto the end of that to signify
+that it's a float value and run this
+again you'll see it will run the float
+version of that method so once again
+this is called method overloading when
+we have two or more methods with the
+same name but they take in different
+parameters we'll see a practical example
+of this in just a moment but for now I'm
+going to delete all of that stuff and in
+the start method I'm instead going to
+print out some instructions for the game
+so let's uh print uh something along the
+lines of press the space bar
+once you think the allotted
+time is
+up all right and then we're going to
+want a method a void method to set a new
+random time so void set new random
+time okay so we obviously don't want the
+player to have to wait too long so when
+we're generating this random number of
+seconds we want to sort of constrain it
+to a range say somewhere between 5 and
+20 seconds perhaps so let's say int weit
+time is equal to and then to generate a
+random number we use the random class so
+we can say random Dot and then to
+specify a range to choose the random
+numbers from we can just use the range
+method and over here you can see the
+overloading thing I was just talking
+about if we give it its Min and Max
+values as an integer then it will return
+an integer value but if we give it its
+Min and Max values as floats it will
+return a floating Point number note that
+in the summary of the integer version we
+can read that it returns a random
+integer between Min inclusive and Max
+exclusive uh that just means that if we
+pass in say zero and two then the only
+possibilities for our random numbers
+will be zero and one since it will
+include the minimum number but it will
+not include the maximum number so if I
+want a random number between five and 20
+I'll pass in five and
+21 all
+right now I'll just print out the wait
+time and I'll just add on a string
+seconds to
+that all right and let's just call this
+from the start method set new random
+time let's just quickly give this a test
+in unity um so I'll press play and and
+says press the space well once you think
+the Lotter of time is up and it prints
+out a random number let's just try that
+again and you can see we get a different
+number and another different number so
+that seems to be working let's go back
+into Mon develop and in the update
+method we want to figure out if the
+player has pressed the space bar or not
+so last episode we looked at the
+structure of the conditional statement
+so remember that's the if keyword
+followed by a pair of parentheses inside
+which goes the condition and if that
+condition is true then whatever code we
+put inside of these two braces will be
+run so for the condition we obviously
+need to supply a bu value and in this
+case we want that value to be true if
+the space bar was pressed down this
+Frame so to get input we use the input
+class and I'm going to make a call to
+the get key down
+method as you can see here this takes in
+a key code and returns true during the
+frame that the user start pressing this
+key so we'll want to pass in key code
+Dot and when we say key code dot you see
+it gives us a list of all of the
+different Keys we could press so we want
+to choose the space key and uh just make
+sure that you've got the right number of
+parentheses here so we need these two
+for the get key down method and then
+these two on either end for the if
+statement okay so when we detect that
+the space has been pressed down we're
+going to want to print out how much time
+the player has been waiting for so to
+keep track of time there is this time
+class and this has got a Time variable
+which keeps track of the number of
+seconds since the start of the game so
+we're going to want to record what time
+we start this new round at so let's
+create a float up at the top here called
+round start time and remember if we
+don't assign a starting value to this it
+will just be initialized to zero and
+then in the set new random time method
+we can say round start time is equal
+to the current
+time and
+now when we press the space key we can
+say
+float player weit time is equal to time.
+time minus the round start time
+okay then it would also be nice to know
+how far off the player was from the
+intended weight time so currently we
+can't access this variable because it is
+a local variable remember it's declared
+inside of a method so if we just move
+the
+Declaration outside of the method to
+over
+here then we'll be able to access that
+value so we can say float error just
+meaning how far off the player was is
+equal to the weight
+time
+minus the player weight time now
+obviously if the player waited longer
+than they were supposed to then this
+will be a negative number otherwise it
+will be a positive number but we only
+really care about how far off the player
+was we don't care if it's negative so
+what we can do is use the math f.
+absolute method which just Returns the
+absolute value of the given integer or
+or once again method overloading float
+so in other words it just takes a
+negative number and turns it into a
+positive number simply by removing the
+negative
+sign next let's just print out how long
+the player waited for as well as how far
+off they were so we can just say print
+and we can say you waited
+for then add the player waight time
+value you could just say that that's
+being measured in seconds
+and then to tell them how far off that
+is we can say that is plus the error
+Value Plus seconds
+off okay and then we can start a new
+round by saying set new random time all
+right let's save that and give it a try
+um we're going to want some more space
+so let's just move the console up here
+let's drag this out give us sufficient
+room
+and let's press
+play so I'm not going to try to be
+particularly good here just check that
+it's working and it does seem to be um
+just to make things a little bit more
+fun we could also print out a sort of
+little message depending on how close
+the player gets so sort of outstanding
+if they're really close or Dreadful if
+they do terribly so let's create a
+string message and we can set that equal
+to an empty string just with two
+quotation marks
+so we'll want to set the message based
+on this error value so we can say if the
+error is less than uh
+say 0.15 for example remember to add the
+F because it's a floating Point number
+then we can set message equal to
+outstanding exclamation mark otherwise
+so else if the error is less than say
+75 then the message can be something
+else
+like
+exceeds
+expectations if the error is less than
+1.25 then that's maybe just scraping by
+with an
+acceptable if the error is less than
+1.75 then that's quite bad we can say
+message equals
+poor and finally for all other values so
+we'll say
+else we can set the message equal to
+Dreadful all right so we'll just tack
+the message onto the end of this so plus
+message and uh want to space at the end
+of this other sentence
+here um so let's save that just see that
+it's
+working by the way if you happen to sort
+of Click somewhere else you'll see that
+it uh won't register the input just
+click on the game window and then it'll
+be working again so our message is
+printing out got dreadful for all of
+those um what would be quite nice is if
+it didn't start the next round
+immediately so we had time to actually
+read uh our
+results so
+let's create a variable up here called
+round start delay time can set that
+equal to maybe 3 seconds should be
+enough and then instead of calling the
+set new random time method directly over
+here and uh also over here we can
+use the invoke method which is something
+that we get from mono Behavior so what
+invoke allows us to do is just pass in a
+string for the name of the method and a
+float for the time and it will call that
+method after that time is up so we can
+say invoke and then we need to pass it
+in as a string so set new random time
+and then we'll give it our round start
+delay time
+value okay so we can delete this line
+now and let's just copy this line and
+replace this with that okay so if we
+save now should see when we press
+play we have to wait 1 2 3 seconds and
+then the thing pops up and once again
+here we have to wait and pops up okay so
+the game's actually working now but
+since we added in this delay between
+rounds it would be a good idea to ignore
+input while we're waiting for a new
+round to start so let's create a bull to
+keep track of whether or not a round is
+currently playing so we can say round
+started by the way as with sort of
+instant floats which are initialized to
+zero if we don't give them a value Bulls
+are automatically set to
+false so only when we call set new
+random time which sort of signifies the
+start of a new round will we say round
+started equals true and then as soon as
+we receive input that signals the end of
+the round so round started equals
+false and
+then we'll say this if statement only
+returns true if the space key is pressed
+down and remember the and operator we
+looked at last episode that's two
+Ampersand
+symbols and the round has started
+one last thing I'd like to talk about is
+just that we should really be thinking
+of our update method as a sort of
+Command Center so when we're working on
+more complex projects with a lot more
+code it's very nice to able to just
+quickly scan through the update method
+and get a rough idea of how the program
+works but that's difficult to do if
+we're filling it up with all the sort of
+detailed code so what i' what I tend to
+do is create a new method called
+something like
+uh input
+received and then i' take all of this
+code and put that inside of the input
+received method and then in inside of
+update we just call input received so
+now it's very quick to scan through
+update and see what's happening we can
+see okay if the space key is down and
+the round is started then we just handle
+the input and then if the project was
+more complic licated there'd be more
+lines like that and then if we wanted to
+go and see the specifics of exactly what
+happens when input is received then we
+can go down to the method itself and
+read about
+that we could also improve the
+readability of the input received method
+by further separating this whole message
+generation into a method of its own we
+could have a method that returns a
+string call this generate message and it
+takes in a float for the error value
+and then it generates this message and
+then at the end of course we must say
+that it Returns the
+message and then over here we can add
+the result of the generate message
+method and we of course want to pass in
+our error
+value all right so I would consider this
+done let's save and let me give this a
+proper try so we are trying to wait for
+11 seconds one
+10 ah not off bad not off
+bad all right see you in the next
+episode cheers

@@ -1,0 +1,295 @@
+welcome to the sixth episode of this
+pathf finding series uh before we launch
+into today's topic which is going to be
+weights I just want to quickly fix a
+small but uh very important error that a
+viewer pointed out and that is uh in the
+pathf finding class down over here where
+we are adding the neighbor node to the
+open set if it is not already inside of
+the open set um what we're forgetting or
+what I'm forgetting is that if it is
+already in the open set then it means
+its values change changed and we have to
+call op set. update item
+neighbor all right so to illustrate
+exactly what I mean by weights imagine
+we have a map that's just sort of made
+up of grass and we're trying to get from
+A to B and uh to make things more
+interesting we add in a road and maybe a
+bog now at the moment uh this is all
+walkable so our path finding would find
+a path straight from point A to point B
+but uh to make it more intelligent we
+could add a movement penalty to the bog
+so that um moving through the bog
+becomes less appealing and it would
+instead take a more logical Route Around
+The Bog despite the fact that it is a
+longer path now um we could continue to
+play with the movement penalties and
+maybe add a tiny bit of movement penalty
+to the grass and then uh we might get a
+path something like this that travels
+along the road so there's a lot of power
+to a system like this and you can use it
+to sort of build up quite complex and
+intelligent looking pathf finding okay
+before we begin programming i' just like
+to import this little road model I have
+um just set it up quickly so that we've
+got something to sort of experiment with
+once we've finished implementing our
+system so uh just going to drag this
+into my scene set it at
+0000 and uh I've got a sort of low poly
+version uh for the mesh collider which
+I'm to hide and I'll just create that
+mesh collider
+now and set the Collision mesh to that
+low poly
+version
+and now we'll create a new layer for the
+road and apply that so how this uh
+system is actually going to work is when
+we're creating the grid going to fire a
+whole bunch of vertical Rays down and
+we'll see what object those Rays uh
+collide with
+and we'll look at what layer those
+objects are on and each layer we will
+pair with a movement penalty value so
+the uh nodes in that position will get
+that movement penalty value so with that
+said let us go into the node class and
+give it a little public int to store
+this movement penalty
+value and we want that to be assignable
+from the Constructor so we'll create an
+in maybe call it underscore
+penalty and we'll say a movement penalty
+is equal to underscore
+penalty and now we want to integrate
+this into our pathf finding calculations
+so when we're uh setting the New
+Movement cost to the neighbor we want to
+add on just by saying plus we want to
+add on the neighbors's movement penalty
+all right so the integration is as
+simple as that all we need to do now is
+to make sure that this value is being
+assigned to the node so let's go into
+the grid class of course we do have an
+error that's simply because we changed
+the Constructor of the uh of the node
+class and we need to go now to the
+create grid where we're uh creating a
+new node and just add in the penalty
+value over here so let's create an INT
+whoa press the wrong thing an INT
+movement penalty which we can just set
+to a default of zero
+then over here we'll have our sort of
+raycast code to do that whole thing I
+was explaining where we find the layer
+and after we've done that we will pass
+in the movement penalty so what we want
+to do now is create a class to sort of
+um pair up a value with a layer so let's
+go to the bottom here and I'll just
+create a public class can call this
+something like terrain
+type and this is just going to have a
+public public layer mask called the
+terrain
+mask and a public int for the terrain
+penalty all right and we want this to
+show up in the inspector so we'll open
+square brackets and say system do
+serializable close square brackets and
+now let's create a public terrain type
+array which we can call our walkable
+regions
+save that and go into Unity see
+everything's working um go into the AAR
+game object which will just drag to the
+top for
+organization and we now have this nice
+wal regions array if I just create two
+Fields quickly um can see we can set a
+Terrain mask so I'll set one to Road and
+Well Road shouldn't have a Terrain
+penalty really it's about as optimal as
+you can get uh let's create another
+layer for the grass and I'll assign that
+to this sort of grassy plane I have
+here and obviously it's going to take a
+lot of experimentation to find the sort
+of right penalty values to yield the
+most sort of natural looking paths but
+I'll just guess a number say five for
+the grass and one important note is that
+for these terrain masks we must be
+careful only to assign one layer per
+mask um so even if Road and grass for
+example we wanted them both to have a
+Terrain panel py of zero we don't want
+to do something like this because it's
+going to uh mess up our code
+basically um we could write a whole
+bunch of extra code to handle that but
+it's just kind of unnecessary if we just
+keep in mind that each each mask must
+only have one layer it's going to save
+us a bunch of work essentially so uh
+let's go back into Mon develop and what
+we want to do is create a layer mask
+called our walkable mask
+and we want this layer mask to contain
+all of the layers in the walkable
+regions array so we can do
+that over here just before we create the
+grid by entering a little for each Loop
+to iterate through each of the uh
+terrain types which we can call region
+in the walkable regions
+array and we want to add each of these
+now to the walkable mask so before
+before we do that let's just have a
+quick discussion for those of you who
+are unfamiliar with how layers in unity
+work um so Unity has got 32 layers
+starting from zero going to 31 and um
+this is basically stored in a 32bit
+integer so if we take layer 9 for
+example our road can imagine binary
+you'd have a one followed by nine zeros
+uh remember of course that it starts at
+zero that's that's why there nine zeros
+not 8 zeros um and for anyone who knows
+anything about binary that number would
+be 2 ^ 9 which is uh
+512 um so if we have a mask with just
+the road in it and we ask Unity for its
+value it's going to return
+512 now if we have another mask with
+grass that is going to return 2 to the^
+10 or
+1,24 so if we just add those two numbers
+together using the bitwise or operator
+we will then have a mask with both Road
+and grass in
+it so uh adding things to our walkable
+mask is really as simple as saying
+walkable mask. value is equal to
+walkable mask plus the bitwise or
+operator followed by
+region dot uh terrain mask. value which
+of course we can simplify as just
+bitwise or
+equals now if we go into the create grid
+method uh let's set up our Ray casts so
+we want to say if the node is walkable
+since if it's not walkable obviously we
+don't need to bother uh calculating its
+uh
+weights um if it's walkable we we can
+create a new aray just called Ray this
+is equal to a new Ray and we want its
+origin to be at World point but um we
+also want to sort of have it at some
+distance above ground level so plus
+Vector 3 uh dot up multiplied by some
+big number um I'll just use
+50 and for the direction we obviously
+just want to fire it straight down so
+that's Vector 3. down we also want to
+create a little rast hit variable called
+Hit and now we can say if physics.
+raycast and we'll give it our aray we
+can pass out our hit
+variable and for the layer mask um well
+actually we first want to give it a
+distance so we can just use another big
+number I'll just choose something bigger
+than 50 uh in case Al terrain sort of
+dips a little bit and for the mask we'll
+just use our walkable
+mask so we now want to get the layer of
+the object that the Ray has hit and see
+uh what its corresponding terrain
+penalty is so um searching through this
+array each time is going to be a bit
+tiresome um so what we can do to speed
+things up is just to create a dictionary
+which takes an integer as its key and an
+integer as well as its value and we can
+call this our walkable regions
+dictionary just say this equals a new
+dictionary
+and uh when we're in this for each Loop
+we can just add to our dictionary we'll
+say walkal regions dictionary. add and
+we're going to be adding in as the value
+just the uh penalty so that would be
+region dot terrain
+penalty um but we also need to give it a
+key first so for the key we really just
+want to have the sort of index of the
+array so if it's rad we want to just
+give it nine so as we just talked about
+earlier the layer 9 uh would have a
+value of 2 ^ 9 which is
+512 so how do we get back from 512 to 9
+well we use logs um so we can just say
+math F do
+log and uh we need to give it the uh the
+value which is um region
+dot uh we call a Terrain mask.
+value and two so all that this is doing
+is it's answering the question to what
+power do we need to raise two in order
+to equal this value so the answer in the
+case of 512 would of course be nine all
+right so now in order to assign to this
+movement penalty we can simply say
+walkable regions dictionary. try get
+value for the key we'll give it the the
+um hit. collider do game object. layer
+which as you can see is just an integer
+the index of the of the uh of the
+layer and we just pass out our movement
+penalty all right so that should be
+working let's save and uh give it a
+try got a little error here um the
+reason is that math f. log is returning
+a float so we need to cast that to an
+integer um let's see no more errors good
+I'm going to delete all of these extra
+seers just want to concentrate on one
+for the
+moment um so let's just turn the terrain
+penalty to zero uh for grass and see
+what its path is normally so it's taking
+this path like this which is the
+shortest path so now let's see what
+happens if we change the terrain penalty
+of grass back up to five to tell that
+the road is really more appealing to
+travel on and as you can see now it is
+taking the path along the road so we can
+play around with this value say set it
+to three and see what happens
+now so now it's like walking a little
+bit along the road and then on this sort
+of big detour it's sort of cutting
+across um so you can see how you can
+sort of experiment and build up the sort
+of most natural looking Behavior there
+all right well a bit of a shorter
+episode this time but um a pretty cool
+result nonetheless and uh as always if
+you have any questions or suggestions uh
+feel free to leave those in the comments
+cheers

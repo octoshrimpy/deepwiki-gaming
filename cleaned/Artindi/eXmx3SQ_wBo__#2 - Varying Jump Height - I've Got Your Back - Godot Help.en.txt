@@ -1,0 +1,60 @@
+hello everyone my name is art Indy and
+this is I've got your back in this
+episode I'm answering a question from
+Island Games who I heard recently lost
+about 80% of the game he was making
+sorry to hear that but hopefully when
+you get back on it and this little video
+will be able to help you out of it so he
+was wondering how you could jump higher
+if you hold the button longer I'm gonna
+say that it might be the other way
+around actually how can you jump less
+high if you hold the button button for
+less time so let me show you what I mean
+with that so here's my scene really
+simple just a bunch of blocks and a
+kinematic body on the kinematic body
+I've set up some code here it's a very
+basic platformer movement code if you
+ever done a platformer hopefully you'll
+see this and kind of know what's going
+on here your variables might be
+different from mine but really they're
+just you know the names for the
+variables so I have a jump height of 400
+and here's the code that actually allows
+you to make your jumps order so here's
+what here's what's happening when you
+release the button that allows you to
+jump and you're moving upward then stop
+moving upward so when you release the
+button that allows you to go up and
+you're moving up this is very important
+you don't want to allow it to do it
+while you're moving downwards because
+otherwise you'll just stop while falling
+it doesn't you know it doesn't make a
+lot of sense then and if that's if this
+is true then stop moving down so and
+this variable here you might can tweak
+it a little bit change it around just so
+that you can get it to to feel right
+depending on what this variable is and
+what your gravity is really just you
+know get a tweak it mess around with it
+but in the end it does work it does give
+the appearance of smaller jumps and you
+kind of gotta get it to work with
+whatever animations that you might have
+as well but hopefully this was a help to
+you or anybody else out there because
+I've got you back
+in this episode I'm answering a question
+from Island Games there's some fireworks
+happy 4th of July
+in this episode I'm answering some
+questions from Island Games
+holy crap Independence Day let freedom
+ring let freedom just keeps going just
+keeps I do love America

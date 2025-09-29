@@ -1,0 +1,175 @@
+a lot of the time if we make animations
+for our player character especially for
+smaller indie games there will be really
+rough transitions between animations
+especially noticeable when the player
+starts running or changes direction and
+this isn't really a bad thing most
+players don't really care but if you
+want to add a little extra polish it can
+be good to add some nice animation
+transitions
+first you need to actually make the
+transitions of course in my case i'm
+just going to show you two
+the first is for if you are
+in the ready position and then you want
+to transition to the running animation
+that means we need just two frames okay
+so basically this plays first then this
+plays
+and this last frame moves into the next
+frame of the running animation so it
+just makes that start running a lot
+smoother it's hardly noticeable but it's
+it's nice the other one that i'm going
+to show you is a reverse animation so if
+you're running to the right and then all
+of a sudden switch to run to the left
+the reverse animation can be handy
+because it will make that reversal a
+little more smooth and it's also really
+great going from the ready animation to
+running as well as running one direction
+to the other so if you have a sudden
+change of direction this is a really
+great animation to add one tip is draw
+it backwards of what you usually do like
+like most of these animations the
+character is facing to the right this
+one though the reverse animation the
+character is facing to the left because
+um
+so the first one i'm going to show you
+which is it's just because it's a little
+easier
+is the start running animation you just
+need one variable for that which is
+starting run
+it's by default set to true because if
+you are not running
+then the starting run is going to be
+true because you haven't started running
+yet so
+this will also be set to true anytime
+you are not moving
+set it back to true once you're not
+moving i have a little bit of buffer
+here i think it i can't remember why i
+think it makes it just a little smoother
+so if you're not moving set starting run
+to true now the logic behind it here is
+any time you start moving if you push
+right or you push left if the starting
+run
+variable is true
+then
+play the start running animation and we
+only want this animation to play once so
+in the animated sprite note i i named it
+sprite so that's probably confusing but
+this is a animated sprite node
+we want to connect a signal of animation
+finished it's really easy to connect
+these you just double click and then
+double click on the node with the script
+that you want to attach it to i've
+already done this and i have it here so
+it generates a function like this so
+anytime any of the animations finish
+it's going to call this function but you
+only want it to really do anything when
+certain animations finish so in this
+case it's the start running animation so
+if the start running animation finishes
+turn the starting run
+variable to false
+okay so as soon as this starting run
+variable turns false this will no longer
+be true so it's only going to play once
+the next frame it'll start playing the
+running animation really simple really
+sweet same thing for the left and the
+right
+not too hard to implement that one now
+the logic for the other one is basically
+the same the only major difference is
+you're changing how the variables are
+set right and there's two variables in
+this case i found it was easier with two
+variables because with just one it
+really hurts my brain hopefully the
+names of these aren't too complex or
+confusing i'll try to explain it if you
+are facing left then you have a need to
+reverse to the right
+and if you are facing right then reverse
+to the left when you start the game
+you're by default facing right and so
+you don't have a need to reverse to the
+right but you do have a need to reverse
+the left the way these are set is based
+on when you push the right
+or left arrow key so if you push the
+right arrow key you are now facing right
+and so reverse to left will become true
+because you have a need to reverse to
+the left
+and if you push the left arrow key you
+are now facing left and you no longer
+have any to reverse the lefts but you do
+need to reverse to the right so reverse
+to right becomes true so what happens
+when you push a key to move let's say
+you want to move to the right then
+reverse to if reverse to right is true
+meaning you were just facing left before
+you pushed the move to right key so you
+have a need to reverse to write so play
+the reverse animation and then just as
+before a signal is going to be sent when
+any animation completes but in this case
+if the reverse animation completes then
+we want to set that variable
+to false and so the next frame that gets
+called it's going to say oh you you you
+no longer have a need to reverse to the
+right because you played the reverse
+animation so this is not going to be
+true anymore and so the running
+animation will start playing normally
+same thing but to the left i'm going to
+explain it one more time just in case
+okay so if you push the
+left button
+and you were facing to the right
+if you were facing to the right you have
+a need to reverse to the left play the
+reverse animation as soon as that
+animation completes set the variable
+reverse to left to false because you no
+longer have a need to reverse the left
+you just did
+then the next frame that plays will be
+the running animation because this will
+no longer ring true and you can kind of
+see these tie together you have to add a
+little bit more logic with every single
+animation transition you add because
+each time it becomes a little more
+complex and there's more conditions that
+you have to check
+and so good luck if you really want to
+add a lot because it gets it it turns
+your code to spaghetti really fast
+especially when you're experimenting and
+trying to figure out what will work but
+taking this logic i'm sure you can add
+all sorts of smoother animation
+transitions for your game giving it that
+polish that you really need
+hopefully you enjoyed this video and it
+was helpful to you
+if not sorry
+not sorry i don't know but thanks for
+watching have a beautiful day

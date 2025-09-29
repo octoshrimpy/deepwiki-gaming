@@ -1,0 +1,977 @@
+System Shock is a hugely influential
+game it sits as one of the direct
+ancestors of the modern immersive Sim
+made when the team at Looking Glass
+Studios took ideas and mechanics that
+they' initially explored in Ultima
+underworld and recontextualized them in
+a spacebound cyberpunk horror story
+without System Shock we don't have
+System Shock 2 and potentially no Thief
+DSX Bioshock prey Dishonored and more
+the game casts a long Shadow and is
+worth playing to get an idea about where
+those titles came from and where they
+traced their lineage back to and it's
+worth playing in its own right as a
+tense fairly open-ended game of A Sort
+they in a variety of ways just don't
+make anymore the problem is that to a
+lot of modern audiences System Shock as
+released in 1994 is kind of an
+incomprehensible mess I mean this is the
+screen that greets players upon starting
+a new game and don't worry about
+memorizing everything you can just hit
+alt o to bring it up later easy to
+remember but keep in mind that's just
+the gooey explainer keyboard shortcuts
+can be seen on a different screen that's
+brought up by typing question mark
+That's shift forward slash and that
+isn't even the list of all keyboard
+shortcuts did you know that to reload in
+System Shock without using the mouse you
+can hit alt
+backspace how do kids these days not get
+this while there are obscure keyboard
+shortcuts for a lot of common actions
+there's a reason the game opens with
+that big ux guide and not the keyboard
+inputs the game is fundamentally built
+around using a mouse and keyboard in
+System Shock the cursor is your primary
+way of interacting with pretty much the
+whole game world and your UI is your
+primary means of doing so this is
+probably its biggest tie to Ultima
+underworld as its predecessor and one of
+the biggest differences between System
+Shock and its progyny keyboard shortcuts
+are for power users the game is designed
+around a mouse and the accompanied
+screen based UI the cursor can be used
+for pretty much all interactions up to
+and including Bas level movement and
+looking around though I wouldn't
+recommend it for obvious
+reasons aiming while moving becomes next
+to Impossible and it just feels like
+you're smearing your hand across the
+screen without haptic feedback similar
+to the way that fake analog sticks and
+touchscreen games do it's functional but
+not pleasant but this cursor and UI
+based movement includes handling your
+posture and positioning in System Shock
+you have a virtual body that you're very
+aware of at all times when you run out
+of stamina what sort of drugs and Stems
+are in your system potentially giving
+you side effects Etc and part of having
+a physical body includes how you're
+standing crouching or leaning you can
+use the mouse to control almost all of
+those things via UI elements up to and
+including looking up and down
+and it's not just your pose that can be
+controlled through the mouse weapon
+selection Inventory management listening
+to logs opening doors pushing buttons
+solving electrical circuitry puzzles
+aiming shooting reloading healing it's
+all done with the mouse cursor on the UI
+overlay or by clicking on things in the
+game World this has a few impacts one is
+ver similitude you really do control the
+game through your UI you're given
+military-grade hacking implements per
+the game's intro and the implication is
+that those implants are what you do all
+the wild things you can do from seeing
+in the dark to having targeting
+assistance to managing your inventory to
+hacking the UI is just the manifestation
+of that cyber rig that the player can
+interact with indeed elements of your UI
+actually unlock as you discover their
+corresponding modules in the game world
+and are empty sockets until
+then you're using a mouse and
+interacting with a computer terminal to
+interact with the game the way the
+player character is interacting with a
+neural link to do the things they do on
+Citadel station it's not exactly a
+diagetic UI but it's diagetic
+adjacent another impact is that it
+allows for richly configurable weapons
+you can unload your firearm and put
+different sorts of ammunition in
+depending on what kind of enemy you're
+facing you can even Slide the power on
+your laser beam up and down allowing you
+to do more damage by consuming more
+energy per shot but generating way more
+heat in the process forcing you to stop
+shooting sooner as the weapon cools or
+or you can set it to overcharge for a
+single blast that instantly sends it to
+Max heat for the most damage you can
+possibly do in a single
+shot weapons in System Shock feel like
+complex and configurable tools rather
+than a single mechanic thing like the
+shotgun or the rocket
+launcher finally the mouse base input
+gives System Shock some serious tension
+in the old school survival horror sense
+you aim and shoot with the mouse but you
+also have to reload with the mouse
+switch weapons with the mouse heal with
+the mouse and if you're not super
+comfortable with the keyboard inputs you
+lean and move with the mouse in the vein
+of Resident Evil's tank controls the
+clunkiness prevents you from being an
+action hero and makes you vulnerable
+it is terrifying to run out of ammo and
+have to stop aiming open up your
+inventory if it isn't already open and
+shuffle through to an appropriate weapon
+for the enemy type you're facing as
+their fire rains down on you when you
+find yourself overwhelmed on a new floor
+and make a break for the elevator and
+have to to simultaneously close the
+elevator door and then pick which floor
+you want to go to as you're taking
+damage it's intense having the mouse
+cursor be your primary means of input
+means that you can only do one thing at
+a time and In the Heat of the Moment it
+can be hard to make sure you're making
+the right choices but that same Mouse
+driven input system that makes the game
+so complex and so tense and so memorable
+also alienates the game from Modern
+audiences it's just not the sort of
+input system most people commonly
+associate with what otherwise presents
+itself as a first person game and this
+makes sense it predates Mouse look it
+predates WD as a standardized movement
+system for inputs in first person games
+it predates dual analog stick
+controllers and big multiplatform
+releases it predates Doom
+too in 2023 when we play firstperson
+games we like our heads up displays to
+be minimal and our interactions to be
+focused on the center of our screen
+whether it's shooting opening doors
+pushing buttons fussing with physics
+objects or just trying to talk to people
+the point of engagement is always dead
+center of the screen system shock's
+fullscreen cursor just does not play
+with modern audiences no matter what
+benefits it might have and I mean after
+the hundredth time manually picking up
+each bit of ammo from a fallen robot
+even I start to think there may be some
+valid point in doing things the new
+way there was an attempt to remedy this
+by Night dive studios in 2015 with
+System Shock enhanced
+Edition this version let players toggle
+between a mouse look approach that feels
+like a modern firstperson game and a
+mode where the mouse is an on-screen
+cursor the result is a bit of an awkward
+compromise when you're navigating the
+world or engaging in combat it's nice to
+have a traditional first-person input
+setup where the center of the screen is
+where you're aiming or looking it makes
+the ACT of exploring the space itself
+far more userfriendly you don't need to
+hold keyboard keys or fidget with a
+slider just to look up and down you just
+flick the mouse up and boom you're
+looking up but when it comes to dealing
+with inventory or your cybernetic
+implants or looting Fallen enemies or
+even just reloading assuming you're not
+willing to go the alt backspace route
+it's back to a cursor driven input mode
+this results in making navigation and
+combat slightly less alien but
+everything else is more or less the same
+this makes it more approachable but is
+really kind of an awkward compromise
+between the new world and the old it's
+not really something that could be
+released on consoles it's still too
+dependent on having the mouse there to
+navigate more or less the whole UI but
+it provides enough shortcuts that modern
+first-person shooter players can feel
+more at home Mouse wheel can swap
+weapons for example and that movement is
+mapped to the standard WD instead of the
+thief style szxc setup that uses a and d
+to turn left and right rather than
+strafe left and right it also supports
+true HD widescreen resolutions and runs
+native in Windows it's probably the best
+you can get in terms of a modern
+re-release of the original System Shock
+that keeps the game strengths and its
+weaknesses but is at least somewhat
+palatable to Modern audiences but we
+were still lacking a true modernization
+of System Shock something that would try
+to genuinely bridge the gap between this
+really interesting game of old and the
+modern input systems and play
+sensibilities of today and that brings
+us to night dive studios's 2023 release
+of system shock and this game has been a
+long time coming announced in February
+of 2015 a few months before the release
+of System Shock enhanced Edition night
+dive Studios then only 3 years old and
+with only a handful of old video game
+re-releases to their name ran a
+Kickstarter to fund the project that
+reached $1.3 million that sounds like a
+fair chunk of change Until you realize
+the game didn't release until 2023
+meaning that even ignoring kickstarter's
+cut backer rewards and taxes the
+kickstarter funds basically amounted to
+maybe 140k a year which isn't nothing
+but it's like one one and a half
+programmers for the duration of the
+project it was also rebooted multiple
+times first when switching engines from
+Unity to Unreal and losing much of its
+original development team in the process
+and later once delays in feature creep
+had pushed the game away from the
+original idea that it was simply a
+modern remastering of System Shock It
+began approaching a full-on remake
+abandoning the upsampled pixelated look
+of the kickstarter demo and moving
+towards something a bit more generically
+High Fidelity it also began with adding
+new imim ideas like liquid nitrogen
+barrels that can slow or freeze enemies
+which is cool but it's nothing like
+System Shock and after several false
+starts and dead ends and a host of angry
+Kickstarter backers in 2020 night dive
+went back to the original vision for the
+title put forth in their Kickstarter
+pitch and spent 3 years polishing it and
+now finally it's here an attempt not
+just to re-release System Shock with
+some minor concessions to modernity like
+the enhanced Edition but a proper full
+remake of the game and the driving
+Vision behind it seems to be presenting
+System Shock not as it actually was but
+as you remember it being wherever
+possible the original vision of the game
+is embraced but enhanced in minor ways
+that can form to a contemporary
+sensibility and it's impressive how much
+the visual style of the game
+communicates this take the wall textures
+they're actually 3D now and Gable to
+heck in that late ' 80s early '90s
+sci-fi style but the texture is still
+low reses with hard-edged chunky pixels
+when you get up close the effect is one
+that mixes the Aesthetics of early '90s
+lowii computer games and cheesy 80s
+spaceship movies with modern rendering
+techniques lighting realistically cast
+Shadows on normal mapped walls that can
+have reflection or wetness shaders but
+that still feel like these archaic
+Throwbacks I mean look at that font it
+screams 1992 of the future it's still
+undeniably System Shock it's just
+reinterpreted through a modern lens and
+you'll find that in the game's input
+systems too The System Shock remake
+minimizes the necessity of a cursor in
+part because it's aiming for a console
+release in the upcoming months puzzles
+and keypads have diagetic inor inputs
+and combat always shoots at the center
+of the screen when you're using a
+controller it still uses an analog stick
+based cursor for the inventory but
+really having a dedicated take all key
+solves most of the monotony
+there so much better than dragging each
+item across the screen the only Annoying
+Thing left really is having to vaporize
+each item for scrap individually
+anyways combat has similarly been
+reworked in ways that feel more in line
+with standard of first-person titles in
+2023 Your Body Matters far less in the
+remake than it did in the original
+System Shock something we'll talk more
+about in a minute but surprisingly
+leaning still factors pretty heavily
+into combat the player is still a glass
+Cannon and it Fosters an anxious corners
+and edges approach to exploring new
+areas where scoping out a room or taking
+pot shots at enemies is best done for
+behind cover it's a game that encourages
+caution in its exploration because just
+trying to be an action hero gets you
+killed especially on higher difficulties
+where enemies are more numerous and pack
+a greater punch but there's no getting
+around the fact that modern first-person
+shooter inputs Place pretty much every
+Combat Action at your fingertips in a
+way that System Shock definitely did not
+what you gain in accessibility and
+convenience you lose intention you no
+longer turn a corner with half a clip in
+your dart gun fire four or five times at
+an enemy that surprised you until you
+hear the click of being out of ammo and
+in a panic use your left hand on the
+keyboard to awkwardly navigate back
+around the corner away from the cyborg
+ninja actively firing at you while your
+right hand desperately tries to navigate
+the UI and bring up the weapons tab
+click the reload button and then confirm
+the right ammo before combat can begin
+again now you just release the lean
+right button and hit R to reload you
+don't feel like a scared clutch grasping
+desperately for more ammo somewhere on
+your person you feel like a badass FPS
+Soldier doing the combat routine of a
+million other games
+and I know it's very on brand of me to
+say this but there's something lost with
+this removal of all the fidgety Jank
+take the spark gun the little dial in
+the original felt like were fussing with
+an actual device there was a very set
+phasers to kill vibe in choosing the big
+glowing overload button with the mouse
+like you had to actually reach to your
+weapons config before then aiming and
+firing and you had to turn the overload
+on each time you wanted to use it and it
+could only be re-enabled once the heat
+meter was in the green again which felt
+like a safety feature of the device and
+being able to set the damage to its
+lowest setting to take out Shan's
+cameras with almost no cost made it feel
+like a multi-use tool rather than just a
+gun in the remake all of those mechanics
+are maintained but they're streamlined
+instead of a slider you simply flick a
+switch between low high and overload and
+once the gun is configured for overload
+it stays in overload it feels much more
+like selecting a firing mode in Call of
+Duty or something and the settings and
+heat level of the laser are no longer in
+a gooey element on your military grade
+cyber rig but glowing lights on the
+spark weapon itself which is fine System
+Shock art director Evelyn Manel has gone
+on the record about how the guns were
+supposed to be a little Camp be in their
+design and it's a clever way to convey a
+lot of information while keeping to
+Modern minimalist UI expectations it
+totally works and is absolutely the
+right call but all of these changes also
+make it such that the spark no longer
+feels like a weird sci-fi tool instead
+it feels like what it is a first-person
+shooter gun with three firing modes keep
+in mind I'm not saying any of this is
+bad just different remember System Shock
+is almost inaccessible to Modern
+audiences and this is definitely more
+accessible pushing this weird
+exploration Resource Management
+role-playing action game towards more
+traditional shooter mechanics has been
+happening since at least Bioshock but
+there are trade-offs to modernizing a
+game like this one of the other aspects
+of modernization is that it becomes hard
+not to view System Shock through the
+lens of its Legacy immersive Sims in
+general but System Shock 2 Bioshock and
+prey in particular While most of the
+game keeps itself extremely loyal to the
+original System Shock the Remake does
+seem to take a few steps towards getting
+the game more in line with the titles
+that followed it for example they've
+added vending machines around the game
+world that sell ammo and occasionally
+weapon upgrades to get credits to buy
+from the vending machines you can pick
+up junk items in the game world and
+vaporize them into scrap this scrap can
+then be taken to a recycling station
+that can convert it into credits giving
+the game a resource to manage that it
+simply didn't have
+before sron recommends has blue chip
+today this ties the Remake in
+mechanically with the rest of the
+unofficial shock lineage vending
+machines and weapon upgrades were
+introduced in System Shock 2 and have
+appeared in more or less every shock
+game since welcome to the circus of
+values and prey even had a full-on
+recycling mechanic similar to what
+system shocks remake has where junk and
+other items can be turned into crafting
+resources now now you can make the
+argument that weapon upgrades aren't
+technically new System Shock did have
+better versions of many of its weapons
+later in the game and the intent was
+that you would simply replace the less
+good one with the better one like
+finding a better sword in an RPG but
+while it's mechanically similar it feels
+different to just pick up the same gun
+with higher damage than using an upgrade
+station that consumes a resource to get
+specific perks for the weapon you
+already have the Remake feels much more
+of a piece with say bioshock's weapon
+upgrades specific stations that confer a
+choice of benefits there's also a new
+intro sequence that feels much more in
+line with system shock's direct
+descendants the original game had an
+animated introduction that sumarized the
+backstory before the hacker woke up on
+Citadel station now though video game
+company credits roll across the screen
+in neon as a security drone flies
+through a cyberpunk metropolis on its
+way to observe the hacker commit the
+crime it is very reminiscent of the city
+flyover in BioShock
+or the extended helicopter sequence in
+prey that's a nice view on the bay
+there then we get a very brief
+interactive prologue in a mundane
+situation before the game proper starts
+introducing you to the controls in an
+apartment before shattering that reality
+turn around
+now which is both a more Modern Way of
+introducing you to the mechanics rather
+than doing well this as soon as you
+start the game but also it's very
+reminiscent of prey hey Morgan Wake Up
+you're burning daylight you said the
+helicopter to pick you up it's just a
+few tests don't forget to wear your suit
+see you soon and this whole attempt to
+retrofit System Shock into its own
+legacy into a more modern conception of
+an MIM is interesting to me because part
+of the benefit of playing the original
+System Shock is to see where those ideas
+for later games came from to begin with
+and how the genre evolved it's it's not
+a bad choice to do this per se but it's
+certainly one that only makes sense here
+in 2023 as if one of the goals is to
+present a version of System Shock that
+not only is the version you remember but
+one that slots nicely into the genre
+we've sort of assigned it in retrospect
+like imagine remaking kingsfield and
+adding aesthetic flourishes and game
+mechanics that would only really be
+established in Dark Souls in order to
+make it fit a little more neatly into
+the expected genre it wouldn't be wrong
+to do so but it also feels a little oo
+buros
+C going back to the 2017 footage that
+showed the liquid nitrogen tanks and
+freezing mechanics it's hard to escape
+the feeling that there was a no updates
+no changes crowd at night dive and a
+let's try to make it a proper imim this
+time crowd and you can feel that tension
+a little bit even as the final game
+ultimately veers closer to the Remake
+than the reimagining and in an interview
+with no clip night dive CEO Steven kick
+seems to acknowledge that the people
+that we had brought on the team at that
+point weren't really in love with the
+aesthetic that we had established in
+that original demo and so that caused
+some initial
+riffs and we had multiple prototypes of
+this system shock game that all didn't
+really resemble one another and they
+kept getting further and further away
+from that original Unity demo perhaps
+one of the biggest changes is the way
+hacking in cyberspace works as a
+cyberpunk game system shock took heavy
+influence from The Works of authors like
+William Gibson who envisioned cyberspace
+as a sort of computer file system meets
+Acid Trip a psychedelic mind space that
+projected a computer network status into
+human sensory perception resulting in
+something akin to a place that doesn't
+truly exist a mapping of data and
+processes as shapes and colors 1994
+System Shock set out to capture this
+spaceless bodyless notion of a mind
+experiencing a virtual world that was
+distinct from well the real life virtual
+world that is citadel station to do so
+cyberspace is rendered in full 3d with
+flat-shaded polyes and wire frames
+unlike the texture shaded space station
+it controls a bit like descent in that
+there's no formal up or down you can
+rotate yourself with 6° of Freedom
+you're effectively a floating camera
+that can Orient itself in any direction
+and that is especially interesting when
+you remember that the body you're
+trapped in in the non cyberspace parts
+of the game is so lumbering clunky and
+physical
+it's actually a really cool take on the
+contrast that Gibson tries to set up
+given that it's done with 1994 level
+Tech part of the backstory of
+Neuromancer protagonist case is that he
+gets attacked by some gangsters who give
+him a neurotoxin that may prevent him
+from ever experiencing cyberspace again
+and the way the novel frames that
+experience being robbed from him makes
+it clear how much the escape from the
+physical was part of the appeal for case
+who'd lived for the bodyless ex a of
+cyberspace it was the fall in the bars
+he frequented as a cowboy Hot Shot the
+elite stance involved a certain relaxed
+contempt for the flesh the body was meat
+case fell into the prison of his own
+flesh I'm not sure that the cyberspace
+in the original System Shock achieves
+what I would call bodyless exaltation
+but the contrast does make you acutely
+aware of what it means to be trapped in
+a physical body especially when you have
+to contort your body to crawl through
+vents or lean around corners or move in
+ways that make the camera sway like it's
+attached to a body with mass so
+cyberspace it's cool as an idea but
+cyberspace is also one of the most
+confusing and least enjoyable parts of
+the game the wireframe levels and
+limited draw distance make it so hard to
+figure out where to go the game
+literally adds arrows to help guide you
+a lot of the time the whole point of
+cyberspace Adventures is to activate
+switches that open doors and do other
+things in the real world but they're
+just random nodes floating in 3D space
+and it can be easy to miss them or easy
+to misread whether you actually
+activated them all the while you're
+firing icebreaking drills to bust
+through Shields and shooting security
+program destroying Network pulses in an
+effort to defend yourself because if you
+die in cyberspace you take damage in
+meat space and all of that takes place
+in a prees 6 degrees of freedom miname
+designed to be played with a cursor and
+optional key inputs instead of a
+joystick yeah we're still doing the
+mouse thing it is easily the thing that
+feels like it needs updating the most
+out of everything in System Shock the
+new version loses a lot of that mind
+body Duality and cyber psychedelia but
+it works hard to make it a less obuse
+exercise unlike the main game where the
+differences and inputs between versions
+are complex and interesting here I think
+hacking unambiguously benefits for
+making use of mouse look or dual analog
+sticks it's still a six degrees of
+freedom shooting game that's confusing
+to navigate because the walls all have
+the same texture but the goal in each
+area is now more explicit either destroy
+all the security to move on activate
+nodes that will open up the next section
+of the map or blow up giant glowing
+nodes that represent a security lock of
+some sort thereby opening doors on
+Citadel
+station you will not get confused as to
+whether or not you've triggered these
+things there's also no time limit
+anymore and typically only one exit node
+at the end of all the rooms as a series
+of Arenas and switches it's a lot more
+structured linear and almost guided
+consequently it's also way more
+comprehensible there's no ambiguity as
+to whether you've done something in the
+real world by accidentally bumping a
+switch node and not noticing or taking
+an early exit before you've technically
+explored the whole thing and the
+movement itself is just so much
+smoother losing the Jank might have
+meant losing the sense of a physical
+body inste of all station but it also
+means being a disembodied floating
+camera feels way more natural here the
+System Shock remakes hacking is no
+descent or overload but for a glorified
+lockpicking miname it works so much
+better than the original I think it
+serves as a good example of how systemic
+complexity and Jank aren't always good
+things how sometimes that stuff can
+build out a systems themes or Texture or
+character but other times they can get
+in the way of that system from doing
+what it was intended to do and here a
+float lockpicking miname really does
+capture a sense of bodyless synesthesia
+way more than an approach that tries to
+be more literal about exploring a
+computer system with your
+mind finally I think something should be
+said about the way the remakes increase
+in Fidelity and reworking of the user
+interface has led to the main quest line
+being more enjoyable Without Really
+changing it much at all for example the
+first real challenge in System Shock is
+shutting down Citadel station's mining
+laser as Shodan has it aimed at Earth
+and is preparing to
+fire thank you you have saved us all
+some effort by destroying the greater
+part of Earth's civilization
+yourself but the game doesn't just point
+you at some singular big switch that
+needs flipping or some energy generator
+that needs shooting in order to stop it
+and let you go on your Merry way you
+find out what you have to do via the
+audio logs and not even in some find the
+right log and it puts a marker on your
+map kind of way but in an old school pen
+and paper way where the quests aren't
+formally listed out or marked but
+implied in the opening minutes of the
+game Rebecca your contact at trioptimum
+mentions the threat from the laser and
+that someone named Darcy is trying to
+stop it the mining laser is charging for
+a possible strike against Earth there's
+a man named Nathan Darcy who may know
+something about taking the laser offline
+his office is near the central Hub on
+your level the AI is on the bridge once
+the laser is out look for the source of
+the problem there you find a log from
+Darcy later on that level that mentions
+the way to shut down the laser is by
+turning on the safety Shield by using a
+sample of something called isotope x22
+but because that would damage the laser
+you'd also somehow need to override the
+safety mechanisms designed to prevent
+you from doing exactly that we can
+destroy the laser by firing it into the
+station's own Shields isotope x22 is
+stored in the science level and we need
+to bring it down to the reactor level to
+power the shields then you turn them on
+use the safety override code to enable
+the laser and fire the laser controls
+and my notes are on the science level
+and the override codes in the science
+Library I have no idea how you're going
+to do all this but good luck where is
+isotope x22 what are these safety
+measures and how do you overcome them
+that's for you to find out eventually
+you'll find the x22 in a radiated room
+on level two if you can ignore the
+intense radiation noise long enough to
+find the subtle switch on the back wall
+that controls the shields it's
+shockingly easy to miss
+if you explore the library on level two
+you'll find a circuit that when fixed
+reveals the safety override code to the
+laser and down on level R the reactor
+level you'll find an x22 receptacle that
+controls the Shields and in a different
+area a laser safety override room with a
+code panel ready to take the safety
+override code from the Library it's up
+to you to put the pieces together and
+all the while as you're exploring you're
+burning resources many of which can't
+easily be replaced by this point the
+game has given you free reign throughout
+much of the space station and you can
+run into these things in any order or
+even spend a lot of time on Floors three
+four and five that have little to do
+with the current objective even if you
+don't know it yet it is a game that it
+is extraordinarily easy to get stuck or
+lost in if you haven't played it before
+and it would have been easy for night
+dive to add Quest trackers or navigation
+markers or floating arrows that point
+you where you need to go and In fairness
+on the easier difficulty settings they
+claim that they do although I was never
+able to get them to actually appear for
+some reason for the default and hard
+difficulty settings though they mostly
+just do some really clever and really
+subtle things to make the quest less
+Arcane without spoon feeding you
+information or leading you by the nose
+to each objective for example the
+station status is now carried with you
+before you would just get periodic video
+emails when you reached certain
+Milestones letting you know that a
+certain thing had been accomplished
+radiation Shields
+activated showing you the status of
+Citadel station gives you some strong
+hints about what needs to be
+accomplished as well as what you have
+and haven't done yet it's a punch card
+for the game's main beats have you
+disabled the laser yet have you jettison
+the Grove with the virus the computer
+section in the lower right even tells
+you what act of the game you're in based
+on what part of Shan's plan you're
+disrupting or what she's currently doing
+to try to stop it this one minor change
+gives you a ton of context that's either
+implicit or simply missing in the
+original game the Remake also makes use
+of its higher Fidelity the signage on
+points of interest for example is way
+more clear and interactive switches glow
+green or red and are harder to miss
+isotope x22 for example is way easier to
+find when the button is a glowing green
+switch in the back of the room and not a
+collection of nine pixels on a noisy
+texture additionally every log is stored
+as both text and audio meaning you don't
+have to manually relisten to minutes and
+minutes of audio to find codes or
+critical Mission info and you also get
+the subject in the original game the
+notes were stored with just the crew
+member's name so unless you remembered
+specifically that Darcy was the one who
+had the plan to shut down the laser good
+luck finding the summary of what you
+need to do now there's an email titled
+destroying the laser which hey that was
+what it was in the original you just
+couldn't see it all of this is just some
+signage and UI cleanup thanks to a
+higher screen resolution but it's so
+helpful none of these changes tell you
+where to go none of them simplify the
+quest line or remove steps you still
+need to get isotope x22 from level two
+down to the receptacle in level R find
+the security override code on level two
+and enter it in the safety override
+terminal on level R before going back to
+level two to turn the laser on
+I see you are still alive insect and you
+can still discover those things in any
+order or go spend time on the other
+floors that aren't related System Shock
+is still an open-ended exploration based
+Adventure where it's totally possible to
+get lost or spend an inordinate amount
+of time in one area before remembering
+that you're supposed to be doing
+something on another part of the ship
+but it no longer feels like a game that
+just generates that frustration
+naturally it's no longer a game that
+resists being played by burying critical
+information in an audio file next to 30
+other audio files each named with a
+random character's name you still have
+to piece together how to stop Shan's
+plans but the game no longer feels like
+it hides those pieces from you or makes
+them unfairly difficult to spot another
+example later in the game there's a
+scene on the executive floor where a lot
+of individuals held out but didn't make
+it and on the floor amongst the bodies
+there's the administration key card you
+might not know it's a key card from the
+art though and it's just sitting there
+in a mass of bodies and it's kind of
+easy to miss or dismiss as debris from
+whatever happened here but it's the only
+administrative key card in the game if
+you don't recognize it for what it is
+and pick it up you're going to get stuck
+because the game needs you to have that
+card to open specific doors in the
+remake the room is a bunch of dead
+Executives and suits at a dinner party
+some of whom seemingly died at the table
+there's a bit more environmental
+storytelling going on with eating junk
+food wrappers and one specific body next
+to a weapon and in one corner there's a
+body that's huddled next to the key card
+which gives off a subtle video game item
+of importance Sheen but it's still off
+to the side you still have to be
+exploring to find it and it's still
+somewhat easy to miss but glowing key
+card that's clearly a key card just
+feels less likely to be casually
+overlooked than thing that could be a
+potato chip bag or book maybe mixed in
+amongst the dead in retrospect I think
+the thing about System Shock that aged
+the most poorly isn't the input systems
+or the Jank or even cyber space it's not
+even the If You Give a Mouse a Cookie
+style Quest themselves because I think
+they're absolutely part of what makes
+the game so unique and memorable they're
+arguably the heart of the
+game jettison enable failure possible
+cause damage to power relay consult
+diagnostic report in repair Bay level 3
+for detailed analysis I love the way
+both system shocks set you loose in an
+open but still constrained area with
+some vague complex objective and it's up
+to to you to figure out how to get it
+done there's some real Adventure game or
+even escape room Vibes to the way System
+Shock plays no the thing that aged worst
+about System Shock is the way it gave
+you these open-ended quests that span
+multiple objectives and levels in a game
+designed to chip away at your resources
+at every turn so exploration itself
+comes with a cost and then telegraphed
+the clues items and places related to
+those quests so poorly and I think more
+than anything else addressing that
+without removing the escape room vibes
+eles is what makes the Remake stand
+apart from something like the enhanced
+Edition and that justifies whatever
+systemic nuances might be lost in some
+of the other changes that were made the
+System Shock remake captures that sense
+of being set loose to discover the
+solutions to problems only this time
+they feel actually solvable without a
+guide or walkth through or just 30 years
+of having played the original game so
+you've memorized what to do and a game
+where players are given Clues to find
+solutions to problems feels like the
+precursor to the modern immersive Sy
+philosophy of letting players solve
+their problems their own way you start
+to get a sense of how multi-level
+concurrent implicit goals slowly became
+single level explicit goals as you
+Traverse from System Shock to DSX to
+Bioshock to prey to death Loop and
+eventually the emphasis on player
+problem solving moves away from
+highlevel Concepts and gets placed more
+and more on combat with emergent
+mechanics how do I stop a Space
+Station's laser from firing becomes how
+can I take out those two guards up ahead
+in a really cool way way without anyone
+else noticing death Loop in particular
+is interesting because the minute to-
+minute mechanics are all about
+expressive combat with lots of
+interlocking emergent mechanics but the
+game itself is about discovering this
+scripted bespoke way to take out all the
+necessary bosses in a single day mixing
+the genre's low-level problemsolving
+present with its highlevel
+problemsolving past and in that sense I
+do think the System Shock remake manages
+to help players new to the game and to
+the whole Legacy of immersive Sims
+broadly get a better handle on its
+history
+it may have traded janky physical
+survival horror for sleeker action beats
+but the overall scope of the project its
+highle game design still manages to
+convey what makes system chock such a
+unique title almost 30 years later
+a

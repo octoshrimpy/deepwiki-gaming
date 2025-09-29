@@ -1,0 +1,572 @@
+hi everyone welcome to the 25th and
+final episode of the series so I'd like
+to start off just by implementing a
+little score system just create a new C
+script call this something along the
+lines of scoree
+keeper and I'm going to create a new
+empty in the hierarchy call
+this I guess just scoree keeper as well
+let me just put that at the top and I'll
+add the scorekeeper script to that let's
+open the script up and uh we're going to
+want to be notified in here each time
+that the player kills an enemy So
+currently the only way to do that would
+be to subscribe to each enemy's on death
+event and it'll be a little bit tedious
+having to keep track of whenever a new
+enemy get spawned into the into the
+level so what we're going to do instead
+is just head over to the enemy
+script and uh going to create a static
+version of the on death events that we
+only have to subscribe to at once
+let's say public static
+event system. action call this on death
+static all right so if we just head down
+to this take it method here uh where we
+have our uh death condition we can say
+if on death static is not
+null then we're going to want to call it
+just by saying on death static and
+parentheses okay so now in the
+scorekeeper let's make a start
+method and avoid on enemy killed
+method and we can simply say enemy dot
+on death static plus equals on enemy
+killed all right so let's have a public
+static int for the actual score variable
+and we don't want this uh we don't want
+other classes to able to set this just
+to get it so we'll say get private
+set close cly brackets and in the on
+enemy killed method we can just say
+something like score plus equals 5 so
+now we'll get five points for every
+enemy we kill we could also maybe um add
+some simple sort of streak functionality
+so we get rewarded for killing enemies
+faster so let's keep track of the last
+last time that an enemy was killed So
+Last Enemy kill
+time
+and the sort of current streak
+count and then also a float for sort of
+how long can pass in between uh kills
+before the streak is lost so we can call
+this maybe the streak expiry
+time set that equal to maybe 1
+second all right so in the UN eny killed
+method we can say if the current
+time is less than The Last Enemy kill
+time uh plus the streak expiry time then
+the player was in time so we can
+increase the streak count just say plus
+plus otherwise the streak is lost so
+we'll say streak count equals
+zero all right and then we're going to
+want to set the Last Enemy kill time you
+can just say that's equal to the current
+time okay so now instead of Simply
+adding five we can maybe do something
+like add an
+extra uh math f. power of say two to the
+streak
+count that should be nice so as you kill
+more enemies your score sort of goes up
+X itially as long as you're quick enough
+we're going to need to cast this math
+f.p to an integer since the method
+returns a float uh also one thing we
+need to be very careful of when we're
+when we're using static events is that
+we actually unsubscribe from them
+because uh if if the player were to play
+through the game once and die and then
+uh sort of say play again this static
+event will have been now subscribed to
+twice so each time you kill an enemy
+you'll actually to get double the score
+so we don't want that exploit available
+so we're going to have to detect when
+the player dies so let's have a little
+void uh on player
+death and we can just say find objective
+type
+player dot on death and add this on
+player death method to
+that and then here we can simply say
+let's actually just copy this line
+enemy. on death
+static minus equals on enemy death and
+we've successfully
+unsubscribed okay so back in unity we're
+going to want a little score UI so let's
+open up the canvas and going to create a
+new UI text call this the score
+UI and I'm just going to drag this out
+horizontally
+and just align it in the center maybe
+change these to overflow so I don't have
+to worry about it clipping and change
+the
+font let's ramp up the font size a
+little bit can maybe make the score just
+always be a six-digit
+number so something like that looks
+quite nice uh maybe make the color white
+and let's give it a little UI effect
+maybe a
+outline can change that two two can make
+that 2 by two uh yeah that looks decent
+so let's just open up the game
+UI and go to get a
+reference to this score
+UI and then let's just make an update
+method so each frame we can set the the
+score UI
+text equal to and we'll just grab the
+score from the scorekeeper so
+scorekeeper do score um I'm going to
+want
+to always maintain these six digits so
+if you've got a score of five it should
+be 0 000000 0 five um so the way we can
+do that very easily is just by
+saying scorekeeper do score and we'll
+cast that to a string
+and you can see that we can actually
+give this a string
+format and there's a nice way of writing
+this we just say d and we want six
+digits so we say
+D6 okay so let's save and try this out
+quickly just remember to apply the score
+UI to that field there let's press
+play and uh let's go kill some enemies
+quickly and as you can see that
+works all right let's not get to caught
+up in the game yet uh the next thing I'd
+like to do is just have a little Health
+UI across the bottom of the screen so
+can maybe make a little empty child to
+store that under call this the health
+bar okay just move this down drag it out
+across the width of the screen okay so
+next we're going to want to add in a UI
+image just parent that to the health bar
+you can call this the
+bar and I'll also stretch this one out
+to fill the width of the screen make it
+nice and thin something like
+that and give it
+a reddish healthy
+color all right probably look better
+with a sort of slight outline around it
+so we'll just duplicate that can call
+this the backing or
+outline we make that a of dark
+gray and just increase the height so
+that it sort of juts out behind the
+actual bar I'm going to go onto the bar
+object and just uh grab this little blue
+circle which is the rec transform
+pivot and just put that on the leftmost
+edge of the screen and all that means is
+that we when we scale the object at all
+scale from right to left such that 0.5
+is sort of the dead center of the screen
+0.25 is a quarter and zero is no Health
+remaining okay so let's open up the game
+UI script again and going to get a
+reference to that wct
+transform of the health
+bar okay so we're going to need a way to
+access the player Health uh so that's
+actually stored in
+the in the living entity class so at the
+moment you can see it's protected we
+want to make it public but uh we want to
+make sure that other scripts can't
+modify the value so once again we'll
+just do this get and then we'll say
+protected set so that the derived class
+the player uh will still be able to set
+it so it's not private protected okay
+save and let's get back to our game
+UI so we're going to want to actually
+keep a reference to the player so we can
+say player
+player and we'll just set them over here
+player equals find objective type
+player and just separate this all
+right then in the update method let's
+say float Health percent so we want this
+to be a value from 0 to 1 this is equal
+to the player's current health so
+player. Health divided by however much
+health the player started
+with okay so we can then
+say healthbar do local scale is equal to
+a new Vector 3 with an X of Health
+percent percent and a y and Zed value of
+one all right let's save that and and uh
+of course at any moment the player could
+be killed and the object destroyed so I
+just want to be safe and say if the
+player is not equal to
+null okay that way no errors will creep
+in so save
+that
+and let's just remember to actually
+apply the bar over
+here let's test this out quickly so I'll
+just
+let these enemies knock me around a
+bit okay so the play is actually being
+destroyed before the UI can update the
+health bar okay so if we go into Mon
+develop what we can do is outside of the
+null check we can say
+float Health percent is equal by default
+to
+zero then only if the player is not null
+will we set the health percent to its
+real
+value and then we can just move this
+outside of the null check so that it
+always gets set regardless of whether
+the player is alive or not okay so let's
+just confirm that that's
+working okay so the health bar is uh is
+going all the way down um this game over
+screen however is supremely ugly so I
+think what I'd like to do is first of
+all just make it not fade out completely
+so we can sort of still see the level
+slightly behind it uh and then the score
+the score UI needs to sort of be moved
+down below the game over and uh we must
+also remember to unhide the cursor so we
+can actually easily click on the play
+again button it's almost impossible to
+find at the
+moment so let's uh let's create a
+separate score UI
+object um and we can call this the game
+over score
+UI and we can just put that in the game
+over UI object so let's
+uh let's just see what sort of level of
+fade we
+want
+perhaps something like
+that um wanted to fade over all of these
+other elements so I'll just move the
+fade and the game over UI to the bottom
+of the canvas so that they sort of
+render on top of everything
+else all right so this game overscore
+UI can be moved sort of over
+here can call this the game over text
+and just drag that up
+here make it a bit
+bigger maybe the score can sort of
+bit more
+gray I don't know it's still reasonably
+ugly but it's perhaps an
+improvement move this play again button
+down a little bit lower we may also want
+a return to menu button so I'll call
+this play
+again and then create another
+one return to menu
+just going to make these
+Capital all right just something like
+that um oh I forgot to set the fonts on
+these let me do that quickly
+okay that's already a big
+Improvement okay so obviously when the
+game ends we're going to want to hide
+all of these other elements uh cuz they
+look a bit ugly in the background there
+so
+let's let's get going on this going to
+create a
+new public text call this the game
+overscore
+UI um also we're going to want a method
+for returning to the main menu so public
+void return to main
+menu as you can see we're still using
+the old application. load level here
+let's just get with the times and say
+using Unity engine do scene
+management let's update that
+to scene manager dot load scene
+game and we can copy that for the return
+to
+menu and just type menu okay so
+when our game over method is called uh
+first of all we don't want the fade out
+to be completely black so let's just
+Define a custom color so new color so
+111 uh to get the color to be black and
+then we'll change the alpha to
+say9
+perhaps so now we want to hide the sort
+of in-game UI elements so let's say
+score ui. game object. setactive
+false we also want to hide the health
+bar as well as its backing object so
+let's say transform. parent game object.
+set active
+false um we're going to want to transfer
+the score UI text over to the game
+overcore UI text so let's
+say game over score ui. text is equal to
+score ui. text and finally we want to
+show the cursor so let's say cursor dot
+visible equals true
+okay let's go into the canvas and just
+uh drag in the game overcore
+UI uh let's also go into the return to
+menu button and just make sure that this
+is set to return to
+menu and now we can hide this and let's
+just reset our fade so that it's fully
+transparent and let's give it a go so
+going to go into the next level and just
+let these guys kill me
+again ah I
+am an
+idiot black is not 111 but 0000
+0 yes yes okay let's try that again
+okay I want to change the highlight
+color of these buttons to match the menu
+but
+um yeah so these a nice blue but yeah
+that that seems to be working very
+well
+so let's quickly grab these two buttons
+not going to worry about getting the
+exact same color just something bluish
+is fine all right okay so there were
+just a few loose ends left to tie up uh
+one of which is that little bug that I
+introduced a few episodes back uh where
+all of the enemies turn red when one of
+them attacks the player that was because
+I wanted to set the color of the uh
+enemy death particle effect so I used
+shared material which is shared so yeah
+that's why they will turn red um so
+let's find an alternate way to set the
+color of the enemy death effect so I'm
+going to make a new material
+call this uh something to the effect of
+enemy death
+particle all right so I'm going to set
+its Shader to a default Sprite
+Shader and let's apply that to the enemy
+death effect so under the renderer tab
+we can just set the material equal to
+enemy death particle so all that this
+means is that we can now uh set the
+color of the effect simply by playing
+with this start color field so if we
+make that
+red it's red and make it some other
+color it will be that other color yay so
+let's go into the into the enemy script
+so here in the set characteristics is
+where I made this shed material blunder
+so let's change that back to regular
+material and we'll want to set our death
+effects start color
+equal to a new
+color and uh I'm going to say skin
+color. R skin color
+dog skin color dob and then going to set
+the alpha to one and the reason I'm
+doing it this way is that
+uh in the
+spawner uh all of my colors have got no
+Alpha and um that just means that the
+effect would be completely transparent
+if we didn't do something about that um
+all right so let's just confirm that
+these are working just want to bring
+some enemies back to the first round so
+let's set that equal to
+40 good we
+go cool so it is working as intended and
+only one flash is red
+fantastic so the next thing I'd like to
+do is make the player die if the player
+Falls sort of off the map so let's go
+into the player
+script uh where is that over here so in
+the update method we can just do
+something simple like if transform.
+position doy is less than some threshold
+value let's say -10
+then we can just call take
+damage with however much health we have
+that will kill us okay let's test that
+out
+quickly just run off the edge of the map
+here we and I die
+great all right so the next thing I'd
+like to do is to go into the music
+manager and just work on this script a
+bit so I'll delete the update method
+since that was was just for testing
+earlier on let's make a void on level
+was loaded which is one of the methods
+that Unity calls
+automatically takes in an integer for
+the scene index let's also make a void
+play
+music and a string
+variable for the scene name the sort of
+current the currently active scene name
+so in play music we will have an audio
+clip called clip to play and that equal
+to null by
+default and then we're just going to set
+that depending on which scene we're in
+so if scene name is equal to say
+menu then clip to play will be equal to
+our menu
+theme otherwise if scene name
+is equal
+to
+game then the clip to play is equal to
+the main theme obviously if you've got
+more scenes then you can just add them
+in um so now we'll say if the clip to
+play is not for some reason
+null then we're going to
+say Audio Manager instance play
+music clip to play and we're going to
+want to play it again once it has
+finished playing so we're going to
+invoke this play music method so we'll
+say
+invoke play
+music and we'll invoke it in however
+many seconds the track takes to complete
+so in clip toplay
+dot not duration what's it called do
+length all
+right so in on level was
+loaded uh let's actually just quickly
+import scene management here so using
+Unity engine. scen
+management we can say
+string new scene name is equal
+to the scene manager. getactive
+scene. name
+then we can say if the new scene name is
+not equal to the current scene
+name in other words we've actually
+switched to a new
+scene then we will want to
+invoke play
+music in just
+say 2
+seconds and I'll explain in a moment
+what while we why we invoke instead of
+calling it
+directly um but first of course we want
+to actually set the current scene
+name
+equal to the new scene
+name all right so the reason for this
+invoke instead of calling the method
+directly is uh remember how we have an
+audio manager in each scene and the one
+gets carried over and then the duplicate
+gets destroyed um the problem is that
+this onlevel was loaded will be called
+before the object is destroyed meaning
+that play music will be called twice
+which will screw up any sort of fading
+that we're trying to implement uh for
+the music so instead we just invoke it
+with a small DeLay So that uh the one
+that's destroyed never gets called now
+as of unity 5.3 it seems that this
+onlevel with loaded method doesn't get
+called for the very first scene only for
+the scenes after that so if that's the
+case in whatever version of unity you're
+using then uh just going to call on
+level was loaded manually from the start
+method just give that an index of zero
+okay let's quickly test that out so I'm
+going to hop over to the menu
+scene and press
+play okay so we get our menu theme
+playing let's press play
+here and we do get a nice little cross
+fade uh into the next track so that's
+all
+good okay so just as a sort of Finishing
+Touch let's import the effects standard
+assets package and just import all of
+those and we can load up the game scene
+I'm just going to enlarge the game
+window and I'd like to preview the
+effects with the largest map so the
+fourth map
+uh let's go into the main camera and add
+in a new image effect let's choose
+perhaps
+a vignette and chromatic
+aberration okay so I've currently got
+this strange bug in unity 5.3 where
+adding image effects completely distorts
+the level I'm just going to save and
+reload Unity real
+quick that seems to mostly fix it
+although you can still see it's doing
+weird things on this right hand side
+here if I resize the game window though
+it appears that those go away hopefully
+Unity will uh fix that soon enough um so
+let's play around with this a bit just
+add in a nice little
+vignette some blood
+Corners we can also maybe add in some
+screen in space ambient occlusion just
+to sort of block out some of the light
+around the
+obstacles I'll just play with the
+settings here a
+bit something like that is maybe nice
+okay and I'd also just like to add in a
+color adjustment
+curve and we can play around with this a
+bit um maybe add in a little bit more
+red a little bit more green
+maybe something like that looks quite
+nice so let's try that out I'll just
+go uh back to the first map here okay
+let's try that
+all right so I'm pretty happy with that
+I think it looks very nice uh All That
+Remains to be done really is to go into
+the spawner and disable development
+mode and we can save and at least as far
+as I'll be taking it this game is
+complete so I hope you all enjoyed this
+creative game series and that you've
+learned some interesting things from it
+uh I'd just like to thank everyone who
+has pledged my Patron so far for their
+very kind support and I hope to be back
+soon with a new game development
+tutorial series until then cheers

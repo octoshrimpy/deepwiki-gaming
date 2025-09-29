@@ -1,0 +1,148 @@
+hi guys welcome to the behind the scenes
+video for this little piggy this game
+was created in 72 hours for the ludum
+DAR 30 game jam and uh the art was
+created by Daniel snd I was responsible
+for the programming and the music was by
+Diego so I was up at 3:00 in the morning
+for the theme announcement and to
+discuss ideas with the team and uh I
+don't think we are alone in finding
+connected worlds to be quite a tough one
+to um to come up with good ideas for and
+uh so it took us roughly 2 hours of
+bouncing ideas back and forth before we
+came up with something that was so weird
+that uh that we figured it must be of
+some
+Merit so the first challenge was um
+getting spherical gravity to work and uh
+this is something fortunately that I've
+tinkered with in the past so I I kind of
+knew what I was doing but yeah only kind
+of once I had the basic character
+controller working I started worrying
+about how to get an enemy to follow me
+around this world and it didn't take
+long for me to realize that the good old
+sort of look at and just move forward
+technique um wasn't going to work here
+so just for those who are curious The
+Simple Solution that I came up with in
+the end was just to get the direction
+between the the enemy and its Target and
+uh find a point some small distance
+along that line and then fire a ray
+through that point to the Center of the
+Earth and uh make the way point the
+point of intersection of that Ray and
+the ground obviously this doesn't
+account for collision avoidance or
+actual pathf finding but um I decided
+just to keep things simple for the jam
+and uh yeah here's that solution in
+action meanwhile 5 hours behind South
+Africa in Brazil Daniel was working on
+his first model this uh creepy four wied
+Pig worshipping alien and uh he was
+experimenting with this interesting art
+style where you've just got these very
+minimalistic uh texture Maps um in fact
+in the game we only really use these two
+um these two textures so the benefit of
+this style is you get very crisp
+textures as well as the fact that the
+unwrapping and texturing process is a
+lot lot quicker than it would normally
+be but the tradeoff is that you have to
+have a lot more foresight when creating
+your meshes and include a lot of extra
+geometry in them uh as you can see for
+example in This Magnificent salt
+dispenser with the individually modeled
+Shaker
+holes so I continued work by creating a
+second planet and uh applying proper
+World physics to the uh to the weapon
+projectiles as well as of course
+allowing one to teleport between the two
+planets so later on I received the
+awesome looking um Pig alien model from
+Daniel and uh I rushed to get it
+implemented into the game um first
+attempt was lacking in some respects but
+um I soon had him running around looking
+very fearsome uh if a little bit glitchy
+at times and uh this is where I left off
+for the end of day one
+Daniel uh worked highly to create a huge
+variety of plants and um other scenery
+and to populate the little world with it
+so that um when I woke up and rethink my
+project I just had this incredible world
+that I could now um play around
+in so the next task that I set myself
+was to um get the enemies shooting back
+and uh you can see here the little pig
+alien is um firing out raycasts to check
+visibility with the
+player um after this came the dreaded
+task of getting ragd doll physics to
+work on this planet and uh at this task
+I failed again and
+again and again in the end the solution
+wasn't actually that difficult I just
+somehow didn't hit upon the right
+approach uh within the first hour of
+working on
+it but yeah after that I I moved onto
+the portals which went uh much more
+smoothly I basically just used uh two
+cameras and render textures to achieve
+the result um the problem with them
+however was performance and uh I mean if
+you just watch the top bar over here
+that green that's just beginning to rise
+now that's the portals being activated
+so obviously I did have to uh spend a
+bit more time doing some optimizations
+like making sure that the cameras were
+never rendering while you weren't
+looking at them uh that sort of
+thing then when I heard that uh Daniel
+had begun work on the very cute but uh
+unfortunately ill- fated little pig I uh
+began work immediately on the uh on the
+axe and adding functionality to that so
+that um as soon as the piggy arrived I
+could set it up with my new custom ragd
+doll script and uh create a quick Ai and
+then go hunting what occurs next is um a
+bug which I rather feel should have been
+a
+feature exploding piggy I love
+that so the third and final day was an
+incredibly hectic day for me which uh
+started at 7:00 a.m. and went all the
+way around the clock to to 4:00 a.m.
+Daniel spent his time uh finishing up
+odds and ends like making these ugly
+chickens and uh doing lots of play
+testing while I tried to code some sort
+of dialogue system to instruct the
+players to what they should be doing as
+well as patching all the bugs and of
+course introducing a few new ones as
+well and of course Very importantly
+implementing all of Togo's awesome sound
+effects in music to really bring the
+game together at last the potato salad
+was complete and ready to be
+worshiped and with that the 72 hours of
+Madness was uh concluded and our
+Whimsical little potato farming SL
+combat Sho in space was
+complete all right so I hope you enjoyed
+this little behind the scenes look at
+the making of This Little Piggy and uh
+I'll see you next time cheers

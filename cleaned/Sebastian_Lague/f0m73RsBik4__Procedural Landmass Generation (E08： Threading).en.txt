@@ -1,0 +1,437 @@
+hi everyone welcome to episode 8 So
+today we're going to be working some
+more on the endless terrain system we
+started last video uh just basically
+integrating it with the map generator
+and adding in some basic threading so
+that it doesn't freeze up our game so to
+start with I'm just going to head over
+to the map generator script and I'd like
+to extricate this code for drawing the
+map in the editor and just put that in
+its own method so let's go public void
+draw map
+in
+editor and just paste that code in there
+so now we're going to need a way to get
+the noise map and the color map from the
+generate map method so we'll need to
+create a struct that can hold these two
+bits of information so let's go down to
+the bottom here and just create a public
+struct maybe call this something like
+map
+data and this will need a 2d float array
+to hold the height map and then a 1D
+color array for the color map and we can
+just hit command I to insert a
+Constructor we just select the two
+variables here that we want to be
+initialized and uh then we can go up to
+generate map and make this return a map
+data struct so just then at the bottom
+of course we need to add return new map
+data and we'll pass pass in our noise
+map as well as the color
+map okay so up here we can now create a
+new map data variable map data equals
+generate
+map and then we can just replace all of
+these with map data. height map and
+similarly map data. color map and once
+again map data
+dot height map and then I believe
+there's actually one hiding off the edge
+of my screen here
+so just replace that map data. color map
+as
+well all right so I'd just like
+to now remove the public from the
+generate map method I'm actually going
+to rename this to generate map data
+instead to just be a little bit more
+accurate about what it's doing and then
+we can save that and go into Unity where
+we should be getting some complaints
+from the map generator editor uh since
+it can no longer access the generate map
+function and we actually want to change
+this of course to be the draw map in
+editor function now so let's just
+replace that in both
+cases let's quickly talk about how we're
+going to be implementing threading so
+the whole point of the threading of
+course is that we can spread the
+calculation of the map data and the mesh
+data over multiple frames so that it
+doesn't freeze our game up while it's
+processing all of this so say Our
+Endless terrain class wants to get the
+map data from the map generator class it
+obviously can't expect to receive the
+map data back immediately since uh it's
+being calculated over multiple frames so
+in the map generator class we'll have a
+void method called something like
+request map data this will take in an
+action parameter called the Callback so
+in the endless terrain class when we
+request the map data we'll be passing a
+method in as a variable and this method
+we might something like unmap data
+received so the Callback variable in the
+request map data method refers to this
+unmap data received method once we'
+finished calculating the map data we can
+call the unmap data received method and
+pass in the calculated map
+data so to expand on this request map
+data method a bit all this will be
+responsible for doing is starting the
+map data
+thread once the map data thread has got
+the map data it can't call the unmap
+data received method directly because if
+we call a method from inside of a thread
+then it gets processed on that thread as
+well and the reason we don't want this
+is simply because we'll be doing stuff
+inside of the unmap DAT received method
+that is only allowed to be done inside
+of unity's main thread such as working
+with meshes and with
+textures so instead what we do is we add
+the map data along with the Callback to
+a q and then outside of the thread in
+say the update method of the map
+generator we go through that que and
+whenever there's an item in the queue we
+call the call back and pass in the map
+data so that's essentially how this is
+going to work and uh we'll just have
+pretty much an identical system for the
+mesh
+data all right so let's go to the map
+generator again and uh we're going to
+need to say using system so that we get
+access to actions and then using system.
+threading so that we can use threads of
+course and
+now let's create a public
+void request map
+data and as we discussed we'll take an
+action of type map data the type just
+meaning this is the type of parameter
+that the method expects and we'll call
+this our
+callback all right and then let's just
+create a void uh map data
+thread and this will take in that same
+action so we're going to create a thread
+start delegate can just call this our
+thread start and this is going to
+represent our map data thread with the
+call back parameter so we'll set this
+equal to
+delegate and uh then we'll say map data
+thread and we'll pass in our
+callback all right we also need a
+semicolon at the end of this brace and
+then we can simply say new
+thread and that takes in a thread start
+so we'll pass in our thread start
+and then we can call start on that
+thread all right so this method is now
+running on a different thread and we can
+say map data map data is equal to
+generate map data and remember how I
+said if we call the method from inside
+of a thread then this method will now be
+executed inside of that same thread as
+well and then uh we're going to want to
+add this map data along with the call
+back to a q as we discussed
+so we're going to need a struct that can
+hold a map data variable and a callback
+variable okay so let's just go down to
+the bottom here and inside the map
+generator class I'm going to create a
+struct called something like map thread
+info now remember what we're currently
+doing now for the map data we're going
+to want to do again for the mesh data so
+it would be helpful to make this struct
+generic so that it can handle both map
+data and mesh data so this will have a
+public action of type T we'll call that
+the call
+back and then uh also a
+public variable of type t for the
+parameter all right can just hit command
+I
+and uh say we want those two variables
+to be
+initialized um since this is a struct we
+should really make these variables read
+only uh because structs should be
+immutable meaning that once we create
+them we can't change the values of the
+variables um I'm just going to do that
+for this structure as well just change
+these to read
+only I do it for the terrain type as
+well but then these variables won't show
+up in the inspector sadly and we can get
+around that but don't get too
+sidetracked right now so we're going to
+want to now create a Que for our map
+data thread info so let's also just add
+using system. collections.
+generic and we can then create a q
+variable of
+type map thread info which is of type
+map
+data and we can call this our map data
+thread info Q just set that equal to a
+new que and then uh over over here we
+can
+say map data thread info q. NQ so we'll
+be adding a
+new map thread info of type map data and
+we'll pass in our call back as well as
+the map
+data now one thing that we've got to be
+a little bit careful of is since we're
+running this on a separate thread our
+map data thread info queue could be
+accessed at exactly the same time from
+multiple different different places and
+it's not going to like that very much so
+what we'll do is we'll use the lock
+keyword and we'll say lock map data
+thread info que and just enclose that
+all in braces and all that that means is
+that when one
+thread reaches this point while it's
+executing this bit of code no other
+thread can execute it as well it will
+have to wait its
+turn uh next let's create a update
+method so in here we're going to say if
+the map data thread infoq has got
+something in it in other words the count
+is greater than zero then we're just
+going to Loop through all of the
+elements so we can say 4 into I equal
+0 I less than map data thread info q.
+count
+i++ and we're going to want to say uh
+map thread info
+of type map data and you can just call
+this our thread
+info is equal to the next thing in the Q
+so we just call
+DQ and then we can
+say thread
+info do callback and we're going to call
+that call back with thread
+info.
+parameter okay so if we now head over to
+the endless terrain class uh in the
+terrain Chun Constructor we're going to
+want to be able to access the map
+generator so for the sake of convenience
+let's just go up to the top here and
+create a
+static map generator
+reference and in the start method we'll
+just assign that map generator equals
+say find object of
+type map generator
+then let's create
+a void on map data received so we take
+in map
+data and then in the
+Constructor we can say map
+generator dot request map
+data and we'll pass in our on map data
+received method
+okay let's just for now do a little
+print out in here we can say
+print map data
+received all right let's test it out so
+just wait for that to compile and press
+play okay so as we can see from our
+little map data receive printouts does
+appear to be working so let's head back
+into Mon develop and now that we've
+received the map data we're going to
+want to use that to generate the mesh
+data now you might wonder why are we not
+just getting the mesh data directly and
+skipping this step and the reason is in
+the next episode when we're setting up
+our level of detail system we're only
+going to want to generate the different
+level of detail measures when they're
+actually required so we'll first fetch
+the map data and then we can use that to
+generate the level of detail mesh that
+we need uh so in other words it's not
+necess NE now but it will be necessary
+next
+episode
+so uh we're no longer going to be
+wanting to just draw this primitive
+plane so let's just change this to new
+game object can call this terrain
+chunk and we're going to want to add a
+mesh renderer and a mesh filter
+component to that so let's just say mesh
+renderer mesh renderer up at the top
+here and same thing for mesh
+filter and then we can
+say uh mesh renderer is equal to mesh
+object. add component and we'll add mesh
+render
+component and similarly mesh filter is
+equal to mesh object. add component of
+type mesh filter so just remember the
+add component method uh Returns the
+component that it adds which is why we
+can do the this
+assignment um so now we'll have a void
+on mesh data
+received so that will take in mesh
+data and when we receive the mesh data
+we can just
+say mesh filter. mesh is equal to mesh
+data. create
+mesh all
+right let's save this and go into our
+map G generator so we're going to want
+to basically recreate all of this except
+for mes data instead of map data so
+let's say
+Q uh map thread info of type mesh data
+call this our mesh data thread info
+Q is equal to a new
+q and then we'll want to
+have public void request
+mesh data this is going to take
+in map
+data as well
+as uh
+action mesh data
+callback and then we're going to want a
+void uh for the mesh data
+thread so we'll take in the same
+parameters and then we can say mesh data
+mesh data is equal to the mesh generator
+do generate terrain mesh we'll pass in
+our height map from the map data we've
+been given so map data. height map and
+then we can also pass in the uh height
+multiplier and the height
+curve along with the level of
+detail okay so then we're going to want
+do the same thing where we lock the mesh
+data
+q and then we can say mesh data thread
+info q.
+NQ new map thread info of type mesh data
+and we pass in our mesh well actually
+it's first the
+Callback
+and then the mesh
+data all
+right so then we can just do this same
+thing in the update method if the
+metadata thread info q. count is greater
+than
+zero then we do a loop for I equal z i
+less than however many elements are in
+the
+Q and
+then map thread info of type mesh
+data is equal to the next item out of
+the Q
+and then we use that to call our call
+back and pass in the thre thread info
+parameter all right so let's head over
+to the endless terrain script and let's
+replace this print out with a call to
+map generator. request mesh data give it
+our map data and our on mesh data
+received function
+all right so now since uh we're no
+longer using a plane but actually our
+terrain mesh we no longer need to uh
+sort of modify the scale so let's just
+remove that line and let's also allow
+this Constructor to take in a
+material so we can say mesh renderer do
+material is equal to the material we've
+been given and then somewhere up at the
+top here we can have public material map
+material
+and we can just pass that in when we
+create a new terrain
+chunk all right so let's save go into
+unity and uh let's just head over to our
+materials folder and just drag in the
+mesh
+material and okay let's hit
+play okay so as you can see some pretty
+wild things are happening um our mesh
+gen Ator clearly isn't enjoying being
+threaded and it's creating these crazy
+spikes thankfully however this isn't too
+hard to fix let's just head over to the
+mesh generator script and the thing
+that's causing all this craziness is
+actually our animation curve the height
+curve uh it turns out I don't know what
+sort of optimizations it's doing behind
+the scenes but um when we're evaluating
+it from different threads at the same
+time it's returning incorrect values so
+one way we could fix this which is not
+the way we're going to use but we could
+say
+lock height curve so that when we're
+using the height curve no other thread
+can access it and you can see this would
+fix our
+problem um and just press F
+to where where this thing's gone here we
+go
+um as you can see this fixes the
+problem the reason we're not going to do
+it this way though is that while this is
+locked all the other threads are just
+having to sort of sit around and wait
+for it to finish which isn't really
+optimal so what we'll do instead is at
+the start we'll create a new animation
+curve call this height
+curve um I'll just call this one here
+underscore height curve to differentiate
+this will be equal to a new animation
+curve and we'll just pass
+incore height curve dot keys so now that
+each thread has got its own height curve
+object uh we don't need to worry about
+locking it anymore so save that and just
+confirm this is working
+quickly it does appear to be um of
+course at the moment uh these are all
+just the same mesh being repeated over
+and over but in the next episode we'll
+add on the texture and uh make sure that
+all the offsets are working so that we
+get one continuous
+terrain and uh yeah also implement the
+level of detail system as I was talking
+about so until then cheers

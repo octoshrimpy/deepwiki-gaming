@@ -1,0 +1,244 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number seven in the how to program
+in C course in today's video we're going
+to be taking a look at something quite
+similar to the for loop it's called The
+Wild Loop and uh it's really quite
+useful for a bunch of things as always
+if you have any questions throughout
+this video head over to forum. bra.com
+where I among many others are ready to
+answer your questions cool so as always
+I've opened up samarin studio and I'm
+just quickly going to walk uh you
+through my solution to the problem that
+I uh suggested you solve last time so
+the um Challenge from last time's video
+was to Loop through the numbers one to
+100 and print out all the even
+numbers and uh the way I've solved this
+solve this is using a basic for Loop
+where I create a variable called I and
+set it equal to one I say that this uh
+this Loop should run until I is less uh
+while I is less than or equal to 100 and
+we want to increment I every time uh we
+Loop through and then I just check if I
+is evenly dividable by two so this
+percentage sign here is an operator that
+will check if uh for the remainder of a
+division so so if I is equally divided
+by 2 it will result in zero and if it
+does I simply write out the uh number
+and separate them with a comma and a
+space so in order to see this in action
+let's go ahead and hit play and you can
+see that it prints out 2 4 6 8 10 and it
+goes all the way up to 100 cool so let's
+just uh delete this for now leave the
+console. r key and let's Del into the
+world of while Loops so a while loop can
+perform many of the same operations that
+a for Loop can such as counting uh
+numbers let's say we wanted to print out
+the numbers 1 through 10 then we would
+create an integer uh we could just call
+this I stick to the same naming
+Convention as before we could equal this
+to one then we could create a while loop
+called while and then we put in a
+condition say while I is less than or
+equal to
+10 and then just like the for Loop and
+the if statement we open up the brackets
+and in here by the way um I just quickly
+want you want to notice that you can
+also put the brackets down here if you
+find that easier to read um many uh
+newer developers does I simply just like
+them up here but it's um really
+something that programmers can ask you
+about for hours and hours so inside of
+this while loop we can again simply say
+console. right
+line and then put in the
+I but this is where many many developers
+uh beginner developers go wrong with the
+while Loops the think okay I've created
+this I I've set a condition and I've
+written out let's go ahead and hit play
+no no no no no this is not where you go
+ahead and hit play because what we've
+created right here is what is called an
+infinite Loop and infinite Loops are
+ugly as hell they uh will often or
+almost definitely cause your program to
+crash because currently we don't
+increment I I will always remain one and
+therefore it will never go above 10 and
+so we will keep out writing lines into
+infinity and that's really not what we
+want so what we want to do instead is
+below the console. right line we want to
+remember to increment I and uh by siming
+doing simply doing I ++ we simply say
+that I should plus equals 1 however you
+want to write it so now when we play you
+can see that it prints out the numbers 1
+2 3 4 5 6 7 8 9 and then 10 and then it
+exits the loop and we're done with our
+main method cool but this uh is is what
+you can do with a wild Loop to emulate a
+four Loop you can also do some other
+things let's say that uh we know a
+person called Tom and Tom uh knows his
+basic math and he likes to play with
+dices so he knows that if he has a dice
+with the numbers 1 through six and he
+throws this he has a one in six uh
+chance of getting of rolling a six
+but he wants to test this Theory out in
+practice so what he does is he's
+starting starts throwing his Dice and uh
+he notates he he writes down every
+number that he gets so uh on the first
+hit he might get a two on the second he
+might get a four and then on the third
+try he might get a six so he writes down
+2 4 six and then he writes out that took
+three tries
+but he wants to do this a bunch of times
+so he can test test out uh how how many
+times this um how many tries it actually
+takes him to do this so instead of
+throwing a DI each time he's asked us
+he's asked us to write a program for him
+and this is where while Loops are
+incredibly useful so let's try and write
+this out in code so first off we're
+going to need some variables we're going
+to need an integer and we're going to
+call this number of
+attempts and we're going to default this
+to zero because we start out by haven't
+attempted anything then we run want to
+write out another integer and we are
+simply going to call this um attempt
+this is going to store the uh single
+attempt and we're going to default that
+to zero
+also then what we want to do is we want
+to say while
+attempt is not equal to
+six we want to do something so while we
+haven't hit a six we want to first off
+set number of attempts or I'm sorry we
+want to first off set attempt to a
+random value so we haven't had hit a six
+let's set it to a new random value let's
+roll again so in order to do this we say
+attempt equals and this is where we want
+to get some kind of number generator
+remember in one of the previous videos I
+showed you how to generate numbers at
+random so if you don't know how to do
+this or if you find the next part here a
+bit complicated please go ahe go back
+and watch it there so up here in the
+beginning of our method we're going to
+do random and we're going to call this
+number generator or maybe just number
+gen and we're going to equal this to a
+new random
+then down here we will say that attempt
+equals number
+gen. next and this will give us a random
+number between these two values and
+we're going to put in one because it's
+inclusive and then seven because that's
+exclusive so that will give us numbers
+between 1 and
+six and uh what we can then do is we can
+uh set the number of attempts
+uh to one more so we can simply
+increment the number of attempts and
+let's also write out what um what uh he
+actually rolled on this particular
+attempt so let's write out console. WR
+line and we can maybe say uh Tom rolled
+a rolled and then we're simply going to
+write it out like this so we're going to
+plus
+attempt uh and then maybe a
+and remember the uh ending semicolon
+there and a uh ending parenthesis also
+oops uh and a plus sign there cool so
+Tom rolled we insert the attempt and
+then simply finish it off with a DOT and
+then we increment the number of
+attempts and then when we done whoops
+when we exit out of this while loop it's
+because our attempt hit a six so down
+here we can write out
+console. right
+line it took
+Tom um and then we can uh insert number
+of attempts and then plus
+attempts so we're going to write out how
+many attempts it took Tom to roll a sex
+so let's just say to
+roll a SE
+six now let's save this make sure you
+don't have an infinite Loop that we are
+doing something with the attempt and we
+are here we're not simply incrementing
+it but we're getting a random number so
+let's try this out by hitting
+play and you can see this that here he
+was actually quite unlucky it took him
+16 attempts to roll a six first four
+then four then 1 53 blah blah blah until
+he wrote A6 on his 16th
+attempt let's try this again so here
+took him 11 attempts to roll a six here
+took him only three attempts first a
+three then a three and then finally a
+six and uh you can just keep on doing
+this as long as as you want to and it's
+now much easier to write down all of
+these results than
+simply uh rolling a dice each time so
+that's a a good introduction I think to
+practical prop solving using while Loops
+you can also uh do something else with
+while Loops you can do what is called a
+do while loop it is used uh not as
+common though uh where you simply write
+like this
+do and then we put in I'm just going to
+delete this down here so uh you the
+syntax looks like this
+here so what you do is you first do some
+kind of action and then you check if a
+condition is met and if it is it Loops
+back and does the action again uh where
+with a an ordinary while loop it will
+check if the uh condition is met before
+it does the first iteration so a do
+while loop is basically um you're
+basically sure that it would do at least
+one iteration so that that's the simple
+difference there I don't think I need to
+demonstrate uh that's really all you
+need to do uh so thanks for watching
+this video I think it was kind of short
+actually and I quite like that so uh
+thanks for watching I hope you enjoyed
+it and I'll see you in the next video
+we're going to where I think we're going
+to be taking a look at methods which is
+really awesome so again thanks for
+watching and I'll see you in the next
+video
+oh

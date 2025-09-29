@@ -1,0 +1,256 @@
+hi everyone about a year ago I did a
+series on creating a path editor in
+unity and I've now worked on a little
+further to turn it into a tool that's
+hopefully useful to some of you so in
+this video I'm just going to walk
+through quickly how it
+works okay so you can download this path
+Creator folder from a link in the
+description and once that's in your
+project you can just add a new object to
+the scene and add the path Creator
+component to that and you'll see this
+little path appearing in the scene view
+now these blue dots are the control
+points which allow you to define the
+sort of curvature of the path and then
+the red dots are the anchor points which
+are the points that the path actually
+passes through and you can add more of
+these anchor points by just shift left
+clicking anywhere in the scene and if
+you shift left click over an existing
+segment then it will just insert a point
+over there you can also of course delete
+these anchor points which is done by
+control clicking over them or command
+clicking if you're on
+Mac now if you have a look at the path
+options over here you'll see we're
+currently in 3D space so if I rotate the
+viewport around you'll see that this
+path has depth and we can move these
+points around in 3D space and if you
+just left click on it once you'll get a
+little move tool so you can position it
+a little more precisely if you
+need now if you're working on a 2d
+project you'll probably prefer to have
+this in 2D space this will just lock it
+to the XY plane so you can see can't
+move this on the Z axis so everything we
+do is locked like so you can also lock
+it to the x z plane which is useful I
+guess if you're working on a top down
+game now over here we also have these
+different control modes So currently
+that's set to align and these just
+determine the behavior of the control
+points so you can see if I grab one
+control point and move it around the
+other one is uh rotating with it to make
+sure that the join at the Anchor Point
+is smooth now you can change that to
+mirrored which is basically the same
+thing except that the a distance between
+the Anchor Point and the two control
+points is always
+constant or we can have it free which uh
+allows you to create these sharp Corners
+like so or you can set it to automatic
+and here uh the control points disappear
+and you can just move the anchor points
+around and it's just going to
+automatically place the control points
+to try and make the path nice and smooth
+in this mode there is this control
+spacing slider which which allows you to
+just adjust the look of the path a
+little
+bit now the next option here is closed
+path so this just allows you to toggle
+between a closed or open path and then
+you can also enable transforms which
+will just show this little move tool you
+can move the path around or if you
+select the rotate tool up here you can
+rotate the path and if you instead have
+the scale tool selected surprise
+surprise this will scale the path
+okay now I'll get to these remaining
+options in a little bit but I first want
+to show how you can get an object moving
+along this path so I'm going to create a
+new cop script which I will call
+follower and then I'll open that up so
+first of all to get access to all of
+this path creation stuff going need to
+use the path creation
+namespace then we can have a public path
+Creator which I'll call Path creator dat
+and then let's have a public float speed
+for how fast the object is going to move
+along the path and I'll have a float
+distance
+traveled all right now in the update
+method we can say that distance traveled
+gets increased by the speed multiplied
+by time. Delta Time Each
+frame I'll then set the position of the
+object equal to path creator. path do
+get point at distance and pass in the
+distance
+traveled I'll then save this and go into
+unity and once this is finished
+compiling can go and add in some sort of
+object maybe just add in a cube and uh
+this is kind of big compared to the
+paths I'll just scale that down a bit
+and here I'm going to add the follower
+component
+so I need to drag in the path Creator
+let me just name this in the scene here
+so it's nice path Creator all right so
+if I now enter play mode we should see
+the cube moving along the path and I can
+of course increase the speed decrease
+the speed whatever now uh it's currently
+not
+rotating uh as it goes along the path so
+you can hope into the script to change
+that I'll just say transform. rotation
+is equal to path creator. path. get
+rotation at dist
+and once again pass in the distance
+traveled save that go back into Unity
+enter play mode and in a moment when
+that finishes compiling you can see the
+object is now rotating along the path as
+well all right now to make this a little
+more interesting I'll go out of play
+mode and I'm just going to change the
+path to a 3D path so that I can just
+move some of these points up and down
+just get something a little cooler
+looking and now say I want the object
+not just rotate along the path but to
+actually tilt as it goes around some of
+the bends so to control this I'm going
+to open the normal options and when that
+section is open you can see the normals
+drawn in here along the path and so in
+this case of the object following the
+path these normals represent what the up
+direction is for the object at each
+point along the path so I want to rotate
+all of these that they're facing roughly
+upwards and then around some of the the
+corners I want to manually edit them so
+they're sort of facing a little
+inwards so I'll just click on this point
+for example I'm just going to move the
+viewport over here so you can see a
+little better and I'll go into rotate
+mode and when the normals are open we
+now get this tool to just adjust the
+normals how we like them so I can come
+here and make some adjustments wherever
+I want maybe I'll adjust here as well
+and just so we can see this a little
+better uh in the demonstration I'll do
+something weird like turn these around
+and now let's give that a go so I'll
+press play and you can see the object
+turning and twisting to match the
+normals
+there okay so that's how you can get an
+object moving along the path I don't
+need this object anymore though so I'm
+just going to delete that and also hide
+the normals now the next I want to talk
+about is a bit of a technical detail but
+uh when the path needs to be used uh
+like when we want to have an object
+moving along it it's converted from a
+bezier path to a Vertex path and you can
+see this is just a bunch of points
+placed along the path and for the most
+part you can just leave this at its
+default settings you don't really need
+to go into this tab but if for whatever
+reason you want to decrease or increase
+the accuracy of the vertex path this is
+where you can do that
+all right going back into the bezio
+paath tab I'm just going to reset this
+path to start a fresh and I want to go
+over a few of the display options so
+first of all we can show the path
+bounds so if I just move this out you
+can see it's just that we can also show
+the segment bounds and at first that
+looks the same but if I add in some new
+segments you can see we can see the
+bounding box for each of those and I
+find this can just be helpful if you're
+working in 3D space to uh get a better
+idea of the actual shape of the
+path all right apart from that you can
+also show or hide the anchor points and
+control points and you can choose
+whether or not you want the handles to
+have a constant size so if this is on
+you can see this will all be the same
+size regardless of how far you're zoomed
+in or out in the
+scene these are display options only
+affect the current path creator that we
+have here but in the global display
+settings you can change things that will
+affect all of the path creators that you
+have so these are things like the uh
+shape of the anchors and
+controls and all of the colors as well
+so if you don't like a certain color you
+can just go ahead and change
+that okay that's pretty much all there
+is to it there are some other things you
+can do like uh generating a path from
+script but you can read about that in
+the document ation uh the very last
+thing I'd like to demo is just this
+little uh Road Creator component I have
+so I'm just going to reset the path here
+and add a road mesh
+Creator all right so you can see we've
+got a bit of Road here I'm just going to
+turn this into a top down path so that I
+can
+quickly add in some points here I'll set
+this to automatic perhaps for the moment
+and close the path all
+right I now want to to add some height
+so I'm just going to set this to 3D
+space can drag this up for
+example and uh if I go into the normals
+options and I'm in rotate mode I can
+then change the normal to adjust the
+angle of the road and uh I'll do that
+here as
+well in the road mesh settings here we
+can also change the thickness of the
+road as well as the width and uh if I
+come down to the texture tiling
+we can uh set how many times the text
+should be tiled and so I can get more of
+these lines here now obviously this is
+pretty simple as far as uh Road creators
+go but I thought this would be a nice
+little starting point all right that's
+all I have to show in this video the
+project is open source on GitHub so you
+can just download it from there you can
+modify it however you want and hopefully
+you'll find it helpful thanks for
+watching cheers

@@ -1,0 +1,225 @@
+It was 2005 and a group of Lionhead employees
+were goofing around in a local park.
+Armed with a video camera borrowed from work
+and about £50 worth of props, they were there
+to film a spoof Kung Fu movie.
+Why?
+No particular reason.
+They were bored and it seemed a decent way
+to spend a weekend.
+Oh and the bottle of whiskey they’d brought
+along probably helped too.
+Why on earth am I showing you this footage, you may well be asking.
+And what could it possibly have to do with
+Steam?
+Well, believe it or not, between the bald
+caps and the smoke bombs, and the lack of
+cultural sensitivity, an idea was forming
+for a game that would impress Valve so much,
+they’d jump at the chance to be the ones
+selling it to the world.
+This is the story of Rag Doll Kung Fu.
+Now, amongst this group of drunk game developers
+pretending to do martial arts, I want to focus
+on one person in particular.
+It’s the lead character, of course, played
+by a Lionhead artist called Mark Healey, who
+you might know better today as one of the
+co-founders of Media Molecule, the creators
+of LittleBigPlanet, Tearaway and the upcoming
+Dreams.
+Yeah.
+He’s come quite a long way.
+Although most of his career up until this
+point had seen Healey work on games like Fable,
+Black &amp; White and Theme Park as an artist,
+he’d actually started off in the industry
+as a programmer and never quite got rid of
+that itch.
+So when another Lionhead developer shuts
+down his idea for a simulated town in a project
+they’re both working on, claiming that it
+would be just too much work, too much hassle,
+Healey gets a bit cross and decides he's going to prove a point.
+He goes home that evening, begins learning C++, and returns at some point later with a functioning prototype to show that yes, actually, it could be done after all.
+If Healey had hoped this would scratch his programming itch and that would be enough for now, well then, of course, he was wrong.
+It was back, worse than ever, and so he realises he's going to need himself a side project, outside of the dayjob.
+He starts with a simple fighting game, which he figures he’ll be able to both code and do the artwork for.
+Oh, so it’s a fighting game.
+That’s why I showed you the spoof kung
+fu film earlier on?
+Maybe that’s where Healey got the idea?
+Well, sort of, but not quite...
+Not realising at the time that this simple
+fighting game would one day be played by tens
+of thousands of people and lead the way on this new, definitive PC gaming platform, Healey
+thinks to himself: you know what?
+If I made it a kung fu fighting game, I could
+use, and this is in his words,
+that “stupid film I made" for the cutscenes.
+Yeah, these clips you’re seeing: they play between each of the game’s levels.
+They’re used to tell its story, to provide
+motivation for the player.
+And I am in awe of the fact that any of it
+exists. This scene right here, for example,
+features two future Media Molecule cofounders
+fighting each other while a couple of people
+are walking their dog in the background.
+Although it wasn’t officially a Lionhead project, other developers at the studio were interested to
+see what Healey was working on and so occasionally he’d bring his laptop into the office and
+have people play around with the game and see what
+they think.
+He remembers the turning point for the game’s
+design happening during one of these playtests.
+Another of his future cofounders, Alex Evans,
+is taking a look at the game with it’s 2D
+sprites and its platforms when he says: you
+should try adding some ropes
+for characters to grab onto while they’re jumping.
+And so, he writes a bit of code to simulate the rope’s physics and leaves that with his friend.
+Healey takes that code and instead applies
+it directly to the characters themselves.
+It’s his eureka moment.
+Suddenly everything about the game changes. It’s no longer just a kung fu game,
+it's a rag doll kung fu game.
+To move characters around, you’d now need
+to literally pick up your character’s foot
+and then place it in front of the other one.
+Or alternatively, grab a limb and just chuck
+them in the direction of your choosing.
+There were no pre-scripted animations, no
+predefined combos, everything was down to
+the player and their mouse.
+Or indeed, players.
+You could plug eight mice into a PC at the
+same time and have them all taking part at once.
+This game was unlike anything else out there.
+Which is exactly what the Lionhead community thought when news of Rag Doll Kung Fu was posted on the studio’s official site.
+Amazingly, despite this being a personal side project, Healey had the full backing of his entire team,
+including Lionhead boss Peter Molyneux, who even went as far as writing a letter to say that his company had
+no ownership over the game; everything belonged to Mark, they just wanted to help where they could.
+And they really had, whether they realised it at the time, or not.
+That post on the Lionhead site had a lot of
+people talking about this game with its sense
+of humour and its bizarre control scheme.
+Out of the blue, Healey receives an email
+from game designer, Jonathan Blow, who’d just started work
+on Braid, inviting him to something called
+the Experimental Gameplay Workshop at that
+year’s Game Developers Conference.
+“I had no clue what that was."
+"I’d never even been to GDC, I didn’t know
+what that was either."
+"So I thought okay, I’ll go along."
+"In my head it was like a room like this, with a couple of people showing some ridiculous ideas to each other or something."
+"So I didn’t even prepare for it or anything, I just took my laptop with a copy of the game on."
+"And then I turned up and I looked in the
+room and it was this massive room that could probably hold 3 or 4 hundred people."
+Terrified, Healey does his best to talk his
+way through a demo of the game and again,
+another surprise here, it goes down really, really well.
+He was the star of the show.
+His enthusiasm was clear, his game was innovative and so importantly, he had everyone in the room laughing, a lot.
+And there were three people in that audience
+who were really worth impressing.
+Doug Wood, Scott Dalton and Robin Walker of
+Valve Corporation.
+Here’s a quote from Wood at the time:
+Because, of course, they had something to pitch him.
+Steam.
+“And again, I live in quite a bubble."
+"Although I’ve worked in the games industry all my life, I don’t really pay much attention to it, if you know what I mean?"
+"I don’t really know what’s what and who’s
+who."
+"So these people came up and said: we’d be interested in putting this on Steam because
+we’re changing the service to have third-party titles and things."
+"And Alex was with me at the time and he had to explain to me what Steam was."
+"They were like, if you could come to Seattle tomorrow to meet Gabe Newell, let’s talk about it."
+"I’m like, okay, that’s all cool."
+"And Alex was like, do you know who Gabe Newell is?"
+"And I’m like, no I’ve not got a clue."
+"And so he explained who he was and I was just like, fuck okay.”
+So Healey jumps on a plane to Seattle, where he immediately loses his wallet and then is left with the rather embarrassing task of
+arriving at Valve and saying: hello, I'm here to show you my game. Also, can I borrow some money please? Only till I get home.
+They say yes, thankfully, before giving him a tour of their office setup, which is extremely impressive, even then.
+At some point during this tour, he’s introduced to Valve President, Gabe Newell, who Healey describes as
+“quite an eccentric character”.
+And he goes on the show him the same demo that had gone down so well at GDC and of course, Gabe loves it, just like everyone else.
+Healey is then immediately offered
+$10,000 as an advance if Valve can sell
+Rag Doll Kung Fu on his behalf through Steam.
+Bearing in mind that Healey had only really
+discovered what Steam was the day before this,
+he figured, yeah, that sounds like a pretty good deal and happily signs up.
+He heads home, somewhat overwhelmed by just how successful his surprise trip to the States
+had turned out, and gets to work finishing
+the game that maybe isn't so much of a side project anymore.
+In October of 2005, it launches, and Healey
+remembers a conference call with Valve on
+the same day, in which he’s told that the
+pre-orders alone have already covered his advance.
+“The coolest part of the story for me was
+by doing that, I was exposed to a side of game dev I’d never seen before."
+"It was a bit of a crash course in running
+a games company, really. As opposed to just being an artist or a programmer."
+"It was that which gave me the confidence to go off with Alex and Dave and Kareem to start Media Molecule.”
+Do you think Media Molecule would have happened without Rag Doll Kung Fu?
+Or would it have looked a lot different?
+"Yeah, I don't know."
+"In my mind, they are intrinsically linked."
+Playing Rag Doll Kung Fu in 2018 is a bit
+weird, to be honest.
+It hasn’t aged particularly well, I don't think.
+The controls are interesting, sure, but most of the time they actually feel kind of clumsy to use and although I'm amazed that
+these bizarre cutscenes exist in the first place, I do feel that those jokes must have landed a lot better 13 years ago.
+And yet, underneath it all, impossibly, you
+can see the very same DNA that would one day
+find its way into LittleBigPlanet, the most
+wholesome of platformers.
+Ragdoll physics and importantly, the emphasis on character customisation.
+That's exactly what would convince Sony to fund the team’s new PlayStation exclusive as they started out
+on their own, the very next year.
+Although here's one final bit of trivia. That almost didn't happen, Healey told me.
+Seeing their passion for user-created content, Valve offered almost all of the Media Molecule founders a job,
+suggesting Garry’s mod as something they might like
+to work on.
+Or you know what, they could just start their
+own team and make something entirely different.
+It was all up for grabs, wheelie desks and
+all.
+As for Steam? Well, the gates had now been opened to third-party games and they would keep on coming.
+At first it was a trickle, with Darwinia arriving
+later that year, followed by the occasional
+hand picked title and then in 2007, companies
+like id Software, Eidos Interactive, and Capcom
+began distributing their games through Steam, rather than trying to compete via their own digital marketplaces.
+Before long Steam had become the place to
+buy and play PC games and eventually in 2012,
+Valve would decide to move away from their role as curators, introducing a service called Steam
+Greenlight, which handed that same responsibility
+over to the users themselves.
+Today, it’s even more straightforward than
+that.
+If you want to sell your game on Steam, you simply need to pat the application fee, fill out the paperwork
+and Valve will check that what you’re
+selling is, and I quote: "configured correctly,
+matches the description provided on the store
+page, and does not contain any malicious content."
+That’s it.
+If you meet those three criteria, you’re in.
+As a result, what we’ve got now is just a very different kind of platform.
+Something like 21 games were added to Steam every single day throughout 2017.
+That's more than 7600 games across the entire year.
+But there was a once a time when Valve would come to you.
+Fighting their way across a crowded GDC hall, because you’d made a game they wanted to sell to the world.
+Thank you so much for watching this first episode
+of People Make Games.
+It's only been possible thanks to the generous support of viewers that have funded our work through Patreon.
+And you can see some of their names on
+screen right now.
+It’s not an overstatement to say that over the last couple of weeks, you’ve completely changed our lives, so cheers for that.
+And also, thank you to Eurogamer, I already
+miss you lot terribly and The Loading Bar,
+for supporting us right from the get go.
+Let us know what you think of the story of
+Rag Doll Kung Fu and we’ll see you again, real soon. Goodbye.

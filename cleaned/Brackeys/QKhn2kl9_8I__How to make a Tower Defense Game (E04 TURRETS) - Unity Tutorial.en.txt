@@ -1,0 +1,655 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number four on creating a tower
+defense game in unity today we're going
+to be adding some cool turrets to our
+game we're going to be importing a nice
+turret model we're going to be adding a
+script that will search for the nearest
+enemy and then look onto that Target so
+that's basically the plan for today and
+then in the next video we can focus on
+shooting so the first thing that you
+want to do is go ahead and download the
+Tower Defense assets pack I'm going to
+have a link in the description and it's
+complet completely free um for you to
+download of course and you can also use
+your your own model and there's both a
+blender version and an fbx but you can
+see that I have two different uh models
+in here and that's basically because I
+wanted you to be able to choose the one
+that you like so the first one here is
+just a very simple turret and the second
+one is the same turret but but with uh
+some front panels and you can either
+choose one over the other or you can
+choose to include both of them and then
+have them in some kind of upgrade system
+so that one can be upgraded to the other
+basically if you have blender installed
+I recommend using the blender files this
+way you can easily edit them within
+Unity if not then I recommend using the
+fbx files I'm going to be using the fbx
+file so I'm just going to take the
+turret here uh drag that into unity and
+it's a good idea here to make some kind
+of imports folder I've already gone
+ahead and done that so simply right
+click click create and then folder and
+then simply drag the model into that
+Unity will quickly import it and we're
+going to set up some settings so the
+first thing here is I want to change my
+scale factor to three I want to uh
+calculate um I want to calculate normals
+and I want to do that with a smoothing
+angle of about 38 that should look fine
+and then we are going to make sure that
+we import the materials then go apply go
+on the rig and select none
+um so when all of that is set up you can
+see that you have the turret and then
+you have a materials folder and in here
+we have three different materials uh
+we're going to set these up now so uh to
+preview these we should take our turret
+here and drag it into our
+hierarchy let then let's hit F to focus
+in on it and reset the transform if it
+isn't already and then we can boost this
+up by point five and you will see that
+the pivot point is correctly Set uh at
+the bottom of this turret
+uh make sure up here that you're set to
+Pivot and to local this way we can make
+sure that everything is oriented
+correctly let's expand this T now and
+you can see it's split up into two parts
+the first one here which we are going to
+call the head and the second one here
+which we are going to call the base and
+the pivot for these two aren't exactly
+well placed so we are going to go ahead
+and change that in just a second you can
+see that it has three materials on it
+and one of it has only two too so let's
+go ahead and rename these materials so
+this right here is going to be the turet
+uncore barrels the other one is going to
+be the turet underscore U main because
+that's going to be the main uh colored
+material and then uh maybe a
+complementary or a secondary uh color
+here and first off if we select the
+turet main go ahead and change the albo
+to something a bit darker and also I
+want to make this a bit metallic and uh
+just a tiny bit smooth actually a lot
+metallic and a bit of smoothness in
+there and then let's uh D this down to
+make it kind of dark I think um this
+here is actually pretty good I want it
+to be somewhat gray and you can also
+preview what it looks like down
+here okay so I kind of like the look of
+this material so we're just going to
+continue with that for now and then
+let's take the secondary one and adjust
+the albo channel here as well and for
+for us because we don't have a texture
+channel uh or a texture to input the
+albo is just going to be the color uh so
+our color here uh is going to be uh a
+bit darker so let's bump up the metallic
+um let's uh dial down the smoothness a
+bit and uh let's adjust the albo channel
+here I just want it to be a bit darker
+gray just so we can get that uh nice
+shifting color there uh just adds a bit
+of detail and then finally we'll take
+the barrels and I thought because this
+is going to be our turret let's make it
+very uh threatening and U make it some
+kind of bright red here uh with uh a lot
+more metallic and uh some smoothness
+something like that looks pretty nice
+and of course I always spend more time
+on this than I do uh but for the sake of
+the tutorial I'm just going to continue
+here so now that we are happy with this
+let's take this and make it into a
+prefab so let's drag it down here under
+our prefabs folder and and uh there we
+go and let's go ahead and right click
+create empty to make a empty game object
+and this is going to act as uh the base
+which our head will rotate around
+because right now our problem is that if
+we rotate our head it looks very silly
+and we need to rotate our head when we
+want to log onto a Target so instead
+we're going to create here a part to
+rotate uh that we will position if we
+hit on the Y here then go into isometric
+view by clicking the square here switch
+from um uh orthographic and perspective
+here and then we can go up here and
+select wire frame and we can position
+this in the exact center and you can see
+that mine is already there then we can
+switch to the side here and then drag it
+up to be right there where it switches
+from the base to the head and now that
+we have done that we can shift out of
+this mode and go back to shaded uh so
+we're in shaded perspective now great
+now we can take our head here here and
+drag it under the pot to rotate to make
+it a Char of that object and now you can
+see that we can simply rotate our pot to
+rotate and the toret will rotate with us
+this is both great for rotating
+correctly but also for offsetting the
+head if that's something we need to do
+which I think it is but we'll take that
+in a second so now we can go ahead and
+hit apply on this prefab again to uh
+relink the prefab and that is basically
+all that we wanted to do graphically and
+uh with the empty game objects over here
+now we can go ahead and actually create
+a script for this so let's take our
+tarret and just move it over here to
+some place that makes a bit more sense
+for it to stand and I'm just going to
+position it right there and just make
+sure again I'm holding down control to
+uh snap it uh that is positioned
+correctly and uh that looks nice and
+then we can go ahead and hit add
+component and it's going to be called
+turd and let's make it a c script and
+now we can double click this to open it
+up in visual studio so basically this is
+a two-part process the first one is
+finding a Target and it should be within
+a range and it should be the nearest
+Target and the second part is rotating
+uh to uh aim at that Target so the first
+thing that we're going to be doing is
+the actual finding the target so uh uh
+to do this we need some kind of way to
+store our current Target in a private
+variable so I'm going to make a priv
+private transform here called Target and
+maybe just while we're creating this we
+should make this public so we can see if
+whether or not it
+works then uh next up what we need is um
+a range so we're going to make a public
+uh float and this is going to be the
+range of our turret and I'm just going
+to default this to something like 15
+units and I'm just going to show you
+something really cool here so basically
+what we can do is we can have
+Unity display the range of our turret
+using gizmos in the scene and this way
+it's much easier to get a grip or a
+grasp on what kind of range this turret
+actually has so uh if we go in here and
+uh uh type a new function called vard
+on uh draw gizmos
+selected and you need to type it exactly
+like that because it's a Unity callback
+function just like start and update so
+on draw Gizmo selected uh this will make
+sure that the range is only drawn if we
+have the chart selected if you want it
+to always be drawn you can just delete
+the selected there then we want to go in
+here and say gizmos do uh draw wire
+sphere and that's of course going going
+to draw a sphere with only the wire
+Parts uh shown so it's not going to be
+filled out and uh the position here is
+going to be transformed a position our
+current position and the radius is going
+to be well range and that is basically
+all and then we can maybe change the
+color here uh to something like uh
+gizmos color equals color. red just to
+make it a bit cooler to look at so if we
+head back into Unity now we should
+already see this working and indeed we
+can so this is now our range and if we
+look at this from above you can see just
+how easy it is to get an idea of what
+the range of a tur is so that's perfect
+and uh it of course update in real time
+if we change the value here and if I
+deselect the T it's gone Okay cool so
+let's go ahead and use this range and
+basically we're going to have a method
+I'm going to make it down here called uh
+it's going to be a void and it's going
+to be called update Target and this is
+going to do a renewed search for a
+Target and it's basically going to
+search through all of the objects marked
+as an enemy we going to use uh be using
+the tacking system it's going to find
+the closest one it's going to check if
+the closest one is within range and if
+there even is a Target and if there is
+we're going to set our Target equal to
+that object however we don't want to do
+this every frame because both finding
+all of our enemies is a pretty uh
+comprehensive task and also uh when
+you're doing distance checks that takes
+some computer power so uh instead of
+doing this every frame inside of the
+update method I think we should uh just
+make a method that will run say two
+times a second which is a lot better
+than 60 or maybe 200 um and uh we'll
+just have it uh check on a fixed basis
+but not as often so another thing you
+can do is only search for a Target if
+you don't have one already but I think
+that just quickly becomes a bit too
+complicated for our case there's really
+no reason to um but it's definitely
+possible so but for now uh this is what
+we going to be doing so let's make sure
+that this update Target is called uh two
+times a second so to do this we go into
+our start method because this is where
+we want to invoke this repeating
+function and we do that by calling
+invoke repeating and uh we give it the
+method name and this needs to be correct
+so I'm just going to copy it there
+because I am not great with tyos and
+then we're going to do this after 0
+seconds we wanted to uh search for a
+Target right at the beginning and then
+we want our repeat rate to be uh .5
+seconds and you can of course adjust
+that to fit your game but I think a few
+times a second is fine so now we can go
+into our update Target and uh we can go
+in here and say that if uh we already
+know we're not going to be doing that
+okay great so we're basically going to
+be looping through all of the different
+uh enemies in our scene and we're going
+to be using a 4 each statement but in
+order to do this we first need to get a
+an array of all of the enemies and to do
+this we use uh we store this in a game
+object array and we're going to call
+this enemies and we set that equal to
+and then we use game
+object. find game objects with tag and
+make sure that it's plural here and then
+we can input a tag and um I'm just going
+to make a public tag here here so a
+public string and this is going to be
+the enemy tag and I'm just going to
+default that to enemy me and then we're
+going to be using that down there just
+so we don't hardcode this stuff in it's
+better to have it in the inspector great
+so we are going to find all the enemies
+that are attacked as enemy and store
+them in this array then we're going to
+Loop through them using a for each
+statement so for each um game object
+enemy in
+enemies uh what we are going to be doing
+is we are going to get the distance to
+that enemy and so we are going to be
+using a float here this
+to enemy equals Vector 3 do distance
+between our
+position and the enemy position so
+that's going to be enemy. transform.
+position so that is going to return the
+distance uh in units and uh in unity
+units and uh then it's going to be
+stored in this float then basically what
+we want to do above this for each
+statement is we want to create a
+temporary variable and what this
+variable will do I'm going to have a
+float here it's going to be a float it
+will store the um shortest distance to
+an enemy that we've found so far so this
+is going to be the shortest distance and
+it uh by default we want this to be
+math. Infinity because when we haven't
+found any enemy well then we have an
+infinite distance to that enemy if that
+makes sense just to make sure uh that um
+our shorted shortest distance doesn't
+get Within our range when we don't have
+an enemy we're just using math. Infinity
+there and also we want to store as a
+game object uh the nearest enemy that we
+found so far and we are going to default
+this to uh null so basically what we can
+now do in our for each statement is we
+can say if our shortest distance um is
+less than or equal to or actually just
+less than if our shortest distance I'm
+sorry if our distance to enemy is less
+than our shortest distance that means
+that we've now found an enemy that was
+closer than any we have found previously
+and if that's the case well then we want
+to set our uh shortest distance equal to
+our distance to uh enemy and we want to
+set our nearest enemy equal to that
+current enemy that we are iterating over
+so if this makes sense basically what
+we're doing is we are finding all of our
+enemies and then we are saying for each
+enemy that we we found we want to uh get
+the the distance to that enemy we want
+to see if that distance is shorter than
+any distance we found before and if it
+is we want to set the shortest distance
+equal to this distance and tell tell the
+computer that the nearest enemy that we
+found so far is this enemy great and
+then what we can do uh is we can beneath
+this for each statement we can go ahead
+and check if nearest enemy
+uh is not equal to null meaning if we
+found some kind of enemy uh
+and uh shortest distance is within our
+range so it's less than or equal to our
+range that means that we've we found an
+enemy and he's within our range well
+then we can safely go ahead and set our
+Target equal to our nearest enemy.
+transform and there we go we found the
+closest Target so that's basically what
+we're going to be doing here then in our
+update method we want to make sure that
+we aren't doing anything unless we
+actually have a Target so we we're going
+to say if Target Target is equal to null
+well then we simply want to return then
+we don't want to do anything in this
+update method because we are going to be
+using the target for everything we're
+going to be using it to log on to to
+shoot at all that so if we don't have a
+Target let's not do a thing great uh so
+that's basically all there is to
+updating the Target now we should now be
+able to go in here and see this target
+update uh as soon as of course we Mark
+our enemy prefab with this tag so let's
+go in here find our enemy prefab hit add
+tag add a new tag to the list which is
+going to be enemy go back and find our
+enemy prefab and change the tag to enemy
+now we can play we can select our turret
+and we should see that when an enemy
+gets within our range the target updates
+and might need to click in the inspector
+in order for it to update you can also
+see that it doesn't lose the connection
+to the enemy if it's not within so we
+just need to add a quick uh lse
+statement here that says L's Target is
+equal to
+null so now we need to hit play here and
+we should see that it will always lock
+on to the nearest enemy so you can see
+here it lcks on to it there and then
+it's gone and the next one here it lcks
+on to that one and then it lcks on to
+the second one and then they are both
+gone so uh this logic now works now we
+can go ahead and use this to actually
+rotate our turret so in order to do this
+let's first make this into a private
+variable just so it W uh clutter up the
+inspector and people won't think that
+they should need to input something here
+and uh then what we can do is we can go
+down into our update method and the here
+we are going to rotate some stuff and
+whenever we rotate stuff stuff we're
+dealing with kerans and whenever we're
+dealing with kerans people get confused
+and sometimes so do I um but fear not I
+will try and explain this as best as I
+can just know it took me so long to
+finally understand kind of how to work
+with cians and how rotations really work
+um you really don't need to learn this
+overnight you don't need to understand
+everything that is happening here I'm
+just going to show you kind of my
+thought process and try and explain this
+as best as possible and um then yeah you
+will get it at some point don't worry
+about it so uh basically what we want to
+do is we don't want to rotate the actual
+base of our turret here or this object
+right here because that rotates our base
+as well so instead what we want to
+rotate is only the part to rotate so we
+just quickly need to set up a reference
+to that and for that we're just going to
+be using a public transform whoops not a
+trct reference a public transform which
+is going to be our part to rotate and we
+can set that in the
+inspector uh right now just so we don't
+forget drag in the part to rotate there
+hit apply boom great then we can go into
+our update method and basically what I
+want to do first is I want to get a
+vector which is basically just an arrow
+that will point in the direction of our
+enemy so to get this I'm going to store
+this as a vector 3 which is just three
+coordinates coordinates that will show
+in which direction we need to point um
+and I'm going to call this deer for a
+direction and set this equal to and
+whenever you want to go from point A to
+point B or get the direction from point
+A to point B you take the end
+destination which is B minus point a so
+in our case this is going to we want to
+find the direction from our position to
+the Target position so that's going to
+be target. position
+minus transform position cool so this is
+our Direction and what we can then do is
+we can go in here and make a new ceran
+and a ceran is just unity's way of
+dealing with rotation and uh this ceran
+is going to be our look rotation and
+it's basically going to say how do we
+need to rotate ourselves in order to
+look in that direction so we know what
+direction it is now we just need to know
+what how to turn in order to look that
+way
+and uh all we need to do here is just
+use ceran do look rotation and input our
+Direction then we are going to convert
+this from a cian which is this
+complicated uh mathematical way of
+dealing with rotation into what is
+called UL angles what we are using in
+unity here with the XYZ rotation that's
+ular angles that is an X and A Y and a c
+where we rotate around each uh uh axis
+so we just want to convert our Quan into
+that and we do that by using Vector 3 uh
+or we are going to store it in a vector
+3 and this is going to be our actual
+rotation the rotation that we want to
+have and that is going to be equal to
+Quan uh or I mean this is going to be
+equal to our look rotation so the
+rotation we need to look dot UL angles
+and now it's in ular angles it's it's
+really that simpol and then the final
+thing that we want to do here is we want
+to set our part to
+rotate do rotation equal to the rotation
+that we just made so this should in in
+fact rotate our turret uh to make it
+lock onto uh and something's wrong here
+oh yeah uh and that's because um we
+don't just want to set our entire
+rotation uh equal to this rotation we
+only want to rotate around the Y AIS and
+that's why we convert this into UL
+angles we could just have gone like look
+rotation there and everything would have
+been fine except we would rotate our
+body in all directions and we don't want
+that we only want to rotate around the Y
+AIS and to uh make sure that this
+happens we first store these uler angles
+and then we do creran do uler and we
+input a uh zero rotation around the X
+and then our y rotation is going to be
+our rotation Y and the rotation we just
+calculated and then only the Y component
+and then a zero around around the z-axis
+as well so this is going to work it's
+going to uh not be very smooth because
+when it lcks onto a Target it's it's
+there like that uh but uh it is going to
+work so if we try this out now whoops go
+into
+unity and wait for it to load the script
+here and hit play and hopefully this
+will work uh and I do fear however that
+it will do this yeah uh so you can see
+that it actually works it locks onto the
+Target and it rotates however it's
+offset by a 90° angle and this is why
+this object is so amazingly handy so
+basically you could sit there and mess
+around with uh querian and make an
+offset angle and all that but instead
+it's just so much more graphical to
+change it in here so what we are going
+to do is simply take our head move it
+out of our po to rotate take our pot to
+rotate here that you can see is
+currently pointing in this direction and
+then rotate it by 90° to make it point
+in the same direction with the blue
+arrow as our barrel and that means that
+when we par this back in and then hit
+apply the part to rotate will now be
+oriented with the front uh uh facing the
+barrel so that's perfect and now we can
+hit play and it should already be fixed
+we didn't need to do any math or
+whatever we just needed to move that so
+uh this is actually working the only
+thing that I want to do now is just have
+it uh smooth out a bit because when it
+finds a new Target in particular like
+right now it just jumps there and that
+is pretty ugly Behavior so to do this we
+use a um Unity method called lurp and
+lping is basically just smooth
+transitions from one state to another
+and you can do this with rotation and
+position and just numbers in general
+colors everything we're going to be
+doing this with rotation and unity of
+course has a function built in for this
+so our look rotation we're going to be
+luring this uh and that's going to be
+equal
+to uh let me see actually yeah uh we
+could do this multiple ways so we have a
+look rotation which is our desired
+rotation so let's take that and then
+instead of just you uh getting
+uh L rotation. UL angles we're going to
+get quitan do
+lurp and then we're going to lurp from
+our Uh current rotation with which is
+our part to rotate to our look rotation
+and we're going to do this as time
+passes by so we're going to be using
+time. Delta time so um yeah that should
+be fine and this is going to be part to
+rotate do rot ration of course and then
+we need to multiply with some kind of
+speed uh variable here so we can adjust
+how quickly um this uh uh turret will
+move to get to a new rotation so uh
+let's just add a speed parameter up here
+which is going to be public float and
+this is going to be our um turn
+speed and we're going to set that to a
+default of 10 which is pretty quick but
+I think it should be uh Snappy
+definitely just not that Snappy and
+let's multiply this with our turn speed
+and uh uh that might be confusing
+basically what we're saying is we want
+to rotate or we want to uh smooth the
+transition from our current rotation to
+the new rotation over time uh determined
+uh the the quickness determined by our
+turn speed and then convert it into ular
+angles so yeah okay we did it so this is
+our Target lock
+on great so let's hit play here and
+hopefully we should see this working now
+so see that and you can see it's way
+smoother now when it's it finds a new
+Target and uh locks on to that as well
+and basically what you can do now
+because this is a prefab is you can just
+duplicate this and duplicate this and
+move it around your map and you should
+see these targets functioning just the
+way that we want them to so uh basically
+the next thing that we are going to be
+doing is we going to to be adding in
+some bullets uh that will actually
+damage our enemies hopefully and then we
+need some kind of way of spawning these
+turs in some kind of way of purchasing
+them uh selecting a location for them to
+be built and uh yeah so I think uh this
+series is moving on uh nicely and um
+yeah I'm excited about it so thanks for
+watching today's video and I'll see you
+in the next one so I'm going to start
+mentioning Patron supporters the
+following month after they donate so
+that there won't be any difference from
+donating at the beginning of the month
+to the end of the month this way
+everyone will get a full month of
+mentions and yeah everyone will be happy
+so uh just wait for uh the next month
+and you will see your name here so
+thanks for watching and I'll see you
+soon

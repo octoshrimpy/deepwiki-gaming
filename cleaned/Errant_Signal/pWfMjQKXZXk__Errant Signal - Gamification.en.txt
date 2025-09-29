@@ -1,0 +1,330 @@
+Gamification's been getting a lot of
+buzz lately from a lot of different
+sources. From conferences on how to
+gamify your office at work to websites
+adding experience bars or badges to
+evangelists shouting from the rooftops
+about how great gamification is going to
+be. The general consensus seems to be
+that we're on a path to make everything
+fun and rewarding. that games will make
+school and work fun and the lines
+between boring responsible stuff and
+cutting edge entertainment will be
+blurred away to nothing. But the reality
+of what gamification means is a little
+more pedestrian than that. It's been
+getting a right proper thrashing from a
+number of respected academics and
+designers. But I haven't really seen
+enough sources discuss the subject
+matter in a way that isn't speaking to
+other academics and designers. So I'm
+not going to say anything really new
+about gamification here. But I am going
+to try to highlight some of the points
+that I don't think are touched on enough
+to players, workers, students, and
+anyone else who happens to run across
+implementations of this
+idea. First, let's establish what
+gamification isn't. It isn't games like
+Carmen San Diego or Oregon Trail. Those
+are actual games created with the intent
+of using game mechanics and simulations
+to inform or educate. Gamification is
+more akin to the Pizza Hut booket
+program that gives kids pizzas in
+exchange for reading books. It's
+effectively the act of slapping an
+extrinsic and often pointless motivator
+to an activity in order to entice people
+to engage that activity longer or more
+often. I'm going to state this as
+clearly as I can. The point of
+gamification is not to make things fun.
+It's not to make every aspect of our
+lives a super enjoyable experience where
+we're constantly rewarded and given
+praise for every action we take in the
+right direction. It's not going to turn
+work or school or exercise into an
+experience comparable to Gears of War or
+Portal. So, just get those thoughts out
+of your head right now. The point of
+gamification is to exploit instinctive
+human reactions to basic stimuli in
+order to get you to do something you
+otherwise wouldn't do. It utilizes
+collecting and hoarding impulses by
+providing you a list of badges to
+complete. It gives you Skinner boxes and
+experience bars and leveling up
+mechanics in order to make you feel more
+productive. It creates a positive
+feedback loop where every action you
+take to the benefit of the systems
+owners grants you more rewards. It then
+compounds all of those features with a
+need for social recognition and praise
+by making these badges and levels
+viewable to everyone, establishing a
+social hierarchy that reinforces the
+behaviors they're looking to promote.
+The idea is you take that whole sorted
+mess of constructs and superglue them to
+an established system that you want to
+encourage interaction with. So users
+start collecting badges and leveling up
+in order to make their eene feel bigger
+amongst the other players while the
+person who owns the system starts
+benefiting either through ad revenue,
+increased productivity, or whatever. For
+example, let's take a look at the
+escapist. if only because it's a clear
+and convenient example that a lot of you
+will already be familiar with. At some
+point, The Escapist was sold on
+gamifying their website and added a
+badge system to their forums. You can
+get badges for interacting with the site
+in various ways, watching certain videos
+while logged in, commenting on a
+particularly long thread, advertising
+escapist articles by liking them on
+Facebook. There are even date sensitive
+badges that are only achievable in a
+certain time window, encouraging users
+to check back in often. And in exchange
+for promoting someone else's content or
+spending hours on pointless personality
+quizzes, what do you get? A 32 by 32
+pixel icon that you can show off to
+other forum users that let you know that
+you're the sassy lady in a zombie
+apocalypse. Hey, alternately, we can
+look at what OneUp has done with their
+leveling up system. Unlike promoting
+specific behaviors with a small icon,
+OneUp instead promotes well, pretty much
+everything via an XP bar at the top of
+the screen. This implementation
+deemphasizes the social pressure aspects
+that the escapist had in favor of a
+positive feedback loop. Just about any
+interaction with the site earns you
+points and fills your bars. So, you're
+compelled to keep posting in the forums
+or updating your blog because you're
+always gaining something. My point is
+that in both examples, users are being
+manipulated by content owners to do
+things they wouldn't otherwise normally
+do. Not because they're so thoroughly
+engaged with these little games that
+they can't tear themselves away from the
+computer desk, but because they're
+following gut instincts to fill bars and
+collect collectible things. It's like a
+dog chasing a laser pointer. It's just
+following predatory instincts and will
+walk away empty-handed every time.
+Gamification doesn't engage users. It
+manipulates them. Which brings me to my
+next
+point. Okay, so just a little warning up
+front. This segment deals with
+potentially contentious psychology
+topics. And while I'm citing sources
+that themselves site interpretations of
+academic works, you should not confuse
+any of this with legitimate academia.
+Are we clear? I don't want any angry
+emails from any psychologists. That out
+of the way, former Max's programmer and
+current spy party developer Chris Hecker
+did a game developers conference talk on
+achievement and player motivation. It
+covered the topic far better and more
+thoroughly than I ever could hope to in
+my spare time here in Aaron Signal, and
+I sincerely hope you go watch it. But in
+summary, Hecker found that after doing a
+lot of research and reading up on
+psychology papers and published books
+that academia generally agrees on only
+two points regarding motivation
+specifically that for tasks that are
+inherently interesting. One, tangible
+expected conditional rewards reduce free
+choice intrinsic motivation. And two,
+verbal unexpected informationational
+feedback increases free choice and
+self-reported intrinsic motivation. In
+other words, declaring upfront that
+someone will get a tangible reward for
+interacting with a system in a certain
+way reduces that system to a means to an
+end. On the flip side, unexpectedly
+getting a verbal orformational reward
+encourages interaction with the system
+for its own sake. Say you're playing
+Gears of War and you're trying to grind
+the kill a 100 dudes with a shotgun
+achievement. You're not really playing
+to win or to enjoy the act of playing
+Gears of War. You're just trying to
+grind shotgun kills. The game itself is
+what stands between you and the
+achievement notification you're after.
+However, say another night you're
+playing a game of Gears of War online
+and after the match is over, someone
+complimented how well you played. Odds
+are that unexpected praise will drive
+you to want to play the game for its own
+sake. And while the shotgun grinding
+might keep you around until the
+achievement is unlocked, it doesn't
+promote an intrinsic interest in playing
+the game the way the praise would. My
+point is that gamificating something
+with extrinsic motivators doesn't
+necessarily improve user interaction or
+genuine interest. The supposed promise
+of gamification is that it improves
+actual engagement with a system. The
+idea is we can make you want to work
+out. That we could take something like
+learning about 18th century poets and
+make it fun for everybody. that we could
+kill the monotony of dead-end jobs and
+make everything engaging, fun, and
+pleasurable. Instead, we find a
+metricsbased series of carrots on sticks
+that elongate interactions with the
+system by providing a shallow goal to
+chase after, or that improve frequency
+of interaction by encouraging people to
+interact often with the system for cheap
+rewards. Look at the escapist and one-up
+examples. In the pursuit of an
+artificial social status, or simply out
+of an urge to complete whatever game is
+placed in front of them, entire guides
+have been created for these sorts of
+websites to maximize badge acquisition
+and leveling up. The escapist having
+badges doesn't get you to appreciate
+zero punctuation more. OneUp having a
+leveling up system doesn't encourage you
+to socialize meaningfully with other
+OneUp bloggers. So why do these websites
+bother to do it to begin
+with? When the internet first made it
+big, marketers convinced everyone that
+every business needed a website. It
+didn't matter if you were Coca-Cola or a
+local car dealership. Everyone needed to
+be in on this internet thing. And it
+turns out we have a small army of
+graphic designers ready to set you up
+with a website for a nominal fee. Then
+they convinced everyone that businesses
+needed a social media presence on
+Facebook or Google+. And if you act now,
+we can get you a product page on every
+major social media outlet with a
+guaranteed number of built-in
+subscribers. Then businesses were told
+they desperately needed a Twitter
+account to keep everyone up to date
+about sales and dealings. Why wait for
+consumers to get the talking points of a
+press release related to them when you
+can tell it directly to them in 140
+characters? And you can hire our
+professional tweeters who can ensure
+high numbers of followers and a
+professional level of posting to
+maximize exposure to your target
+demographics. And now you simply can't
+afford to be left behind in the
+gamification space. And we have just the
+API to turn your web form or blog into
+an interactive social synergistic shared
+experience. Call today. Some freelance
+game designers and office management
+strategy types are real keen to sell
+businesses on the idea that gamification
+is awesome because it's one more piece
+of the digital business package they
+want to sell. And just like you can slap
+some custom CSS onto a WordPress blog
+and claim you're given a company a
+digital presence, their goal is to have
+a suite of gamification APIs for
+websites and forums to enable the idea
+that social skinner boxes fill the
+gamification gap that they themselves
+invented. And office managers and
+website owners are keen to listen
+because it sounds like a panacea.
+Companies that sell gamification
+packages tried out statistics that show
+that users on gamified websites stay
+marginally longer or that workers are
+moderately more productive at offices
+that are gamified than those that
+aren't. They demonstrate that
+gamification works because in a narrow
+band of what interacting with the system
+means, the results were slanted slightly
+in favor of the people running the
+system. Those are the results they're
+selling. All that fluff about changing
+the world was just the hook to get you
+interested. In short, gamification is an
+exploitative series of shallow
+psychology tricks that have virtually
+nothing to do with game design. sold to
+owners of systems to manipulate users of
+those systems into behaving a way the
+owners
+want. Georgia Tech professor Dr. Ian
+Bogus, who among his many
+accomplishments has written such essays
+as gamification is has
+proposed that critics of gamification
+attempt to rebrand the concept to
+exploitation wear. He argues that
+fighting back against the marketing
+blitz promoting gamification with a term
+that lays bare what the concept really
+is designed to do will help people see
+past the idea of gamification is a
+magical fun-making machine. And while I
+fully agree with the sentiment and I'm a
+big fan of Dr. Bogus's
+work, I can't help but think this is the
+equivalent to calling Microsoft M dollar
+sign. Yes, there are reasons that
+exploitation wear is arguably a more
+honest term, but we should be arguing
+those reasons and not just petty name
+calling. Plus, I mean, honestly,
+gamification is a stupid enough name
+already. I've never had to say gamify
+until this video, and I feel brain cells
+dying every time that I do. What we
+really need to do is educate people.
+From the users of systems who will have
+to endure this sort of rubbish to the
+website and business owners who might be
+swayed by the siren song of a good
+marketing department, we need to make
+sure everyone is aware of how
+gamification works, or more
+specifically, how it
+doesn't. Hey. Hey. Hey.

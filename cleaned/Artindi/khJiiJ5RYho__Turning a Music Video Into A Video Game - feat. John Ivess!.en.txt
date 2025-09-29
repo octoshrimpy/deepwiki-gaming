@@ -1,0 +1,172 @@
+not too long ago i saw a music video
+that was pretty awesome and i thought
+that needs to be a video game in the
+description there's a link to the music
+video so if you want to watch the actual
+video before seeing how i turned it into
+a game then please go watch it because
+i'm about to spoil the crap out of it
+it's called will of the people by a guy
+named tim poole it's really good so go
+watch it then come back and see how i
+turned it into a game
+the basic plot of the music video is
+about a person who sees firsthand the
+corruption in his government and its
+tyrannical leader so he leads a
+rebellion to overthrow the government
+then eventually becomes the leader of a
+new government but sadly thinking he
+knew what was good for his people
+commits the same evil actions the leader
+before him did causing a new rebellion
+to rise and his ultimate execution then
+the song ends showing the leader of the
+third government also being executed
+suggesting she too repeated the mistakes
+of her predecessors now in order to turn
+this into game i focused only on that
+cycle where the current government gets
+overthrown by rebellion and the new
+government that rises causes a new
+rebellion to form and so on and so on
+and so on because we only really see
+three characters in the music video i
+decided to only have three ideologies
+all competing for the governing position
+i had to name these ideologies mostly so
+that i could have variables to work with
+so i named each of the ideology as
+something very distinct and
+unique not synonyms or anything i
+thought about doing four as shown at the
+very end of the music video but i felt
+that that would make things rather
+complicated so with only three
+ideologies there would be three
+positions governing rebelling and
+propagating which means to spread
+propaganda i guess
+each time the governing position gets
+overthrown by the rebelling position the
+ideologies would rotate and to motivate
+the player you only gain points while in
+the governing position
+to help decide how likely it would be to
+overthrow or be overthrown i made a
+counter called popularity the higher
+your popularity the easier it would be
+to overthrow or resist being overthrown
+and each position would have some unique
+actions they can take to try to gain
+popularity some with a chance to lose
+you popularity and in each position the
+other two ideologies in their respective
+positions would be taking actions
+against you which would cause you to
+lose popularity for each action i wanted
+a picture to splash on the screen and
+most of them in some way would hopefully
+pay tribute to the actions we see taken
+in the music video that would mean i
+would have to draw a lot of art but at
+least i had some great references as
+many of the images i drew were based off
+of images in the music video but even
+with that help i was drawing a lot of
+pixel art i was drawing for days and my
+arm hurt woe is me please feel bad but
+seriously i i don't think i've ever
+drawn this many sprites for a single
+game at least one that's this small it
+was definitely a lot of great practice
+and i feel like i'm way better at pixlr
+now also because i suck i failed to
+record any of my development so all the
+footage i can show you is just of the
+completed game sorry not sorry i mean
+i'll do better next time i promise but
+after i had the basic skeleton of the
+game in place i let my friends and
+family play and they quickly found about
+a million bugs and balancing issues then
+after i fixed those i let a few more
+people play tests including john ives a
+fellow game developing youtube content
+creator or
+for short let's run it run it for the
+first time have never run it before it's
+an interesting choice because it's it
+feels like three
+synonyms i think i will go for this guy
+i like him
+i really like the transition
+between
+different screens
+now overthrow
+i did that success
+speech here your leader
+wow i like that i would be doing that
+all day long
+just going to my balcony talking to my
+people
+remove the traitors
+and now let's start our own witch hunt
+success
+no like
+it's not success
+let's go for debate
+okay
+that's that was unfair
+i will win if i have enough score or
+what let's go for power
+your actions depend not on who is in
+charge
+but
+on what position you hold okay
+let's go again
+ah
+all right maybe i'm not that good in the
+base and
+at least
+okay and let's go for the third fraction
+faction i mean faction you just wait
+blue guy i'm pretty sure the green girl
+will kill you yeah
+it really does seem to me like that game
+encourages me to pick different actions
+and i like that that's really
+interesting how much fun you can give a
+player with just 5 buttons to press
+i really enjoyed playing that game it
+was quite fun
+again it was just five buttons you kept
+me
+playing
+it was very interesting i would say
+intriguing i wish i could
+interact in a more visible manner with
+the rebellion faction but oh well
+thank you for the game thank you for
+watching and i hope that the gameplay
+feedback was helpful too be sure to
+check out john ive's channel he has some
+really great videos on the subject of
+game development and tutorials for godot
+anyway after he sent me his playthrough
+i made a few more minor adjustments and
+then made this video so here we are and
+you can play the game right now in
+browser for free it's on itch.io and
+there's a link in the description and
+timpool if you see this think of the
+game as kind of an interactable fan art
+for the music video just please don't
+sue me
+so i hope you all do enjoy the game it
+is kind of difficult to win but if you
+figure out a win let me know because i'd
+love to hear about your experience with
+that
+anyway enjoy the game thank you for
+watching have a beautiful day

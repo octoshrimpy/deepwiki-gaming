@@ -1,0 +1,593 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+video number 17 in how to make a 2d
+platformer course in today's video we're
+going to have a look at making our
+shooting mechanic look a lot more
+awesome so we're going to really going
+to tie together with Graphics that means
+that we are going to make our uh
+shooting Trail our bullet Trail actually
+stop at the point of impact and we're
+also going to add some hit particles so
+that's going to make it look a lot
+better so um as always if you have any
+questions go to farm. brace.com you can
+also just open up a discussion about any
+subject whatever and uh yeah let's just
+dig right into it so Unity is just where
+uh we left it last time I haven't made
+any changes except
+one um since the last video I've
+switched from mono develop to actually
+using visual studio and it's awesome so
+I've always been a great fan of uh
+Visual Studio I think it's one of the
+best things to have ever come out of
+Microsoft and um if you're on a
+Microsoft computer on a Windows computer
+please go ahead and and use it uh it's
+it's really really awesome don't get me
+wrong mono develop with d just do just
+fine for most of the work that you're
+going to be doing but Visual Studio is a
+much more complete and feature uh
+development environment so I really
+recommend it and now it's beautifully
+integrated with unity and um so if you
+want me to do kind of a video where I
+show how to set up V Visual Studio tools
+and uh and all that please leave it in a
+comment and I'll definitely um uh think
+about it so that I just want to wanted
+to mention that that's what I'm using
+now awesome so let's get started with
+today's subject so first off let's
+select the player and they go under him
+and go under arm and select the pistol
+and you will see that on uh the player
+here we have a weapon script so if we
+double click this it will open up in
+Visual Studio you can of course follow
+along in mono develop and uh I'm just
+going to double click it again to make
+it actually open up the script and not
+only the solution zoom in a bit here so
+you can see what's going on and uh you
+can see that we have a uh shoot method
+and an effect method and uh we want to
+make a few changes to both of these but
+first off let me explain what we're
+doing because right now when we hit play
+it will spawn in a uh whoops what's
+going on here oh yeah I made a a change
+when I was um testing some things out
+here I'll just quickly reward that uh
+change so it was just the move Trail
+component I just deleted that for some
+testing purposes we're going to going to
+delete it again in a sec but where we
+left off last um we'll have this move
+trail that spawns in a prefab that then
+very very quickly travels through our
+scene and it looks fine it does but it
+doesn't stop when we hit an enemy or a
+platform or something and we can go
+through and add some kind of distance
+check or Collision uh to this Trail to
+make it stop on its own um but I think
+that that would just be
+not very intuitive and actually require
+more work than necessary so instead
+we're going to change the way that we do
+these bullet tra Trails a little bit and
+that is from moving the trail to Simply
+changing the positions the start and end
+position and then just having it display
+for a single frame and that way the eye
+will not notice that it's not moving um
+and uh it will uh look like an actual
+bullet Trail and this is how
+so many uh two-dimensional bullet trails
+are done in a lot of very beautiful
+games so it's it's not that this is in
+anyway a a bad solution it's just much
+easier so I think we're going to go with
+that one cool so the first thing that
+we'll want to do is of course delete the
+uh uh move Trail script and then let's
+drag it into the scene and make a few
+changes to this so first off we want to
+disable cast shadows and receive Shadows
+I don't know where they were enabled in
+the first place
+and uh you can of course go under the
+material here and and change around with
+this I'm just going to leave it for now
+and then uh we are going to go on the
+parameters and bump up the transparency
+or um uh we're going to remove the
+transparency uh from the start color so
+that's again visible and I'm going to
+make it a a cool orange color here you
+can covery my RGB values if you would
+like and we're going to do the same with
+the end color
+and uh then most importantly we're going
+to check it to use World space that
+means it will jump down here because now
+it's no longer affected by its position
+in 3D space but only sticks to the
+positions given here and that makes it
+very easy for us to tell it uh to kind
+of give it give it a start and end point
+through code because we don't have to
+kind of Orient ourself in the hierarchy
+we can just give it a position and we
+know that's a global one and then also
+I'm going to bump up this start with and
+end width to something like
+0.07 just so it's going to be a bit
+clearer to
+see now we can reset the position not
+that it matters a lot and then we can
+hit apply on the prefab and delete it
+from our C and of course make sure that
+it's still assigned on the uh the weapon
+uh prefab to
+spawn cool then let's head back into our
+script script and uh what we're going to
+be doing here is first off we want to
+store a
+reference uh to the uh trail that we
+just spawned so we're going to make this
+a type transform and we're going to call
+it Trail and equal it to the newly
+instantiated prefab and we're going to
+cast it cast it to a type
+transform then on that trail we can grab
+the line renderer so we're going to go
+line
+renderer and uh call it LR and we're
+going to equal it to trail. get
+component and then a line
+renderer there and then just to make
+sure that uh the line renderer is
+actually assigned uh we're going to say
+if LR is not equal to null just so our
+code will work uh in all
+instances and then in here we'll say uh
+we'll set some positions
+but in order for us to do that we'll
+have to have both our starting position
+and our ending position and currently we
+only have our firepoint do position and
+not whatever we've hit and if we don't
+hit something we just want to make a
+point very far out in space but in the
+general direction that we are shooting
+so that it won't uh the the camera
+cannot see that the the trail is ending
+and so that it follows the project trory
+of the bullet so in order for us to do
+that I think we're going to restructure
+a bit here so first off we'll move the
+uh uh effect handling below our actually
+Collision code I just think that makes a
+bit more sense then also we're going to
+pass in an argument here and it's going
+to be of type Vector 3 and it's going to
+be the hi
+position and uh then here we want want
+to pass in that hit position when we're
+calling the uh the uh the method and uh
+we first off want to make a hit position
+variable but we don't want to uh to uh
+assign it just let just yet instead what
+we I initialize it just want to declare
+it and uh then down here what we want to
+do is we want to check if we've hit
+something so if hit.
+collider uh is equal to null if we have
+have not hid
+anything uh then we want to actually
+let's just not use these
+braces then we want to set hit PA equal
+to and then a point far off in the
+distance But continuing the same
+direction and we can do this just like
+we did with the draw line up here by
+simply subtracting two vectors we'll get
+a direction and by then multiplying it
+we'll make it go farther off into space
+and I'm not going to multiply with a 100
+I'm just going to multiply with uh
+something like 30 maybe I think that's
+going to be plenty uh so if we don't hit
+anything just continue into space else
+if we do hit
+anything uh then uh we're going to do
+hit pass equals hit. point so uh
+remember we collect some information
+about our raycast that's stored in the
+hit variable and hit do point will
+return a vector 3 position uh of the
+point that the ray cast had an impact
+and then we'll just feed in the hit pass
+uh feed the hit pass into the effect
+method which will be called here and now
+we can use it down here to set some
+positions so in order to do this we'll
+do lr. set position and first off you
+want to give it an index which is going
+to be the
+number uh let me find it here bullet
+Trail the number in the array of
+positions so it's going to be the
+element number uh that we want to set so
+first off we want to set the starting
+position which is going to be element
+zero so we'll type in zero and then uh
+the uh Vector 3 which is going to be
+firepoint do
+position this way it will look like it's
+appearing from our gun then we'll do lr.
+set position and then pass in one for
+ending point and here we simply want to
+type hit pause and close that off so now
+when we hit save go back into Unity
+hopefully we have no errors indeed we
+don't that's amazing always love when
+that happens not that it's it's actually
+pretty rare um so let's hit play here
+and uh let's cross our fingers and
+indeed it's working you will notice that
+it doesn't disappear at the moment but
+you can see that it starts and stops at
+the correct position and it looks like
+it's failing here with the platforms but
+that's actually because they are using
+symol box colliders which was something
+that I actually wanted to kind of
+straighten out let's see if we have the
+time um yeah this is not my first take
+it doesn't look like it so we're going
+to continue on maybe we'll do it in
+another video maybe we'll have time
+let's see I I just want to we'll do it
+very quickly changed my mind again so um
+delete the Box colliders instead add if
+we go under physics 2D some polygon
+colliders and we'll just make it fit on
+its own for for now I think um and then
+later we can maybe go in and and do it
+ourselves um actually I'm not too
+satisfied with this
+um we should really go in and edit this
+collider manually to get it looking
+nicely um let's see if we play
+this it's better but it's not really
+ideal I think it will have to do for now
+so we'll just leave that and then come
+back don't worry this is not their final
+stage uh cool so now that that's working
+all we need to do whoops go back into
+visual studio uh all we need to do is to
+uh remove this prefab after a short
+while and we're doing the same down here
+with the muscle flash so we simply put
+in Destroy and then not clone. game
+object but trail. game object after
+0.02
+seconds now let's hit play and we should
+see this working as intended and indeed
+it
+does uh but it does seem to destroy
+rather quickly some frames so we'll
+maybe just bump this up to
+0.04 um let's
+see yeah I like that better cool so you
+can see that working
+now uh and then we can continue on to
+some hit
+particles yeah that went pretty quickly
+awesome so in order to uh spawn some hit
+particles we need of course a position
+but but we also need a rotation uh
+because they need to be facing the
+opposite direction of our
+impact so if you we follow along a line
+let's say we hit our enemy here so we
+follow along this path then we want them
+to be facing towards our player and
+there are so many ways to do this but a
+very easy way is by using the hit normal
+and that won't always make it face our
+player and I'll show you just what it
+will do but it will make it look pretty
+cool and some like this uh and do it
+intentionally and other just do it
+because they're lazy I actually like
+this effect uh but I'll show you what
+I'm talking about uh in a second let's
+just try and implementing this so first
+off I want to explain that whenever we
+are casting out a ray let's say that our
+player is up here and he's casting a ray
+down towards uh platform what the hi.
+normal will return is the rotation in
+Oiler angles that um or it's actually I
+should say it's actually a vector 3 with
+a direction uh from where the normal
+here is facing and the normal will be
+when you see this Collision phase here
+will be pointing exactly upwards from
+this place so if we hit over here it
+will will point to the left if we hit
+down here it will point in this
+direction so it will always be a
+perpendicular to whatever line you have
+going through and that's kind of what a
+normal is it's perpendicular to a
+tangent cool so now that we know that we
+can use normals to our
+advantage and uh let's do that now cool
+so uh in order to implement this what we
+are going to do is we're going to pass
+in a normal just like we did with the
+position so in
+here um we're going to pass in the
+normal so we're going to do comma Vector
+3 oh I'm sorry we're going to Simply do
+hit. normal I think just put it in there
+and
+um because we want to check whether or
+not we've hit something in order to
+instantiate these so I think what we'll
+do
+is set the the normal equal to something
+crazy uh if we don't hit anything or we
+could do that with the hit pass yeah
+we'll do that with the hit PSE now no
+that's not going to work okay I've
+decided now uh what we're going to do
+here is we're going to make a vector
+three called Hit normal and we going to
+default it to nothing and then down here
+we want to put
+in the hid
+normal and uh what we can then
+do is in here now we're actually going
+to need the
+braces in
+there if our collider is equal to zero
+we're going to set the hit normal
+equal to a new Vector
+3 and we're going to equal it to
+9999 comma 9999 comma
+999 9 there we go and this way we'll be
+able to check if it's equal to this and
+if it is we'll know that we shouldn't be
+using it we could also do this by a
+separate argument with a bll or um with
+a null value type that there are plenty
+of use cases but for now we're going to
+do it like this and then else we're
+going to say hit normal equals hit.
+normal then down here what we can do is
+we can say uh
+if hit
+normal oops I need to declare it up here
+so
+comma Vector 3 hit
+normal and then down here we can say if
+hit normal is equal to Vector
+3 uh
+9999 comma 9999 comma
+999 there we
+go um this is not working is equal to
+new vctor
+3 there we go and uh then we open up
+this and what we say in here is now that
+we know we've hit something because our
+uh our hit normal isn't going crazy
+uh what we can do is we can simply say
+uh
+instantiate and then we need a prefab to
+instantiate instantiate yeah cool uh and
+we can declare that up here so we're
+going to make a public
+transform and we're going to call this
+hit uh hit
+prefab simple as that
+and uh then down here we'll
+instantiate hit prefab as the position
+we'll take in the hit
+position and as the uh rotation we'll do
+curnan do from to
+rotation and then we'll pass in and
+we'll just try try with I think this is
+going to be Vector 3. right I believe if
+it uh is is turned like 90° to uh to the
+left or something uh then just try and
+mess around with this try up instead or
+left uh this is how you can adjust kind
+of its its uh rotation on the head uh
+I'll show you that in a second actually
+Let's Do It Wrong by purpose so just so
+you can see what's going on so we'll do
+Vector 3. up and uh then we input the H
+normal cool qu turn and rotation can be
+quite difficult just know that this is
+the standard way to do it for now I
+don't really have time to go into that
+cool so let's find our pistol let's make
+sure we have a hit prefab assigned maybe
+we should also make a warning if we
+don't uh we don't have that for the
+others we'll just ignore that make sure
+it's remembered and let's put in a uh a
+prefab of some sorts for now I'll just
+use the muscle flash prefab so we can
+clearly see if this is working or not
+and then we'll create one in a sec so
+now when we hit stuff uh it's definitely
+not working because it's not uh
+instantiating so that means that we uh
+the code is not being called This is
+this should be if it's not equal
+to now it should be
+working so if we hit up here we don't
+instantiate anything and then here we do
+and you can see that the prefab is
+turned 90° and that's why we are using
+this Vector 3. right instead to make
+sure that it's turned correctly that's
+kind of how it orients itself let's see
+and now it's actually using the normal
+and of course this looks plenty kinds of
+stupid so in order to make this look a
+little better let's quickly make a
+particle system so let's go under object
+particle system uh focus on it in the
+scene here and we'll make some Sparky
+looking things can maybe put it over
+here and uh first off we'll set lubing
+okay we'll set the direction to one so
+we can see how this uh looks every uh
+every second and then down here we'll
+set the rate to zero but instead add a
+burst you can see what that does and it
+will Loop and first once again uh every
+1 second and uh the amount of particles
+I think 30 is going to be a fine
+starting point here I of course want to
+bring down the lifetime to
+about maybe um 0.5 seconds I think
+that's okay maybe that's even too long
+0.4 uh we'll make it go out quite a bit
+faster
+so 10 looks pretty okay uh but we want
+to uh vary the speed so let's make that
+a random between two constants and we'll
+make that between two and
+10 that looks much better and the start
+lifetime should definitely be brought
+down here and also I'll just turn this
+particle system sideways so that we can
+see what will happen if we turn on some
+gravity so we'll add a gravity modifier
+let's try one I kind of like that effect
+uh then what we can also do is make it
+change its color over
+Lifetime and we'll start out by making
+it fade on the
+alpha fade out like that also we'll make
+it fade in just very very
+quickly yeah like that and uh then we
+can make the color
+maybe uh make it kind of actually I want
+to add some additive particles instead
+of these uh default ones so let's drag
+in our add additive material oops that
+doesn't work with that so let's make
+another one we have the particle glow we
+could use that one let's try it see how
+it
+looks it's being
+annoying so let's drag in the particle
+glow
+here yeah I actually like that quite a
+bit and then we can change the color in
+here so we'll do something orangey
+we'll do very orange in the beginning
+and then Fade to White I think that
+looks fairly decent this is not going to
+be perfect you should really mess around
+with this a lot more than than I'm doing
+here uh but I just want to get something
+that is all right at least then when it
+comes to the shape I want this uh to
+emit um from basically one
+point very small angle uh or very very
+small radius I should say maybe we could
+change it to a different uh shape I
+think we're going to do a
+hemisphere that kind of looks a lot more
+like it's emitting from this single
+point then just out in a random
+Direction and I think we can add a bit
+more gravity uh so let's do
+1.5 it's starting to look like something
+then we can change the size of the
+particles to be random between two con
+con
+ANS between 0 and
+one and um maybe we bump down the speed
+a
+bit again yeah that's better and I think
+0 and 0.5 is maybe better yeah
+definitely is then we can also vary the
+lifetime to be random between two
+constants and now we are we are starting
+to get something that looks pretty damn
+cool so so I'm just going to keep that
+for now at least and uh we'll try and
+see if uh that's
+working uh so let's rename this
+to uh impact particles or hit particles
+whatever you want and uh let's drag it
+under the
+prefabs let's delete it from the scene
+let's select our pistol drag it under
+the hit
+prefab and uh let's try
+so you can kind of see what that does
+and I think it looks really really
+awesome actually uh however you will see
+that it's it's currently looping so
+let's just select
+it down here and make sure to turn off
+Loop so let's try this again let's
+actually do that in full screen because
+I think we have something that we can be
+pretty proud of
+now and yeah that's indeed working and I
+think it looks really really
+awesome great and uh just to make sure
+that they are facing correctly not that
+it really matters if it looks great um
+but if we just click on the platform
+here click on the impact particles uh
+and then select the tool you can see
+that they are pointing upwards so that's
+working uh like it should and also
+inside of our weapon code uh it's a good
+idea for us to uh delete these after a
+little while so what we can do is you
+can of course delete make them Auto
+delete in the particle system but I like
+to have control over that so we simply
+going to collect them I call these uh
+hit
+particle and we're going to cast it as a
+transform
+transform and then we will
+destroy hit particle Dot game object in
+about a
+second awesome so now when we
+play we should see them disappearing
+from the hierarchy when they're done
+playing and indeed they do so now we
+have tied our shooting mechanics
+together and it really gives this
+awesome feel when you hit something next
+up is uh some particles when we destroy
+stuff um and uh we kind of need to make
+this game actually into a game because
+currently it's very much only for
+testing so there's plenty of stuff to
+do yeah that was pretty much it for
+today's video that was quite a long one
+I hope you enjoyed it and I'll see you
+in the next one

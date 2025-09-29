@@ -1,0 +1,357 @@
+hi everyone welcome to episode 6 so our
+task today is getting enemy attacks
+working so uh basic idea is that when
+our enemy comes within a certain
+distance of the player the enemy is
+going to turn red and it's going to
+perform a lunge so let us go into the
+enemy script and I'm going to create a
+new float call something like the attack
+distance
+threshold and I'll maybe set this equal
+to 1.5 and then on our update method we
+want to see if the distance from the
+enemy to the Target is less than the
+distance threshold so uh one way we
+could get the distance is using the
+vector 3. distance method of course and
+just pass in the two positions but one
+thing to always be aware of uh with
+distances is that it's having to use the
+square root operation uh which is sort
+of fairly expensive so when we don't
+need to know the actual distance but
+we're just comparing two distances we
+can uh we can take those distances in
+their squared form and avoid the square
+root operation
+so let's say float Square distance uh to
+Target perhaps is equal to and we can
+get our targets position and subtract
+our own position from it and then we can
+get the square magnitude of that Vector
+in other words the distance squared uh
+to the Target and then we can say if the
+square distance to Target is less than
+and then we want to square our attack
+distance threshold so we can say math F
+do power
+of uh attack distance
+threshold to the power two
+okay so if that's the case then uh we we
+probably don't want to attack every
+frame that that's the case we should
+have some sort of timer uh between the
+attacks so we can say float time between
+attacks and maybe set that equal to like
+second and then we can have a float for
+our next available attack
+time so you can say if uh if we're close
+enough um but we only need to check if
+we're close enough if uh if we can if if
+we're sort of within our next attack
+time so we can say if time. time is uh
+greater than next attack time then we'll
+check our distances okay so if then the
+distance is close enough to attack we
+can set our next attack time equal to
+the current
+time plus the time between attacks all
+right and we're going to want to start
+our attack co- routine so uh let me just
+copy this over
+here ion
+numerator attack
+and inside here we'll call start co-
+routine
+attack okay so now inside of the attack
+Co routine we want to animate our lunge
+so we're going to need to store our
+starting position and a sort of Target
+position and then uh we're going to go
+from our starting position to our Target
+position and then back to our starting
+position to sort of make it look as if
+we're leaping at the player so let's uh
+let's start a vector 3 for original
+position and this is just equal to our
+current
+position and then Vector 3 can call this
+the attack
+position and for now we'll just set that
+equal to our targets position so we'll
+literally leap right on top of our
+player um
+then uh let's uh we we want a a float to
+determine how far into this sort of uh
+lunge animation we are so we can call
+this our um we can just call this
+percent so this is going to be a value
+from 0 to 1 and uh then we can just have
+a while loop we can say while the
+percent is less than or equal to one
+then we'll animate our lunge and uh
+since this is a co- routine of course we
+want to say yield return null to just uh
+skip a frame between each uh step in the
+while loop
+so what we essentially want um is for
+for the percentage to be increasing by
+time. Delta time multiplied by some
+variable attack speed which we can set
+over here float attack speed or maybe
+set that equal to three so uh obviously
+the the higher that is the faster our
+attack animation is going to be so now
+we've got this this percentage going
+from 0 to one but um since we want to
+start at the original position go to the
+attack position and then go back to the
+original position what we really need is
+a value that goes from zero to one and
+then back to zero again so uh we could
+use a uh an equation for a parabola to
+do this something like y = x^2 + x all
+multiplied by four so we can call this
+our maybe our interpolation value so
+this will be equal to um percent is our
+X so we want to say negative percent
+squar so negative can maybe just say
+percent time percent
+um plus
+percentage all multiplied by
+four okay I think instead of doing
+percent multiplied by percentage is
+maybe a little bit clearer if I do um
+math F do power of percent to the power
+two okay so that's our interpolation
+value um we can now say that our
+transforms position is equal to and
+we're going to use Vector 3. lurp to go
+from the original position to the uh to
+the attack
+position and we'll pass in
+interpolation as our value so when
+interpolation is zero we'll be at the
+original position when it's one we'll be
+at the attack position and when it goes
+back to zero again we'll be back at our
+original position so that's great R um
+now of course while we're attacking uh
+we don't want the the path finding to
+continue moving towards the player CU
+that's going to interfere with this
+little little uh animation we've set up
+here so uh we can start off over here by
+saying Pathfinder do enabled equals
+false
+and once we' finished attacking we can
+reenable our Pathfinder by saying
+enabled equals true but
+um one thing we might be worried about
+is that the Pathfinder will call set
+destination at some point during the
+attack and it's going to find that
+pathfind is disabled and it's going to
+return an error so what would really
+like to do is store the current state of
+the enemy so that if it's attacking then
+it doesn't bother trying to set the path
+so a nice way to do this is with enums
+we can make a public enum called
+state with a capital
+S open uh open curly brackets and we'll
+list our states here so either our enemy
+could be doing nothing in which case
+it's idle or it could be chasing the
+player or it could be in the process of
+attacking the player those are the three
+the three distinct states that it could
+be in and then we can make a state
+variable called our current state and in
+the start method let's say that um the
+default state is
+current state equals State not string
+state DOT chasing so by default it's
+chasing and we're only going to update
+the
+path if the current state is in fact
+equal to
+chasing okay otherwise we don't
+bother now when we attack we can say
+during the attack the current state is
+equal to state. attacking so the update
+path won't run and and when we're
+finished the current state will go back
+to state.
+chasing okay let's see how this uh how
+this is looking I'm going to just move
+my player out of the spawn position so
+that we can see more clearly and I'm
+going to go into my spawner and just
+change the enemy count down to one so we
+can just focus on one enemy at a time
+let's press play comes towards us and it
+performs a nice little lunge uh the the
+first one looks really good but now it's
+sort of well it's it's gone inside of us
+so it's a little bit difficult to see
+what's going on um so so what we'd want
+if I just quickly uh comment out this
+start attack Co routin over here
+um we don't we don't want the animated R
+be pathfinding to our exact position we
+rather wanted to pathfind to a position
+just outside of our Collision radius so
+uh in order to find such a position
+we're going to need to know the
+Collision radius of the player as well
+as the Collision radius of the enemy so
+let's create two floats over here float
+we can call it my Collision
+radius uh referring of course to the
+enemy itself and then float for the
+Target Collision
+radius okay and we can set those in the
+start method can say my Collision radius
+is equal to and we'll get our own
+capsule collider component get the
+radius value from that and Target
+Collision radius is of course equal to
+the same thing on the target so target.
+get component uh capsule collider do
+radius and then when we're updating the
+path instead of setting our Target
+position equal to the actual targets
+position um we want to set it equal to
+Target position minus the
+direction uh sort of between the the
+enemy and the target multiplied by uh
+the the radius of the two uh Collision
+bounds
+so first thing to do is to get the
+direction to the Target and that's
+simple enough we can always do that by
+saying Target or position minus our own
+position and normalize that
+Vector okay um um so now we've got the
+direction to the Target we can say that
+the target position is equal to I'll
+write the target's position minus the
+direction to the Target and we want to
+multiply that by my Collision radius
+plus the targets Collision
+radius okay let's see how that's looking
+so remember attacks are still disabled I
+commented that code out but you can see
+it's stopping
+just before it gets to us um so that's
+that's much nicer
+um okay
+um for our lunge to to work of course
+well not to work but to sort of look uh
+nice it it it needs to start a little
+bit away from the player so it's got
+some some space to do the lunge in so
+I'm actually going to make it stop not
+just outside the bounds but I'm also
+going to add
+the attack distance threshold divided by
+two to that okay so now if we play the
+game the enemy should be stopping a
+little distance away from the player but
+um what I'd like to do is at at the
+moment we're we're taking the attack
+threshold distance as being measured
+from the center of the enemy to the
+center of the player um I'd rather
+measure it as the distance between the
+edge of the player and the edge of the
+enemy um in which case we'll uh we'll
+make it we'll make the value a lot
+smaller say
+.5 and uh when we're comparing the
+distances over here um we've got the
+square distance to Target which is
+obviously from the center of the target
+to the center of the uh of the enemy um
+so we're going to have to say all right
+the attack threshold distance is from
+the edge of the two colliders so in
+order to get it from the center of the
+two colliders we're going to have to add
+the radius of both the colliders onto it
+so we'll add Michel radius plus the
+target Collision radius and let me
+reenable the attacks and let's see if
+this is all working
+nicely okay so that looks quite nice um
+I think it would be better if the enemy
+didn't lunge all the way inside of the
+player though that looks weird um it can
+maybe just sort of lunge a tiny bit
+inside so it sort of looks like it's
+taking a bite out of the player um so
+let's go back to the enemy script and if
+we go down to the update path uh co-
+routine we can maybe just steal these
+two lines of here we're going to use
+that inside of our attack Co routine for
+figuring out the attack position so um
+we can uh let's rename Target position
+to attack position and just delete this
+this variable over here um so we can say
+that our attack position is equal to our
+Target position and then we're
+subtracting direction to Target
+multiplied by all of this um if we
+remove this bit over here about the
+attack distance threshold now the attack
+should be uh no longer intersecting with
+the with the player at all let's see if
+that's the case so it just sort of um
+lunges to the edge of the collider which
+is which is nice but it doesn't have the
+same sort of sense of impact as it did
+before when it was actually going inside
+of the inside of the player so let's
+maybe uh let's maybe remove the target
+Collision radius so
+uh so it should go sort of yeah like
+just a little bit inside that looks
+quite nice Okay um the last thing we
+want to do is to just get the enemy to
+turn red as it's attacking so we're
+going to need to get the material of the
+enemy
+um we can store that over here perhaps
+material um we can call this the skin
+material and uh over here we can
+say um skin oops skin material is equal
+to get component renderer
+do material all right and we'll of
+course want to return to our original
+color after we finished attacking so
+let's store um store over here
+color original
+color and we can set that original color
+equals skin material do
+color and when we attack at the top we
+can say um skin material. color is equal
+to color. red and at the end we just
+return skin material. color now equals
+uh now equals our oops our original
+color
+okay let's have a look at
+that okay that looks pretty cool um just
+going to who I'm going to kill this
+enemy okay so now we got a whole bunch
+of them all attacking us very
+aggressive yeah so I think that's
+looking pretty good um in the next
+episode we're probably going to want to
+make some minor improvements to our
+enemy class but after that we'll start
+on the exciting topic of generating
+random levels so uh yeah until then
+thanks for watching cheers

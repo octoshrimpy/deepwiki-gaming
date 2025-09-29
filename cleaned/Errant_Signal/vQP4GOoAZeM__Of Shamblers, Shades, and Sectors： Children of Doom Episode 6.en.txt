@@ -1,0 +1,1278 @@
+so when i started this series i
+mentioned how it was based loosely off
+of the format of series like age of
+heroes over at the av
+club and one of the pieces that always
+stood out to me in that series which
+looks back at the most important
+superhero film of every year
+was the year for 2008. that was the year
+that two pivotal superhero films came
+out
+the dark knight and iron man do you give
+the nod to iron man
+the first in what would eventually
+become one of the biggest franchises in
+the world
+or do you give it to the dark knight a
+film that dominated the cultural
+conversation and was
+almost certainly a better movie overall
+and in 1996 i feel like we have a
+similar situation for
+this show that year both quake and duke
+nukem 3d released
+the former is a hugely influential title
+from a technical perspective
+made by the very people that popularized
+the whole genre
+and the latter was a game that finally
+figured out how to convey character in
+first person
+while also grounding a genre that until
+this point felt very abstract
+both are games that cast very long
+shadows but in very different ways
+which one should get the nod for 1996
+well i already did a whole video on
+quake and while the video is a little
+old and cringy at this point i largely
+stand by what i said there
+especially with regards to the game
+being more about tone than anything else
+quake remains a phenomenal tone piece
+it's all gothic castles and industrial
+machinery crumbling temples to ancient
+gods under grey purple skies
+fetid and flooded caverns thick with the
+stench of the dead
+and blue stone spires overlooking worlds
+named things like
+the palace of hate and the grizzly
+grotto
+and gloom keep the 9 inch nail
+soundtrack lays out a disquieting
+soundscape that matches the visuals
+with chilling whispers heavy breathing
+and theremin-like whimpers mixed in with
+mechanical beeps or percussive thumps
+uh
+but even without the music the game's
+sound design by trent rezner just has
+this
+character to it sharp and metallic and
+pained
+huh
+quake is angsty and angry and sad all at
+once
+and as i've said before it is very much
+the teenager emotional experience
+as an fps title it's a great title to go
+and play to just
+feel those feelings in a game that both
+feels them back and tries to give you a
+little catharsis on the way
+and in addition to being a great game to
+vibe to it's hard to deny quake's
+importance
+at least in terms of how it laid the
+groundwork for the next decade or more
+of video games on the personal computer
+it wasn't just the latest id game but in
+some sense a bunch of technological
+experiments conducted by id's engineers
+to figure out the best way to design and
+render their games going forward
+for example while the original release
+of quake was a strictly software
+rendered affair
+the release of gel quake configured the
+engine to use opengl's libraries and
+thus made quake the first id game
+to support hardware-based rendering and
+unlike doom's peer-to-peer multiplayer
+quake had switched over to a client
+server design this was actually meant to
+mostly improve latency at lan parties or
+on school and office networks
+because that's where doom multiplayer
+had found a lot of its success
+but it was actually so popular with the
+broader internet that it eventually
+released quake world quake world was a
+multiplayer-only version of quake that
+attempted to improve
+internet-based multiplayer by
+introducing concepts like client-side
+prediction of what the state of the game
+would be
+even if it hadn't received a packet
+describing the state of the game from
+the server for a few hundred
+milliseconds
+this made plain quake multiplayer and
+your home dial up connection pretty
+feasible
+you may have 500 or so milliseconds of
+latency
+but it wasn't a stuttering mess of
+teleporting around most of the time
+suddenly it was no longer just college
+campuses on t1 lines and board office
+workers that could play multiplayer
+first person games
+but anyone with a dial up account and
+that's really huge
+and because of id's continued support of
+the mod community combined with the
+popular and fluid multiplayer
+we got capture the flag and team
+fortress mods the former of which would
+become a first person staple for years
+to come
+and the latter of which would break off
+into a huge franchise in its own right
+and the engine would not only be an
+ancestor to future id-tech revisions and
+the games that it powered
+but also half-life's gold source engine
+which would eventually become source
+there's probably almost no trace of it
+left now but this is the great
+granddaddy of a lot of game tech
+all of this adds up to quake being this
+really seminal work a shooter with a
+rockstar soundtrack and a killer vibe
+a game that established so much of how
+this genre was going to play out for the
+next decade or more
+but it's also a bit
+basic while it represented the
+solidifying of the id tech that would
+drive a ton of games over the coming
+years
+the game itself is kind of just okay
+let's put it this way there's a reason
+just about every official doom release
+short of the mobile rpg games has been
+ported to switch
+but not a single quake game has been
+ported to switch there's also a reason
+we haven't really seen a quake reboot in
+the way we've seen a doom reboot
+it's a massively important game and it's
+an insanely good game to just
+feel angsty in but it's also kind of a
+salvage title
+that had a torture development and bears
+those scars
+the idea for quake or at least what
+quake was originally supposed to be
+was kicking around at the id offices as
+early as the commander keem days
+it was going to be a title inspired by
+id software's d d sessions
+where you would play as quake the
+warrior who wields the hammer of
+thunderbolts
+capable of destroying whole buildings in
+a single swing
+basically mjolnir it was planned to be a
+grand action role-playing game
+where there were npcs that weren't just
+enemy combatants and you had a
+relationship with a parasitic creature
+known as the hellgate cube
+quoting an enthusiastic john romero
+hyping up the project while doom 2 was
+still in development quote you're going
+to have this trans-dimensional artifact
+the hell gate cube
+a cube that orbits your head and it will
+just do things it'll have its
+personality and its own programming to
+where you feel like it's a different
+entity
+it'll attack people if you're good to it
+if you're whacking on someone and taking
+damage off someone then the cube feeds
+off of pain basically in a certain
+distance around it so the more pain you
+do the happier the cube is so it will
+start doing things for you it'll heal
+you when you get screwed up or it'll
+teleport you somewhere else
+and if you don't fight for a long time
+it'll start damaging you or it would
+take off and maybe it'll come back one
+day
+and yeah the idea of an entity that
+spins around your head and
+feasts upon the pain you cause enemies
+forcing you to engage in constant combat
+is
+silly and sophomoric but it was also
+very different from what id had done in
+the past
+they really were shooting for this grand
+role-playing game where
+things weren't just targets or at least
+not everything was a target
+but the project dragged on for months
+with supposedly little to show from the
+design team
+as they waited for the engine to
+solidify remember this is a software
+house that just a few years prior
+was producing upwards of 10 titles a
+year now they had slowed to not
+producing a new title in a year and a
+half
+by today's standards that's nothing even
+a lot of indie titles take three or more
+years to come to fruition
+but for the id team in the mid-90s it
+felt like an irresponsible amount of
+time
+pressure began to mount internally and
+eventually the decision was made to
+abandon the ambitious role-playing game
+that could come later when the
+technology was settled for now it was
+important to just
+ship something and i think this decision
+is a critical one in the history of id
+software
+it was the moment they stopped being a
+game development house and shifted over
+to becoming a technology house that
+produced only high energy game feel
+driven shooters designed to highlight
+the engine's strengths and that treated
+story the way that carmack had always
+suggested they do
+like a porno did there to serve the
+action and nothing more
+quake was by no means the end of its
+software they would continue to produce
+massively popular shooters up through
+well now
+really but it was kind of the point at
+which this company run by a few young
+guys
+fate had thrown together to make
+whatever interested them turned into
+something else
+quake wasn't a bold step forward for id
+but a retreat to the safe and the known
+and in the game of quake this pivot is
+obvious
+the asset teams had been hard at work on
+a medieval melee title
+and were now being asked to make a cyber
+space marines game as they transitioned
+back towards something like doom
+this resulted in a confused game that
+mixed knights and armor with cyber
+troopers
+love crafty and floaty things with
+attacking rottweilers
+and cement military bases with
+cobblestone chapels
+the dialogue at the end of each episode
+limply attempts to paper over all of
+this and provide some modest context for
+the carnage
+and it feels like what it probably is
+overwritten dungeon master narration
+for example the chad viscera of diabolic
+horrors bubble
+viscously as you seize the rune of hell
+magic
+its heat scorches your hand and its
+terrible secrets blight your mind
+gathering the shreds of your courage you
+shake the devil's shackles from your
+soul
+and become ever more hard and determined
+to destroy the hideous creatures
+whose mere existence threatens the souls
+and psyches of all the population
+of earth it feels very dungeon master
+telling their group how to feel about
+what just happened and not
+very here is some plot
+and the selection of weapons has even
+less breadth and playfulness than doom
+it amounted to a shotgun bigger shotgun
+nail gun bigger nail gun bouncy rockets
+straight rockets and a lightning gun
+which is the only one that feels playful
+and more than perfunctory with its high
+damage
+ridiculous ammo burn and discharge this
+in water and everyone dies gimmick
+however the game does a good job of
+hiding how basic its arsenal is by
+making the way you have to engage with
+its enemies
+varied players need to trick ogres into
+long melee animations that leave them
+vulnerable to attack
+strafe in order to avoid the lunge of a
+fiend use rockets and grenades to jib
+zombies so that they can't come back
+from the dead
+keep their distance from bouncing spawns
+and use cover where possible to avoid
+shamblers
+the game plays well it's just basic
+because it was paired down from a
+different grander vision that
+we'll never know and is it right to list
+quake as the first person title of 1996
+for what are
+mostly technical achievements that
+others would build on especially when
+its game design is rooted in its
+developers intentionally retreading the
+safe and the known
+what about a game that has very little
+in the way of technical achievements
+but had lasting design contributions
+that did new things
+even if they were rough or literally
+crude
+enter duke nukem 3d
+it is in a lot of ways the opposite of
+quake it ran on a version of ken
+silverman's build engine which still
+used sectors and sprites as opposed to
+quake's much touted full 3d
+and it didn't support the
+forward-looking multiplayer technology
+that quake did
+relying on services like the total
+entertainment network to serve as its
+primary means of playing over the
+internet that's not to say
+duke matches didn't get played but they
+were more stable of office and college
+networks like doom before it
+not really something that broke out to
+the internet at large because that
+required
+a paid service and where quake's
+mechanic design felt intentional
+if utilitarian duke nukem 3d's combat
+felt far more slapdash
+most of the enemies use hitscan weapons
+so defensive play isn't really an option
+you're going to be taking damage so the
+game is more about taking out enemies as
+fast as possible to minimize that damage
+while still saving your most powerful
+ammunition for the heavy hitters
+it's more of a resource juggling game
+that pits health items
+ammo and how much you're willing to
+cheese and save scum all against one
+another
+which is a lot more loose and sloppy
+than quake's focus on using movement
+aim and weapon selection to counter each
+particular enemy style
+duke nukem 3d's emphasis wasn't really
+on the combat system
+so much as its bizarre weapons ian
+danskin over at innuendo studios did a
+great video on this 90s approach to
+weapon design
+that he called the arsenal and i think
+that's a fitting name
+and while the idea of the arsenal itself
+arguably started with doom
+duke nukem 3d was the game that really
+emphasized the need for there to be
+absurd novel weapons in your first
+person game
+there was a freeze thrower that encased
+enemies in ice and let you have a
+terminator 2 moment whenever you wanted
+to feel like a badass and
+really punctuate an action scene
+there's the devastator a rapid fire
+rocket launcher that isn't all that
+interesting to use but
+does do hilarious levels of damage there
+are laser trip mines and pipe bombs for
+setting traps
+and the pipe bombs could be rolled into
+otherwise inaccessible areas
+there's even a mad scientist style
+shrink ray that makes your enemies doll
+sized so that you can just step on them
+to finish them off
+and in addition to weapons there was an
+inventory of gadgets jet packs to
+explore otherwise
+impossible to get to areas and night
+vision goggles that paint the world
+bright green and steroids that make you
+run
+super fast for some reason they're all
+cheesy and most feel included because
+they're cool on paper more than the game
+having any actual use for them
+but they're fun to use where quake's
+weapons felt rigid and elementary
+if quake loves its monsters and designs
+around how you're supposed to interact
+with them
+duke nukem 3d loves its toys and designs
+around
+how neat it would be to use them in
+absurd situations but i think the most
+important difference between the two
+games was that where quake embraced
+abstraction to sell its seething
+melancholy mood
+duke nukem 3d adhered to an almost
+slavish literalism
+more than any other title i've covered
+in this series to date duke nukem 3d
+captured spaces that felt like you could
+visit them
+it takes place on street corners and in
+movie theaters and bars and bank vaults
+and canyons
+even the game's second episode which
+takes place almost exclusively on space
+stations
+takes time to build out crew quarters
+and airlocks and control rooms and
+bathrooms
+so that when you reach the green slimy
+alien ships they
+are totally abstract and it feels alien
+duke nukem's world wasn't one of
+evocative iconography trying to elicit
+an emotional response
+but one of concrete and glass bathroom
+stalls and office cubicles
+it was if not our world of our world in
+a way that quake goes out of its way to
+fundamentally reject
+and it's not just the
+pseudo-post-apocalyptic la setting and
+the furniture
+the game simulated tiny little nonsense
+interactions that other games
+wouldn't bother to like it's not just
+the bathrooms existed
+although existing was a big deal it's
+that they had stalls whose doors would
+open
+and the toilets could be flushed and
+even used
+much better and they could be broken
+and you could drink the water that
+poured out for health
+occasionally you would encounter enemies
+using the facilities rooms have light
+switches that functioned as you'd expect
+and often enough those light sources
+could be broken the sector-based
+lighting even let level designers fake
+shadows and use dramatic lighting in
+really effective ways that programmatic
+lighting was
+years away from emulating the game had
+functional mirrors a rarity to this day
+due to the performance cost and while it
+wasn't procedural and only happened in
+areas the level designer deemed it
+appropriate
+walls could be shot out in a way that
+made environments feel malleable
+and even interconnected when you could
+open up new pathways with explosions
+heck in the second level of the first
+episode you demolish an entire building
+bullets left bullet holes glass could be
+shattered pool balls could be knocked
+around
+blood splurted onto walls monitors and
+televisions could be shot out
+and walking through liquid would leave
+little footprints behind you
+and i'm struggling to put into words
+what this felt like to experience at the
+time
+i know it doesn't seem like much now the
+blocky furniture and low resolution
+textures don't impart as much of a sense
+of a real lived in place as
+say the latest resident evil
+but you have to understand that in 1996
+most first-person spaces
+were still incredibly abstract whether
+it was marathon spaceship corridors
+or descents tunnel systems or dooms
+techno-demonic hellscapes
+they rarely felt like the places they
+were meant to be if they were meant to
+be real places
+at all most were just spaces to
+facilitate gameplay mechanics duke nukem
+3d
+on the other hand set its shooter in the
+real the banal
+the relatable and the horizons of what a
+first person game could be about
+and where they could be set were
+expanded when it arrived
+i would caution however against reading
+too much into the decision to set the
+game in this grounded reality
+it is probably a result of the game's
+inspirations like doom before it
+duke nukem 3d is in a lot of ways a
+compilation of the interests of its
+developers
+but where doom melted all of its sources
+down and emerged as its own unique alloy
+duke nukem 3d just kind of wears its
+influences on its sleeve
+there are a few games like doom that get
+name dropped
+that's one doomed space marine
+but mostly it's pulling from r-rated
+80's action movies
+it's shooting to be robocop or they live
+or die hard or commando
+but more than anything it ends up giving
+off the same energy that emanates from
+the sort of vhs trash you'd see on best
+of the worst
+full of blood and boobies and swearing
+all set in a grimy version of los
+angeles where so many of them were shot
+it's not grounded because the developers
+had any real interest in day-to-day
+human life
+it's grounded because it was mimicking
+movies set in hollywood's backyard where
+it was cheapest for them to film them
+glass and other items were breakable
+because it looks cool when it happens in
+an explosion or in a gunfight
+toilets were usable because it was funny
+this is also a game where the raptor
+enemies can literally just throw feces
+at you
+so that's just its sense of humor and a
+lot of these interactions are only there
+because the game's low fidelity made it
+cheap and quick to add
+this trend of every little object being
+interactable in really shallow ways
+would continue through
+maybe 1998 with half-life and sin and
+after that would fade as even simple
+things like animating a toilet flushing
+would become days long animation
+particle and fully projects
+my god what are you doing nowadays if
+you're going to be simulating the
+minutia of day-to-day life
+you're doing it intentionally in games
+like gone home or the opening of soma
+titles that want to draw focus on the
+mundane for one reason or another
+not because toilets are funny and it was
+cheap to do the gag
+these 80s movie influences are also what
+led to duke nukem's character which
+i suppose we should address at least a
+bit both because he's a controversial
+figure and because it was one of the
+lasting contributions the game made to
+other first-person titles so
+duke nukem was always a bit of a comedic
+character but in his first three games
+he appears very differently
+in the original duke nukem he's
+basically just a muscle head with the
+comedy drawing from the broad superhero
+absurdism inherent in an action man
+named duke nukem
+fighting an enemy named dr proton in
+duke nukem 2 the entire game is a lot
+more outlandish and blatantly comedic
+he is abducted on live tv while
+shirtless and promoting his book
+why i'm so great after being tossed in a
+cell
+he escapes with his secret explodo molar
+that the stupid aliens forgot to check
+his mouth for
+the joke here isn't that the plot of the
+game is self-serious video game nonsense
+it's that duke nukem is sort of a
+self-absorbed ass
+it's also the only one of the three
+games that tom hall is credited on
+and while his credit on duke nukem 2 was
+just creative stuff
+i can't help but sense his fingerprints
+all over this intro and i kind of love
+it
+and then we have duke nukem 3d duke's
+comedic self-absorption is still kinda
+there but it's toned way down
+he just occasionally utters damn i'm
+good to himself
+and compliments himself on how
+attractive he is in the mirror damn
+i'm looking good but more than the
+previous two games
+duke 3d explicitly makes him an amalgam
+of archetypical 80s action heroes
+the tall white muscle-bound ubermensch
+who has never met a problem he can't
+solve with a firearm and a snappy
+one-liner he is the personalities of
+john mclean
+snake pliskin john nada and above all
+ash williams all rolled into the body of
+a schwarzenegger or stallone or lundgren
+and it's not even hidden
+his catchphrases are all just lifted
+from the movies that inspired him
+groovy who wants some
+who wants some come get some
+come get some hail to the king baby hail
+to the king
+baby i have come here to chew bubble gum
+and kick ass and i'm all out above them
+it's time to kick ass and chew bubble
+gum and i'm all out of gum
+this leaves duke without much of a
+character he's
+just a pile of stolen catchphrases in a
+muscle suit saying
+damn i'm cool so do you guys like sam
+raimi movies and it's the very fact that
+there's nothing to him
+other than being the protagonist of this
+game that i think lets him be the
+lightning rod for what should be the
+excesses of the developers
+rather than the character like don't get
+me wrong
+duke definitely has strong guy at the
+office who talks a little too often
+and a little too loudly about going to
+strip clubs every weekend
+energy but the same 80s vhs
+junk influence that led to spouting
+one-liners and believable environments
+is also what led to the game's
+inescapable sexism
+the film referenced throughout the game
+from the very first level is
+attack of the bleached blonde biker
+bimbos there are
+naked women in cheesecake poses tied up
+by the aliens
+all throughout the game and that's not
+great to begin with but then to have
+them whimper
+kill me because the devs thought aliens
+was a cool movie
+but then give you no way to save them
+other than
+yeah killing them is really messed up
+this is a game where you have more
+varied interactions with toilets
+than any woman you meet shake it baby
+shake it baby shake it baby
+and while duke is the hero of this
+sexist universe i feel like just saying
+well duke nukem is kind of a sexist dude
+sidesteps the fact that decisions were
+made in the design of this game and its
+universe
+that go beyond duke nukem himself
+calling women babes and chicks
+it is endemic to the whole game from the
+level design to the system's design to
+the writing of duke nukem himself
+but regardless of how you feel about
+duke nukem the character his presence in
+duke nukem 3d marked the arrival of the
+first person protagonist in a way we
+didn't have before
+a fully voiced presence that dynamically
+responds to the events of the game world
+movie to be clear voice acting in games
+even first person games predates duke
+nukem 3d
+it's just that this is the first time
+such techniques had been applied to what
+at the time would have been called a
+doom clone rather than an adventure
+title or something else with slower
+mechanics
+and much like its representational
+environments it opened up major
+storytelling possibilities whether
+duke nukem 3d used it for that purpose
+or not damn
+that's the second time
+it acclimated people to the idea of
+hearing a voice from a character you
+couldn't see on screen
+because you were seeing out of their
+eyes
+it convinced developers that you could
+have in-game dialogue responding to game
+events
+without it looping so much as to be
+grading and it was so effective at
+delivering character beats it's almost
+exclusively how duke nukem built his
+whole persona
+in the short term this technique would
+mostly be used to promote over-the-top
+offensive characters low wang in the
+incredibly racist shadow warrior
+and leonard in zaitrix's redneck rampage
+for example
+you screw with the bull you get the horn
+but in time it would become a standard
+way of doing character work exposition
+and even forwarding plot
+in game so of the two quake and duke
+nukem 3d
+which one deserves the title of the most
+important game of 1996
+i think it largely comes down to context
+and what you mean by important
+for posterity the answer is probably
+quake
+it had a direct impact on so many titles
+began popularizing online multiplayer
+and holds up on replays to this day it
+resulted in john romero leaving the
+company and cemented id as a
+first-person shooter factory that
+focused on technology rather than
+stories or design
+it is a hugely important pivotal game
+for pretty much the whole genre
+and hey bonus it wasn't incredibly
+degrading to women so
+there's that but for me personally
+well i remember spending the entire
+summer of 1997 editing duke nukem 3d and
+quake levels
+on my family computer with friends and
+making quake levels always felt
+difficult
+inevitably we'd end up with a hole in
+the map so the whole thing would render
+fulbright
+and making anything of interest was hard
+when your only textures were
+skulls and rotting wood and cobblestone
+it mostly felt like we were working very
+hard to make purple brown geometry mush
+so we ended up spending most of our time
+working on duke nukem 3d levels
+we would stay up until 2 or three in the
+morning for weeks at a time
+working on a model of our school of our
+houses of the public library
+of theme parks we made up in our heads
+of cities we'd never been to but would
+like to explore
+the games sector-based engine made
+building geometry quick and painless
+and the texture sets allowed us to build
+up a classroom or house or library
+easily
+out of the box over some warm summer
+nights in front of the glow of a crt
+i fell in love with creating small 3d
+spaces that were to me
+whole new worlds yeah it was a shooter
+and therefore the content was inherently
+violent and looking back
+that kind of sucks but these days kids
+would do something similar in minecraft
+or roblox or other more kid-friendly
+environment
+we just didn't have those we were using
+the tools we had to express ourselves
+in this exciting new way our parents
+could never understand
+it led to a lifetime of fascination with
+games and in one way or another
+led to the show i don't think i really
+got what quake was trying to do
+until i was an adult and could approach
+it on its own abstract terms
+but duke nukem 3d gave me what i needed
+then in the moment of 1996.
+so while quake is probably the game that
+officially gets the nod for that year
+duke nukem 3d will always be the most
+important to me
+i ain't afraid of no quake elsewhere in
+there were lots of sequels to games
+we've already talked about on the show
+descent 2 launched just one year after
+the original hot on the heels of
+clearing the company's minds full of
+deadly robots
+you are assigned to clear other worse
+minds full of deadlier robots
+but this time you get a cute little
+guidebot to help you reduce the time
+spent staring at a map
+and figuring out where you need to go
+the guidebot can be a little obnoxious
+with its constant updates about where it
+is and what it's doing
+but it does definitely help to keep you
+in the game and away from the menus
+which helps the whole thing feel less
+stop and go descent 2 is mostly a
+refinement of what came before
+a faster paced more balanced version of
+descent that sands down some of the
+rougher edges
+my one real complaint is that i still
+prefer the original in-game escape
+sequence over the cgi movie they play at
+the end of every level now
+and this year marathon wrapped up with
+marathon infinity it's the culmination
+of three games worth of world building
+and even more than the previous titles
+feels almost like a visual novel with
+shooter interludes
+the art pieces at the start of each
+chapter feel like they're novel covers
+and the perpetual jostling between the
+various ais and alien races has all the
+fun of pulp sci-fi stories
+the level design and the plot are as
+labyrinthine as ever so in some ways
+it's the most hostile marathon to
+newcomers
+but it's also the one that feels like
+it's bungie's vision most fully realized
+a story that spans millennia across
+various warring factions
+each with their own motivations in which
+you play just one part
+if you're real into epic space operas
+and don't mind some serious jank and
+egregious first person platforming
+i can't recommend this whole trilogy
+highly enough and we also have final
+doom
+which is basically a standalone doom 2
+expansion made by modders that
+has sort of been written into the canon
+by nature of its official release
+consisting of 64 levels split across two
+episodes the plutonia experiment and tnt
+evolution
+it's notable in part for being much much
+harder than doom 2
+proper a game made by hobbyist hardcore
+fans was designed for
+their skill level and it is indeed
+notoriously difficult
+think of it as super mario the lost
+levels but for doom
+it's also cool because this is a really
+early example of mods and user created
+content being turned into a commercial
+product
+way before say counter-strike or team
+fortress
+also in the world of doom there was chex
+quest
+for those here too young to remember
+checks the boring largely flavorless
+square cereal
+wanted to market itself to children so
+they paid a digital marketing firm to
+make one of those video games what's all
+popular with the kids
+and give it away for free on cd-roms in
+the cereal and what the marketing team
+delivered was
+more or less just doom re-skinned to be
+kid-friendly and promote little thatched
+grain squares
+it's fine it plays like an easier doom
+with very boring level design
+but people about my age have a lot of
+nostalgia for it because a full video
+game is a cool prize to have at the
+bottom of your cereal box
+and they don't even do that anymore do
+they oh god i'm old
+in retrospect though it's pretty boring
+and even at the time couldn't really
+hold my attention long enough to have me
+beat it
+more than anything it's interesting
+because it showed that first person
+games had gone from exceedingly niche
+and hard to build six years prior
+to coming free in your cereal by 1996.
+doom had popularized the genre to the
+point where it could be a mass marketing
+platform to extend your brand's reach
+and if ever there was a sign of
+commercial pop culture domination in
+america
+surely that's it i also wanted to give a
+shout out to the hexen expansion
+death kings of the dark citadel since i
+missed hexane in my 1995 video and it
+really probably deserved to be in there
+once again i have done raven dirty
+it does bring up a good point though as
+we move forward with the series i'm not
+going to be able to give a blurb to
+every fps game that comes out
+and this section at the end is going to
+have to start getting a little bit more
+curated
+including missing titles that might
+otherwise be big hits
+so keep in mind that these elsewhere
+sections aren't really meant to be
+comprehensive
+so much as a snapshot of what else was
+going on in the first person world at
+the time
+anyways hexson built on heretics doom
+but medieval trappings
+giving players a full class selection
+system and more of that gothic horror
+action vibe in a way that
+really did work it's more melee and
+puzzle focused than doom ever was
+and its success mixing rpg staples with
+first person combat
+can help one understand why id thought
+this was the time to bring their old
+vision of quake to life
+also of note to this episode is how its
+levels oscillate between places that
+feel
+kind of realish like the first level
+with the tomb in the bell tower
+and then back to more id style abstract
+corridors and temples
+and one of the classes also had a weapon
+where you could freeze and then shatter
+enemies much like duke nukem
+and i think it shows how much terminator
+2 really was the action movie touchstone
+until the matrix came along
+speaking of action horror we have realms
+of the haunting
+now 1996 isn't just a fun year for fps
+games
+it was also probably about the peak of
+sillywood
+and sillywood is its own video for
+another day but suffice it to say that
+with the advent of cd-roms
+developers felt obligated to fill up all
+700 megabytes of space they now had
+access to
+often with full motion video remember
+before cds games came on floppies that
+were 1.44 megs apiece
+so 700 megabytes felt like more space
+than anyone could ever realistically use
+this coincided with the rise of new
+media and digital studios
+and for a while there in the mid 90s
+everyone thought silicon valley was
+going to be the new hollywood
+long story short it wasn't but we didn't
+know that in 1996 when we were releasing
+games like the christopher lloyd vehicle
+toons truck
+or the john goodman missed parody pissed
+and so we get realms of the haunting
+which is
+basically just that bram stoker's
+dracula game from a few episodes back
+but
+good or as good as a game that mixes
+first-person shooting with traditional
+point-and-click adventures can be
+without becoming an immersive sim
+the action is serviceable and the fmv
+adventure game bits are
+fine and it's got a nice spooky
+atmosphere sometimes
+what really holds this game back is that
+it does all of this passably but
+doesn't really excel at anything except
+making me love its mystery science
+theater grade cutscenes
+much like duke nukem the game's at its
+best when it's simulating the familiar
+it's creepy house bits hold up but too
+often it becomes flapping a sword at fmv
+bad guys and nonsense catacombs still if
+you ever wanted to get the peanut butter
+of a first person shooter in the
+chocolate of your fmv adventure game
+maybe it's worth a shot it's only like
+three dollars on steam
+and as long as we're talking about silly
+wood it would probably be worth
+mentioning looking glass's 1996 shooter
+terra nova strike force centauri it is
+broadly an attempt at infusing a mech
+warrior or x-wing game with a sense of
+being a
+boots-on-the-ground shooter like wing
+commander it has a bunch of fmv cut
+scenes in between its missions
+to establish its universe and push its
+story forward since
+like a lot of these other mission-based
+action games the in-game levels don't
+really facilitate storytelling
+and like realms of the haunting the
+cutscenes are really really
+corny fun great trick after the pirate
+prison he was a little uh
+so sfc fitted him with these probes he
+can move memories or thoughts from one
+person to another
+i'm just saying i would love to set up
+an alternate channel where i could just
+riff this game
+and like other space flight and mech
+sims the menus are all diegetic
+having you leave your quarters and walk
+around the base before taking on
+missions
+when you do you'll be given a mission
+briefing before being allowed to choose
+the loadout for yourself and your squad
+mates
+then you drop in execute your mission as
+you see fit and extracted the rendezvous
+point the game's open vistas are
+actually pretty striking when compared
+to other first-person games of this era
+and the real-time reflections in the
+lakes and rivers are particularly nice
+the game pulls in systems from
+mechwarrior like lasers and jump jets
+while also pulling in systems from space
+combat games like the ability to give
+orders to your squad in the heat of
+battle
+moving affirmative in some ways between
+the wide open levels
+the focus on tactics and the squad based
+combat this
+could be seen as something like a
+precursor to military sims like delta
+force or
+later arma at the end of the day it
+feels like a 90s sci-fi channel movie
+being told via a mechwarrior
+game running at two times speed but also
+that kind of sounds like it's a lot of
+people's specific kind of awesome
+it took me a few levels to warm up to it
+but it's kind of neat
+then there's strife this year's entry
+into the if this show were about
+immersive sims this is probably what i'd
+be covering category
+strife feels like it wants to be the
+modern shooter-focused version of an
+immersive sim
+even though that whole concept wouldn't
+really be solidified for over a decade
+with games like prey and square enix's
+deus ex titles
+you play as a nameless character who
+joins an underground resistance that is
+attempting to overthrow an evil cult
+that has taken over the world
+welcome to the last flicker of hope the
+game doesn't have linear levels that
+progress the story
+instead doing something like a hub world
+full of friendly npcs and shops with
+level transitions out to where the
+action happens
+and even then you start many of those
+levels with no hostile enemies letting
+you
+sneak around a bit and scope the place
+out
+sorry no i wouldn't really call it a
+stealth system per se but more of a you
+can choose to delay how long it takes
+for combat to start proper
+kind of thing the game has a 90s cartoon
+vibe to it between the hand-drawn
+portrait art of important characters
+and the over-the-top narration ah
+a surfacer in need of a favor down here
+you do a favor
+to get a favor and i need the town
+entrance
+that is our path to food opened and it's
+paced surprisingly well
+especially for a game with a more open
+approach to level design you encounter
+new enemies and story beats pretty
+regularly
+i will say that the female voice in your
+head blackbird
+probably should have been the
+protagonist of the game like there's a
+story reason she isn't and i don't want
+to spoil that
+but you're a nameless character who
+never speaks and yet she a person
+not even in the room with you provides
+running commentary duke nukem style from
+off screen somewhere
+oh yuck i don't even want to think about
+what you're stepping in
+if nothing else it really underscores
+how we hadn't figured out the voice
+acting thing just yet and how duke nukem
+really
+solidified some of that also in 1996
+there was alien trilogy released
+for dos the sega saturn and the
+playstation i chose to look at the psx
+version and i have to say
+i adore the lo-fi look it's got going on
+the short draw distance and black fog
+are almost certainly a limitation
+of the hardware but it creates this
+wonderfully oppressive mood
+the mood falls apart when the xenomorphs
+are actually on screen
+combat in this game is a twitchy actiony
+affair that really undercuts the tension
+of being hunted by these animals
+which wouldn't really be captured until
+alien isolation in 2014.
+still i dug the game's pixelated
+hadley's hope energy
+and it feels way more playable today
+than the aliens vs predator title from
+the jaguar a few years prior
+finally while it's not really a game of
+note per se i wanted to bring up
+epidemic
+first because it's a japanese
+first-person shooter coverage of this
+era of shooters gets dominated by a lot
+of american companies
+especially american companies in texas
+but it's important to realize
+that the first person perspective was
+being explored all over the world
+and in some ways epidemic is very
+japanese
+it is extremely story focused in a way
+that you simply did not see in american
+action-focused first-person titles of
+the time
+long before the ghigari virus i carried
+the great concern that one day
+mankind would be faced with its own
+extinction
+its story is mostly anime sci-fi
+nonsense in a world where people live in
+mega cities underground to protect
+themselves from a world they ruined
+above
+you play as a protagonist whose
+girlfriend is ill with an incurable
+virus
+and the only hope is a flower that grows
+on the surface to get it you'll need to
+pilot a giant mech against the security
+forces of the ai what controls this
+dystopia
+and save her and that's like part one
+of the entire sprawling plot and it's
+all told through delightful mid 90s fmv
+cgi cheese
+and i love it it's it's terrible and
+it's the greatest thing ever
+well look who the hell it is what do you
+know you're alive after all
+you too huh listen jim what's going on
+these days over instead of visa i need
+some information
+so you finally made up your mind to come
+back huh
+well no not exactly what's not exactly
+supposed to mean
+what are you talking about i also love
+how the game over screen almost feels
+like something out of tim and eric
+but the other reason i bring this game
+up is that it uses a few forms of auto
+aim
+that's not really new per se duke nukem
+and doom both had aim assists to help
+with the fact that keyboard input is
+insufficient for vertical aiming
+and a little finicky compared to a mouse
+but especially with just a d-pad
+using one input to turn and to aim just
+felt inefficient
+you either turned fast enough to make
+navigation easy but then aiming was
+really difficult
+or you turned slower in a way that made
+precise combat possible
+but made navigation a slog this game's
+auto aim feature was one of many
+attempts to try to counter that
+on consoles and continuing on with those
+two themes of epidemic
+next time we're going to talk about a
+title that was a not a first person
+shooter made in texas
+or even america and b also made an
+attempt to figure out how to get
+first-person controls to work on a
+console in an era before dual analog
+sticks
+next time we're taking a look at
+goldeneye 007
+oh
+you

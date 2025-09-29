@@ -1,0 +1,119 @@
+hey everyone my name is Artem V and I'm
+back with another list of 10 tips for
+godot beginners keep in mind that these
+are for beginners so if you are pro then
+likely you have heard of all these also
+if you want to see my last 2 10 tips for
+beginners videos the link will be in the
+description so let's get started if you
+have a project that is not showing up in
+your project list because maybe you had
+to reinstall Godot after getting a new
+computer you can click the button
+labeled scan and it will open a file
+explorer where you can find the file of
+the project you wish to import and add
+it to your project list now if you're
+working on different projects at the
+same time and you want to change between
+them to copy/paste some sweet code that
+you came up with you can click on
+project and quit to project list this
+way you don't have to completely turn
+off the whole engine like I never did as
+far as I know there is no way to leave
+two projects open at the same time
+though but if there is a way
+then whoever knows how better tell me if
+you want to play a scene but you don't
+want to sort through your highly
+unorganized file system to find it you
+can click on the scene board icon with
+the file icon inside it and they will
+open a list of all the scenes you have
+in your project when you play one of
+these it will play the scene but we'll
+leave it unopened in the editor
+alternatively there is a quick open
+feature it's just another option to find
+what you want besides your regular file
+system the normal quick open option will
+show you everything and the other two
+options will filter down to scenes only
+and scripts only when creating notes I
+highly recommend changing their names
+from the default name to something
+fitting for what it is be descriptive
+this helps a lot because when you create
+a new script it is automatically named
+after the note it is attached to and it
+can be very confusing to have a script
+name note 2d but have no idea which note
+2d it is actually a part of suppose you
+have added something to your game and
+you want to run the scene so that you
+can see if what you've added is working
+the way it should however you don't want
+to move the character to whom the camera
+is attached all the way over to that
+location or maybe it's in a spot that
+the player can't even get to in order to
+see your new addition conveniently and
+quickly just click on the camera button
+at the top of the editor and the game
+camera will show the same view as what
+you see in the editor
+scene viewer is a default gray but if
+you are making a game with a lot of gray
+sprites or the great color is just not
+working for you you can change it by
+clicking on project and in the general
+tab under rendering click on environment
+and here you can change the color to
+something more fitting like this color
+okay that's that's just bad that's yeah
+that shouldn't be a thing if you are
+making a game with pixel art and your
+pixel art is not on any standard sized
+grid like 32 by 32 or 64 by 64
+but you still want to have your
+pixelated sprites line up with the other
+pixels in your game then turn on your
+grid snapping tool and set the grid size
+to only one pixel by one pixel this way
+your sprites will still fit wherever you
+want but the pixels line up with
+everything around it man I've never said
+pixel so many times before this line of
+code is one of the most useful I have
+ever found I featured it in my video on
+coyote hang time jumping and had to
+include it in this 10 tips video as well
+it will create a timer and put a stop to
+your code on whatever line it is on
+until the timer runs down this is great
+when making a cutscene or if you just
+need to delay something in your code for
+whatever amount of time my last tip for
+you is to just click on stuff it sounds
+weird but honestly many of the things
+I've learned about Godot is from
+hovering my mouse over things clicking
+on them and experimenting a little the
+great thing about Godot is it is super
+intuitive so if you feel like it should
+work a certain way then it likely does
+you could learn way more than I can show
+you here by just exploring the editor a
+little
+well I hope some of these tips will be
+useful to you I don't think I'll be
+making another tips for a beginners
+video so this will be the last of three
+if I do any more tips videos it'll be
+focused on particular subjects within
+the engine or in game design but
+if you have any requests or just
+want to let me know what you think
+please do I love feedback thank you so
+much for watching and have a great day

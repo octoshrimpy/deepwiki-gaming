@@ -1,0 +1,247 @@
+hi everyone welcome to episode three So
+today we're going to be doing some more
+work on our noise generator so let's
+head over to the noise script and we're
+going to start off by adding three new
+arguments into our generate noise map
+method the first being an integer for
+the number of octaves and then two
+floats one for the persistence
+value and the second for the lacunarity
+value all right so we're going to want
+to have a loop to Loop through all of
+our octaves so let's say 4 into I equal
+0 I less than the number of octaves
+i++ and we can enclose all of this code
+in that
+Loop then outside of the loop we'll
+create our frequency and amplitude
+variables so
+float
+amplitude is equal to one and likewise
+for
+frequency and then we also want to keep
+track of our current height value so
+float noise height starts at zero so
+then instead of just setting the noise
+map directly equal to the pein value
+we'll want to increase the noise height
+by the pein value of each octave so we
+can say noise height plus equals pein
+value multiplied by the current
+amplitude then we also want our
+frequency to take effect so we're going
+to be multiplying our sample coord
+coordinates by that so over here we can
+just add multiplied by frequency and
+same thing for sample
+y so the higher the frequency the
+further apart the sample points will be
+which will mean that the height values
+will change more
+rapidly so we can say here that at the
+end of each octave the amplitude gets
+multiplied by the persistence value and
+remember that's in the range 0 to 1 so
+that decreases
+uh each octave and then the frequency
+gets multiplied by the lacunarity so the
+frequency increases each octave since
+larity should be greater than
+one by default the value that we're
+getting out of math f.p noise is in the
+range 0 to one but in order to get
+slightly more interesting noise it would
+be nice if the peand value could
+sometimes be negative so that our noise
+height would decrease
+so let's change this to be in the range
+-1 to 1 by multiplying by two and then
+subtracting
+one then next we'll want to apply the
+noise height to our noise map so outside
+of the octaves Loop let's just say that
+the noise map with coordinates X Y is
+equal to that noise height
+value now before we return the noise map
+we're going to want to normalize it so
+that all of its values are back in the
+range 0 to 1 so in order to do this
+we'll need to keep track of the lowest
+and highest values in the noise map so
+outside of all of our for Loops let's
+create a float for the max noise height
+set that equal to float do Min value and
+then float Min noise height will be
+equal to float. max value so then over
+here once we finished processing the
+octaves we can say if the current noise
+height is greater than the current
+maximum noise height then we'll update
+the maximum noise height to be equal to
+the noise height um otherwise if the
+noise height happens to be less than the
+minimum noise height then we'll
+update to the new minimum noise
+height all right so now that we know
+what range our noise map values are in
+uh we'll want to Loop through all of the
+noise map values again so let's just
+copy these two for Loops over
+here then for each value in the noise
+map so noise Map X comma
+y we want to set that equal to math F do
+inverse lurp and we'll pass in the Min
+noise height the max noise height and
+then our current noise map
+value this inverse L method returns a
+value between 0 and one so for example
+if our noise map value is equal to the
+Min noise height then it will return
+zero if it's equal to the max noise
+height it will return one if say it was
+halfway between the two it would return
+0.5 and so on so we've now effectively
+normalized our noise map so we can
+happily return it uh let's save that and
+just see how things are going so let's
+go into the map generator and add these
+variables so public int for the number
+of
+octaves public float persistence and
+public
+float
+lacunarity and we can pass those into
+the generate noise map over here so pass
+in octaves
+persistence
+larity save and let's give this a
+try so if we go onto our map generator
+let's try setting the octaves up to
+something like four and then the default
+value for persistence is 0.5 and
+lacunarity is usually around two so you
+can see this gives us a nice sort of
+Cloudy texture and we can just play
+around with these values see see what
+they do so that will seems to be working
+pretty
+well the goal of course is to be able to
+generate loads of unique noise Maps so
+we do this by sampling our points from
+radically different locations so let's
+go back into the noise script and
+somewhere in here let's add in a new
+argument an integer for the seed so that
+if we want to get the same map again we
+just use the same seed then we'll create
+a system. random object can call this
+prng for sud sudo random number
+generator set this equal to new system.
+random and we can pass our seed into
+there now we actually want each octave
+to be sampled from a different location
+so what we'll do is we'll create an
+array of vector
+twos call this our octave
+offsets set this equal to a new array of
+vector twos with a length of
+octaves and then we'll do a little Loop
+4 into IAL 0 I less than the number of
+octaves I
+++ so now we can say float offset X is
+equal to random number generator. next
+so one thing that I discovered while
+testing is that we don't want to give uh
+math f.p noise a coordinate that's too
+high otherwise it seems to just keep
+returning the same value over and over
+again so I found a range
+of 100,000 to positive 100,000 to work
+pretty well so let's just go with that
+and we can do the same thing for offset
+y so just uh copy this line and then we
+can say that octave offsets with an
+index of I is equal to a new Vector 2
+made up of offset X and offset
+y all right so then when we're choosing
+our sample points over here we can just
+add octave offsets with an index of I
+dot X and same thing for sample y of
+course just using the Y
+AIS we might also want to sort of be
+able to scroll through the Noise by uh
+providing our own offset value so let's
+just add on a vector 2 offset over here
+and then when we're calculating these we
+can
+add offset
+dox as well as offset
+doy all right so back to our map
+generator let's create these two new uh
+parameters public int seed and public
+Vector 2
+offset so pass the seed in over here and
+the offset at the
+end let's try this out so if we change
+our seed we should get completely
+different noise Maps which seems to be
+working and we can also scroll through
+the noise like
+so okay one last thing that I'd like to
+do is uh when we change our noise scale
+we sort of zoom into the top right
+corner and it would be nicer if we would
+zoom in to the center so back into the
+noise script let's calculate the values
+of half of the map width so let's say
+float
+half width is equal to map width / 2f
+and
+Float half height is equal to map height
+divided by 2f as well then we can say
+instead of just using our x value we'll
+use x
+minus half the width and likewise y
+minus half the
+height so now when we change the noise
+scale it will always be towards the
+center all right so one last thing I'd
+like to do is just to clamp some of
+these values here so for example map
+width and map height should always be
+greater than zero so one way we could do
+this is using our map generator editor
+script but an alternative which uh I
+think is less well known but can prove
+really handy sometimes is using the onv
+validate method so if we go into our map
+generator we can just add a void
+onvalidate so this is called
+automatically whenever one of the
+script's variables is changed in the
+inspector so we could say something like
+if the map width is less than one then
+reset it to one and likewise if the map
+height is less than one then just snap
+that straight back to a value of one so
+you can imagine what this will do uh if
+we decrease this it won't allow the
+value to drop below one and uh this will
+be useful for a few other values such as
+our lacunarity should also always be one
+or greater than one so if lacunarity is
+less than one snap that back to one and
+octaves should never be negative so
+let's say if octaves is less than zero
+then we set that right back to zero and
+uh finally the persistence should always
+be in a range of 0 to one so let's just
+turn that into a slider using the range
+attribute so we can just say range 0 to
+one all right so now all of these uh
+values should be behaving our
+persistance is a slider and this all
+seems correct so yeah that's everything
+for this episode I hope you've enjoyed
+and uh until next time cheers

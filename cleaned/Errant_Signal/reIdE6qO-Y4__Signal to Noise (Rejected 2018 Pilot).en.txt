@@ -1,0 +1,695 @@
+so I've been doing the show for seven
+years now as of next month and I've
+never really broken from the video essay
+format it's starting to feel like every
+month I release a video that boils down
+to hey this game you don't know about is
+probably better or more important than
+you think
+or hey this game you already know about
+is probably worse or less important than
+you think and while I love doing me some
+video essays I can't help but feel a
+little constrained by the format so I
+thought I'd shake things up a bit and
+try a new show don't worry the old shows
+not going anywhere I just wanted to see
+if I could do something else on occasion
+will it work I don't know let's find out
+first though since this is the first one
+I suppose I should introduce what I'm
+trying to get this thing to be but I
+also want to get to the meat of the new
+stuff ASAP so let's do this in as quick
+of fashion as I know how a rapid-fire QA
+where I answer my own questions what is
+this thing the elevator pitch is that I
+want to combine birth movie deaths say
+something nice feature with red letter
+media is best of the worst and a
+sprinkling of Allison Prague lers movie
+nights with maybe a little bit of Dan
+Olsen streaming bad video games by
+diving into randomly selected games from
+Steam and likely in the future itch do
+to see what's out there in the great
+unknown piles of games accumulating on
+digital store shelves and try to say
+something positive but honest that is
+I'm not hunting for the next bad rats to
+take a dump on and the goal isn't to
+find the most crafts asset flips and
+square angrily at them in a way the
+show's continuing my argument against
+curation by looking at what's out there
+good and bad with an eye towards
+celebrating glitch EB games that try
+something new outsider art that you'd
+never see hit the mainstream games
+industry and just plain weird stuff all
+of which i think is cool
+why random games well for the same
+reason the best of the worst doesn't I
+don't want to be seen as curating these
+things myself because that kind of
+defeats the point as soon as I'm picking
+games then I'm choosing what the
+highlight either to celebrate or to mock
+and if I'm going to go through the
+effort of doing that I might as well
+just start a review show that highlights
+the best underplayed titles and frankly
+there's already a website that tries to
+crowdsource that besides I really want
+to see what's out there
+I want to genuinely look at random games
+or as close to random as I can get so
+that we can look at what's in that pile
+there's a mountain
+of games being released these days and I
+don't know if we have a clear picture of
+what that content really looks like and
+I'd like to probe that a bit with
+randomly selected games I do the
+selection by using CM Anderson's steam
+API to pick six games to feature on the
+show but then I use a tool I built
+myself in unity to pick three to
+actually look at I do filter out some
+stuff in the first step namely any
+big-name titles or known properties
+there's no reason to look at braid or
+fallout three or whatever everyone knows
+those games and I also try to limit my
+selections to things that are more than
+a year old
+I know we're trying to stay positive on
+this show but I still feel like being
+chosen to be lovingly riffed on or
+looked at before you've really had a
+chance to find your own footing is a
+little mean-spirited so basically the
+criteria are unknown things at least to
+me over a year old anything else
+yeah the show format here is really not
+set in stone I'm gonna try to find this
+thing in the Edit but it might take a
+few episodes of messing with doing it
+with other people or maybe putting my
+face on camera or something I haven't
+even thought of yet to really make it
+pop so give this pilot a little
+breathing room and let me know what is
+and isn't working and maybe we'll see if
+we can get this off the ground
+okay okay let's get started okay so
+let's look at the batch of games this
+episode has either been cursed or
+blessed with depending on your
+perspective up first
+apocalypse party's over hit enemies in
+the face with your own Johnson and make
+the apocalypse happen Johnson is in all
+caps play with your friend and help
+Jesus hey Zeus
+I'm assuming it's hey Zeus oh no they
+mean Jesus okay play with your friend
+and help Jesus to achieve his goal the
+end of the world choose three different
+characters with their peculiar skills
+and bizarre powers and save the world
+from itself so in this the inaugural
+episode of the show on our first game we
+look at we're already mocking religion
+and talking about genitals oh boy
+well that's option number one Congo
+Congo hand go it's it's it's Congo
+unfortunately not related to the to the
+film from the 90s the best movie ever
+made of Michael Crichton's work but this
+this game its description is quote
+some friends and dive into the jungles
+of Congo a co-op horror action game set
+in the dark and haunting jungle light
+fearing demons attack from the shadows
+work together as a team to find rescue
+from wave after wave of intense attack
+by scavenging an array of weapons and
+items it it looks like a multiplayer
+top-down top-down shooter is is really
+what it is I don't get the horror
+element I don't know why you said it in
+Congo if it's gonna be with demons I
+figured it would lean more into the like
+you know like the movie Congo where you
+you have mystical mountain gorillas
+grapes and scary like demons I don't
+know why there are demons in Congo but I
+guess I guess we might find out also
+available is DeHaan monsters challenge
+circus this one is rated at mostly
+negative and the description on Steam is
+one sentence slay the evil that has
+decimated your universe that's it
+. just just slay the evil that is
+decimated your universe also not
+optimistic looking is the fact that the
+the game came out in 2014 so the trailer
+is in 4:3 which is not a great look
+these days
+it looks also like a top-down action
+game much like Congo but more
+single-player focused and a little bit I
+don't know we'll see what this is daehan
+daehan i'm not sure how to pronounce it
+frankly but it's it's we'll see what it
+is
+following that there is box out box outs
+description on Steam help boxy escape
+it's Factory and survive the outside
+world by mastering its six
+transformations rocket steel bubble
+spikes vapor and fire more than a
+hundred levels of increasing difficulty
+will put your skills reflexes and
+cunning to the test die retry perfect
+your run and dominate the competitive
+that's it it just ends with dominate the
+competitive okay yeah if you go to the
+about this game section it has that same
+little blurb but
+completes with diary try protect your
+run and dominate the competitive
+leaderboards which okay okay that makes
+more sense and it looks like a sort of
+2d puzzle e to 2d puzzle platformer 2d
+action puzzle platformer is really where
+you're going was sort of a real simple
+Pixley aesthetic cute but we'll see
+where it goes
+I do hope to dominate the competitive
+after that we have bumper bumper is a
+casual game made on the blender game
+engine where the player must to destroy
+the vehicles as much as possible try not
+to get caught by the police reach the
+checkpoints to get time and improve your
+weapons and it is an isometric ish
+looking 3d top-down racing game a lot of
+top-down stuff in this random mix you
+are your goal as stated is to destroy
+the vehicle as much as possible while
+trying not to get caught by the police
+reach checkpoints to get time I you can
+tell that from the screenshots so you
+know and finally we have
+Loie fish blow not blow a fish blowy
+fish blow a fish is an animated 2d
+physics platformer with slingshot
+controls pull a grumpy Blowfish buy a
+sail to make it jump forward through
+increasingly difficult levels or compete
+for high scores in classic endless mode
+and much like Boxee Box BOTS in the Box
+one it looks it looks like sort of a
+puzzle II 2d platformer with movement
+mechanics based on stretching its tail
+and and launching yourself forward with
+a lot of I guess clothing customization
+for a Blowfish because they really
+wanted you to put your personal spin on
+your Blowfish character well we'll see
+we'll see what this is about
+anyways that's our roster of games for
+this episode so let's see what one I'm
+going to spend my first couple hours
+playing I can't commit to how many hours
+I'm gonna be playing this game but I am
+curious to see how much I end up playing
+whatever one we land on so this is
+completely random I have no control over
+this I'm hitting the button now
+don't go we landed on Congo let's play
+Congo so it turns out this absolutely is
+a knockoff of Michael Crichton's Congo
+you play as a character stranded in the
+dense Congolese jungle and evil monkeys
+are after you while you try to call for
+help or refuel a Jeep or just get the
+lights on ever more evil monkey storming
+around you to seal your fate it's it's
+Congo they're not albino gorillas
+there's no Amy and no one is selling
+Pepsi but it's Congo the film Congo now
+up front I can't really be fair to this
+game because by the nature of the show I
+played it alone and it's really designed
+to be played with some friends it's
+basically not quite top down not quite
+over the shoulder left for dead made on
+the cheap and featuring monkeys and that
+could have easily been a generic rkd
+action shooter but Congo decided to
+emphasize the horror elements of its
+general concept this game is mostly
+Klong your way through the jungle at
+night not all the levels are dark but
+most are and when they go dark they go
+oppressively dark but it kind of works
+for the jump scares they're going for
+I wouldn't say the game is scary per se
+but it does have a certain tension it
+tries to keep by hiding the Apes from
+you there's something about taking a few
+steps and then just scanning the horizon
+with your pistol hoping to see the
+ginormous auto targeting reticule
+highlights something that is genuinely a
+little nerve-wracking hearing a monkey
+grunt off in the distance and doing a
+quick 360 to look for targets but seeing
+none highlighted is definitely
+disquieting it's a level of atmospheric
+tension you don't see in lower budget
+games that often there was a moment
+there where I was able to get my
+bearings and kind of know what to do but
+before the monotony of dying over and
+over again and set in where the game
+actually clicked I was cautiously making
+progress and managed to take down a few
+of the aggressive Apes with my machete
+before they pounced me once you realize
+it's basically slender and the game is
+trying to spawn monsters in near you in
+the dark you can start sensing its
+rhythms a bit and there's a nice
+forgiveness mechanic where if you fire
+just as they leap out of the shadows at
+you you aren't pounced but the monkey is
+killed and you drop your gun which is
+also bad because the gun is off in your
+flashlight this makes for an awesome
+scramble to pick up your drop weapon
+which I think would have been even more
+engaging if I had been playing with a
+partner who may have been able to pick
+it up and help assist me
+also helping the survival-horror thing
+is that ammo is relatively scarce
+certainly more so than any left4dead
+game I've ever played it does make
+attempts to play the game from a
+single-player perspective almost
+impossible but it also does keep the
+tension up flashlights flares and
+generators all turn light into a
+resource and it's cool to see the game
+lean a bit into that darkness is where
+the monsters have the advantage and
+where they spawn and you want to
+downplay that wherever possible the
+problem with all of that unfortunately
+is in the design of the levels left 4
+dead levels are mostly linear even the
+randomized bits were only random between
+three or four spots to prevent min
+maxing and finding easy solutions to
+levels that linearity made it easy to
+know where to go next you mostly just
+were following a lighted path Kongo
+doesn't do this and instead just gives
+you a local indicator that floats on the
+edges of your screen and provides no
+distance indication it also provides no
+instructions on how to get to the
+objective so you're not entirely sure if
+when you reach the end of the path and
+have to turn away from the objective
+whether you're going to a dead end or
+you're going around a thing to get to
+your target left for dead levels also
+used light to emphasize where you needed
+to go next but because Kongo wants you
+to use light as a weapon and march
+through the dark jungle to be vulnerable
+it also doesn't do that Tango's levels
+are sprawling labyrinths of pitch-black
+that you navigate with a compass but no
+map
+this makes achieving your objectives
+difficult also not helping things as the
+camera especially when things exist
+between you and your avatar and doubly
+so if you're trying to aim at the time
+it's not top-down and it's not
+over-the-shoulder it's this weird
+in-between that lets all sorts of
+geometry get in the way and makes aiming
+feel really wonky like I feel aiming and
+navigation would be easier from top down
+and I feel like an over-the-shoulder
+view would make the horror elements work
+better but it's it's uncomfortably in
+between them but the UI is maybe the
+worst part of this game the animations
+are alway understated for what is a game
+you view from a pretty far distance away
+so it's kind of hard to get a beat on
+what's happening at a glance then other
+UI elements like lock-picking are
+summoned like 10 feet in the air which
+is a problem in a game where you can't
+look up then there's defense mode which
+operates kind of like the generator
+levels from left 4 dead where
+goal is to defend a particular object
+from attack from evil monkeys but
+instead of putting that object's health
+in your UI or notifying you when it's
+under attack through some sort of audio
+cue so you can get back and defend it or
+anything of that sort
+it just has a small circle of Health you
+can see when you're standing next to it
+so especially in the single-player games
+it's easy to go out scavenging for
+weapons and stuff and then get a sudden
+game over or screen for seemingly no
+reason all that said this is kind of the
+ideal game I'm going for on the show
+Congo isn't terrible there is merit in
+its multiplayer Monkey horror based
+adventures loosely inspired by but
+legally distinct from a 1990s Jurassic
+Park cash in it's a weird premise and I
+kind of love it for that I'm sure there
+are a group of three or four friends out
+there for whom Congo was their favorite
+film and this would be an absolute blast
+for them to play over a weekend but it's
+also a game that is so janky that it
+fell through the cracks a game with
+enough problems and its execution that
+it could be instructive and how not to
+build a UI and a game that took the time
+to build in some sort of progression
+system but not navigable levels and yeah
+the fact that it was a left 4 dead clone
+that I was playing entirely by myself
+probably didn't help here alright that
+was Congo that sure was the thing let's
+let's see what's next
+blowy fish yay
+my reaction is about the same as blowy
+fishes they're so well we'll see what
+this is about
+Loie fish blowy fish is about a puffer
+fish that is catatonic dad it can't swim
+it sinks like a stone blowy fish is also
+a really good example of what happens
+when you try to cash in on game trends
+without really understanding how they
+work or what made them popular it's a
+port of an Android game and that is
+readily apparent from the way the game
+plays but it's also this really weird
+cargo cult take on popular phone game
+mechanics like blowy fish is clearly a
+game trying to ape Angry Birds you pull
+back to launch your fish forward down
+the tubes where he travels in an arc
+like trajectory because again this fish
+don't swim and as far as touchscreen
+mechanics go the Angry Birds 1 is a
+pretty good one it's expressive and
+gives players a lot of control but
+there's no time pressure and you can do
+it with a single gesture it's great for
+playing games with your thumb on a phone
+while waiting in line at the DMV but
+blowy fish's implementation of this has
+problems like Angry Birds is arguably
+influenced by something like peggle or
+the very least follows the same design
+methodology you ask layers to angle a
+thing then watch the wacky pleasing
+chaos that ensues in peggle it's
+lighting things up and hearing the tinks
+increasing in pitch as you rack up
+points culminating in a rainbow slogan
+of celebration
+and in Angry Birds it's letting your
+bird monster thing fly free and smash
+into towers knocking down blocks and
+damaging glass and taking up piggies a
+good shot in either of those games can
+feel really good to pull off the
+dopamine release of seeing the results
+of your single flick are what made the
+games so engaging you chase that dragon
+blow a fish has two problems in this
+regard one it's a game of obstacle
+avoidance the absolute best thing that
+can happen when you flick blowy fish
+forward is that he flops down somewhere
+safe so that dopamine release of causing
+chaos and gaining points and reveling in
+bedlam is gone and replaced by the
+terror of just watching your avatar
+Kareem towards obstacles you didn't see
+coming which is the other problem this
+game lets you travel four or five
+screens per launch but there's no way to
+see four or five pages over you can only
+see what's right in front of you
+consequently trying to play this game by
+making angle jumps to go the furthest
+distance possible is not advisable
+because you're almost certain to hit an
+urchin
+instead the game becomes launching blowy
+fish exactly one screen forward into the
+ceiling or floor in order to safely stop
+and then start again there's no time
+mechanic so there's no incentive not to
+take it slow and easy
+so yeah this becomes effectively a game
+of throwing a fish into the ceiling or
+floor at three feet an hour yay however
+it's not all bad
+the game has of all things a dress-up
+system with unlocks and somehow it's
+never failed to get a smile out of me
+and it's not because it's the most
+expressive or interesting dress-up
+system that would let me make this fish
+my own no the design of this comedic
+system worked precisely because I
+couldn't see the outcome so you can
+trigger bonus rounds at any time once
+you've collected 100 stars and when you
+do you're basically put into a Plinko
+game with three rewards at the bottom
+but inside of the bonus area you are
+regular old blowy fish you can't see
+what items you had equipped previously
+and you can't see what items you win
+neat round but they are automatically
+equipped as soon as you start the normal
+game up again this means that each time
+you exit the bonus round you see a newly
+dressed up blowy fish for the first time
+and because all of the items are a
+hodgepodge of nonsensical clothing
+options applied to an animated Blowfish
+that doesn't look like he wants to be
+there any more than you do for some
+reason it's funny to me every time
+and for reasons I have yet to divine the
+unlock system is tied to an energy timer
+so when you first open the game in the
+first few minutes you get a big prize
+with a bunch of stars to begin your fish
+clothing collection and then ten minutes
+later you get the next prize it's a bit
+smaller and then 30 minutes after that
+you start getting more random and
+erratic prizes it's basically the same
+system free-to-play games used to limit
+content and push you towards some sort
+of monetization mechanic but no
+monetization mechanic exists here
+much like the core flicking mechanic it
+feels like a mechanic that's included
+because other people do it but it
+doesn't seem to understand why you do
+these mechanics or what makes them
+enjoyable they're there because other
+people put them in their games and those
+games seem to sell
+finally I feel I have to comment on the
+music it's all Creative Commons
+Attribution license stuff your Kevin
+MacLeod's and whatnot and that's fine
+both this show and spoiler warning have
+used Creative Commons music in the past
+and it's a great way for low-budget
+productions to include some audio but I
+feel like more attention could have been
+paid to the selection of tracks let's
+say
+it's got banjos and it's got rock and
+it's got polka it's all over the place
+especially for a nautical themed fish
+game it's just really eclectic and it
+further cements this game is one that
+has no idea what it's doing or what it's
+even going for blowy fish is a weird
+game a PC port of an Android to have the
+game that doesn't understand how mobile
+games work to begin with but it's one of
+those games where I kind of wish I knew
+the intent of the developer like if this
+is a programmers first title and they
+just wanted to prove that they could
+make a game like anyone else then I'd
+say it's functional and polished and
+they just need to work with a proper
+game designer dear Lord do they need to
+work with a proper game designer but it
+robs so nakedly from other sources and
+offers so few ideas of its own that it
+also kind of comes off as a cynical
+shovelware app and honestly without that
+context I could go either way on this
+game
+I kind of hate playing it because it's
+so tone-deaf mechanically but then polka
+music comes on while I'm aiming my bomb
+wielding lederhosen Sam Fisher Blowfish
+and I kind of can't help but laugh
+all right that certainly was
+a blowy fish um let's take a look at the
+last game I'm sort of dreading whatever
+number is gonna come out of here
+bumper bumper okay all right bumper the
+blender game this is admittedly not the
+nothing when I was hoping for but well
+it's got a car with a flamethrower
+that's cool right let's let's let's run
+with bumper let's do it
+I went into bumper with let's say low
+expectations
+it's a $1 game that was on sale for 50
+cents and then I discovered that it runs
+on the blender game engine and look I
+don't like bad-mouthing game engines you
+can make something cool out of just
+about anything
+but blender is not really a commercially
+viable game engine as much as it is a
+really great amazing 3d modeling tool
+and then I saw the game was 350 Meg's
+and a game that looks like this probably
+shouldn't be demanding almost a gigabyte
+of hard drive space and then when the
+game launched it launched in a window
+and every time I clicked it played an
+explosion sound so I was sort of setting
+my sights really low when I finally sat
+down and played it and you know what I
+actually really enjoyed it so at first
+the gameplay loop looks insultingly
+simple you need to drive from checkpoint
+to checkpoint to keep your time up if
+you run out of time you lose and while
+you're driving from checkpoint to
+checkpoint you want to blow up cars
+because that's how you get points but as
+you blow up cars you attract the
+attention of the police who will try to
+stop you so it's basically a GTA rampage
+high-score game with a tank and the
+controls are pretty nice the car feels
+responsive but the front-wheel drive
+gives it just enough of a weird turning
+radius that there's some challenge to
+getting around and the shooting feels
+snappy with a satisfying boom and camera
+jiggle as cars explode so the game feel
+was really on point here and my first
+time through I blew up a bunch of cars
+and then died when the police ran into
+me and I was like okay this is cute it's
+simple and aimless but it feels good in
+your hands whatever but I kept playing
+because it was fun and it turns out
+there are a few other hidden mechanics
+like at first glance the cops can't be
+destroyed they just get disabled before
+following you again which led to my
+defeat a few times
+then I noticed that they can be defeated
+you just need to disable a given police
+car a certain number of times
+this meant that there is actually a bit
+of a hidden strategy I didn't realize
+you need to not just run from the police
+but keep their population in check in
+order to avoid death and hey each time
+they die they drop the game's namesake a
+bumper that makes you immune to
+collision damage for a bit so I keep
+playing with these new strategies and I
+up my high score a few times and at some
+point start breaking through some high
+score thresholds and get additional
+permanent unlocks and then I realize
+this game is kind of a rogue light as I
+play I get high scores and I unlock new
+tech that makes it easier to play and
+get even higher scores it kind of ruins
+the game from a hiscore-challenge
+perspective but unlocking 30 second
+checkpoints lets me focus more on
+blowing up cars or raise your tires or
+let me blow up cars by running over them
+means that I don't have to necessarily
+shoot every car I see or even just the
+gimmick of nighttime mode we're all cool
+things I didn't expect to be able to see
+or do and I kept playing to get a higher
+score than last time just to see what
+new thing would be unlocked next when I
+first opened the game I was expecting a
+crass low effort cash grab with
+Microsoft Paint art that probably
+wouldn't even run without crashing
+instead it's kind of exactly the sort of
+game you would expect for a dollar in
+the best way possible there's not a ton
+of content here it's only the one tiny
+city and you can unlock pretty much
+everything in 20 to 45 minutes depending
+on how good you are driving and blowing
+up cars and the camera position did
+start to frustrate me after a while I
+get a lot of my points by just shooting
+off-screen and blowing up cars randomly
+driving by but for a game that I bought
+for 50 cents it genuinely surprised me
+through the introduction of new
+mechanics it felt good in my hands and
+it kept me playing for over a half an
+hour
+there are literally games I have spent
+two orders of magnitude more money on
+that I have gotten far less enjoyment
+out of I don't know if I'd recommend
+everyone rush out and buy the thing but
+it's exactly the kind of gem I never
+would have in a million years played
+without this show and I hope we can find
+more stuff like this if we make more
+episodes

@@ -1,0 +1,1675 @@
+come on let's go down everybody's
+down hi I'm Noah J in this video we're
+going to be looking back at all three of
+the fear games and there are many
+expansions in DLC we're going to look at
+what they did right and everything they
+did wrong which is a lot but what they
+did right is pretty cool so let's get
+into it
+time hasn't been as kind to fear as I
+think it should have been when it was
+released this awkwardly titled shooter
+was actually a groundbreaking technical
+achievement as a piece of software it's
+an enduring Triumph as a game it's a
+damn good one it's got some of the most
+visceral and exciting combat ever made
+for the PC even a decade after release
+of course fear's iconic characteristic
+is that it's also a horror game and the
+first of the series is remarkable for
+how well it balances horror elements
+within a game that is at its heart a
+straightforward combat shooter most of
+the time you spend with the game is
+using guns to shoot other men with guns
+but that 15% of the time that the game
+is deliberately trying to scare you is
+enough to keep a player seriously off
+balance and wary the rest of the time
+like any good piece of horror media fear
+ratchets up the tension slowly and
+relentlessly it does it in a way that
+outwits its extremely silly setup you're
+part of the first encounter assault
+Recon team fear get it which is like
+kind of a military police version of the
+xfiles you play a guy named the pointman
+a newcomer to the squad in the tradition
+of many [&nbsp;__&nbsp;] of the time you have a
+silent protagonist which works all right
+it doesn't feel as meaningful as it is
+in halflife but the ploud is integrated
+within the game in a kind of minimal way
+and having no real defining
+characteristics besides being
+exceptionally good at combat goes handin
+hand with a game's Stark and brutal tone
+the setup continues like this a cannibal
+psychopath in command of an army of
+psychically linked vat grown clone
+soldiers has broken the bonds of his
+Masters the armacham corporation and is
+systematically hunting down those
+responsible for something called project
+origin with a heavily armed psychic
+Clone Army didn't you say this game was
+clever a minute ago you ask well I did
+and let me tell you why the Clone Army
+actually gives a great reason to be
+fighting through wave after wave of
+coordinated assaults from identical
+helmeted figures this is a game from
+2005 you are going to get helmeted
+indistinct guys either way but here at
+least the game starts by acknowledging
+that and making an attempt to
+incorporate it into the story more
+importantly though the Clone soldiers
+actually seem to function like a
+coherent coordinated group using a wide
+array of tactics like multiple flanking
+Maneuvers blind firing in ways that make
+environmental sense and chattering to
+one another over the radio this credible
+Behavior was given even more depth by
+beautifully fluid animations and
+genuinely novel AI design fear's
+artificial intelligence is actually so
+groundbreaking that there's a 16-page
+MIT media lab article by Jeff Orin which
+he also presented at the 2006 game
+developers conference solely devoted to
+the game's unique advancements in AI
+I've linked to it in the video
+description while I don't have the
+technical background to fully relay how
+innov of the's AI was at the time and
+how influential it would remain it
+essentially boils down to two intensely
+clever focal points chaining animations
+and giving the AI the ability to make
+Dynamic plans to meet goals that seems
+basic but in actuality using math to
+mimic human behavior in this case with a
+process utilizing academic algorithms
+called strips is incredibly complicated
+fear was unusual in that it had one
+single employee totally dedicated to the
+AI and the one-man process bore
+interesting fruit necessitating a great
+deal of autonomy in the AI to make the
+workload manageable to do this they made
+goals separate from actions the only
+things that the AI actually controlled
+was making a plan to move through an
+environment to a goal like eliminating a
+threat and playing animations like
+running or ducking or firing as it
+encountered objects on the way
+ballistics and audio like footsteps are
+handled by different systems all the AI
+does is move and play
+animations previously people would
+program AIS to do specific routines with
+specific patterns like if you encounter
+cover duck then move around an explicit
+kind of instruction as a sub rutine
+separate from attacking the player the
+way fear does it is to share information
+and actions between goals which makes
+each time the AI encounters an object
+unique and lets the AI make a plan to
+perform a special action like ducking
+behind cover or not depending on the
+stimulus like if the player is aiming
+towards them these plans are made before
+the frame is rendered so there's never
+any hesitation in the animation this is
+what gives fear's enemies such a
+remarkably lifelike aggression they
+really do plan and they really do react
+before you can see them do it this was a
+big big deal in 2005 a recent update to
+the article on fear on aiam dev.com
+points out that the lessons the pier has
+to teach about artificial intelligence
+are frequently incorporated into modern
+AI but in 2005 nobody had really seen a
+computer opponent in a first-person
+shooter quite so ruthless and cunning
+and fluid as the ones in fear Jeff Orin
+sums it up wonderfully in the conclusion
+of his paper quote real-time planning
+empowers AI characters with the ability
+to reason think of the difference
+between predefining State Transitions
+and planning in real time as analogous
+to the difference between pre-rendered
+and realtime rendered Graphics if we
+render in real time we can simulate the
+effects of lighting and perspective and
+bring the gaming experience that much
+closer to reality the same can be said
+of Planning by planning in real time we
+can simulate the affect of various
+factors on reasoning and adapt Behavior
+to
+correspond horror of course is all about
+simulating the affect of danger without
+actually posing any the deadly
+purposefulness of the AI creates an
+environment where you are constantly on
+the edge of death while this is no
+survival horror game you are very
+fragile compared to other Shooters the
+game would be almost impossible in fact
+if it didn't give you the gorgeous and
+infinitely useful ability to slow down
+time and firefights while bullet time is
+most famously associated with the max
+pain Trilogy here the challenge posed by
+the dynamic AI is so great that bullet
+time transitions from gimmick to
+Absolute necessity having this Edge
+gives the player the confidence they
+need to move forward even in the face of
+being cont continually overwhelmed by
+cunning and deadly opponents it's an
+atmosphere of Oppression it's an
+atmosphere they exponentially multiply
+with the level design and Aesthetics in
+contrast to Shooters that are oriented
+around cinematic setpiece battles with
+events triggered by advancement fears
+level designers tried to reach a harmony
+with how the AI functions giving the
+player Arenas that would allow the AI an
+opportunity to react uniquely to
+Tactical challenges presented by both
+the architecture and the player more
+recently alien isolation was arranged
+like this mimicking realistic
+architecture in appearance while
+providing playground for The Game's
+Dynamic systems in function fear's
+levels are unbelievably visually sparse
+as a kind of side consequence to make it
+so that the artificial intelligence
+encountered no puzzling situations
+everything was removed that might puzzle
+it what you get is a winding series of
+moodly lit industrial corridors and
+office spaces using colored lighting fog
+and darkness to obscure highlight and
+give a player Direction it's in the
+tradition of early PC Shooters a
+deliberately vast uncaring Labyrinth
+with no clear way
+through some players might no longer be
+impressed by fear for these reasons 3
+hours of being stuck in some of Gaming's
+most violent subbasements with almost no
+plot advancement and no decoration
+certainly comes across as Bland to many
+the excitement comes from the shifting
+balance from Hunter to hunted and back
+again as you fight through the otherwise
+boring corridors the final trick of the
+AI sleeve is just smoke and mirrors but
+it's a critical trick using radio
+chatter to make the AI seem more
+coordinated Half-Life pioneered the
+trick and while half-life's AI for its
+soldiers is not as complex as fears they
+also come across is working as a
+coordinated group simply because they
+tell a player that they're doing so K
+off most of a squad and fear you hear a
+f Furious staticky we need
+reinforcements or if it's down to the
+last man he took out the whole Squad
+with some yelling and cursing thrown in
+for good measure when the player
+surprises them or pulls off a
+particularly deadly attack each enemy
+acts independently but the dialogue is
+triggered dynamically by the EB and flow
+of firefight as it progresses it's so
+simple but combined with how lifelike
+the movement of the AI is it absolutely
+seals the deal on the thrill and
+challenge of the shooting the shooting
+is uncommonly beautiful to look at too
+on account of a huge range of particle
+effects smoke effects and semi-
+destructible environments that can tort
+and Spark and explode in pretty Majestic
+ways every time you fire your gun every
+time the slow motion options just make
+these effects more impressive everything
+is more or less perfectly integrated as
+far as bullet impacts and bullet time
+are concerned so sure fear is 85% a
+straightforward shooter and 15% a horror
+game but that systems in place in the
+game the systems of environmental damage
+the systems of AI response the systems
+that make each eruption of violence
+compellingly unique stand on their own
+fear would be a tense game even if it
+had no horror elements it would not be
+quite so memorable though most of the
+horror elements in fear are incredibly
+derivative of Japanese horror tropes or
+maybe more accurately the Hollywood
+remakes of Japanese horror tropes like
+the Ring The Grudge and Dark Water an
+aesthetic that was really popular during
+fear's development it's not the novelty
+of these elements that make them work in
+fear is that these particular kinds of
+horror elements might work even better
+in games than they do in movies so the
+focus of the plot is on Alma a little
+girl with tremendous psychic ability who
+the armacham corporation sealed in a
+strange containment sphere to study at
+14 they got her pregnant with evil
+science and then took her child and then
+they did it again and then she died in
+this fear having known 17 years of
+torture and pain at the hands of
+armacham is all there is to life anyway
+her body died in this fear but her
+desire for vengeance persists and her
+influence has escaped the containment
+sphere which brings us to the Clone Army
+fedal the psychic Commander is one of
+her children she helps him break free so
+that he can cause the violence in the
+physical world that she's trying to
+cause in the spirit world besides the
+fact that this is kind of a bizarre mad
+science Riff on I Spit on Your Grave and
+exploitation Revenge media in general
+it's not a wholly bad setup it's a
+better execution because of the
+difficulty of the AI a player has to be
+constantly Vigilant especially on higher
+difficulties getting ambushed is an
+instant death sentence so a player is
+always waiting for a confrontation so
+into the mix at relatively unpredictable
+moments you get a confrontation that's
+dark surreal and Supernatural against a
+little girl ghost to whom flesh is
+wrapping paper and your soul is the gift
+you can't fight it and confrontation is
+very rare often you'll find Alma to
+simply be around shadowing you in the
+background one of the game's great
+strengths is that Alma appears in many
+of the games dead ends in hidden places
+sure you've just found a hidden boost to
+your health but turn around and suddenly
+the lights flicker and occurs to you
+that more health is not really the be
+all end all of the situation Alma might
+be unoriginal but she dovetails so
+perfectly with the combat all these
+military clones in the true danger is a
+little girl with a supernatural Fury as
+the game progresses you get glimpses of
+the teenage Alma the corpse Alma and as
+the story is revealed she becomes
+sympathetic she's a force of evil and of
+indiscriminate death but she's a monster
+that reflects the Monstrous way in which
+she was treated later titles would focus
+more on the sexual aspects of Alma's
+abuse but fear the first tells a pretty
+simple tale of evil beginning evil
+Beyond its control or understanding Elma
+isn't scary for what she is she
+eventually becomes sympathetic for that
+she's scary because a player has no idea
+when she'll pop up next or in what
+context that's fear's final stroke of
+Brilliance subversion of expectations to
+the level design itself as I've said all
+of the level architecture is extremely
+minimal offices industrial spaces all
+empty and blood soaked and Barren so
+you're going through these spaces and
+just when you get comfortable with all
+the concrete you open a door to find
+yourself outside of normal reality in
+something like a memory or a confession
+or a threat from elma's ghostly
+imagination like the jump scares the
+sudden shifts away from realistic
+architecture and the genuinely surreal
+quality of what you then experience
+makes for a great mix horror like comedy
+also benefits hugely from subverting
+expectations it even takes the Japanese
+ghost girl cliche to some bold New
+Heights in movies like The Grudge and
+the ring a key characteristic of the
+horror is that it is unsoluble
+absolutely
+everyone who watches the ring will die
+no exceptions everyone who enters the
+house in The Grudge will die no
+exceptions the curses have an on lifee
+of their own and they will be satisfied
+so by the end of the game it seems that
+you've killed fedal and shut down elma's
+containment Sphere for good and now you
+just have to Escape right well no as you
+escape you're pursued by Angry spirits
+who now seem to be able to cross freely
+into the physical world it's very spooky
+your fled from the ghost is extensive
+and undermines the feeling of Triumph
+and climax when you do get back to
+street level it's bright and quiet too
+quiet an apocalyptic explosion destroys
+the city as a consequence of your
+shutting down the sphere but you're
+rescued by the last of the fear team
+everything's going to be okay after all
+you've won of course it wouldn't really
+be in the vein of Eastern horror if that
+was the ending fear is a horror shooter
+because it's so much more about
+disempowerment and tension than it is
+about empowerment and success in a game
+like that the player can't truly win in
+a story like this Elma would never truly
+be defeated by any conventional means so
+Alma wins instead Alma always
+wins that was one of the great things
+about fear a real knockout ending
+monolith produced the original fear but
+the ending was such an excellent
+Cliffhanger and the game was such a
+commercial sucession that an expansion
+was quickly developed by Tim gate
+Studios at the request of publisher
+vendi it's a great expansion it's got a
+great moment to begin on too extraction
+Point continues the point man's Journey
+right after the helicopter crash where
+Alma makes her semi- surprising
+appearance at the end of the main camp
+pain so what you begin with is a city
+that's been half destroyed by a blast
+and then destroyed the rest of the way
+by Alma's Unbound Supernatural hatred
+it's the natural Next Step It doubles
+down on the Bleak oppressive tone while
+introducing new Supernatural enemies and
+allowing for a much more urban sprawling
+level design aesthetic than in the main
+campaign it's not post-apocalyptic it's
+ghost apocalyptic and that is a hell of
+a hook unfortunately the execution isn't
+nearly as tight as in monoliths base
+game while the AI supposedly received
+improvements the difficulty was tweaked
+in weird ways and players will probably
+want to select the difficulty above the
+one they played in the main game to have
+the same rhythm of experience and it's
+based in the same subversion of player
+expectations as the first as well which
+is a good thing in terms of plot it's
+very simple flee through the crumbling
+City to the extraction point on the
+hospital roof there's some crazy
+nonsense about fedal returning as a
+spirit they even have fedal literally
+say to the player I know it doesn't make
+any sense but they just do that so you
+can fight the replicas again so what's
+subversive about any of this the fact
+that you fail at everything you try to
+accomplish that every perceived win
+turns to Ash in your fingers that's the
+persistent mood of the expansion easily
+the best moment of its type is when
+holiday a Survivor from the main
+campaign gets torn apart by faceless
+Spirits first the game has him accompany
+you for a lengthy segment through
+several blocks of construction yards and
+warehouses the warehouses are a really
+Bland part of the game fear always
+struggles with a kind of generic
+industrial look on account of its
+minimalist approach but Tim gate
+noticeably struggles more than monolith
+to make these areas is compelling what
+Tim gate does just as well or better is
+these surprise moments of surreal horror
+these Spirits are foreshadowed and
+glimpsed in passing for over an hour of
+play before they tear holiday to shreds
+and to have the other the other shoe
+drop in such an spectacular eruption of
+crazy occult violence is just
+fantastic overall extraction point is an
+interesting expansion because it hits
+higher highs in terms of horror and
+lower lows in terms of level design than
+the main campaign the new replica troops
+and mechs they introduce seem incredibly
+powerful and menacing which underscores
+them as being monstrous even if they're
+not Supernatural the feeling comes
+through in the parking garage level
+where they introduce the heavy Mech
+particularly this massive angry heap of
+metal and fire is just as monstrous as
+any Supernatural demon but it's a demon
+of aram's own creation like Alma to
+balance her otherworldly evil armacham
+and the replicas represent a kind of
+corporate evil in all-consuming
+destructive force born not born out of
+human greed instead of demonic malice
+wandering the city with no one left but
+corpses and soldiers and shadows feels
+incredibly oppressive and merciless
+which is exactly what fear is about as a
+game increasing the rate at which Elma
+appears and the player experiences
+hallucinations dovetails with the ghost
+apocalyptic Vibe and helps the pacing a
+great deal as well the original campaign
+did have one major flaw and that's
+pacing I'd say almost a third of the
+game is spent in an office highrise and
+fully half of it is spent in concrete
+hallways what plot there is makes little
+sense and is distributed unevenly and
+that's okay because the character are as
+paper thin as the plot and the game
+doesn't really care about them the game
+is all about atmosphere and player
+experience and it is compellingly
+immersive without the story elements in
+the original campaign the murkiness and
+underwhelming presentation of the plot
+could tend to frustrate and it sometimes
+feels like a not making progress towards
+anything tangible so extraction Point
+offers a clear goal with an unclear path
+blocking you with gameplay obstacles
+instead of plot ones it's playing to its
+own strengths and I like the expansion
+for that and it just keeps on getting
+Bleaker and leer things really ramp up
+once you finish a lengthy Subway
+sequence and exit near the hospital
+there's the aforementioned parking
+garage and then you finally catch up
+with Jin Sunan who is dead in a pool of
+her own blood her camera flashing in the
+background a reflection of the scene
+where she's photographing the corpses in
+an armac cam Lobby back in the first
+game then things get really
+creepy the fear franchise ends up making
+a person real tired of haunted hospitals
+but extraction points hospital is the
+best in the series it's short the ghosts
+are genuinely spooky and it gets crazy
+at the end after fighting your way to
+the basement you suddenly find yourself
+lost in elma's Visions instead of the
+hospital itself it's the lengthiest
+ghost maze in the franchise and it's
+real aesthetic Triumph at the end of it
+the little girl version of Alma and the
+teenage corpse version unite in a big
+blue light the Visions disappear the
+elevator to the roof comes back on and
+at the top of the roof you have one last
+delightfully difficult fight against the
+best that the replica forces have to
+throw at you and still with bullet time
+on your side you Triumph and then you
+reach the helicopter and it explodes No
+Escape no relief you are alone in the
+dead City forever the camera pans out
+across the skyline as fires rage and
+fedal mouths off about retaliation not
+just on armacham but on the world as the
+game's rubbed in over and over there's
+nothing nothing that a player can do
+about it I think in many ways this is
+the note that fear should have ended on
+it's the natural conclusion of the kind
+of Unbound force of Vengeance that they
+made Alma and fedal out to be they
+literally killed the entire living cast
+it's a tidy end and since extraction
+point is so uncommonly Bleak for a game
+it's a memorable end but monolith still
+had plans for a proper sequel which
+would be published by Warner Brothers
+games bendi and Tim gate weirdly decided
+that they would release one final
+expansion pack for the first fear before
+the Reigns went back to the original
+developer a lot of people felt like the
+next expansion Percy's mandate was a
+tired cash grab I agree with that
+wholeheartedly so why is perc's mandate
+so widely regarded as a flop it's an
+overwhelmingly boring me ochre game sure
+but it uses all of the same elements and
+graphical resources as the original game
+an extraction Point even the same kind
+of surreal Supernatural detours it even
+has new enemies and new weapons isn't
+that enough to make a good fear title
+more of the same if it was working well
+before plus it even Bridges the time
+span of the main game in the expansion
+in theory there's nothing fundamentally
+wrong with pereus mandate in execution
+it seems to underline all the
+deficiencies that have been with fear
+from the beginning without the Saving
+Grace of tension and carefully built
+atmosphere here perc's mandate begins
+about a third of the way through the
+first game when armacham security kill a
+hostage that the pointman rescues so
+they send a surprise never before
+discussed second fear team led by
+another time slowing super soldier take
+their word for it you're a different
+character so even though the player
+already knows the big plot twist the
+upcoming blast that will destroy and
+consume the city you still have to slog
+through wave after wave of soldiers
+security guards and light mechs and a
+progression of sewers and light
+industrial office parks and then an
+office building before something
+interesting happens the incredibly
+boring environments made even more
+boring because they're so cheap the
+environments look just terrible in
+Percy's mandate even compared to the
+original game and extraction Point
+especially in the main game the cever AI
+and the ways the level designers
+Incorporated the ai's patterns into the
+levels was a powerful draw that kept
+interest up through the Bland moments
+here the artificial intelligence seems
+flattened less lifelike I suspect to
+make the elite versions of enemies seem
+smart by comparison but I don't know
+there is very little I can find about
+the production history of the expansion
+but the one two punch of environments
+more Brown and Bland and boring than
+ever and an AI that does not even offer
+a compensatory challenge is too much to
+salvage the experience of Percy's
+mandate it's not a fun game to play it's
+not a compelling game to play I still
+played it and the lessons that it
+teaches say a lot about what would later
+happen to the
+franchise it's primary problem the
+problem that would cause the most harm
+to the series is a focus on retelling
+the same story Alma's orig story over
+and over again with the assumption that
+the player is still interested fear is a
+good horror game thanks to Technical
+Systems in the gameplay contributing to
+the mood of the aesthetic design it's
+not a good horror game solely because of
+hey scary ghost girls it's a good
+shooter because the AI is making a very
+serious effort to try and kill you it's
+not solely because masked men with
+assault rifles are inherently awesome
+and cool it's easy to see how this
+mistake was made though if you're not
+really a gamer if you're an advertising
+guy you look at fear's popularity in
+think oh it's all these visual branding
+elements that people love and then go on
+to talk about Alma and slow-mo and Oho
+awesome shooting stuff game if you play
+a lot of Shooters you know what's really
+unique about fear is the amazing rhythm
+of play and ferocity of opposition
+extraction point was a great expansion
+because it picked up right where fear
+left off in a hopeless situation that
+gets more hopeless Percy's mandate has
+more than an hour or two of outrageously
+Bland shooting before it gets to the
+point and here where it does get to the
+point it picks up there's a long section
+through an underground Old Town
+following the blast that actually sets
+up its scar is pretty good and in
+general the hallucinatory segments of
+P's mandate are all well done the
+problem is that P's mandate telegraphs
+them in advance way too much rarely do
+they feel like a genuine surprise or
+perhaps the tension just never reaches a
+point where surprise is strongly felt
+for example there are floor ghosts now
+and while that's kind of a good idea
+they're only dangerous if you're not
+paying attention sometimes they put one
+down in a hallway where you can't avoid
+it so you just equip the shotgun pop the
+ghost in the face and move on plus the
+entire plot of Perseus mandate is a
+bundle of dumb cliches they don't even
+bother to subvert through failure
+mercenaries are after Alma's DNA and you
+have to beat them to it so you do
+there's even a traditional boss fight in
+a warehouse about as boring a location
+and as boring a boss as you get you know
+he's evil because he takes twice as long
+to kill and has bigger goggles than the
+other enemies and then you get extracted
+by a helicopter successfully there's the
+ghost of your former partner who Fades
+away slowly as your coo tells you that
+the guy would have been proud of you how
+heartwarming I really wish Percy's
+mandate had had more than a couple
+ounces of creativity because the
+original game is such a great platform
+and such a great formula for horror but
+you have to understand the formula as
+being broader than insert ghosts and
+Gore into tab a guns and Gore into slot
+B fear 2 is helmed by the original
+developers but with a new publisher
+Warner Brothers games I don't know where
+the developer's original vision for the
+game ends and where the movie studios
+begins but fear 2 is a completely
+different kind of game than the first
+with completely different values despite
+trying to use all of the same elements
+of visual iconography and branding I
+don't really know how to better describe
+fear 2 than to say it really is a Warner
+Brothers production it's cinematics
+shooter and not a systems based one it's
+got a bright color palette as opposed to
+the deliberately oppressive drabness of
+the first it's got a heavy deliberate
+pace of combat instead of a fast and
+frenetic one it has more scare moments
+than ever before and fewer actual scares
+now fear 2 is still still a very fun
+game and a real winner in the level
+design department but it has
+fundamentally no idea what was special
+about the first game and goes on to make
+mistakes that take it further and
+further from the success of the original
+the distinction that most people draw
+between fear 1 and two is that the first
+is a PC shooter and the second is a
+console shooter I agree but what what's
+that really mean well it means the
+gameplay is balanced for slower aiming
+with a controller and balanced for
+difficulty to appeal to a wider range of
+players they weren't wrong fear 2 had
+very strong sales but it sacrifices
+pretty much all of the elements that the
+original game uses to build tension and
+the new things that Fu tries to replace
+it with works inconsistently at building
+tension the most obvious problem is how
+bright the game is how friendly the
+interface how each enemy is colorcoded
+by type and features neon colors on the
+goggles and helmet so you know exactly
+where to line up a head shot and how
+they are literally highlighted in
+luminescent glow when you activate slow
+motion the rhythm of combat is much
+heavier and more deliberate this time
+around too with cover you can flip over
+and big colorful weapons that do serious
+damage there's not a lot of running
+around if you can outsmart the first
+game the second isn't really even
+interested in competing in terms of
+challenge they kept many of the same
+elements radio chatter fluid and varied
+animations use of flanking tactics but
+they also broke the enemies down into
+specific types shotgunners snipers
+machine Gunners each has a specific set
+of behaviors that's notably more limited
+than the first game's AI there enemies
+were all more or less the same but they
+were Dynamic enough to be completely
+unpredictable here there's a lot of
+variety but a huge markup on
+predictability predictability kills a
+horror game but it does all right by the
+action genre ultimately fear 2 broke
+down to that its values are of an action
+movie and not a horror game it's the
+difference between supernatural horror
+and Supernatural spectacle fear 2 is
+terrible at building tension for a
+variety of reasons and being too damn
+bright and colorful is a good place to
+start the heart of it though is that
+fear 2 wants to be cool way more than it
+wants to be scary way more and since it
+wants to be a cinem IC shooter it also
+includes way more plot and dialogue than
+any of the previous titles it leverages
+the plot into setpiece horror like a
+haunted house in the first game scares
+come from moving through a disquietingly
+empty but otherwise normal environment
+with a constant threat you understand
+and an intermittent overpowering threat
+that you don't understand with no idea
+when one will bleed into the other the
+second game moves you from room to room
+to see what carefully placed spooky
+thing they put there for you for a game
+as long as fear 2 not long by game
+standards but really long by haunted
+house standards the player's reaction
+changes from ah to cool to eh in pretty
+short order without any kind of dynamic
+element to keep the tension High there's
+a couple exceptions to this in the game
+the biggest of which being the
+elementary school level even people who
+hate the game frequently point out how
+good a level this is It's the only level
+to hit the balance and Rhythm of the
+original game using a Relentless assault
+from conventional enemies to force you
+through an environment containing deeper
+dangers and deeper mysteries in some
+ways it does even better than the
+original the environments are
+comparatively gorgeous and certain
+effects like the Rippling of school
+lockers and the flickering strobe likee
+movement of angry Spirits alongside a
+more Dynamic use of smoke and Shadow
+turn out just creepy as hell there's a
+fight with a twisted monstrosity who you
+catch playing a piano weirdly madly you
+hear theor music coming down the hall as
+long before you reach him it's well
+foreshadowed and then the slow
+Revelation that the students were being
+experimented on by armacham without
+their consent meanwhile you have heated
+firefights in school libraries and
+cheerful foyes add a position that works
+so well with the violence it's a wellth
+thought out well-paced level it uses all
+of fear's branding elements in a way
+that supports the atmosphere and the
+gameplay it's an idea that works like
+the idea of a ghost
+apocalypse fear 2 begins with the
+explosion that ends the first game but
+ignores the events of both expansions
+extraction point and Perseus mandate are
+considered non-canonical what is
+canonical is the explosion is bad news
+not only is the city destroyed but the
+ghosts have killed what seems like
+everyone who might be left here's where
+the Cinematic approach that fear 2 takes
+really shines games are particularly
+strong at doing post-apocalyptic but the
+addition of all these horror elements
+and the freshness of the devastation
+really make fear to feel novel during
+the urban sections they're well-designed
+Urban battlefields sometimes too short
+returning you to underground corridors
+way sooner than you want them to but
+very engaging for the time that you're
+there set design is something kind of
+unique in games in theater for movies it
+just has to hold up to the angle that
+you're showing it from level level
+designers in games have to come up with
+environments that are compelling from
+every angle not everybody hits that goal
+but it's a common goal for all its other
+inconsistencies fear 2 really does have
+a fantastic sense of presentation and
+flow in the level design it's a big
+enough strength that it could have
+carried the game farther than it did if
+it wasn't for how comp comparatively
+overblown the plot is Feer 2 figures
+most of its audience hasn't played the
+first game and so retells the plot
+through massive information dumps and
+after shooting things for a long enough
+time it's got logs and collectibles and
+Intel lying around everywhere eager to
+explain the gigantic keep of nonsense
+that is the fear to plot you see you're
+Delta Force but you get deliberately
+captured and experimented on by armacham
+who are trying to replicate their
+success with the point man the
+experiments are very evil and weird and
+involve neon green goop the Hallmark of
+serious science the green goop gives you
+fantastic slow motion Powers but also
+attracts Alma like a beacon the hospital
+you find yourself in is actually an
+underground facility isolated from the
+chaos above for days or maybe weeks
+after the blast until Alma comes a
+calling oh and a corporate Cleanup Crew
+destroying an entire American city is
+apparently some kind of corporate
+liability so armacham security is here
+to shut it all down meanwhile a
+scientist who goes by the handle snake
+fist is trying to blow the lid off the
+whole thing meanwhile you have to work
+off snake fist's information and use the
+psychic amplifier to go after Elma in
+her own shadowy world this is kind of
+dumb you say and yes it is and if it had
+been relegated to the background of the
+game had been left vague it would have
+worked out okay but you can't have a
+cinematic plot and character-driven game
+without making a big to-do about plot
+and
+character F 2's primary plot and
+character focuses on Alma of course but
+they use the character pretty
+differently because it's a sequel
+there's really not much buildup Alma is
+a deadly force of ghostly destruction
+from about 20 minutes in through the end
+of the game and to accommodate all the
+series newcomers we learn her story all
+over again the presentation though is
+flawed in the same way the rest of the
+game it wants so hard for Alma's big
+moments to be cool that they never
+really managed to make him scary and I
+mean elma's appearances are certainly
+cool make no mistake but she's part of
+the Haunted House a chainsaw with no
+chain all the noise of the engine and no
+real bite I still like these sequences
+they add a lot of personality to the
+game even where they add no tension
+contributing to the two star action
+movie feel using the franchise's
+iconography to generally good effect and
+that's the failure of the game as a
+sequel to the first it's fun and
+thrilling and bright and eager where it
+should be difficult and Moody and dark
+and callous towards the player I almost
+feel like it would have been better as
+some other game not part of the fear
+franchise but the strongest parts of the
+game are the ones that resonate with the
+rhythms and scares of the first and the
+novel setting of The Ghost apocalypse
+and then there's the final level the
+final level is doing its own thing
+entirely and I don't quite know what to
+make of it I don't think anybody can
+definitively say why they chose to do it
+this way it begins straightforwardly you
+reach the amplifier and are sent into
+the nightmare World from which Alma
+draws strength it's wonderful and
+surreal you fight shades of one of your
+former squadmates driven mad by jealousy
+yeah jealous Elma doesn't want him she
+wants you for making a baby and you're
+not saying no you see while your mind is
+having a wicked cool boss fight your
+body is getting raped by an underage
+teenage ghost I'm not interpreting this
+situation this is explicit and canonical
+it's what happens to the player the
+amplifier was just a trap now the
+surprise bad ending it worked in the
+first game it's a good idea ghost rape
+ghost rape is a pretty bad idea the main
+thing that's weird about it outside of
+what's obviously weird about it is how
+Alma is alternately a little girl in a
+red dress or a naked corpse and how the
+game deliberately makes her naked corpse
+character Model A Little More sensual
+and a little less monstrous and then
+switches the horror from a girl seeking
+revenge on a world that abused her to
+essentially having Alma be this amazing
+Supernatural pregnancy machine having
+psychic children was an injustice forced
+on Alma it's one of the reasons for her
+revenge it's not a superpower of some
+sort Alma is evil and in fear too her
+Womanhood is part of what's supposed to
+make her evil it's dumb it's weird and
+it seems like an incredibly Twisted take
+on the common Trope of rewarding the
+male protagonist with the girl at the
+end of the game at the end of extraction
+Point Alma's Revenge was infinite and
+that was fantastic in fear to Alma needs
+player one's baby making bits to realize
+her revenge literally it's like they
+pulled three people about what's scary
+about Elma and one person says because
+she's Relentless and the second person
+says because she's unpredictable and
+then the third person says say I don't
+know man probably like ghost [&nbsp;__&nbsp;] and
+then the producer points to respond at
+number three and says this guy this guy
+gets
+it there's a DLC for fear 2 weirdly
+enough and the DLC is actually a
+distillation of everything they did do
+right with fear 2 reborn is a bridge
+between the plots of fear 2 and Fear 3
+for all the good that does the DLC
+itself though is something kind of
+special and it really surprised me with
+its quality in it you play a numbered
+replica Soldier descending to cause fur
+havoc on the city's Skyline it's a weak
+start an overpowered Mech segment across
+a rooftop construction zone so much of
+fear as construction zones in hospitals
+it's frustrating but once that's over a
+neighboring skyscraper topples over and
+you Race Across the destruction to
+activate some kind of transmitter so far
+so generic the transmitter however gives
+Fidel's onb Spirit Away into your mind
+and he grants you fear's iconic slow
+motion ability in exchange for your
+unyielding devotion and the death of
+your squadmates then it's a protracted
+and spectacular fight to the epicenter
+of the explosion back to where fedal is
+still trapped reborn takes the time to
+Showcase pretty much every enemy type
+and variety of encounter in the game in
+Rapid succession and lovingly crafted
+detail the Aesthetics of the level
+design are topnotch as well overall the
+DLC the DLC feels like a labor of love
+by a design team that's had time to
+reflect on the strengths of their
+creation it's priced terribly at $10 for
+DLC for a game from 2009 but I suspect
+they figured only a completionist would
+play this and a completionist can easily
+be separated from
+$10 I think that's kept a lot of people
+away from this DLC and why I never hear
+it talked about that's a shame though
+this is a sharp package trying to
+navigate an overturn skyscraper crumpled
+and slumped against another is
+fantastically disorienting I've never
+really seen anything quite like it and I
+play a lot of firstperson games and the
+Ghostly Devastation has never looked
+better particularly as you approach the
+epicenter the scale of the supernatural
+apocalypse almaat becomes excitingly
+clear the short length of the campaign
+the intensity of the firefights the wild
+freewheeling variety of encounters it's
+all a lot of fun and fun is ultimately
+What Fear 2 was best at even the things
+that could have been played off as scary
+are played off as Moody cool here in
+reborn another part of reborn's peculiar
+Charisma is that it gets its subversive
+feel backback fear 2 used objectives and
+information conveyed through the HUD
+without comment or really even necessity
+here your objectives are in the form of
+bizarre psychic imperatives from fettle
+it's delightful to have the fact that
+ERS blindly follow objective
+instructions highlighted in this way I
+mean sure a fedal coming back is kind of
+dumb but they did it an extraction point
+and I'm used to the idea there's not a
+lot of Supernatural stuff either but
+what there is is really well done
+eventually you reach a church where the
+origin facility once stood it's a
+hallucination sure but it's a damn cool
+one you're tested by Phantom soldiers
+and then proving yourself worthy you
+give yourself over to fedal who takes
+off your helmet and reveal something
+kind of important that many fear fans
+may have missed the Clones all have f 's
+face he controls a psychic Army of
+himself and then fedal possesses the
+poor Ray clone so now you've got all the
+story components that fear 3 would use
+Alma's pregnancy the destruction of the
+city which Fear 3 would call Fairport
+and fettel release into the World At
+Large so then they got legendary action
+horror director John Carpenter and
+screenwriter Steve Niles of 30 Days of
+Night Fame to come in on the project the
+only people they didn't get was monolith
+Fear 3 would be developed by day one
+Studios who worked on the console Port
+of the original game fear 2 had already
+moved the series from horror to
+Supernatural action how much damage
+could the newcomer possibly do to the
+franchise I'm going to start off talking
+about Fear 3 by talking about what
+others have said about it beginning with
+John Carpenter in a 2005 interview about
+the original fear which he was a
+spokesperson for he said I always
+approach a game mainly because of my
+background as a director in terms of its
+graphic look how does it look does it
+look real does it feel real to play and
+I thought when I played fear and watched
+fear this game has taken a giant step
+forward in terms of gaming this is
+awesome the freedom of movement the
+character movement the character
+development on screen the graphics it's
+just a whole lot of fun then in a 2010
+interview about Fear 3 he reiterated
+it's all about gameplay that's the
+secret going on to say about Shooters in
+particular tell me who I am what to
+shoot how much ammo I have and where to
+get health okay so John Carpenter sees
+fun gameplay as a game's defining
+characteristic Jason Frederick fear 3's
+associate producer characterized the
+game like this in a 2011 an interview
+quote we definitely wanted to make sure
+we nailed all the tenants that make the
+fear game stand out from the pack the
+series has been known to seamlessly
+blend great storytelling frenetic combat
+and horror and Fear 3 is no different
+when we began writing the story it
+wasn't long before we decided to focus
+on this incredibly compelling family
+consisting of Point man fettle and Alba
+anding Co-op made perfect sense for us
+and breathes new life into the series
+end quote okay so it's all about the
+gameplay and Co-op and it thinks the
+point man is compelling so how'd it turn
+out call morer writing for IGN in 2011
+said quote a horror and Gore inspired
+romp Fear 3 approaches the conventions
+of first-person shooters from a
+different perspective and successfully
+mixes together familiar gameplay
+elements with a unique and authentically
+chilling setting Fe 3 isn't without its
+problems and these problem stop it from
+being a top Echelon shooter still its
+tendency to go off the beaten path is
+largely successful and will appeal to
+Shooter fans and horror officient Autos
+alike from the single player campaign
+that can be played through twice with
+two different characters to the co-op
+campaign that you can play through with
+a friend locally or online to an
+incredibly thoughtful multiplayer
+offering Fear 3 has a lot going for it
+end quote reviews in general skew above
+average good John Carpenter is very
+proud of it personally I can't help but
+ask are we talking about the same
+game the game I played and steam insists
+it is indeed Fear 3 is possibly the most
+self-defeating game I've ever seen it is
+a game that conceptualizes literally
+everything about itself in terms of
+branding and consumer appeal it is a
+complete and total mess how could this
+happen well Fear 3 is what happens when
+you design a game that decides it needs
+a unique marketable concept co-op in
+fear 3's case and then makes the entire
+game Bend and contort to serve the
+concept there's a whole heaping helping
+of stupid on top of it but it's Co-op
+the thing that they clearly thought was
+the most important thing about Fear 3
+that is the most destructive to what the
+game is supposed to be both in terms of
+being a horror game and in terms of
+being an action game it's terrible on
+both counts but let's break down its
+failures as an action game first since
+all of the fear games are more about
+action than they are about horror the
+most obvious avoidable failure is that
+as an action game it is derivative of
+every shooter cliche imaginable stealing
+here and there from almost every popular
+shooter of the time except critically
+the earlier fear titles it has
+regenerating Health it has systems of
+points perks and rewards that stays
+persistent across multiplayer and
+multiple playthroughs in fact completing
+the game Nets you only rough roughly
+half of the available experience levels
+you're supposed to play this game in
+Co-op yes they say you can do it single
+player and you can do it single player
+but the experience is literally no
+different from Co-op you're playing the
+exact same campaign without player two
+as you play each player is supposed to
+compete for who gets the most points you
+get points for everything picking up
+items picking your nose slaying enemies
+anything playing Fear 3 is a constant
+stream of colorful popups telling you
+how great you are at this game the first
+game game was so successful at creating
+tension and a bleak atmosphere even if
+Fear 3 was good at creating atmosphere
+and it categorically isn't all this
+positive feedback from the point systems
+would kill it in a way getting these
+bonuses becomes more important than
+anything going on in the game they're
+the basis of the competitive Co-op and
+they change the ending if you do play
+co-op since the plot makes no sense and
+the levels are aggressively boring and
+terrible you're pretty much reduced to
+thinking I might as well try for 10 more
+grenade kills for these madeup useless
+points spend the next 20 minutes
+thinking about grenade opportunity and
+ignoring everything else or you could
+simply not care and the game will
+cheerfully give you bonus after bonus
+after bonus anyway maybe that would be
+okay if the game play had the Rhythm and
+challenge of previous titles whether the
+Ferocious AI of the first or the wide
+variety of enemy classes in the second
+but fear three takes a different
+approach to accommodate two players
+moving through an area together in Co-op
+without getting separated the game
+continually closes off areas you've
+already passed through to prevent back
+tracking this means that every combat
+encounter is an arena combat encounter
+with a wide open space and dozens and
+dozens of enemies of course they have
+less variety than the second game and
+they're all dumber than a bag of hammers
+but they're deadly so what you get if
+you play single player are massive
+Arenas with cheaply overpowered enemies
+who don't use tactics but do rush and
+overwhelm the player if you can't smash
+them quickly enough it's seriously cheap
+and very reductive especially in regards
+to melee enemies like the laughable hell
+hounds and the cultists they just h pop
+over walls Rush at you and you kill them
+until fedal tells you not to anymore via
+in-game dialogue it's a no effort
+approach it's what you get when you make
+assumptions about how Shooters are quote
+supposed to be and reduce fear to its
+back of thee Box selling points when
+Jason Frederick said quote we definitely
+wanted to make sure we nailed all the
+tenants that make fear gam stand out
+from the pack what he seemed to have
+meant was including things from previous
+games on a checklist slow-mo yep Alma
+check more blood on the walls than paint
+on the walls check guns and stuff double
+check well all right there's all the
+tenants that make fear stand out from
+the pack right there game finished
+throwing in some weird looking enemies
+and then we're done I don't think
+anything underlines how massively day
+one Studios missed the point of the game
+than the second level of eight levels
+eight big old 45 minute levels you see
+N9 months pass between fear 2 and Fear 3
+can you guess why and the point man's
+been captured by armacham and is being
+held at a secret facility in South
+America the facility is in abandoned
+Asylum it's not actually very creepy but
+the game assumes Asylum plus blood
+equals creepy so there you go that's the
+first level then when you escape you
+have to spend close to an hour fighting
+through the slums of Rio De Janeiro to
+reach a helicopter and fly back to
+Fairport does that sound familiar it
+should because the entire level is a
+ripoff and I mean a direct ripoff of the
+fava level from Call of Duty Modern
+Warfare 2 presented without comment it's
+a cheap knockoff too it looks terrible
+and is a tedious chore to play through
+and it's over 10% of the entire game
+literally the only reason I can think of
+for its inclusion is some kind of
+bizarre assumption that if Call of Duty
+did it all shooters that want to make
+money should do it no matter how
+inappropriate to the setting that's
+feere 3 in a nutshell it cares more
+about its image as a product than its
+coherency as a game by a huge
+margin there are a lot of weird
+assumptions at work in fear 3 about how
+a shooter is supposed to be the weirdest
+of which is that desite the fact that
+this is a cinematic cutscene driven
+dialogue heavy shooter they still make
+the point man a silent protagonist in
+cutscenes he has a beard this time which
+perhaps counts his character development
+but to make up for Point man's silence
+they have fedal monologue incessantly
+and in a deliberately annoying way
+fettle has always been a weird cannibal
+psychopath but he was a quiet and softs
+spoken cannibal psychopath in the first
+game he was mysterious it kind of worked
+here he not only never shuts up but
+constantly talks to the point man talks
+to player one in the most condescending
+tone possible I'm not completely sure
+but I think fedel and Fear 3 might be
+the single most dislikable character
+I've ever seen in a game not because of
+who he is or what he does but because
+literally every line of dialogue sounds
+like a teenager trying to think of what
+a super edgy ghost genius might say and
+then a voice actor Hamming the lines up
+so much I wouldn't be surprised if a
+quirk screw tail spontaneously erupted
+from his backside during recording it's
+awful I cannot complain enough about the
+way they chose to write and present
+fedal and all of it because of the god
+God damn Co-op two brothers one good one
+evil who will Triumph won't that look
+great in the press release John
+Carpenter said that writing for a silent
+protagonist was a challenge and he was
+happy with how it turned out but why did
+he even bother retaining that detail
+literally everything but the branding is
+different from previous titles this is
+the detail they decide is too important
+to change [&nbsp;__&nbsp;] that the silent
+protagonist was used in the first game
+because the pacing is seamless and the
+plot is relayed in real time there are
+no cut scenes it is not a cinematic
+shooter fear 2 was a cinematic shooter
+but they still had more than one
+character and conversations happened
+around your character and included your
+character even if Becket didn't
+contribute anything and the plot was
+still advanced in real time instead of
+With cutcenes Fear 3 pretty much just
+has fedal fedal in the cutcenes and
+fedal doing running commentary
+throughout each and every level with the
+entire point of fed's character being
+that he's an insufferable jackass so
+you've got all the same characters as
+earlier games in a continuation of the
+plot with zero understanding of how to
+use those elements least of all
+Elma Alma's changed a lot screenwriter
+Steve Niles said she's a lot more
+aggressive she's a mother she's got more
+to protect and defend this time in that
+very same interview John Carpenter had
+this to say after being asked about the
+game's weirder sexual themes like the
+fact that the whole plot revolves around
+trying to stop Alma's ghost pregnancy he
+said the only sex I've ever seen in a
+game is in God of War 3 with a scene
+where you have sex off screen and punch
+the button button man I punched the
+button okay so clearly Carpenter wasn't
+really going to try to handle the game
+sexual themes delicately but it would
+have been probably okay if Niles had
+been talking about Fear 3 with any
+accuracy because Alma is not aggressive
+in the least in fact she has no agency
+and no effect on the story whatsoever
+Fear 3 is all about fedal leading the
+pointman through seven themed levels a
+haunted Costco the suburbs an airport a
+big bridge I mean a spooky big bridge
+and then fedal in the point man reaching
+Becket your character from Fear 2 even
+though Becket was a silent protagonist
+too the game has no problem scripting
+lines for him to yell about the horror
+of ghost rape and demand that you abort
+the ghost baby
+ASAP now as weird of a thing as it was
+in fear 2 as poor of a choice it was to
+make Alma's sexuality part of what's
+monstrous about her fear 2 doesn't even
+begin to compare to Fear 3 in terms of
+how exploitatively schlocky they play
+the character either this scene or the
+end of the game it's hard to pick what
+turn out worse but let's talk about how
+Alma is used throughout the whole
+campaign as a brand icon there are Alma
+jump scares scattered throughout the
+level supposedly randomly triggered but
+I never felt like that was the case
+because she never poses any threat she's
+purely decorative and it's almost always
+Spooky Little Girl Alma because teenage
+corpse Alma is very busy being pregnant
+nine months pregnant during which time
+fport has been taken over by armacham
+and everything with the plot just kind
+of chilled on hold they make it very
+obvious that Fairport is supposed to be
+a knockoff version version of Seattle so
+one thinks that the US government might
+take an interest but since armacham is
+openly killing everyone in Rio de
+Janeiro in mission 2 who can say who
+gives a [&nbsp;__&nbsp;] the game has more holes
+than plot anyway and it sure talks a lot
+so you'd hope that wasn't the case
+anyway Alma's biggest contribution to
+the game is big shock waves from her
+Supernatural contractions I'm serious
+she knocks helicopters out of the sky
+and shatters every window in the city
+with her lady bits there's not even
+really any revenge or or a sense of her
+even having a motivation she's just on
+dead and knocked up and that is her
+entire character
+Arc you'd think that wouldn't be the
+case because they spend almost an hour
+of cut scenes in the whole final level
+making sure the player understands that
+fedal and the point man are sympathetic
+characters even though one never speaks
+and the other is a narcissistic Psy
+psychopath cannibal the whole last level
+which makes no sense we just sort of end
+up in an armac cam facility after the
+airport level with a lot of dialogue in
+between and no actual explanation within
+the facility you fight the creep a
+monstrous projection of the hatred Alma
+has for Haron Wade F says it's not
+Alma's fault they're a family of
+monsters it's Wade's so you go around
+shattering memories of Wade to weaken
+him and then when he's good and sad
+because he was so mean to everybody you
+have an uninspired boss fight that could
+either be dead space or Mass Effect 2
+I'm honestly not really sure which they
+were trying to rip off more you see
+fedel and pointman were Innocents they
+didn't want to become monsters so then
+when the boss fight is over it's up to
+them to decide what what to do with Alma
+and her baby there's two options either
+fedal gets his way and he eats Alma's
+body alive to consume her spirit and
+grow strong and then he raises the baby
+as his acolyte the other option is that
+point man can kill fedal somehow and
+then save the baby while Alma dies from
+whatever weird Undead childbirth
+complications there are associated with
+that sort of thing then he gets to leave
+a hero and probably go shack up with
+jinsun Kuan the only other female
+character in the game because he's manly
+and she's really into Supernatural
+killers that never speak and if you
+think that's the tackiest thing you ever
+heard in your [&nbsp;__&nbsp;] life get a load of
+how they determine which ending point
+totals from Co-op play as the brothers
+struggled to the death your totals from
+each of the four categories of Point
+bonuses flash on the screen the better
+performer is labeled the favored son and
+gets to decide if their mother gets
+eaten or just tossed aside so yeah the
+character who drowned the entire world
+in her sorrow and anger back in ex
+action point is just a baby dispensing
+device to award either player one or
+Player Two In Fear 3 the good guy gets
+the girl the bad guy gets the power
+people talk a lot about sexism in games
+and there's a lot of people that say as
+a counterargument I have never seen
+misogyny in a game how dare you make
+such an accusation well here you go
+buddy I didn't expect to find misogyny
+In Fear 3 but the ending of this game is
+explicitly sexist on so many stupid
+pointless levels and this is on top of a
+game whose actual gameplay is tedious
+whose level design is asinine and whose
+dialogue makes ow look like an artistic
+genius I would rather watch alone in the
+dark starring Christian Slater than play
+this game again that's how terrible it
+is it is awful derivative and insulting
+at every turn I don't need to call this
+game sexist to say it's terrible but it
+sexism is just one more layer of
+terrible [&nbsp;__&nbsp;] on top of the mountain
+of [&nbsp;__&nbsp;] that is fear three it didn't
+kill the franchise though the freeo
+playay multi player release
+did did you even know there was a fourth
+fear title it's fear online a Korean
+developed free-to-play multiplayer title
+that I cannot even find reviews for I
+have never heard it discussed no one
+seems to care about it since Reborn the
+DLC for fear 2 was such a pleasant
+surprise I thought you know maybe fear
+online is a real Joy well there's only
+one positive review on the first page of
+Steam Reviews it reads uninstall works
+it's all the review I think anyone needs
+of the game it's the game only positive
+aspect everything else is a tangle of
+disconnected [&nbsp;__&nbsp;] so bizarre that it
+not only fails as a game it fails as
+software it has several tutorials none
+of them Illuminating none of the game
+modes are explained it says you can do
+some things in single player but you
+can't you literally can't everything
+that resembles a linear plot Mission and
+there are only three such missions are
+only available as Cooperative
+multiplayer and are only playable like
+really playable with a four-person party
+its AI is the dumbest yet it just spawns
+and spawns and spawns and the enemies
+March forward towards you and sometimes
+when you don't kill them fast enough
+they overwhelm you and you die it's all
+about numbers of course you have to play
+hours of this game and win missions to
+unlock new weapons to make this this
+process easier unless you want to pay
+cash money for pretend weapons in this
+terrible game which some people from
+what I saw do I categorically do not
+understand the free-to-play mindset it
+drives me crazy to have games that are
+designed from the inside out to be too
+annoying to play unless you Pony up some
+cash and then people whip out their
+wallets anyway and say well okay pal but
+only if it lets me win every time fear
+online is probably the most janky broken
+shooter I've played in ages it uses the
+same game engine in the same graphical
+resources as fear 2 back in 2009 except
+it never even looks half as good as fear
+2 even when they're recycling the exact
+same environments dialogue what dialogue
+there is is in broken English and is
+basically a jumb of franchise keywords
+it is explicitly What Fear 3 took some
+looking at to reveal the only things
+that matter to the game about fear are
+The Branding elements it doesn't care
+about the technology fear pioneered it
+doesn't care about the atmosphere fear
+mastered it doesn't care about the
+graphics fear pushed the second game
+might not have been as good a game as
+the first but it was still a competent
+and enjoyable action title Fear 3 at
+least was a stable piece of software it
+looked okay and it didn't crash fear
+online is worthless literally and
+figuratively and what would even be left
+for the franchise to move forward with
+if they wanted to move forward from Fear
+online allo the series icon is fully
+dead in both endings of Fear 3 consumers
+no longer Associated the fear franchise
+with quality of any kind Point man isn't
+even a character and fedal just sucks
+it's ironic that a recurring theme of
+The Fear games is that greed will kill
+and damned if that isn't exactly what
+happened to the franchise it
+commercialized itself to death it paved
+the way for other horror titles to take
+its place with the Technologies it
+pioneered and the presentation
+techniques showcased but increasingly
+fear is a forgotten franchise and I
+think that's kind of too bad because for
+all the franchise's many many failings
+and missteps there's still something
+irresistibly charismatic about its
+balance of elements but if it doesn't
+have the balance it doesn't have the
+charm and these last two titles are some
+charmless [&nbsp;__&nbsp;] heaps still though is it
+a series worth playing I'd say yes the
+things the first two games do well are
+done very well and many of the things
+about fear are done uniquely in the
+games and I had a ton of fun for not a
+lot of money which I say is pretty damn
+worth
+it thanks for watching this video is
+supported by crowdfunding through
+patreon I'd like to thank some patrons
+who are currently donating $10 a month
+or more they would include Cassie Bayer
+Christian zachariason soik Pat hay Yuri
+pnes white zero Espen steinnes Irvin
+William kro Joshua hartnet Oliver handle
+Joe wolf Kimo henen Steven person
+Richard Stevenson Jonas kns hakan seu
+junus Rock Steven Lark Preston Allen
+Daniel zukes siga Yensen Ken young
+Dalton Syler nobody Jonathan Fleener Sil
+sang gusta Ryan GST Brad Wallace Connor
+biblo kumarin
+Valu chocolate cake anax of Roads Neils
+Bach fromer spire sideras Kevin debolt
+Rob Clark Matthew lagden Harley maroy
+Valentine snov Jared Le Miller Michael
+Gillis Brandon Carl gleon Tim Marsh
+Richard Williams jack point and tyer
+theen and thanks to everyone else who
+currently donates to me on patreon
+thanks to everybody I was actually
+recently able to leave the pizzeria that
+I worked at for 4 and a half years I'm
+doing this fulltime now I hope you enjoy
+thanks for watching again

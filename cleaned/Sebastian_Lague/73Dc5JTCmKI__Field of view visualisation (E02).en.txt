@@ -1,0 +1,567 @@
+hi everyone welcome to the second
+installment of this field of view
+miniseries So today we're going to be
+working on the actual field of view
+effect so essentially what we want to do
+is just cast out a bunch of rays between
+our two view angles here and uh find all
+the sort of contact points of those rays
+and just construct a mesh out of that so
+let's go into our Field view script and
+let's make a public float here called
+something like mesh resolution so if we
+make a new method called say
+draw field of
+view that mesh resolution variable is
+going to determine how many Rays we cast
+out so let's make an integer we'll call
+this the step count but uh we could also
+think of it as the ray count and this we
+can just set equal to the view angle
+multiplied by the mesh resolution so the
+mesh resolution is basically the number
+of rays we'll cast per degree we're
+going to want to convert this to an
+integer so let's just round it with
+mathf do round to
+int then we're also going to want to
+figure out how many degrees are in each
+step so let's say float step angle size
+is equal to the view angle divided by
+the number of steps so step count we'll
+then want to Loop through each of the
+steps so let's say say four and I equal
+not I less than or equal to the step
+count I
+++ and we can say that our current angle
+that we're working with is equal to
+first of all our object's current
+rotation so transform. Oiler angles doy
+we'll then want to sort of rotate back
+to the leftmost view angle so we can
+just subtract view angle over two and
+we'll just sort of rotate clockwise in
+increments of Step angle size until we
+get to the right most view angle so we
+can just add step angle size multiplied
+by I which is our current step
+count so if we wanted to just quickly
+preview what we've actually got here we
+could say debug.
+drawline from transform. position to
+transform. position plus the direction
+from the angle that we've just
+calculated so pass an angle and this is
+a global angle so we'll say true since
+we've already uh included the transforms
+own rotation in it and we can multiply
+this direction by The View
+radius and let's perhaps make the line
+nice red color all right let's uh have
+to actually call this method so let's
+make a
+little update method and from this we
+can call draw field of view okay let's
+try that out so just hit play uh
+currently the mesh res resolution is
+zero but if we bump that up you can see
+that we're
+getting uh a bunch of rays being drawn
+uh between the two view angles so that's
+great let's go back into the script
+though and we're going to want to do a
+raycast for each of these angles in case
+there's an obstacle in the way um having
+of course worked through all of this
+stuff in advance I know that a little
+bit later on we're going to encounter
+some problems and in order to resolve
+those we're going to have to do even
+more raycasting so it kind of makes
+sense now just to make a method uh to
+handle the raycasting for us so we don't
+have to keep writing it out each time uh
+so this method will obviously need to
+return a bunch of information about the
+raycast so let's first make a little
+public struct to store that information
+in I'll call this the viewcast
+info all right so this will need to know
+first of all whether or not the raycast
+hit something
+we also want to know the end point of
+the ray so just make a public Vector 3
+point as well as the length of the ray
+I'll just call that distance and finally
+the angle that the ray was fired at all
+right so let's just quickly set up a
+constructure public
+viewcast info so I want to pass in a
+value for each of these variables so
+let's say bull underscore hit Factor
+3 underscore Point
+float underscore distance and finally
+float underscore angle and then we just
+need to assign these real quick so hit
+equals underscore hit and well you get
+the
+idea okay so let's go ahead and create
+our viewcast method so this will return
+a viewcast info struct we can call the
+method viewcast just takes in a
+angle let's just specify that that's a
+global
+angle all right and then we can say
+Vector
+3 direction is equal to direction from
+angle pass in the global angle say true
+okay and then we'll want to make a
+raycast hit variable just call that hit
+and then we can say if physics.
+rcast
+from uh transform.
+position with a direction of direction
+we can pass out our Ray cast hit
+variable and uh we want the length of
+the ray to be the Vue radius and we only
+want to collide with obstacles so just
+pass in our obstacle mask so if we hit
+something we will return a new viewcast
+info and we just need to to pass in the
+relevant information to the Constructor
+so this is if we did hit an obstacle so
+we can say hit is true the point will be
+hit. point the distance will be hit dot
+distance and the angle will be the
+global angle that was provided to us on
+the other hand if we did not collide
+with an obstacle we'll want to once
+again return a viewcast info this time
+we'll say false we did not hit anything
+um instead of hit. point we'll just say
+transform. position plus the direction
+multiplied by The View
+radius and the distance will of course
+just be the actual view radius since it
+goes all the way out unimpeded and we
+just pass in the global angle as well
+okay so with that set up let's go back
+to our draw field The View method and I
+guess we can just delete this draw line
+and uh let's create
+a new viewcast info can call this our
+new
+viewcast this will be set equal
+to viewcast and pass in our angle okay
+so we're going to want to maintain a
+list of all the points that our viewcast
+hits so that we can actually construct
+that mesh so let's have a list of vector
+3s we'll call this our viewpoints say
+that's equal to a new list of vector 3s
+and so for each of these we can say
+viewpoints. add new viewcast
+DOT
+Point okay so in case you're unfamiliar
+with how we go about generating a mesh
+from a script i' like to give a quick
+rundown of how this will work so say
+this is our characters position and
+let's say we fired out four Rays so
+these are our four Vector 3es in our
+viewpoints list we now want to join
+these all up uh into triangles for our
+mesh so let's uh let's call these
+vertices vertex 0 1 2 3 and 4 so our
+first triangle and we want to form each
+of these in a clockwise fashion we'll go
+from 0 to 1 to two back to zero then the
+next one will go from 0 to 2 to 3 back
+to zero and then 0 to 3 to 4 back to Z
+so that's triangle a b and c so apart
+from this array of vertices Unity also
+wants a array of integers where each set
+of three integers represents the uh
+index of the three vertices in the
+Triangle so in this example our triangle
+array would be 0 1 2 for triangle a then
+0 to 3 for triangle B and finally 0 3 4
+for Triangle C so now let's say that the
+number of vertices we have let's call
+that V is equal to the number of
+viewpoints that we have so these four
+over here plus this one point that we
+need at the origin so in this case we've
+got five vertices we've got a triangle
+count of three so we can say that the
+number of triangles is equal
+to the number of vertices minus 2 so
+that means that the length of this
+triangle array over here is going to be
+the number of vertices minus
+multiplied by three since there are
+three vertices in each
+triangle all right so back in monod
+develop we can say that the number of
+vertices that we're going to have so our
+vertex count is equal to the number of
+viewpoints so viewpoints. count plus one
+for that sort of origin vertex that we
+need so then we can say Vector 3 array
+call this vertices is equal to a new
+Vector 3 array with a size of vertex
+count and then we want to create our
+integer array for the triangles so this
+is equal to a new integer array with a
+size as we discussed of vertex count
+minus 2 all multiplied by 3 now one
+important thing to be aware of is that
+our view mesh is going to be a child of
+the character object and that means that
+all of the positions of the vertices
+need to be in local space so relative to
+the character so if we want to set for
+example our first vertex so vertices
+zero equal to the transforms position we
+don't say transform to position we
+rather say Vector 3
+.0 all right so now we'll want to Loop
+through the rest of the vertices and set
+them equal to the positions in our
+viewpoints list so let's say 4 in I
+equal 0 I less than vertex count minus
+one uh the minus one is just because
+we've all we've already set one of the
+vertices so we we can miss out doing one
+of them this time um and then we just
+say
+i++ okay so we want to say
+vertices I + 1 so that we don't
+overwrite the first vertex we set is
+equal to viewpoints
+I all right now we also want to set that
+triangles array so we can say
+triangles with an index of I * 3 so that
+will be the first vertex of each
+triangle so each triangle starts at the
+origin vertex so the next vertex in the
+Triangle that is I * 3 + 1 should be
+equal to I + 1 and then the last vertex
+in the
+Triangle I * 3 + 2 should be equal to I
++
+2 so in case that triangle things is are
+all confusing all we're doing is when I
+is zero we're setting these three
+vertices when I is one we're setting
+these three and when I is two we're
+setting these three and so on for
+however many vertices we have now of
+course we don't want this to go out of
+bounds of our array so let's just say
+that we only do this while I is less
+than vertex count minus
+2 all right so let's go up to the top of
+the script and we just want to create a
+public mesh filter variable can call
+this our view mesh filter
+and then we also want a private mesh
+variable called our view mesh and then
+in the St method we'll say view mesh is
+equal to a new
+mesh and we can maybe just set its name
+so vew mesh. name is equal
+to just view mesh I guess and then we
+want to assign that to the view mesh
+filter so say view mesh filter. mesh is
+equal to that view mesh we've just
+created all right so now if we go into
+Unity
+just select our character let's say
+create empty
+child and we can call this our view
+visualization all right we want this to
+have a mesh filter component as well as
+a mesh renderer component we can maybe
+just set cast and receive Shadows both
+to off let's go into our character and
+just assign that mesh filter to our mesh
+filter variable might as well just set
+mesh resolution up to one now all right
+so now we can go down to the draw Field
+view right at the bottom here we can say
+view mesh. clear so we reset everything
+in the vew mesh to start with and then
+we'll say view mesh. vertices is equal
+to our vertices array we've created view
+mesh. triangles is equal to the
+triangles array we've created and then
+finally we can just say vew mesh do
+recalculate
+normals all right so if we run
+this we should see something
+happening okay so things are pretty
+wacky here at the moment um I I suspect
+the problem is that remember when I was
+saying how everything must be relative
+to the player's position well uh these
+um these viewpoints that we're setting
+the vertices to are are Global points so
+we want to convert those to local space
+points so we can just say
+transform. inverse transform point and
+pass in the Viewpoint so now if we save
+that let's go back and run this again so
+uh this is looking much closer to what
+we want uh one thing that's very
+important though is that our draw field
+to view method be called only after the
+controller has finished rotating
+otherwise we get this very sort of
+jittery look um so let's go back and
+just change this update method to a late
+update method so it only gets called
+after the controller has updated and
+this should already look much
+smoother uh so one problem we're having
+at the moment is with the edges of
+obstacles you can see as we rotate
+there's still this sort of Jitter that's
+happening there so one way we could fix
+this is just by increasing the mesh mesh
+resolution say I set that to 10 uh the
+the Jitter should now be basically
+entirely gone and that's that's very
+nice but that does mean that we're we're
+casting about 870
+Rays uh per frame which is a tiny bit
+excessive so basically what we're going
+to be doing for the rest of this episode
+is uh finding a slightly smarter way to
+to solve that edge problem while we're
+here though let's just quickly hop into
+the materials folder going to duplicate
+this and call this the
+view visualization material okay so we
+can set that to say fade and maybe just
+make this a sort of transparent white
+color and we can just apply that to the
+material slot of our mesh
+renderer so now instead of that Gastly
+pink we get a nice transparent
+white so here's a sort of closeup of the
+edge Jitter problem and as you can see
+what we really need is to always have a
+Vertex at or at least very close to the
+edge of the
+obstacle okay so here's a diagram with a
+character and an obstacle let's say
+we're firing out our rays and the first
+one hits the obstacle we fire out a
+second that one also hits the obstacle
+and then we fire out a third and that
+one misses the obstacle so now we know
+that the edge is somewhere in between
+those last two rays so we label those
+the minimum and the maximum and we fire
+out a new Ray halfway in between the two
+let's say that one also misses the
+obstacle now we can say that is our new
+maximum and the edge is located
+somewhere between Min and Max so once
+again we fire a ray right in between the
+two and this time let's say it hits the
+obstacle so that now becomes the new
+minimum and once again we fire array out
+halfway between the Min and the Max and
+as you can see we very quickly sort of
+narrow down the space and find the edge
+okay so we're going to have a find edge
+method so once again I want a little
+struct for the information that is going
+to return so call this this time edge
+info and this just has two public Vector
+3s a point
+a and a point B so one of those will be
+the closest point to the edge on the
+obstacle and the other the closest point
+to the edge off the obstacle so we can
+just quickly make a Constructor public
+edge info takes in Vector 3
+underscore point a vector 3 underscore
+point
+B and it assigns those point a equals
+underscore point
+a and point
+balore point
+B okay so when we're doing this Loop to
+find all of the viewpoints we're going
+to want to know whether or not the
+previous viewcast hit an obstacle or not
+so let's outside of the loop create a
+viewcast info and we call this old
+viewcast set that equal to a new
+viewcast info
+all right and at the end of the loop
+we'll always just set the old viewcast
+equal to the new
+viewcast of course on the first
+iteration when I is equal to zero the
+old viewcast won't have been set yet so
+we can't really do anything so let's
+just say if I is greater than
+zero then we want to check if either the
+old viewcast hit an obstacle and the new
+one didn't
+or the old one didn't and the new one
+did because then we need to find the
+edge so we can say
+if old viewcast do hit is not equal to
+new viewcast do hit then we're going to
+want to find the edge so let's make that
+method it returns a edge info
+variable we'll call the method find Edge
+and it takes in two view
+casts a
+Min
+viewcast and a Max
+viewcast all right so at the beginning
+we can say
+float Min angle is equal to Min viewcast
+do angle and Float Max angle is equal to
+Max viewcast do angle we also want to
+make a vector 3 minp point by default
+that can be equal to Vector
+3.0 and likewise Vector 3 Max point
+should be equal to Vector
+3.0 so we're now going to want to have a
+loop where as I described in each step
+of the loop we will cast out array in
+between the Min and the max angle so the
+more times we run this Loop the more
+accurate our Edge detection is going to
+be so let's actually create a variable
+up at the top here uh we can call this a
+public inch let's call this The Edge
+resolve
+iterations
+all right so we'll run this for in I
+equal
+0 I less
+than Edge resolve iterations
+i++ so we'll want to find our new angle
+so just call that angle it's equal to
+the minimum angle plus the maximum angle
+all divided by two we'll then cast out a
+new View cast let say viewcast info new
+viewcast equals
+viewcast and we'll give that the
+angle we can then say that if the result
+of the new viewcast hit is the same as
+the Min viewcast
+hit then we're going to want to set the
+Min angle equal to the current angle and
+the mpoint equal to the new viewcast dot
+Point otherwise we'll want to do the
+same thing with Max angle set that equal
+to angle and Max Point gets that equal
+to new viewcast do
+Point okay then at the end we'll just
+want to return a new edge info and we'll
+pass in the Min point and the max
+Point okay so up here we'll
+say edge info Edge is equal to find Edge
+we'll give it our old viewcast as the
+minimum and the new viewcast as the
+maximum then we'll want to add both of
+those Edge points to the view points
+list uh provided that they've been set
+so in other words they're they don't
+still have the default value of vector
+3.0 so we can say if edge. point a is
+not equal to Vector
+3.0
+then we'll say viewpoints. add edge.
+point a and we can just copy this to do
+the same thing for point
+B so if that's not equal to zero then we
+add point B so here's that same example
+from before only this time we've got the
+find edge method implemented and it's
+running with a edge resolve iteration of
+six and as you can see it's handling
+those edge cases far better than it was
+previously
+there is still a problem however and
+that is if you consider this scenario
+where our vew mesh is being cast against
+two different obstacles it doesn't
+realize that it needs to search for an
+edge because the first Ray hit something
+and the second Ray also hits something
+only it's an entirely different obstacle
+so what we'll want to do is Implement
+some sort of distance threshold so even
+if the two consecutive Rays both hit
+something if their hits are a certain
+distance apart we'll consider them two
+objects and we'll run our find edge
+method anyway so let's go up to the top
+of the script and make a public float
+can call this Edge distance
+threshold all right and then over here
+where we're trying to decide whether or
+not we should do our Edge detection we
+can make a Bo called Edge distance
+threshold EX
+ceeded and this will be equal to we
+first get
+the distance between the two hits so the
+absolute value
+of old viewcast do
+distance minus new viewcast do distance
+and we want to see if that is greater
+than the edge distance threshold and if
+it is then our Edge distance threshold
+exceeded bull will be true
+so we can say we do our Edge detection
+if the old viewcast hit is not equal to
+the new viewcast hit
+or if both the old viewcast hit
+something and the new
+viewcast hit
+something and we've exceeded
+the uh Edge distance
+threshold okay we'll want to make a
+similar modification in our find edge
+method so let's just copy this uh Edge
+distance threshold exceeded Bo and we
+can paste it in over here so we'll just
+change old viewcast to the Min
+viewcast and then we'll say we set the
+Min angle in mpoint if the new viewcast
+hit is equal to the Min viewcast hit and
+we have not exceeded
+the the uh Edge distance
+threshold all right so now if we go into
+Unity uh let's just set our Edge resolve
+iteration to something like four and
+I'll set the edge threshold distance to
+maybe.
+five so now uh if we try this
+out can see that our Edge is nice and
+smooth over there on this side as well
+and even with uh two
+obstacles it's still works uh very
+nicely all right so that concludes
+episode 2
+and possibly the series there have been
+a couple of requests uh for some
+additional features which I'm currently
+experimenting with and uh yeah so I may
+or may not decide to release a third
+episode with some of those but
+regardless thanks for watching I hope
+you've enjoyed the minseries and learned
+something useful from it so until next
+time cheers

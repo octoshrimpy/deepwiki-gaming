@@ -1,0 +1,688 @@
+so
+way back in the fargone era of 1985 a
+man named will wright had an interesting
+idea he wanted to make a game not about
+fighting or jumping over stuff or really
+even winning instead his idea was to
+make a game about building
+cities now that might not sound like a
+particularly unique concept from our
+perspective in the 21st century but back
+in the 80s it was a pretty revolutionary
+idea so much so that publisher after
+publisher basically laughed will right
+out of the room refusing to make the
+game that would in 1989 eventually
+become sim city one of the most
+influential games of all time and the
+grandfather of basically every strategy
+and simulation title from civ to
+starcraft the thing is though while it's
+really easy to have a big old laugh of
+those dumb publishers back in the 80s
+for not noticing a good idea when they
+hit them in the face and to praise maxis
+for being one of the most innovating pc
+developers out there at least before ea
+took them out behind the shed and
+executed them the people who turned will
+write down
+kind of had a point
+how do you make a game with no action no
+level progression no story and no real
+sense of even being able to lose
+well i think the reason why simcity was
+so revolutionary and why it was so hard
+for the fledgling video game market to
+get its head around isn't because will
+wright was the first person to make
+building things into a game he wasn't or
+because the act of planning a city
+itself in any of the simcity games
+clunky interfaces was much fun oh boy it
+wasn't no i think what made simcity and
+by extension the games it inspired
+special was that it was the first video
+game to really tap into a fundamental
+source of fun the games at the time had
+yet to explore and that is
+problem solving see in problem-solving
+games like city builders but also
+strategy games sandboxes simulators and
+even a fair few genres that don't begin
+with s rather than the gameplay
+challenges you face being pre-planned by
+a designer or writer problem-solving
+games are uniquely player driven with
+the obstacles to your gameplay arising
+organically as a result of your choices
+interfacing with the game systems
+compare a typical platformer for example
+where each and every object in a given
+level has been placed deliberately to
+create a specific experience and your
+average level in a problem-solving game
+like world of goo which gives you an
+objective and then basically leaves you
+to create any goo structure you want so
+long as it gets the job done problem
+solving games excel at challenging our
+lateral thinking and creativity but
+they're also some of the most fulfilling
+kinds of experiences that developers can
+offer because chances are whatever
+approach you end up with is going to be
+totally unique like whatever the
+abomination i've cobbled together here
+is now saying this is all well and good
+but we've still not really explained
+what makes problem-solving games work in
+the first place because
+think about it if there's no inherent
+challenge to whatever problem one of
+these games gives you and no way for
+designers to curate an interesting
+experience because that would mean
+destroying the freedom that makes
+figuring out problems fun to begin with
+wants to stop players just solving the
+problem in the easiest most boring way
+possible and then calling it a day
+basically what i'm asking is not just
+what makes problem-solving games fun but
+what makes an interesting problem to
+begin with what was the secret special
+ingredient that will wright tapped into
+way back in 1985 that took four years
+for people to understand the genius of
+well after some thinking i've come up
+with a theory on this question this
+conundrum this dare i say
+problem and it's the following a truly
+interesting and compelling problem is at
+its most fundamental unsolvable now i
+know what you're thinking i just said
+something that doesn't make any sense
+but hear me out i think that the best
+problem-solving games are designed in
+such a way that it's fairly easy to
+succeed or progress in a broad sense but
+that finding a perfect solution to the
+game's central problem is impossible i
+think the best way of illustrating what
+i mean here is with a recent heisting
+sandbox game called tear down which has
+the brilliant gimmick of each level
+taking place in a fully destructible
+world with a bunch of physics-based
+stuff to play around with basically
+every level in teardown revolves around
+you stealing stuff this could be a car a
+painting a safe whatever and for the
+most part just running to the mandatory
+objectives and dragging them to your
+getaway vehicle is pretty
+straightforward however that's just the
+beginning the real meat of teardown
+comes from completing all the optional
+objectives and doing it as fast as
+possible which often requires some truly
+mind-bending feats of creativity and
+lateral thinking in this level where i
+had to steal seven computers and escape
+in under a minute i tunnel through walls
+set up a boat to zip me across the level
+and sketched our heist plans on this
+building so i could steal objectives
+from the floor below saving pressure
+seconds and in this level where you've
+got to steal a car and then race it
+around a track my initial solution just
+involved a bit of mild cheating but my
+later attempt had me carefully
+dismantling the laptop points and
+constructing my own much smaller circuit
+that tricked the timer into thinking i'd
+done a full one letting me a very
+gratifying 20 second time because the
+central problem in each of these levels
+is how can i do this thing as fast as
+possible you're unlikely to ever be able
+to say with confidence that yours is the
+fastest possible time to complete a
+level that means that there's always
+more things you could be tinkering with
+more approaches you could be considering
+and new ideas to try out each of them
+containing their own fun sub problems
+like how fast do i need to be driving
+this fast food truck to plow through
+this building
+very
+the zachtronic suite which are a
+collection of programming theme problem
+solvers go a step further rather than
+simply giving you a granular score to
+constantly improve they judge your
+solution by comparing you to every other
+player when you first complete a given
+level you'll invariably have made
+something horrendously inefficient but
+your steam friends taunting you from the
+top of the leaderboard prove that
+there's a more efficient way of
+completing the puzzle prompting you to
+go back and try and beat them not only
+that each of your solutions are graded
+on three metrics meaning that there can
+never truly be a best solved answer in
+opus magnum for example you can make a
+tiny intricate toy box that's very area
+efficient a massive octopus monster of
+arms that works really quickly a
+cost-efficient production line or you
+can try to balance all three variables
+at once meaning that even as you compete
+to get into the coveted spot on the left
+of the histogram your personal machine
+will still always have its own flair
+it's crucial for a problem game to have
+this sort of unsolvability at its core
+because once you as a player know that
+there is no more work to be done
+tinkering with the game's systems any
+further immediately becomes kind of
+pointless as the moment-to-moment
+gameplay of a problem solver usually
+isn't very interesting look at human
+resource machine a game with a lot of
+superficial similarities to a zapbox
+game but with one key difference what
+appear to be open-ended problems all
+have intended perfect solutions meaning
+that no matter how fancy you get with
+its number manipulation coding each
+level is designed in such a way so as to
+have a fairly narrow spectrum of
+possible answers rendering its problems
+much more easily solvable and thus less
+interesting in the long run of course an
+unsolvable problem doesn't have to be
+quite as literal as a numerically
+quantifiable competition many of the
+best problem solving games use much more
+abstract yet still crucially unreachable
+goals rather than encouraging you to
+iterate on prior attempts these games
+are balanced in such a way that reaching
+an equilibrium where your chosen
+solution to a problem works perfectly
+simply isn't possible this is the
+foundation that city builders like
+simcity or other more visually
+interesting games are based upon take
+surviving mars for example which is a
+game about you'll never guess
+surviving on mars part of what makes
+this game great is how you're never
+quite able to rest on your laurels
+because there are always more problems
+to solve in your colony you start the
+game with nice easy to manage drones
+building wind turbines scanners all that
+nice stuff but eventually your robots
+are gonna start breaking down and you'll
+need expensive components to maintain
+them the two most reliable ways of
+getting advanced materials making them
+or buying them from earth however both
+involve humans which means that in order
+to keep your robots in good shape you'll
+need to build domes set up farms and
+give the humans something to do in their
+downtime so they don't go insane making
+components or tuning in their minds
+making you some cash but all those
+humans are going to put a strain on your
+power and water generation meaning
+you'll need to expand which is going to
+require technology researched by humans
+who don't contribute to the colony in
+any other way meaning you'll need to
+ship more in to feed your scientists and
+build domes for the new workers which is
+expensive meaning you might be
+encouraged to bring in some tourists who
+pay other big bucks but only if their
+martial holiday is super comfortable
+requiring you to build and research even
+more stuff and
+where am i what's going on oh i just
+wanted to make my drones happy the
+beauty of the design in surviving mars
+and many other city builders is that
+you're always running out of something
+or generating potential inefficiency
+with every decision you make meaning
+that the eternally unsolvable meta
+problem of creating a perfectly
+functioning city will always be just out
+of reach but in a fun way that meets you
+get to keep improving and keep expanding
+your city or civilization this is the
+fundamental engine that made simcity
+work back in the day people are won't
+generate tax revenue but you need to
+employ them places tend to their needs
+and make sure they don't all die in the
+process which requires more money which
+means you need to expand and upgrade
+even more and it's in this cycle of
+iteration and improvement that you can
+form a bit of an attachment to an
+otherwise meaningless blob of pixels
+fondly remembering when this high-rise
+swanky district with shopping centers
+parks and top-of-the-line medical care
+was merely a tiny hamlet of vehicles
+without clean drinking water the
+essential appeal of the unsolvable
+problem is the fact that the more you
+work on it the more nuanced your
+solution has to become as you're forced
+to flex your creativity and make
+decisions as to the growing shape of
+your masterpiece
+however
+this process does need to be
+you know
+fun having an unsolvable problem as the
+central guiding locus of a
+problem-solving game is great but
+chasing that goal can't be boring or
+players won't be able to get invested in
+figuring it out this is where a
+difficult relationship comes into play
+because the enjoyment of solving a
+problem is mostly player driven a
+designer can't hem them in too much or
+restrict their creativity however
+without a designer's thumb on the scale
+to encourage the player to think in the
+most interesting and novel ways
+problem-solving games can quickly become
+stale look at evil genius 2 for example
+it's got a lot of those same city
+builder or management game tricks of
+constantly requiring iteration and
+expansion but those processes never
+involve any interesting decision making
+or evolution of your gameplay in evil
+genius 2 you will constantly be running
+out of power for example and the only
+solution to this issue is to build more
+generators of which there are only one
+variety for most of the game and which
+take up loads of space so every 50
+minutes you'll have to stop playing the
+game to expand your power room spend a
+load of money to plunk down 10 or so of
+these boring generators and wait for
+them to build without ever fundamentally
+changing anything about your game plan
+same goes for two-point hospital sure
+you might be unlocking new diseases to
+cure and new ways to diagnose them all
+the time but all these different rooms
+function in essentially the same way
+meaning your hospital never gets more
+complex it just gets
+bigger the issue with these games isn't
+that they're shallow or too easy far
+from it they're both pretty hard it's
+that these games are designed to
+encourage repeating the same boring
+strategies rather than having to
+approach the central problem of being a
+good supervillain or administrator in
+interesting ways often by injecting just
+a little bit of designer control over
+the sandbox of a problem-solving game
+they can become much more fertile ground
+for creativity and player
+self-expression without rimworld's
+random events that fluctuate between
+harmful and helpful to keep you in that
+sweet spot of always having something
+that needs fixing or improving the game
+would be very easy to solve but by
+springing bug attacks disease and
+electromagnetic storms on you when
+you're doing well and giving you free
+colonists or pets when you're doing
+badly rimmold is able to constantly keep
+you on your toes without ever actually
+killing you another way of encouraging
+players to make interesting decisions is
+to create a more traditional difficulty
+curve of rising threat and complexity
+however this needs to be done carefully
+many problem solvers end up falling
+apart because they put the player under
+too much pressure ruining the fun of
+solving problems your own way at your
+own pace look at they are billions and
+many other combat heavy city builders
+because that game is so hard and ramps
+up in challenge so fast there are very
+few viable ways of even attempting to
+solve the borderline impossible
+challenge of surviving all the way to
+the end forcing players to rely on tried
+and tested strategies not their own
+creativity and intuition this is why
+many of the best problem solving games
+rather than having the source of their
+difficulty come from an outside force
+instead have difficulty emerge
+organically from within systems the
+player is already using
+let me explain in the anno games for
+example your workers don't want very
+much to begin with give them a market
+and chucking some fish heads in a bucket
+every once in a while and you'll be
+golden but the more workers you have the
+more they start getting greedy and
+wanting clothes and soap and an
+education like the ungrateful bastards
+they are now on its own this is a great
+way of ensuring that a player can't
+easily reach an equilibrium but it's
+bolstered by the fact that all of these
+new resources are more difficult to
+produce canned food for example a
+resource essential for artisans requires
+a multi-island production chain which is
+a really interesting challenge for
+players to fiddle with that only becomes
+relevant when the game thinks you're
+ready to tackle it your own way rather
+than it being forced upon you in more
+modern city builders traffic is what
+fills this role gradually becoming more
+and more of a complex issue as your city
+grows and your old infrastructure
+becomes unable to keep up encouraging
+you to go back to the drawing board to
+try and redesign around your existing
+districts to keep efficiency up
+factorio's pollution system is a
+particularly clever way of implementing
+this idea of systemically linked
+difficulty basically the more stuff you
+build the more pollution your base
+produces which gradually makes the bad
+guy alien stronger and more aggressive
+to begin with the lovely green trees
+will actually absorb some pollution
+stopping you from getting overrun
+completely at the start but eventually
+the aliens will start to scale in
+toughness relative to the size of your
+base not only increasing the difficulty
+over time but also introducing an
+interesting problematic variable
+encouraging you to play as efficiently
+as possible in order to minimize the
+rate at which enemies get stronger i
+think it's this dynamic that makes
+problem-solving games so hard to get
+your head around at first so much of the
+design magic happens behind the scenes
+where the player never directly
+interacts with it but it's through
+understanding the nature of problem
+solving that we can pick apart why some
+of gaming's most enduring traditions
+have stuck around for so long in games
+that sound like they'll be boring from
+just a description but end up being
+unaccountably compelling anyway like job
+simulator games the fact that they're
+secretly framed around problem solving
+is usually the invisible missing link to
+understanding their appeal i put off
+playing hard space shipwrecker for years
+because i thought it looked boring but
+as it turns out the game is a load of
+fun tasking you with dismantling and
+recycling spaceships to pay off your
+massive debt without the need to somehow
+pay off your trillions of dollars of
+debt the game's ship breaking sessions
+wouldn't have anywhere near as much
+tension behind them the monetary and
+time pressure of each in-game day
+encourages you to take interesting risks
+in the name of efficiency push yourself
+to your limit to avoid wasting money on
+buying fuel and oxygen and to come up
+with creative uses for your tools like
+using tethers to haul around massive
+bits of ship saving you a bunch of time
+of course these tricks can also
+literally blow up in your face which is
+all part of the fun problem solving is
+such a fundamental source of enjoyment
+in games that once you've spotted that
+core principle you can start seeing it
+everywhere even before simcity game out
+people were solving the problem of how
+to get high scores or speedrun games the
+fastest with those dedicated to solving
+these particular problems often ending
+up engaging with games in completely
+unintentional ways speed running as a
+hobby is just as much if not more so to
+do with thinking about a game's rules
+quirks and glitches in creative ways
+before trying to abuse them as best you
+can then it is about simply being good
+skyrim speed runners zoop through the
+world with legendary glitchy buckets
+bunny hopping in fps games was invented
+by speedrunners abusing a glitch in
+quake's movement physics and i've got no
+goddamn idea how this speed running
+trick works in elder ring but it sure is
+fascinating for the rest of us speed
+running games like the great neon white
+offer a glimpse of just how fun it is to
+do dumb things in dumb ways all in the
+name of speed oh and by the way don't
+think problem solving being fun started
+with video games it goes all the way
+back to the open-ended creativity of
+role-playing games the lateral thinking
+fun of riddles and woody brothers and
+also probably as a reward mechanism for
+finding ways to not get eaten by
+saber-toothed tigers basically problems
+are everywhere and chances are you've
+discovered the fun of tackling
+impossible ones without even knowing it
+but like your solutions themselves
+no problem can be perfectly unsolvable
+eventually you will reach the limits of
+a game simulation and find a way to get
+the best possible results or at the very
+least figure out an optimal strategy
+that outclasses everything else i think
+one of the hardest things to get right
+in a problem-solving game for this
+reason is knowing when to end having
+infinite gameplay and infinite problems
+sounds interesting but it's almost never
+fun it's better for games to resolve
+their problems on a high note as all of
+your work comes together in an
+interesting way then stretch it out into
+boredom forever factorio has its endgame
+rocket to escape surviving mars has the
+goal of terraforming the planet and
+removing the need for domes and drones
+at all and even zachtronics games have a
+story campaign to complete sure you
+might not have completely solved
+whatever that central problem was but
+you have fully realized your imperfect
+personal solution which is often more
+gratifying anyway that very idea is the
+secret behind the wonderful terra nil
+the game is a reverse city builder that
+sees you repairing a post-industrial
+wasteland restoring the beauty of nature
+before dismantling the machines you used
+to do it there's a great sense of
+resolution and finality here that's
+difficult to find elsewhere as the game
+progresses from you solving problems to
+build up infrastructure to you solving
+different ones to tear it back down
+allowing nature to flourish in your wake
+one problem-solving game that never ends
+however is sim city and i actually think
+this purity of problem-solving vision
+ends up being a weakness
+here's some footage of a guy who to the
+best of anyone's ability has solved sim
+city look at the nightmare he created
+row upon row of identical dystopic
+buildings where no one has an education
+no one has health care and no one lives
+over 60 with a massive police force
+employed to quell a never-ending series
+of riots instantly in terms of housing
+the most possible people in a stable
+manner forever this nightmare city wins
+but on top of being a place no one would
+actually want to live it's kind of
+really boring who would want to keep
+playing a game where this is all you've
+got to work with certainly not me
+so
+while simcity isn't a perfect game
+i actually think that's kind of on theme
+the problem of creating the perfect
+problem-solving game is something we're
+unlikely to crack anytime soon but as
+developers over the decades have
+iterated upon will wright's unrefined
+vision we've been gifted with some
+incredibly creative takes on that same
+ephemeral idea
+maxis might be dead and buried but
+that's not stopped the city builder
+zachtronics might be releasing their
+final game programming sims are still
+going strong and speed running judging
+by how much money that makes for charity
+every year is not going away anytime
+soon
+it's a bit recursive sounding but art
+itself is a perpetually unsolvable
+problem no one can make the perfect
+bestest piece of media ever the hell
+even i've made some editing with the
+editing mistakes but that doesn't stop
+us from trying and constantly iterating
+on what's come before finding an
+infinity of new and interesting ways of
+expressing ideas that have existed for
+far longer than any individual medium
+what matters is actually putting your
+result out there imperfections and all
+oh wait yeah i forgot uh national
+treasure 2 book of secrets exists that
+actually is the perfect piece of art
+yeah my bad shut it down the human race
+picked in 2007 we're done problem solved
+hello hello welcome to the after the
+video segment that special bit after the
+video where i talk about some random
+nonsense and then order you on pain of
+death to give me all of your money or
+else
+yeah but before that what i like to do
+is give some very important shout outs
+to people out there who are much cooler
+and in need of your attention than i am
+and this time it's sock pop the name of
+a game studio that is very fun to say
+sock pop
+sock pop oh right they also make cool
+video games so basically these folks are
+all about making weird cute experimental
+games once a month released to their
+patreon followers and then later to the
+internet at large focusing mostly on
+cool single ideas explored to their
+fullest they've made a card-based city
+builder which is like cultist simba good
+a planet biome ecology sim sandbox game
+and a game where capybaras play hockey
+and that's just the tip of the iceberg
+the soccer pops games aren't
+i'll be honest they're not always good
+but i will play every single one because
+they're always working with some really
+cool ideas for a quite frankly minuscule
+price if that sounds up your street
+please do check them out but that's not
+the only shout out i have to do if
+you've got any money spare from donating
+to abortion availability charities which
+you should do right now you should
+consider joining the architect of games
+patreon to help support free internet
+content not beholden to sponsorships or
+predatory channel management things in
+return for allowing me to continue
+holding the internet hostage with my
+videos you could have early access to
+episodes some behind the scenes content
+bonus cut segments and even some special
+shout outs seriously giving the channel
+money on patreon is the best way to
+support it by far if you watch every
+video you've given me a fraction of a
+penny but just a dollar a month gives me
+hang on let me do the maths more than
+100 times that much and if you're
+generous enough to donate ten dollars a
+month i'll even read your name out of
+the end like these cool people who are
+andrew lebrano alg asaran auno 94 beyond
+carla brennan spalding brian natariani
+constantin amend corey gerard cosmic 360
+daniel medjez david setzer das kangaroo
+dirk jan karen beld dontwo diggy dog
+diglettier acton edward franklin woods
+eugene bulkin gazco greta hanison jacob
+dylan riddle janos fercate joey bruno
+jordan gear lee berman lucas slack mace
+window 54 max philippov
+knox nwdd nate graf patrick romberg pet
+pumpkin peter d tomasack phil with the
+bilby phoenix thurakaz radjagar reddit x
+regal regex rey's dad
+sheldon hearn simon jacobson steve
+reilly strateger in ultima the forbidden
+shrimp tyler duncan whimsical wisp zach
+grendel and
+ciao okay thank you very much for
+listening to my spiel thank you for
+watching all the way to the end and i'll
+see you around
+bye

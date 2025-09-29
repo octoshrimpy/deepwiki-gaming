@@ -1,0 +1,303 @@
+hi everyone welcome to episode 14 so uh
+just two simple things that I have
+planned for today first of all uh I'd
+like to be generating a new map each
+time that the player kills all of the
+enemies in the current wave and secondly
+I'd like to implement a simple game over
+screen it'll obviously just pop up once
+the player dies and will give us the
+option to play again if we want so let's
+start off in the spawner class uh we
+have this next wave method here which is
+been called once it the beginning and
+also at uh whenever the player finishes
+a wave so what we want is to create an
+event so that any class that would like
+to be notified when a new wave begins
+can just subscribe to that event so
+let's go up here I'm going to say public
+event I'm going to use a system. action
+so we want this event to return void and
+we want it to have one parameter
+which is just uh which which wave are we
+currently on is it the first second
+third wave uh that sort of thing so just
+an integer to uh store the wave number
+okay we can call this on New Wave all
+right so then in the in the next wave
+method quickly going to delete that
+debug we don't need that anymore in the
+next wave method we first want to check
+if the on New Wave event is not equal to
+null cuz we'll get errors if we call it
+if it's null and if it's not null then
+we'll say okay call the on New Wave
+event and we can pass in the current
+wave
+number okay so now that that's set up
+let's go into our map generator and
+we're going to create a method here on
+New Wave takes an inch uh wave
+number and all this will do is set the
+map index equal to wave number minus one
+since our maps are stored in an array
+starting at zero that's why we're
+minusing one over here and then we'll
+generate a new map okay so in the start
+method instead of just straight up
+generating a new map we want to
+subscribe to the spawners on New Wave
+event so we need to find the spawner
+find objective type
+spawner
+okay uh whoops dot on New Wave and we
+subscribe our own on New Wave method to
+that shouldn't have parenthesis there
+okay that should be working let's try it
+out um I think I'm just quickly go to go
+into my spawner and set this enemy count
+to one so we can not have to kill all of
+those um so let's try this and okay it
+takes us to the next map um currently
+falling off the map uh but yeah so we
+only have two maps currently defined in
+our Maps array so just have to make sure
+that however many however many waves you
+have you have the same number of maps um
+so with uh with the start of each New
+Wave I'd like the players's position to
+just sort of reset to the center of the
+map so let's go into the spawner um it
+can maybe handle the resetting of the
+player position since that's kind of
+falls under spawning duties I suppose uh
+so over here we can have void reset
+player position
+and all it needs to do is just say
+player T our player transform uh set the
+position equal to and we can get the
+Central Tile from our map by going map
+dot uh tile from position and we'll just
+give it Vector 3.0 so that's that's
+returning the tile which is a transform
+so we want to say the position of that
+tile and then maybe we want the player
+to fall in uh just from a little bit
+above the map perhaps so I'll just add
+Vector 3. up
+multiplied by three there okay so with
+each New Wave we'll want to say reset
+player position and now if we play again
+I should no longer be falling off the
+map let's try it okay that's good I'm
+restarting over
+here so next up game over screen so
+let's create a new UI canvas over here
+and I'm going to set this to scale with
+the screen size so that our UI
+automatically resizes if we resize the
+game screen and I'm going to set my
+reference resolution to maybe 1280 by
+720 since that's what I'm usually
+working with um yeah let's let's go
+ahead and create a UI
+image and I'm going to put this in the
+center 0 0 and I'm going to scale it out
+to fit the screen that will be 1280 by
+and this is going to be a fade plane in
+other words we can now fade our game in
+and out so once once the player dies
+we'll want to fade the screen out and
+then pop up game over and maybe a button
+saying you know play again whatever um
+so I'm going to call this
+fade okay and I'm going to create some
+text over
+here and not going to worry terribly
+about making this pretty at the moment
+we'll do that later on in the series
+um but okay let me just go into 2D mode
+so I
+can easily move this text around I'd
+like it to sort of automatically resize
+to fit the box that I'm giving it so we
+can just say best fit over here and I'll
+give it a full range of sizes to play
+with so from 1 to
+300 put this somewhere in this top
+Center perhaps Ah that's snapping okay
+and in here I'll just write game over
+okay that looks good
+well doesn't particularly we need a
+nicer font at some point but it will do
+the job for now uh let's also create a
+button okay size this up as
+well go into the text part of that to
+say best fit I'll give this one to 300
+again and say
+play
+again okay Z in the center not quite all
+right so I want to put the uh the game
+over and the button
+uh just under a single object so I'll go
+create empty child can call this my game
+over
+UI and I'll put those both under there
+and now we can just easily toggle this
+on and off okay so I'll turn it off for
+now and I will have my fade
+plane uh not faded in at all and let's
+now create a c script to handle our UI
+so I'm going to call this game
+UI and I will attach this to the canvas
+I think um where's it gone there we go
+let's open that up uh I guess we'd like
+to be notified when the player dies so
+we'll want to subscribe to that event we
+can maybe have uh a void on game
+over okay so at the start of the game we
+will want to find the
+player and we'll say on death and we'll
+subscribe our oname over method to that
+okay so when the player dies on game
+over will be called and we can fade out
+um so we're going to want to have
+control over that image UI that we
+created to be our fader uh so going to
+need to say using Unity
+engine. UI okay that will give us access
+to all things like images and text um
+let's go Public
+Image
+fade I'll just call this my fade plane I
+guess okay let's make a little fade
+method um well it will actually be a co-
+routine since we want it to happen over
+time um oh don't know what I'm thinking
+we say ion numerator of course and I'll
+call this fade I can take in a color
+sort of the fade from color
+color two and a sort of float for the
+time uh the time that we want the fade
+to
+take okay so float speed will of course
+just be one divided by the time and then
+we can just have a percent for how far
+in our fade we are which starts at zero
+and a while loop while percent is less
+than
+one uh while it's less than one we want
+to increase that by time time do Delta
+time multiplied by our fade speed and
+then we can say fade plane do color is
+equal to and we can just use this handy
+color. L method to go uh from our from
+color to our two color and give it our
+percent okay then we just want to yield
+return null so that it skips to the next
+frame okay so in on game over we'll want
+to say start Co routine uh uh fade and
+we'll want to go from color. clear to
+color. Black not blue black and for time
+I'll maybe just give it one second for
+now okay
+so having faded in um I'm missing a
+bracket
+here having having faded the screen
+we'll want the uh the sort of button and
+that game over text we created to pop up
+so let's get a reference to that holder
+object public transform uh game
+over oops game over
+UI so over here we can just
+say game over UI do set active uh okay
+let me make that a game object rather
+doesn't need to be a transform set
+active
+true
+Okay so let's assign that got to assign
+our game over UI we've got to assign our
+fade
+plane let's save
+and have we done everything did I finish
+writing the script I believe so um so
+let's try this
+out uh okay got to wait for it to kill
+us and game over okay so at the moment
+play again is doing nothing at all so
+we'll fix that right now um one kind of
+cool thing we could do instead of having
+to wait for this enemy to spawn in you
+if if we're testing this a bunch of
+times it gets a bit annoying I guess
+what we can do let me find the player
+class where is it hiding over here or
+actually I rather want the living entity
+class uh in the die method well just
+before the die method we can do this
+cool little thing where we say context
+menu and we can give it a string maybe
+call this self
+destruct just like so and what this
+means is
+that every uh every living entity if we
+right click on the script in the
+inspector now has a self-destruct
+button and we can use that to great
+effect cool so let's get that that game
+uh that play again button functioning um
+so in the in the game UI script I'm
+going to have a section which deals with
+input uh of the UI
+variety so we'll want a
+method public void uh start new
+game and all that will do is say
+application. load level and I think I
+just called the scene
+game um just make sure that whatever
+your scene is called you put the same
+name in that uh in that method okay so
+now we go onto our button and in the
+onclick list we
+add our canvas which has got the uh it's
+got the game UI script attached and we
+say start new game simple as that very
+nice system
+um so that should be working
+let's try it out I'll go into my player
+use my
+self-destruct and if I press play
+again here we go we're in the we're in
+the level um sadly my lighting's broken
+which seems to be a bug in unity at the
+moment I currently using version
+5.2.1 so there is a work around and
+maybe maybe by the time you're watching
+this uh this bug will no longer exist
+but if it does the workaround is to go
+into where is the lighting into the
+lighting I'm just going to drag this
+over here and we can turn off if I can
+find the button we can turn off auto so
+now it will no longer automatically
+uh rebake the lighting so this does mean
+that if we change some lighting uh we'll
+have to manually rebuild it but on the
+positive side
+okay probably it's going to be quicker
+just to let it kill me on the positive
+side if I press play again I've got my
+nice lighting still okay so uh we've got
+a little bit more structure to our gam
+playay now uh basically I mean the game
+play is really there all we want to do
+now is to add more guns add some cool
+visual effects get some menus sound
+effects all that stuff it's basically
+just juicing it up at the moment uh but
+the the foundation is there so I think
+the next couple of episodes should be
+fun uh just getting the game to a to an
+interesting State um so yeah thanks for
+watching and until next time cheers

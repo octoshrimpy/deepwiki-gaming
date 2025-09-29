@@ -1,0 +1,315 @@
+welcome to the second episode of this uh
+dream low high school Series so in the
+first episode we set up a nice little
+system to submit and retrieve our scores
+uh from the dream low database so all I
+want to do in this episode is to take
+this information and uh actually display
+it in our game world so I'm going to
+just drag this console up to the side
+and display my Game World a little bit
+more prominently over here
+and let's create a new C script I'm
+going to call this display high
+scores and I'm going to attach it to the
+same high schools game object that the
+high school script is attached to and uh
+before we do anything in the display
+High School script let us design a
+little
+interface so uh I'm going to turn this
+background color to a nice dark gray and
+also going to create a new UI object
+which is going to be the uh canvas for
+our whole UI to uh to be contained in
+and let's just set this to Pixel Perfect
+and I'm going to create a uh text UI
+object and let's give this a white
+color and if we just press t or uh
+choose this tool up here this is the uh
+uh the rec transform tool we can uh just
+give ourselves some more room here turn
+the font size up a bit I'm just going to
+uh change the vertical overflow to the
+Overflow instead of truncate so that uh
+this um doesn't sort of cut off and
+disappear if it goes outside of its box
+it's just a bit annoying uh when it does
+that and uh I'm just going to position
+this in the
+center and let's call this our
+leaderboards
+all right need to scale it up a tiny bit
+more okay so you'll notice now if we
+adjust the screen size this doesn't very
+work as we wanted
+to um so let's go back onto our
+canvas and we can change the UI scale
+mode from constant pixel size to
+actually scale with the screen size and
+uh let's give it our reference
+resolution I'm working in 16 by9 so I'll
+just give it say 1280 by
+720 and we're going to have to adjust
+the size now again
+um just scale it
+up all right increase the font size
+there we go that looks about right and
+now you'll see that if we change this it
+scales nicely with our game
+World all right so I'm going to create
+a empty game object and I'm going to
+call this the high
+scores and I'll just keep all of my high
+score related UI nicely arranged under
+that and I can call this the um
+title and let's duplicate this text here
+drag it down and uh I'm going to change
+the alignment to uh go to the
+left and let's just create a little
+mockup of um of a score so I'll
+type in my name
+and some
+score and we can decrease the font
+size something like
+that all right let's position
+that that looks good just for some color
+I'll change this
+to something
+reddish
+and now let's grab this and duplicate it
+a bunch of times I'll first give it a
+name um call it score
+01 and when we duplicate you can see it
+automatically renames it score
+02 can drag this
+down just drag down a bunch of
+them um I'm going to make two columns
+this will
+be let let me create another empty child
+I'll call this
+uh high scores
+01 actually I'm going to call it column
+o1 and I'll just set this
+to sort of go around the bounds there
+and just parent all of this to column
+one and now I'm going to duplicate
+column one that will be now called
+column two and just drag this over
+here
+all right so we've got a very basic uh
+leaderboards UI set up so we can now
+start fiddling around with our display
+high scores
+class so we want to be able to access
+those uh text thingies that we just
+created so we need to say using
+unityengine.ui
+and now we can create a public array of
+texts like this and we can call this our
+high schore
+text and uh let's also get a reference
+to the high scores
+class um I'll just call this the high
+schore
+manager and in the start
+method let's go through each of our high
+score texts so we'll just uh do a little
+for Loop say 4 in I equal
+z i less than uh however many high
+school texts we have so we can just say
+high schore text do
+length increment I and now we'll say
+high score text i. text is equal to so
+first we want the position the the sort
+of number that it is so since I starts
+at zero we'll just do I +
+1 and then let's add in a a full
+stop
+and for now let's just say fetching dot
+dot dot saying it's uh currently
+fetching the information from
+the from the server and we can also just
+uh set High School manager equal to get
+component High
+School all right let's see if that's
+working go back into
+Unity um we've now got this little array
+field here I'm going to go up here and
+click this lock which just allows me to
+uh select a whole bunch of these at a
+time without changing the
+inspector and we can drag these all in
+here and just make sure that they're
+kned correctly from 1 to five and then
+select column two and drag those in and
+just want see I'm just double check
+they're all been assigned correctly and
+I'm going to uncheck this lock now and
+let's see what happens when we press
+play okay so you can see these have all
+changed to be numbered correctly from 1
+to 10 and they're saying fetching dot
+dot dot which at the moment is a lie
+it's not fetching so let's go back into
+our script and actually make it retrieve
+those uh those
+scores so let's create a iron
+numerator called refresh
+not redes refresh high
+scores so this is just going to call the
+high score manager and ask to download
+the high scores every couple of seconds
+so we'll say while
+true uh we'll call high scores manager.
+download high
+scores and then we can tell it to
+pause uh yield return new wait for
+seconds and here we can specify our
+refresh rate um I can I'll just say 30
+seconds and now all we need to do is
+call this from the start method so we
+can say start Co
+routine uh refresh high
+scores all
+right and now we need a a public
+method to actually assign the scores to
+the text once it's been retrieved so we
+can call this on high scores
+downloaded and this will take in a array
+of high
+scores um just to prevent any confusion
+remember we've got the high schooles
+class which is called high scores and
+then we've got the high score struct
+which is for storing the username and
+score in so make sure you don't get
+these two mixed up um because that will
+cause problems so we can call this array
+the high score
+list and I'm just going to copy this
+little for Loop over
+here all right so I'm going to delete
+the fetching dot dot dot part in here so
+now it's just the rank and a full stop
+and a space so now we want to check if
+the uh high score list. length is um
+greater than
+I because of course uh we might have
+more high score texts than we actually
+have high scores um if not many people
+have played the game yet
+so if uh if we run out of high schooles
+then we'll just show the position and a
+DOT otherwise we can add on high scores
+text um
+i.
+text is well we want to actually add to
+it plus equal to um
+the high schooles list I do
+username followed by let's say a dash
+and
+then high schore list I
+doore all
+right so now we need to go into the high
+scores
+class and we need a reference to our
+display high scores so let's create a
+variable display high scores which we
+can call maybe the high scores
+display and uh can delete all of this
+from the awake method that was just for
+testing obviously in the previous
+episode and we can say high scores
+display is equal to get
+component display high scores
+and now whenever we uh have finished
+downloading the high scores which is
+over
+here um if there is no
+error if there's no error then we want
+to say display high
+scores oh I called it high scores
+display didn't I um then we want to say
+high scores oops high scores
+display. on high scores downloaded and
+we want to pass in our list of high
+scores all right let's go into unity and
+see if it's
+working and it is all right cool so
+there were just a few odds and ends that
+I want to look at before we wrap up so
+in the high schools class we'd ideally
+want this add new high school method to
+be staus
+because that would allow us to easily
+access it from any script that wants to
+upload a new high school so let's make
+it static but now the problem is
+um we can't call start co- routine uh
+normally from a static method so what we
+need to do is get a static reference to
+our class so we'll say static high
+scores and we can call this instance and
+in the awake method we'll just say
+instance is equal to this and now we're
+allowed to do this if we say instance.
+startco routine and instance. upload new
+high
+score uh spelled instance wrong all
+right another thing we could do is over
+here where we're uploading the high
+scores um here where we say if the
+upload is successful we could then just
+make it automatically go ahead and
+download the high scores so that our uh
+is scores display is always up to date
+so just to very quickly test this last
+little bit that we've done I'm going to
+create a cop script called game and um
+this is really not going to be a very
+fun game but uh let's create an empty
+game object called game to attach it
+to and opening up the game
+script
+um let's just have an update method and
+in here we can say if if the user um
+presses uh presses down the space
+bar then we will give them a random
+score so
+random. range from say 0 to
+2,000 and let's generate a random
+username so we'll set it equal to
+nothing by
+default and best CR a string
+alphabet and let's go a b c d f g h i JK
+L M N O P QR s t u v wxy z all right now
+if we just have a little for Loop in I
+equal z i well not Android input I less
+than random. range say from 5 to 10 for
+the length of the name
+i++ then we can say username plus
+equals
+alphabet random. range from zero to the
+length of the
+alphabet um alphabet.
+length all right and then over here we
+can simply say high scores do add new
+high school
+username and
+score all right let's try that out press
+play and I'm going to press space
+bar and we've got Bim getting
+1,86 and Ox 781 so the point is it's
+working um and obviously
+you replace uh this junk with an actual
+game and you just call high scores it
+add new high score and it will all be
+managed nicely with the system we have
+set up all right so that brings us to
+the end of this second episode um let me
+know if you have any questions or if you
+have any requests for other game
+development related series I would be
+happy to consider those um and yeah
+thanks for watching cheers

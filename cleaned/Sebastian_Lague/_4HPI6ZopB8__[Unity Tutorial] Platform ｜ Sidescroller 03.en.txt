@@ -1,0 +1,488 @@
+hi guys welcome to part three so uh
+today we're going to be adding in a
+character and setting up some of its
+animations but first there's a bug that
+was pointed out um by a viewer in part
+two which is just that collisions don't
+work um when you come in at come in at
+an angle uh like this um so we can fix
+this by going into the player physics
+and after we do the vertical and
+horizontal Collision checks we're going
+to do one more Collision check that will
+be um in the direction that the player
+is moving so we can get the player's
+Direction just with a let's create a new
+Vector 3 um we can just call this player
+directionals new Vector 3 and for the X
+we want Delta X and for the Y Delta Y
+and we can just ignore the Zed because
+that's
+zero um and now we want to set the
+origin point of the ray so we want that
+to be at the corner that is sort of um
+leading the cube or the player rather so
+for example if the if the player is
+moving to the left and down then we want
+that to be cast from the bottom left
+corner so we can create a new Vector 3
+and we can call this o for origin equals
+a new Vector 3 and for the x value well
+we can just copy the x value that we
+used in our um in our vertical I mean
+our horizontal
+collisions and uh for the Y we can use
+the Y value that we used in our vertical
+collisions and the only thing that we
+need to change is these directions so
+for the X direction that is the S of
+Delta
+X and for the Y Direction that's uh the
+sign of Delta
+Y and once again we can just ignore the
+Zed value
+um now let's see how this is working so
+let's put in a debug dot draw
+aray and for the origin point we can
+have o and for the direction player
+Direction and because this is a
+direction we actually want to get the
+normalized um value of this so that's
+with a magnitude of one um and now we
+should be able to see what's
+happening let me just hide this mesh
+renderer
+okay and you can see over here in this
+view how uh there's a little Ray cast
+from uh from the corner in the direction
+the player is moving so that's exactly
+what we want now we just have to make
+that function as an actual Ray so uh
+back over here we can say uh Ray equals
+new Ray and for the origin o and for the
+direction player Direction and once
+again we want to to have the normalized
+value of that and now we can say if um
+oops
+physics
+raycast Ray and for the distance um well
+we want to get the the length um that
+the player is moving so we use
+Pythagoras's Theorem which is just mathf
+do square root of
+and we want Delta
+x^2 plus Delta y^
+okay and for the mask we can just use
+our collisions
+mask and I think I need one more bracket
+yep um now if it collides then we can
+just say uh grounded equals true and and
+Delta y equal
+0 um and we only need this to execute if
+collisions weren't detected vertically
+or horizontally so we can say if not
+grounded and double ENT not movement
+stopped then we can put all of this
+inside
+that and now collisions should be
+working diagonally
+and they are
+good so now we're going to be importing
+our characters let's create a new folder
+and we can call this models and uh into
+here you can import your character um if
+you want to use the same character I've
+made then uh you can download that from
+a link in the description but more than
+welcome to use your own so um you can
+see he's just got four basic animations
+set up
+the one is just a um of headband wave
+sort of waving in the breeze the next is
+just an idle animation which is just
+completely still there's a simple um run
+animation as well as a very basic walk
+animation so the first thing we want to
+do is um going to go through all of
+these and just take the loop pose box so
+that they uh
+loop and after we've done that
+um we can just hit apply at the bottom
+here and now let's uh drag the player
+into the scene and the first thing we
+can see is that he is absolutely massive
+so going to want to scale him down a bit
+um say to
+about3
+maybe
+okay and uh now we want this to replace
+our uh player prefab that we have over
+here
+so let us just um copy these components
+so we'll copy
+the the
+um the player physics as well as the
+player
+controller just copy and
+paste and now we can just drag this onto
+this prefab and just say replace anyway
+so now this is new player
+prefab and uh we can fiddle with the Box
+collider now to make it encapsulate the
+player so let's see what we want these
+values to be
+um so we can put this at about a 5.1
+maybe and then this must then be double
+that so
+10.2 and that looks about right and for
+the X put it there and we can just
+offset this a little
+bit um and the Z doesn't matter at all
+since it's 2D but I'll just put it like
+that
+anyway now
+um let's apply these changes to the
+prefab and just disable this since we're
+instantiating the player at run time and
+uh we'll see things aren't quite working
+how we want them to so um first thing
+you'll notice is that uh the player is
+just going through stuff really um and
+you might not have this problem if
+you've used your own character um we're
+only having this problem specifically
+because we uh we scaled this down and uh
+if I were now to just show these rays
+that are being
+drawn we can see that when we stored
+those Vari for the
+collider um collider size we didn't take
+into account that the scale might not
+necessarily be one so what we're going
+to do and uh this is also going to help
+us later because we're going to want to
+be able to resize the collider easily
+say if the player slides or something um
+we're going to create
+a public void called set
+collider and it's going to take in two
+Vector 3es the one's going to be called
+size and the other one um
+Center and in here we can just say
+collider do size equals
+size and collider do Center equals
+Center and now we're going to want to
+update the um the size and Center the
+current size and Center variables that
+we have that are being used um in the
+calculations we'll say Center or rather
+let's start with size
+equals size time collider scale which is
+a variable we'll set up and same thing
+for Center
+Center equals Center time collider
+scale and
+now over here we're going to create two
+more private vector 3es
+called um
+original
+size and a new private Vector 3 original
+Center this is just that we can reset
+our collider at any time and over here
+we're going to
+say um original size equals collided
+size and original Center equals collider
+do Center and then at the end of this
+we're going to say set
+collider and we're going to pass in the
+original size and the original
+Center okay and now we're also going to
+want to set a private float called
+collider
+scale and uh we'll set this first over
+here we'll say collider
+scale is equal to collider oh actually
+no not the collider but the transform
+do scale or the local scale you can just
+say x we're going to assume that it's
+scaled the same across all the axes um
+it's definitely bad practice to have it
+not uniformly
+scaled and now let's see if things are
+working a little
+better and you can see that they
+are but we've still got this problem in
+that
+um these rays are so spaced out now that
+the character is so tall
+that um they're not always colliding so
+what we're going to do is we're going to
+make a variable that um will determine
+how many rays that we're going to have
+cast from the sides and from the top and
+bottom so we'll create two private inss
+one called uh Collision
+divisions
+X and the
+other Collision divisions
+y
+um and for the X X I'll just set that to
+three so these will be the ones going
+along the top and collision divisions y
+will be how many go in the y axis so
+coming up from the sides and we want to
+increase this to something like 10 so um
+now we can go here and for this for Loop
+we want to replace three with um
+Collision
+divisions
+X and and um you can see over here what
+we were doing was we were adding each
+time size dox over 2 um but what we
+really want to be dividing by here is
+whatever this number is minus one okay
+so we can divide by Collision divisions
+x - one and we do exactly the same thing
+over here for the for the horizontal
+collisions um Place three with Collision
+divisions Y and instead of dividing by
+two over here we divide by Collision
+divisions y minus
+one and now we can see
+um that we have 10 Collision lines here
+and three there so basically all we'd
+have to do is um find the smallest
+object that we want to have our player
+able to collide with and then just make
+make certain that it isn't smaller than
+the distance between these rays and that
+way we can be sure that um the player
+will be colliding with everything that
+it needs to collide with so now um let's
+set up our
+animations so first thing we need to do
+is we need to create a animator
+controller and we can just call this
+player
+animator and um let's enable our player
+over here and we can drag the player
+animator onto the animator controller in
+the animator component and just turn off
+apply root motion over here um and we'll
+apply this and we can disable the player
+again now let's double click on our
+player animator and this will open up
+the animation view so what we want to do
+is we want our player to be standing
+still or walking or running based on the
+player's speed
+so first actually let's add in the
+ability for our player to run so um go
+into edit project settings
+input and uh let's add in a run button
+so I'm just going to change the size of
+this to four since there are way too
+many things here and I'll add in jump
+again since it deleted that
+um positive button is space and here we
+can call this run and the positive
+button can be left shift and the
+alternative positive button can be right
+shift and now if we go into the player
+controller we're going to replace the
+speed variable with rather a walk
+speed
+and a run
+speed okay and we can set run speed
+maybe to to
+12 and now
+um over here we can see in the input
+that the target speed is being set by um
+the direction that you're pressing
+multiplied by the speed so now what is
+the speed the speed we can create a new
+variable called speed and this is going
+to be equal to the Run speed or the walk
+speed depending on where the shift is
+held down so our condition is if input.
+get
+button run that's the button we just set
+up and uh so if that condition is true
+so say question mark then we want speed
+to be equal to run speed otherwise colon
+want to be equal to walk
+speed um and we have to enclose all of
+this in Brackets or
+parentheses um and let's see what's the
+problem here in oh sorry um I inan
+this needs to be closing parenthesis
+okay um now we can see
+that we walking and if I hold on shift I
+start accelerating to a speed of
+12 um
+now what we can create is a blend tree
+so right click create state from New
+blend tree and we can just call call
+this blend tree movement or Locomotion
+or something like that and uh the way a
+blend tree works is it's got a blend a
+blend value here which goes from 0 to
+one and we can add a whole list of
+animations over here and it will sort of
+interpolate between them um based on
+this blend value here so let's add in a
+motion field well we actually add in
+three motion Fields one for idle walking
+and running and we can just open up our
+player here and we've got all this
+animations so let's drag in
+idle and
+walk and then
+run okay and we're going to turn off
+automate thresholds and we're going to
+set the threshold for Idol should be
+zero that's correct um and for the
+walking well we know our walk speed is
+eight and we know our run speed is
+12 and now we want to create a new
+parameter we can create create a float
+and we can call this speed
+and you can see that this variable over
+here has been renamed to speed and you
+can change the parameter that controls
+this value over here if we had
+multiple and the way we set this value
+is over here in our player controller we
+first need to get the animator component
+so we can say private animator and we
+can just call it
+animator oops
+animator
+um we can say animator is equal to get
+component of type
+animator and here um we're going to
+say let's see where should we put this
+let's put it just before the input we
+can
+say animator do set float and the name
+of the float was
+speed and then we can pass in a value
+and for the value say we just passed in
+um current speed well
+that's not really going to be ideal for
+two
+reasons so the one is that um the speed
+can be negative um let's just click on
+our player here so you can see the value
+being changed here so it's going from 8
+to8 or 12 and -2 I'm
+running um but none of these are maed to
+negative values so we can actually just
+get the absolute value of that um so if
+we were to
+say um math F do absolute hold on math
+f. absolute value of current
+speed
+now you can see that this is kind of
+working
+um the only problem is that
+uh let me just go into player physics
+and turn off the
+actual movement um so that we can just
+look at the animations
+better okay so first problem of course
+is that the player isn't actually
+changing direction but we'll worry about
+that later just looking at the actual
+animation itself now as it transitions
+between moving left and right you can
+see that the transision is um a little
+bit awkward it sort of stops the player
+stops moving and then starts again we
+want something uh smoother than
+that so um what we're actually going to
+do is we're going to create in the
+player controller a new float and this
+is going to be called animation
+speed um sorry of type float animation
+speed and the animation speed is um
+just going to be always um incrementing
+towards so again we're going to use this
+increment towards
+function and pass an animation speed is
+the number we want to start
+from and the target is going to be the
+absolute value of Target
+speed and for the acceleration we can
+just have our normal acceleration so now
+over here we're going to be passing in
+animation speed
+now let's go ahead and make the player
+face in the right direction so at the
+end here we can just say face
+Direction and uh the way we're going to
+do this is we're going to first want to
+get the players's movement Direction so
+we can just create a float and call this
+um move direction or something and this
+is just equal to uh input do get AIS raw
+horizontal okay
+um and now we're going to say
+uh
+transform angles so we're setting the
+rotation equal
+to and uh we want to set the rotation to
+180° in the Y AIS if um if the move
+direction is greater than zero and we
+can just set it to zero if it's less
+than zero so we're going to say if um
+move Direction greater than zero then
+question mark um we want the Y angles to
+be equal
+to Vector 3 do up which is a 0 1 0
+vector and we can just multiply that by
+180 and otherwise we want it to be set
+to Vector
+3.0 now let's go into the player physics
+and uh can enable movement again
+and um we actually want this now to
+instead of being space. self we want it
+to be space. world and the reason for
+that is that um the direction that
+you're traveling in is determined by uh
+the input rather than now the rotation
+so we'd have conflicting things where
+it's trying to go in the negative
+Direction but it's also trying to go
+relative to the transform so that's why
+we're saying go relative to the world
+rather than relative to the transform so
+now um everything should be working
+except for one little error which is
+just that you can see if we're walking
+and uh we stop we suddenly turn around
+to the other direction so when we're
+going here it's fine but if we're
+walking right and we stop then we flip
+around and uh so the reason for that is
+just in the play controller over here um
+move direction is no longer greater than
+not it's actually equal to not so we
+want to say if um if the move direction
+is equal to zero or rather if it's not
+equal to
+zero
+then we will set the rotation otherwise
+we just wanted to keep whatever rotation
+it had before and now um everything
+should be working so let's just
+uh let's create create a little bit of a
+bigger platform to um to test
+on and uh yeah we can run along here
+whoa I ran off okay um but yeah you can
+see how everything's working it's it's
+all good for now uh we're going to want
+to add in jumping and all sorts of fancy
+stuff later on but for now this is a
+pretty good base so see you in part four
+cheers

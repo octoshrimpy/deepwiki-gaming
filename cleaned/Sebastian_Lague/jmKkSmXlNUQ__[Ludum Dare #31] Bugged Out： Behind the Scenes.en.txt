@@ -1,0 +1,116 @@
+so for ludmar 31 I teamed up with my two
+Brazilian friends again Daniel and tho
+with whom I've collaborated uh in the
+past two LD jams making infection and uh
+This Little Piggy the theme this time
+around was entire game on one screen and
+as per usual we had a long Skype call to
+try come up with some awesome ideas we
+eventually managed to come up with two
+contenders a strange little game where
+you sort of play as a spider on top of a
+computer monitor and and also a
+two-player Cooperative puzzle platformer
+with a sort of very zoomed out view
+eventually we came to the conclusion
+that the spider idea was probably a
+little bit dumb so we went for the
+platformer idea
+instead on the first day I had 5 hours
+of power outage so I couldn't get all
+that much done but I did manage to
+create a NIC little player controller
+which could sort of jump around and uh
+also a cool security camera effect where
+the line of sight would be obscured by
+obstacles and also just a bunch of of
+sort of backend stuff the next day
+Spirits were running pretty low Daniel
+was doing his best to motivate everyone
+but um the fact was that we'd achieved
+very little thus far and uh we'd also
+just come to the conclusion that in
+order to fit the amount of stuff on the
+screen that we wanted the characters
+were going to have to be pretty much
+microscopic so another Skype session was
+called for and uh despite it already
+being about 28 hours into the game Jam
+we decided to SC scrap everything and uh
+go for the damn spider idea
+instead while we were chatting Daniel
+doodled a bit of concept art for the
+game and uh by the end of the call we
+were actually feeling pretty excited
+about the
+idea I expected the hardest part to get
+right would be the fly Behavior so I
+started with that first essentially how
+it worked in the end was that the fly
+would try to go in a straight line to
+the Target but it was continually being
+offset by a random sine wave the
+strength of which would sort of decrease
+as the fly neared its
+Target Daniel had meanwhile began work
+on creating the spider and its
+Associated rig which to me looks rather
+a lot more terrifying than the spider
+itself to be honest but Daniel knows
+what he's doing and he soon had it all
+working and ready to
+animate when it was done he sent it to
+me and I started work implementing it
+while he got some rest
+I also worked on the intro sequence
+where one would be able to enter one's
+name onto the actual
+computer so the next challenge was the
+spiders web attack this was actually
+quite simple though it was a bit of a
+sort of hacky approach I used unity's
+trail render to automatically draw a
+trail behind my behind my web game
+object and uh once the web had reached
+the target I made a quickly sort of
+retrace its steps and as the old trail
+vertices got deleted I made the fly that
+it had captured retrace the web steps as
+well I had another 5 hours of power
+outage on Sunday but uh Daniel was hard
+at work creating a pretty badass
+computer model and uh by the time I woke
+up the next morning he'd actually
+managed to create an entire scene the
+fly models and even programed the intro
+pong game so yeah Daniel's pretty great
+to work
+with on Monday I had to go to school for
+a physics exam but after that I came
+home and created some camera animations
+also changed the camera view to be
+slightly more top down as we found it
+was easier to control the spider uh from
+this View and I also implemented some
+high scores in the last four or 5 hours
+Thiago who had been otherwise occupied
+managed to very quickly create some
+pretty awesome sound effects and uh
+music tracks for the game and once those
+were implemented the game was pretty
+much ready to be published
+so despite losing an entire day to a
+doomed platformer project and uh several
+hours more to power failures uh busy
+schedules a physics exam and uh 5 hours
+spent trying to find a friend at the
+airport we still managed to finish
+bugged out and uh it it's far from
+perfect but um yeah we're very proud of
+it
+nonetheless all right thank you very
+much for watching if you enjoyed this
+video uh feel free to check out the
+other three behindth scenes videos that
+I have on my channel as well and uh yeah
+I'll see you all next time cheers

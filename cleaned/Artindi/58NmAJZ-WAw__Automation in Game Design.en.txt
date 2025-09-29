@@ -1,0 +1,247 @@
+so recently Minecraft announced their
+next big update included in this update
+was the long requested much anticipated
+autoc crafter which is really cool and 6
+months ago I would have been very
+excited but now that's not really my
+reaction let me explain and in order for
+me to explain let's talk a bit about the
+game design of automation I'm mostly
+going to be using factorio and
+satisfactory as examples as they are the
+two most popular games in the automation
+genre and I own both so it's a little
+easier for me to record footage factorio
+is a game where you are an engineer
+stranded on an alien planet and you have
+to build a factory that will supply you
+with the means to launch a rocket as
+well as protect yourself from the Native
+Wildlife satisfactory is a game where
+you play as an employee for a company
+called Fixit and you're tasked with
+making a factory that can supply complex
+components back to the company via a
+space elevator in an automation game
+there are five categories of automation
+acquisition Transportation alteration
+combination and expenditure acquisition
+is how you gather items from the game
+World both satisfactory and factorio
+automate this process with autom miners
+a machine that that when placed in the
+right location will collect the resource
+it is sitting on Transportation is how
+you move around the collected resources
+both satisfactory and factorial have
+similar methods of transporting items
+typically by a factory style belt but
+also by pipe train or flying drone
+alteration is the process of changing
+one collected resource into another we
+often see this with smelters iron ore
+goes in and iron ingots or plates come
+out combination is similar to alteration
+but instead of one thing going in two or
+more things are inserted and one thing
+comes out lots of the time the new item
+could be crafted manually by the player
+but when automated a machine does it for
+you as long as you can provide it with
+the resources it needs expenditure is
+where you use the end product this is
+less important for the subject at hand
+but just for the sake of completeness
+it's where the products you've produced
+are used in the world perhaps to further
+expand your factory add decorations or
+is removed from the game and some type
+of reward is given to the player such as
+advancements in technology or decorative
+Cosmetics these five categories of
+automation make automation games
+extremely satisfying especially if the
+game game is designed to have you do
+many of these activities manually first
+helping you appreciate a fully automated
+process even more but the thing that
+really makes these games so compelling
+is how they use small components to make
+complex systems for example the inserter
+in factorio is a robot arm that moves an
+item from one side of itself to the
+other by itself it's not really that
+interesting but depending on what you
+place on these two sides the single
+component gives purpose as it becomes a
+part of a complex Factory and it's up to
+you to decide and design how this small
+component will play its part from
+extractors to transport belts to
+smelters combiners and more the small
+individual components can be assembled
+in unique ways to solve the problem of
+how can I automate this and the process
+realistically and naturally presents
+problems to be solved that real world
+Engineers face daily such as efficiency
+versus size or scalability versus
+modularity and all the logistics in
+between the creative freedom to
+experiment with and combine these simple
+parts to solve a problem and end up with
+a complex machine unique to each player
+is one of the main things that makes an
+automation game so fun now I'm not going
+to pass judgment here on which of these
+two factor games is my favorite I love
+them both for different reasons but the
+truth is neither one is my favorite in
+fact my favorite automation game is
+actually a mod from Minecraft the create
+mod most of the components in the create
+mod use rotational power this rotation
+is produced with water wheels windmills
+or boilers and is conveyed with cogs
+shafts and gearboxes and can then be
+used by fans presses millstones whisks
+and other little Factory parts to
+accomplish your factory needs the create
+mod especially the mod pack create above
+and beyond is in its own League of using
+simple components to make complex
+systems for example the transport belt
+in the create mod by itself is just an
+item and can only be placed on shafts
+that are in line and when the shaft
+rotates the belt will carry items on top
+of it the speed the belt moves depends
+on how much rotational power you provide
+in most automation games the trans
+transport belt is a small component but
+in create there are small components
+that make a transport belt giving you a
+bit more freedom to use these components
+how you see fit or another example in
+factor or satisfactory if you wish to
+smell iron ore you just have a smelter
+and you insert iron ore to extract iron
+but in the create mod to smell iron Ora
+you might need to use an encased fan
+which can blow air through Lava to
+generate a superheated area where iron
+can then be dropped and if the ore stays
+in the heated area long enough it will
+become an iron ingot in both factor and
+satisfactory there's basically only one
+way to smelt iron but in the create mod
+I came up with a bunch of unique layouts
+to get the job done each just as valid
+as the next and each just as possible
+depending on your factory in a way the
+small components of factori or
+satisfactory are the customiza complex
+systems for the create mod also most
+every component in factor or
+satisfactory are single function except
+perhaps power poles and satisfactory
+because you can also use them as a fun
+way to get around but almost every
+component in the create mod is
+multi-function like the transport belt
+can also be used to convey rotational
+Force instead of just carrying items or
+this component called the encased fan
+which when provided with rotational
+force will blow air and if you invert
+the rotation the fan will pull air and
+the faster you spin it the larger the
+area it affects and if it blows air
+through fire lava water or soulfire any
+item passing through the affected space
+can be altered cooked smelted washed or
+haunted and the encased fan can just be
+used to move items horizontally or when
+placed under a chute can transport items
+vertically and in the create a and
+Beyond mod pack when the encased fan is
+over a fire it will become a generator
+of rotational power instead of a
+consumer in each category of automation
+the create mod outshines both factoral
+and satisfactory in these two games the
+process to acquire items is to plop a
+miner down but in create it's a
+cobblestone generator lava generator
+Crystal grower tree planter and
+Harvester just to name a few and each
+can be designed by the player to suit
+their needs the speed by which items can
+be acquired isn't based on arbitrary
+upgrades but the Ingenuity of the player
+for transportation I've already talked
+talked a bit about the crate mods belts
+but just like in Factory on satisfactory
+you can also make trains but the trains
+in crate are not just another machine
+you place down no instead you craft each
+train block by block to fulfill the
+function you design and look the way you
+decide for alterations I've already
+demonstrated by talking about smelters
+for combination in both satisfactory and
+factoral it's just a machine where you
+insert a and b to extract item C but in
+the create mod there's a special
+component called the mechanical crafter
+that expands on Minecraft's already
+revolutionary crafting system in Normal
+Minecraft you can make an iron pickaxe
+like this so creates mechanical Crafters
+could be set up like this and be fully
+automated like this in the create mod
+even the process of autocrafting was
+reduced into simple base components that
+could be added to a larger system at the
+will of the player now vanilla Minecraft
+has always been the king of this design
+principle simple components that alone
+do almost nothing but when combined can
+form a complex system with a chain
+reaction of mechanics that lead to
+amazing results and to be honest has
+always outshined even the top automation
+games in the automation category of
+acquisition I mean have you seen any of
+el Mango's Minecraft farms and this is
+part of why I love the create mod it
+feels like the update Minecraft has
+needed All Along by keeping that same
+level of Excellence but in all the
+categories of automation it feels like
+it belongs in Minecraft unlike many of
+the other automation mods out there this
+is because both the create mod and
+vanilla Minecraft use extraordinarily
+simple components to make complex
+systems that are completely customizable
+by the player but now for Minecraft's
+next big update when it comes to the
+long anticipated automation category of
+combination you just get another autoc
+crafter I mean it's cool and it makes me
+excited for playing some vanilla
+Minecraft when the update finally comes
+out and I guess it fits into the vanilla
+Minecraft style because it's what the
+smelter is just another smelter but
+because of the crate mod doing it so
+much better and in a way that in my
+opinion feels like how vanilla Minecraft
+should do it my reaction to hearing
+about Minecraft's autoc crafter was
+exactly the following with no kidding
+these exact thoughts huh that'll be cool
+anyway how can I transport a lava bucket
+back to that side of my
+Factory

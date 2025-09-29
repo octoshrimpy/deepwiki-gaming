@@ -1,0 +1,192 @@
+thanks for tuning in at
+braies hello everyone and welcome to
+this second tutorial covering the all
+new Unity Guru system introduced with
+unity
+4.6 again this is in uh a public beta so
+in order to download this please head
+over to the unity website and you can
+download the free beta there awesome so
+before we get started today uh with
+creating some buttons that will actually
+do something whenever we press them I
+just want to quickly uh mention that you
+can of course head over to forum.
+bra.com uh if you have any questions or
+if you make something cool please post
+about it there um there are many people
+here to help and chat with you so cool
+let's dig right into today's subject so
+as always I've opened up unity and you
+can see that I again have a a basic
+scene here uh not much to it it's just
+uh if we take a look at it here in 3D
+space it's just this uh Sun that I've
+made uh using a sphere and some particle
+systems and then I have set up this uh
+purple background here then I've created
+a very basic uh UI which I showed you
+how to make in the last video uh which
+is of course uh available at the YouTube
+channel and uh if we dig on the canvas
+here you can see that we have one change
+scene button so let me just focus on
+that and that's it right here I've done
+nothing other than changing the color a
+bit and changing the text down here uh
+and uh that's basically it so we are
+ready to go ahead and make this button
+do something cuz right now when we hit
+play and hover over this and click
+nothing happens so I thought what we
+could do is is make something really
+simple uh which is just changing the
+scene whenever we press the button so in
+order to do this uh we are going to go
+ahead and create a script that has a
+function where we will change dra scene
+so uh we could put this on the button
+itself or we could put it on the camera
+or any other object for that matter I'm
+just going to go ahead and create an
+empty game object by pressing control
+shift n or going up here in the menu and
+I'm going to rename this to let's say
+underscore manager just because in most
+most of my games I like to have a game
+object dedicated to doing stuff like
+changing scenes uh adjusting uh
+settings and uh SP instantiating things
+and all that I like to have this manager
+object that takes care of kind of
+managing the play session so I'm just
+going to uh zero out the position just
+for good practice let's hit add
+component new script and let's make this
+of type c though this will of course
+also work with uh JavaScript not much
+conversion needed here and let's go
+ahead and call this uh change scene
+now let's double click this to open it
+up in mono develop and it's just going
+to open up here um whoops mine is
+actually opening in visual studio now
+well that's just fine uh you can of
+course use mono develop also uh by the
+way the new uh the new integration with
+unity and visual studio is is really
+awesome it's something that you should
+check out I know Unity has posted a lot
+about it on their blog uh just search
+for unity vs and uh you should totally
+check it out it's it's really cool so uh
+not much needed here we actually can
+just delete the uh start function and
+then instead of the update here we're
+going to rename this to let's say um
+change the change to
+scene and uh let's give this a parameter
+so let's give it a string value no
+actually let's give it an integer so
+let's do integer and let's uh call this
+scene to change
+to and uh then in here we're simply
+going to do
+application. load
+level and uh inside of this we're going
+to give it the scene to change
+to and when we just write it like this
+unit is expecting an integer value
+uh meaning just a number uh which is the
+index of the scene we could also do a
+string like this and then maybe do scene
+one but when we set it up like this we
+can call this function and then we can
+just give it an an integer uh and then
+we can put it in here uh so that means
+that if we have multiple buttons maybe
+uh changing to different scenes we
+simply uh we can simply call the same
+function and then it will uh vary the
+scene that it changes to based on the
+argument that we give it one thing that
+we will have to do in order to call this
+from our button is make this a public
+void like that and that is very
+necessary or we not going to be able to
+do this now let's uh save this let's hit
+back into Unity see if we have any
+errors looks like it's fine uh now we
+can go ahead and find our button let's
+just check on the manager yeah it's
+there now we can go ahead and find our
+button under the canvas then we can go
+down here and uh under the onclick we
+can hit the plus sign to make something
+happen whenever we click it now we're
+going to reference our manager object so
+simply drag it in there and then we have
+a list of all of the different functions
+that sits on that object and by default
+we have some stuff under the game object
+we have some stuff under the transform
+and then then we've created a script
+called change scene and now we have all
+of the different stuff inside of the
+change scene and we of course just want
+to select the change to scene and you
+can see that it takes an integer so we
+simply click that and now we have the
+ability to just select the insert J
+value here so right the scene that we on
+right now is going to be called scene
+one and that's just going to have an
+index of zero what we want to change is
+scene two and we're going to give that
+an index of one so we're going to set
+this to one now this should
+theoretically work but let's say we want
+to set this up with uh a string value
+instead well then we simply head into
+our script instead of an INT we type in
+string here and then we simply put this
+SC to change to again now we
+save and we're going to wait for Unity
+to update then we're going to go under
+here you're going to select change scene
+change to scene and then we can give it
+a string instead and we're simply going
+to call this scene 2 so now it doesn't
+matter what index it actually
+has now remember whenever we want to
+change between scenes we need to add
+them to our uh build so let's go on
+build settings or press control shift B
+let's hit add current to add scene one
+and let's also drag in scene two
+now you can also see the indexes to the
+right and you can change the index by
+simply
+dragging cool so now when we hit
+play and click the change scene
+button you can see that we changed scene
+to scene two hooray we finally made it
+and that's the basics of adding
+scriptable events or adding uh clickable
+events to buttons so this this technique
+can also be applied to
+sliders um so you can change values
+depending on a slider value uh so if
+that's something you want to see or
+anything else in general please leave it
+as a comment and I'll make sure to cover
+it also I'm very sorry that I've been
+away for so long but I've been working
+on some really cool projects that I will
+hopefully soon be able to show you so as
+always thanks for watching and if you
+have any questions about today's video
+head over to forum. bra.com come and uh
+simply create a thread so thanks for
+watching and I'll see you in the next
+video

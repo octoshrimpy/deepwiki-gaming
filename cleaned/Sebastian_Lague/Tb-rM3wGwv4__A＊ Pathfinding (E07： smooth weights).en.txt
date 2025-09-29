@@ -1,0 +1,384 @@
+hi everyone last episode we added in
+weights so that the pathfinding
+algorithm would prioritize easier
+terrain such as roads and fortunately as
+you can see the optimal solution is
+often to move along the very edge of the
+road which looks highly unnatural here's
+a visualization of the current weights
+with the light areas having the lowest
+terrain penalty and the dark areas
+having the highest if we now blur these
+weights a little bit it will result in a
+much nicer looking path since the
+terrain penalty will be higher
+along the edges of the road than at the
+center to achieve this let's look at a
+simple blur algorithm called The Box
+blur we start with the grid of values
+usually representing an image but of
+course in our case it's actually the
+terrain nodes and their Associated
+movement penalties to perform the blur
+we want each node's value to be an
+average of the surrounding values to do
+this we imagine a smaller grid usually
+referred to as the kernel which which
+starts centered on the top left node for
+this example I'm using a 3X3 kernel but
+obviously it can be bigger so long as
+its size is an uneven number so that it
+has a Central
+Square when centered on an edge node the
+kernel obviously extends past our grid
+so to fix this we can simply repeat the
+values around the edge we now add up all
+the values inside the kernel which here
+gives us 10 and then divide it by the
+number of squares in the kernel which in
+this case is nine to get the average we
+then then save that result to a new grid
+to avoid having to write fractions I'll
+just fill in 10 and then indicate that
+all the values in this grid are divided
+by
+9 we then move the kernel to be centered
+on the next node and perform the same
+operation then the next and so on until
+we've covered all the nodes the Grid on
+the left now represents our blurred
+terrain
+penalties the process that I've just
+shown is the most straightforward way to
+think about and implement the Box blur
+algorithm but it's not particularly
+efficient it turns out that we can speed
+things up considerably by doing a
+separate horizontal and vertical pass
+let's work through this example again
+this time using the optimized
+approach starting with a 3x1 kernel
+centered on the top left node we'll sum
+up all of the values inside the kernel
+and save the result to the second grid
+for the subsequent nodes in this row we
+can then use a simple trick if you can
+call it that to save having to Loop
+through all of the nodes in the kernel
+since the kernel is just shifted one
+place across the new sum will be equal
+to the previous sum minus the value on
+the left that is no longer inside the
+kernel plus the value on the right that
+has just entered the
+kernel so here our new value is 3- 1 + 2
+giving us four for our next slot with
+such a small kernel this isn't extremely
+helpful but when it's larger then you
+obviously save having to Loop over each
+of the nodes all right so this process
+is then repeated until all the nodes
+have been
+covered next up is the vertical pass
+we'll use a 1x3 kernel centered on the
+top left node of the grid containing the
+results of the horizontal pass we've
+just done summing the values in our
+kernel now gives us 10 and I'll save
+this in a new grid and once again
+indicate that all the values in this
+grid are divided by
+nine proceeding to cover all of the
+nodes you can see that we end up with
+the same result as when we did this the
+first time but we've arrived there in a
+much more efficient
+manner all right let's get started
+implementing this so I'm going to open
+up the grid class and just come down
+here and create a method which will call
+something like blur penalty map and this
+will take in an integer for the blur
+size now from this blur size we'll
+calculate the actual kernel size so int
+kernel size and as I mentioned the uh
+kernel size must be an odd number so
+that it has a Central Square so I'll set
+this equal to blur size * 2 + 1 so a
+blur size of one gives us a kernel size
+of
+three okay I then also want to know what
+I'll call the kernel extense which is
+simply how many squares are there
+between the Central Square and the edge
+of the kernel so for a 3X3 kernel that
+would just be one square so we can
+calculate this by saying kernel size
+minus1 and then dividing this by
+two we'll also then need two arrays to
+act as the sort of temporary grids that
+we store our horizontal and vertical
+pass values in so I'll create a 2d array
+of integers call this the
+penalties horizontal
+pass and initialize this with the size
+of grid size X by grid size y
+and then I'm just going to copy this and
+rename this one to the vertical
+pass all right so for the horizontal
+pass we're going to want to go through
+row by row so I'll make a little for
+Loop for that four in y = 0 y less than
+grid
+size y y
+++ then remember that for the first node
+we have to Loop through uh all of the
+nodes in the kernel and sum them up and
+it's only on the subsequent nodes that
+we can use the so-called trick for
+quickly calculating the
+sum so for the first node in each row
+we'll have a loop with int X starting at
+negative kernel extents while X is less
+than or equal to positive kernel extents
+we will increment X all right so now
+when X is negative we want to clamp it
+to be zero so that that it just takes
+the value from the first node instead of
+going out of bounds and that of course
+is just the same idea as repeating the
+values around the edges of the grid so
+let's create an INT I'll call this
+sample X which is simply equal to math
+f. clamp passing in X and we'll say zero
+is the minimum value and obviously X
+can't exceed kernel extents so we'll
+just put that in as the max value we
+then want to add this nodes value so
+penalty's horizontal pass at column 0
+row y gets incremented by the movement
+penalty of our grid at sample X comma
+y okay we'll now want a new Loop for all
+the remaining columns in this row so 4
+into X starting at 1 since we've already
+calculated the value for column
+zero X less than grid size X
+x++ we'll then want to calculate the
+index of the node that is no longer
+inside of the kernel when the kernel
+shifts one along so can say int remove
+index is equal to x minus the kernel
+extents minus one now we also need to
+make sure that this doesn't fall below
+zero so we can just do another clamp
+operation passing in this value having
+zero as our minimum and then we can just
+pass in the grid size X as the maximum
+value we want to do the same thing for
+the add index the node that has just
+entered the uh the kernel so this will
+be X Plus kernel
+extents and this we also have to clamp
+to make sure that it doesn't go out of
+bounds on the right side of the grid so
+we can
+say math f. clamp this value
+between zero and it shouldn't be larger
+than grid size X -
+1 all right we can then say that the
+penalty horizontal pass at X comma Y is
+equal to the previous calculated value
+so that's at x -1 comma y minus the
+movement penalty at our remove index so
+that's
+grid remove index comma y do movement
+penalty and then plus the add index so
+grid add index y do movement penalty all
+right so that completes our horizontal
+pass now the vertical pass is going to
+be very similar to the horizontal pass
+so let's save some time by just copying
+this code and pasting that down there so
+so first of all instead of going row by
+row we want to go column by column now
+so change this to 4 in xal 0 x less than
+grid size X
+x++ and then in this for Loop we'll
+rename the X to a y and Sample X of
+course becomes sample
+Y and our penalties horizontal pass
+becomes the penalties vertical pass
+which we want to index at column X row
+zer
+then we want to sample the movement
+penalty not from the grid but from the
+horizontal pass we've just done so
+change this to penalties horizontal pass
+and we have to remove the dot movement
+penalty and we'll sample this at X comma
+sample y all right in this next for Loop
+we can rename X to Y once again and grid
+size X becomes grid size Y and in these
+two cases as well
+then over here penalty's horizontal pass
+gets changed to penalty's Vertical pass
+and for this one as well let's correct
+these indices to be X comma Y and then
+over here it will be X comma y - 1 since
+we're trying to get the previously
+stored
+value then we want to get uh these
+values not from the grid but from our
+horizontal pass so let's change this to
+penalties horizontal pass
+and remove the movement
+penalty so there as well and the indices
+for this will now be X comma remove
+index and X comma add
+index all right so that completes our
+vertical pass so now to get the final
+blood penalty for each node we can just
+write int blood
+penalty is equal to the value we've just
+calculated so penalty vertical pass X
+comma Y and that needs to be averaged
+over the number of squares in our kernel
+so we divide that
+by kernel size
+squared now instead of using integer
+division here which always rounds down
+it would be more accurate if we rounded
+to the nearest integer so instead of
+we'll do is cast this to a float and
+then make use of math f. round to int
+which as you can see in this description
+uh returns F rounded to the nearest
+integer so that's what we want so let's
+enclose that in parentheses and then we
+can set our grid at X comma y to have a
+movement penalty of the new blood
+penalty value all right so I'm going to
+save this but without calling the blur
+penalty map from anywhere just go ahead
+into unity and play this quickly so as I
+showed at the beginning of the video the
+unit is sort of hugging the edge of the
+road but if we now go up to the create
+grid method and at the bottom here make
+a call to blur penalty map say with a
+blur size of three and then run this
+again we should see that we're getting a
+much nicer
+path now one thing I would like to be
+able to do is visualize the weights in
+the uh in the editor just by turning on
+the display grid
+gizmos
+so we're going to need to create two
+integers a penalty Min which I'll set
+equal to int. max value and an INT
+penalty Max which will start at int do
+Min value then in the the blur penalty
+map method over here where we've
+calculated our final blood penalty we
+can say if the blood penalty is greater
+than the current penalty Max then
+penalty Max get set to that uh blurred
+value and if the bloodred penalty is
+less than penalty
+Min then penalty Min gets set to blood
+penalty
+with that done we can now go down into
+our draw gizmos
+method and when we're trying to figure
+out the color we can say gizmos doc
+color is equal to and now we want to
+fade from white to black depending on
+the weight so we can say color
+DOL from color do white to color do
+black and now we need a value that's
+zero
+if the penalty of the current node is
+equal to the lowest penalty value and
+one if it's equal to the highest penalty
+value so we'll use math f. inverse
+lap with our penalty Min our penalty Max
+and our node's actual value so n dot
+movement
+penalty all
+right so now we can just change this
+line over here to say if n is walkable
+then we'll set the color to the Gizmo's
+current
+color so we just retain this color over
+here otherwise we set it to Red also
+going to remove this
+minus1 uh just so that we can see the
+gizmos a little bit more clearly so if I
+play this and turn display G uh grid
+gizmos on we can see that we've got the
+path nicely blurred
+one slightly surprising thing perhaps is
+that each of these obstacles has got a
+area of lower penalties around it and
+this is just because we haven't bothered
+assigning any movement penalty to the
+obstacles since you can't walk there so
+they have a value of zero which then
+gets blurred around them now we
+obviously want to fix this because we
+don't want units to prefer walking close
+to obstacles in fact we want it the
+other way around they should prefer to
+sort of keep a little bit of distance
+from each obstacle
+so let us go into monod
+develop and coming up to where we create
+the
+grid this is the bit of code for
+calculating the movement penalty and you
+can see it's enclosed in a if walkable
+condition so we wanted to figure out the
+movement penalty even for obstacles so
+we'll remove that
+condition and now if we just test this
+out quickly enable the grid gizmos once
+again you can see that that area has
+disappeared now to make it so that
+there's actually a penalty for moving
+too close to obstacles we can just
+create a
+little uh public int over
+here let's call this
+the obstacle proximity
+penalty I'll set that equal to 10 by
+default and then coming down here we'll
+say if not walkable
+then the movement penalty gets increased
+by the proximity
+penalty all right so let's try this once
+again and this time you can see that
+there is a dark region around each
+obstacle now one small thing you might
+notice is that at the bottom here the
+penalties are not getting
+blurred and this is just because if if
+we go into our blur penalty map method
+you can see that Y starts at one in this
+Loop over here which means that the grid
+will not have the Blurred penalty
+assigned for the first row which in the
+case of our code is the bottom row of
+the grid so we can fix this by just
+copying these two lines and pasting them
+over here and we want to get this x0
+element from the penal vertical pass so
+let's change this to x0 and here as well
+x0 now since we Define this uh integer
+over here when we use blood penalty
+again we just need to remove the type
+all right so let's save that and have a
+look at this one last time we should see
+that it's blurred down at the bottom as
+well all right that is everything for
+this episode so until next time cheers

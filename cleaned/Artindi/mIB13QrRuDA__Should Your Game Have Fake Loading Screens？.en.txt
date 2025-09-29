@@ -1,0 +1,125 @@
+so for a while now I've been seeing
+posts saying things like you should add
+a fake loading screen to your game and
+then they go on to list some reasons why
+this would be a good idea saying things
+like it'll make it feel like there's
+more substance to your game causing the
+loading time or it will build
+anticipation and thus appreciation or it
+will add to the total runtime to help
+get your game over that 2hour return
+window or it will add a moment to relax
+and the more intense combat or horror
+games and down in the comments of one of
+these posts I saw someone reply saying
+something like I've worked in the
+industry for 20 years and I can tell you
+with 100% certainty that all loading
+screens are in fact fake and what's
+crazier to me is lots of people are
+agreeing with these posts and saying
+things like yeah that's such a good idea
+well let's address the all loading
+screens are fake claim first I've been
+in the industry for not very long and I
+have made a loading screen that is in
+fact not fake the purpose of a loading
+screen is to make the screen not look
+stupid while the computer is you know
+loading stuff here's the loading screen
+I
+made and here's the same thing without
+the loading
+screen not only that but the progress of
+the loading screen animation is tied
+directly to the scene loading behind it
+so even the slowest computers will keep
+the loading screen up till everything is
+properly in place of course as computers
+get faster and faster there becomes less
+of a need to have a loading screen but
+if the screen ends up looking stupid for
+even half a second then you need one and
+in order to prevent the loading screen
+from defeating its own Purpose By only
+being up for half a second you could add
+a minimum amount of time that the screen
+must be up this wouldn't make the
+loading screen fake because it's serving
+its purpose of not having a half second
+of stupid looking screen but load time
+isn't just for visuals it's also for
+loading assets into an easier to achieve
+location so that the game can run
+smoothly during play sometimes this
+takes a while and it would confuse the
+player if the screen just looked dead
+the whole time the loading screen shows
+them something is in fact going on in
+the background so no loading screens are
+not all fake I would say most of them
+are actually real this is especially
+noticeable if you play the same game
+with your friend who has a much slower
+computer the match takes longer to start
+and you sit on the loading screen longer
+than normal because your friend's potato
+is obviously taking longer to load
+anyway back to the main subject in
+question let's say you actually don't
+need a loading screen because your load
+times are just so fast that even on a
+slow computer the transitions are
+seamless should you add a fake loading
+screen well let's visit those great
+reasons to have a fake loading screen
+that they suggested should you add a
+fake loading screen to build
+anticipation no if you want to build
+anticipation you can do that in game
+what do you think the player would
+appreciate more building anticipation
+while watching a spinning Circle or
+building anticipation while actually
+playing your game take the holding room
+in Portal 1 for for example this is just
+one great way to build anticipation in
+game should you add a fake loading
+screen to make your game feel bigger no
+if your game isn't that big to begin
+with people will know it as soon as the
+game finally starts then they'll just
+think the reason you have a loading
+screen is because your game isn't
+optimized and that you are a bad
+developer which I mean maybe you are but
+you don't need to broadcast that should
+you add a fake loading screen in order
+to pad the runtime and get past the
+2-hour return policy window no the
+amount of time a few loading screens can
+add to your game is a few minutes at
+best plus I've researched the steam
+return policy considering you can check
+out the video on my channel and I'll
+include a link below but to sum it up
+people mostly only return your game if
+your game sucks a higher return rate
+than about 10% doesn't mean that your
+game is too short it just means your
+game isn't good should you add a fake
+loading screen to give the player a
+moment to relax in a really intense game
+no you do want good pacing in a game but
+if you are using a loading screen to
+control your pacing it just means you're
+bad at game design it would be far
+better to control your pacing in game so
+in conclusion if you don't need a
+loading screen don't add one nobody
+likes loading screens so not having them
+can only make your game better and for
+my most important loading screen tip oh
+it's it's kind of a big tip so give it
+just a second to load

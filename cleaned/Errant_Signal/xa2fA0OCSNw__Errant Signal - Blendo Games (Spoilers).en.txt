@@ -1,0 +1,473 @@
+This show has covered the evolution of
+franchises like Grand Theft Auto and
+Thief, but those are big, sprawling
+games with dozens or even hundreds of
+developers involved in their production.
+We've never really covered the evolution
+of a single developer across a similar
+time scale. And not that I want to get
+all aur theory up in here or anything,
+but I thought it might be a good idea to
+look at how a developer, not a studio,
+but a singular person, can produce a
+design style all their own by iterating
+on previous ideas to trace the evolution
+not of a franchise or genre, but of a
+talent and a design ethos. Put another
+way, let's talk about how, at least in
+some sense, this
+could eventually become this.
+And by that I really mean let's talk
+about the work of one Brendan Chung,
+indie developer, ex-pandemic employee,
+Blendo games founder, and general maker
+of handcrafted video games. Chung's most
+well-known works are probably 30 Flights
+of Loving and Gravity Bone, but he's
+been developing for some time prior to
+those. I'm not going to cover all of his
+games. He's pretty prolific and we'd be
+here all day. So, know that we're
+compressing something like the last 15
+years of Chung's professional life down
+to a 10-minute video, and there are a
+bunch more of his games that I'm not
+even going to get to talk about.
+Consider this a selective ludography.
+All of that said, if you've played
+Gravity Bone, you may have noticed that
+it brands itself a Citizen Able game.
+This refers to a series of custom levels
+Chung made for Quake 2 and HalfLife
+between 1999 and 2004 that share a sort
+of loose continuity. The original
+Citizen Able, the self-entitled
+adventure, was basically a straightup
+single player Quake 2 map. And since it
+pretty much exclusively used Quake 2
+assets, the only real flavor came from
+an omnisient narrator/mission text giver
+and the level design itself. So, you
+were still a space shooty guy killing
+strog monsters, just like in Quake 2.
+But hints of Chung's design ethos peak
+through even this early. You see some
+humor, like this bit early on.
+Or this bit at the very end.
+They're really simple gags, but they
+highlight a willingness to toy with
+player expectations, which is sort of a
+recurring theme in his games. As the
+Citizen Able series progressed, the
+levels got more experimental in their
+design. The second episode, for example,
+introduced cutscenes, a brief stealth
+segment, and a bit in a crashing
+spaceship where you experience low
+gravity as the entire level slowly
+rotates. The Citizen Able levels also
+slowly built up their own fiction.
+Originally set in space by necessity
+because Quake 2, the later games began
+to embrace a sort of absurd universe
+full of planets and bizarre creatures
+and contracts to fulfill. By the fourth
+episode, Malfunction Junction, the
+character of Citizen Abel had been
+pinned down as a sort of space mercenary
+for hire, and the humor had been brought
+up to the four. For example, you break
+into a train, assassinate your target by
+coming in through the toilet, then
+report back to your employer at the
+super seccure intergalactic bowling
+alley. It's sort of Archer by way of
+Boba Fett, and it's the closest Citizen
+Able games would come to the universe
+presented in Gravity Bone. The fifth
+episode, a Half-Life level called The
+Puppy Years, released in 2004, showed
+that Abel was a product of scientists
+making some sort of perfect assassin
+Hitman style and let you play as we baby
+Abel, hopping around walls and shooting
+a machine gun at the bad guys as he
+escaped and killed all the mercenaries
+trying to stop the experiment. The idea
+is funny, even if you never actually see
+the absurd image of a baby walking
+around with a machine gun yourself. But
+the only real remarkable takeaway here
+is the cookies and milk as rewards. They
+don't do anything, but there's something
+satisfying about interactions in a
+meaningful context, even when they don't
+have a specific reward or benefit tied
+to them. In retrospect, the first five
+Citizen Able games feel like they were
+developed by someone who is at once a
+really big fan of ID Software and Valve
+games, yet immediately constrained by
+their mechanics when trying to express
+themselves in those spaces. They're all
+shooters to one degree or another.
+They're all about gunning down monsters
+and a lot of janky first-person
+platforming. Seriously, there's a lot of
+jumping, ledge walking, and above all
+falling down vents into a storage room,
+which is a bit of a light motif in
+Citizen Able games for some reason.
+Anyway,
+they are on one hand levels made by a
+fan for other fans to enjoy, but they're
+all also interested in looking beyond
+the mechanics of the games they're based
+on and their values of rigid mechanical
+mastery. They look to narrative, to
+novelty, to universe building, and to
+comedy as much as they look to asking
+you to shoot monsters. I don't know if
+they hold up on their own 10 years
+later, but they certainly help inform
+our understanding of how Chong
+approaches game development. As the
+Citizen Able series was wrapping up with
+the puppy years, Chong began a new
+series, Barista. This was even more
+disparit than Citizen Able, where that
+series had a unifying character and the
+beginnings of a universe. The Barista
+games are united only in their tendency
+towards experimentation in style or
+technology. Barista 1 was done very much
+in the style of Marathon. Bungie's pre
+Halo shooter that told its backstory
+through AI terminals as you shot
+monsters. It imitates the style well,
+but Wolfenstein Civilians and obvious
+Doom monster reskins kind of keep me
+from fully getting into the marathon
+mindset. Then came Barista 2, which
+Chung made for a college class, which is
+interesting because he was a film
+student, and it's the first time we see
+an attempt at real-time editing and
+overlaying images to the player as they
+play the game.
+9.8 m/s.
+Barista 3 was sort of a worldbuing
+exercise, an experiment in UI design and
+lighting that were newly afforded by the
+Doom 3 engine. And Barista 4, released
+in 2006, was an experiment in further
+real-time editing, character
+interaction, and lip-syncing.
+There you are. We've just sent our
+sample.
+What's the line again? I'm sorry.
+We just sent the sample down to the
+chest chamber.
+Did you say chest chamber?
+Ah, Gordon Jackson. It's good to Ah,
+Gordon Jackson. I mean, duh.
+Where Citizen Able was remaking and
+remixing other people's extent games,
+the Barista series felt exploratory,
+probing how to apply tech or establish
+tone or tell narrative.
+Lastly, there's Grotto King, which I
+bring up to point out how its flat
+colors and Nintendo influence clearly
+draws from Wind Waker, but that it also
+has the inklings of what would become
+the 3D art style Chong would use for
+subsequent games. Plus, it had most of
+what had really become staples for his
+games at that point, like subversion of
+established or expected mechanics. You
+can't look up or down, even though it's
+a first-p person game, and it's
+basically a Zelda dungeon done in first
+person. There's absurdest humor.
+systemically valueless interactions that
+nevertheless feel right in context
+platforming, falling down shafts, and
+humor that comes at the expense of the
+player. Haha, that gold was cursed.
+Anyways, it came out in May of 2006, a
+full 2 years before Gravity Bone, but I
+think it shows how all the groundwork
+had been laid for that game to come into
+existence. And so, at long last, we
+arrive at Gravity Bone, a return to the
+citizen able universe of wacky space
+fairing action. But unlike previous
+Citizen Able games, this isn't a
+shooter. It's more of a first-person
+adventure game. The focus has been
+shifted from a mercenary soldier to more
+of a freelance espionage angle. And the
+first level has you sneaking into a back
+room, dressing like a server, and
+sneaking a drink with a tracking bug to
+an unsuspecting target. The next level
+has you covertly photographing the birds
+from Grotto King for some reason on the
+70th floor of a high-rise. And as you
+finish that objective, the game
+unleashes its first twist. The lady that
+you passed at the beginning of the level
+isn't a passive NPC, but a rival agent
+who shoots you as you try to leave and
+then escapes out the window. Undeterred
+by being shot, you follow her.
+Gravity Bone's pace up until this point
+is laid-back and even sedate, but
+suddenly there's a sense of urgency.
+Puzzle solving skills give way to
+adrenaline. The game sets up elaborate
+cat-and- mouse scenarios. Dodging
+trains, potentially a call back to
+earlier Citizen Able games, running
+across dinner tables, and generally
+feeling like the game is heading towards
+a climax where you can confront your
+wouldbe assassin. Then you round that
+corner and a shot rings out.
+Before you can process what's happening,
+she shoots you twice more and Abel falls
+off the railing and continues to fall as
+his life flashes before his eyes.
+Previous missions, women loved, women
+lost, or that time you watched The
+Godfather. It's hard to tell. And
+Houseion days gone by. And with that,
+the game ends. At the time of its
+release, people tended to compare it to
+IGF nominee, You Have to Burn the Rope.
+Both are short, humorous indie games
+released in 2008. But the joke in you
+have to burn the rope is the game's
+brevity itself. You can beat it in maybe
+20 seconds, and then there's a big
+celebratory song congratulating you on
+your achievement and status as hero. And
+the humor comes from the game's abrupt
+end and its exorbitant glee with your
+minimal achievement.
+Now you're a hero.
+Gravity Bones joke isn't really about
+its length. It's short, but not so much
+more so than any of Chong's other works.
+The joke is, as ever, one at the
+player's expense, where you have to burn
+the rope gives you a clue to exactly how
+long it is in the title. Gravity Bone
+tries hard to convince players they're
+signing up as the hero in a new
+espionage puzzle game. It calls itself
+the next Citizen Able game, implying a
+long-standing franchise, which I guess
+it kind of was at that point, but not in
+the way you think. The first mission
+rewards you with cash that feels like a
+resource that might come up as usable to
+buy weapons or upgrades eventually.
+There are hints at a bigger universe
+with the Teletran 7 contracting service
+and their unknown clients.
+With persistence and ingenuity, we can
+detect the Manitoba beast bugs unique
+gases and track the target individual
+across the galaxy.
+And even mechanically, Chung leaves one
+of the weapon slots blank, implying that
+it'll be filled with an additional duad
+in future levels. At all points, the
+game is trying to sell you on this being
+the first few levels of a much bigger
+game, only to take that away from you.
+And after building this expectation of
+epic heroism, you're killed after the
+second level. If the joke in you have to
+burn the rope is that it calls you a
+hero for doing almost nothing, the joke
+in Gravity Bone is making you think
+you're the hero and center of the
+universe when you never really were.
+Gravity Bone questions player centrism
+in games and how we presume game worlds
+exist for us rather than as a place we
+visit. But it stops short of doing
+anything other than posing that
+question. It asks why we presume game
+worlds exist simply to be conquered and
+then quietly closes. It's a little airy
+by today's standards, but in 2008, it
+was fresh and new. Beyond that, I think
+Gravity Bone is an important game
+because it marks the first time one of
+Chung's games, and certainly his
+first-person games, has felt, I don't
+want to say aesthetically complete, but
+both complete and completely from his
+own mind. By that, I mean, Gravity Bone
+is not a Quake 2 level or an homage to
+Marathon or Zelda. It's its own game.
+And it also isn't an unfinished
+technical proof of concept or an
+experiment with a new engine or visual
+look. It's the culmination of what had
+been at that point nearly a decade of
+making first-person shooter games and
+short experiments. You can see how each
+of those previous games, even the ones
+that were little more than tech demos,
+were stepping stones to this one. And
+that's pretty cool. So, Gravity Bone
+came out in 2008 and 30 Flights of
+Loving came out in 2012. And while we're
+about to jump to 30 flights, I'd be
+remiss if I didn't point out that in the
+four years in between those two games,
+Blendo has done stuff like Flotilla,
+sort of an XCOM turn-based strategy game
+meets home world meets procedural story
+generation engine where you can meet
+space pirate kittens. Blendo also
+released Adam Zombie Smasher, a tower
+defenseish game about swarming
+algorithms, bombing zombies, and waiting
+impatiently for helicopters to land.
+They're both funny and wonderful and
+build on the Blendover verse, and I'm
+not ignoring these games. I'm just
+focusing on the evolution of Blendo's
+first persony efforts, so we can trace
+some sort of lineage of ideas, but do
+check them out if they seem at all
+interesting to you. Anyways, in 2012, 30
+Flights of Loving was released. It's
+considered the seventh Citizen Able
+game, but it's not clear if you're meant
+to be playing Ael or just another spy in
+that universe. I'm not sure that
+ambiguity really matters, though,
+because you never really see the job you
+were hired to do. See, there's a bit
+before the job about our protagonists,
+Anita, Winston, and the player character
+attending a wedding reception. These
+bits focus on character development.
+There's a lovely quiet moment with the
+player and Anita eating oranges and
+throwing the peels out the window. It's
+another example of systemically
+pointless interactions that can just
+feel so right. And this one works
+particularly well since it's selling the
+players on the illusion of a character's
+relationship's depth, not an illusion of
+systemic depth like the coins in Grotto
+King. The night of the reception, the
+three bring gifts, and the player
+character and Anita get drunk, stumble
+back to their room, and retire for the
+evening. But then there are all these
+segments in the immediate aftermath of
+the mission. Anita has been shot and is
+trying to shoot you while Winston is
+doubled over against the door. And the
+player's only goal is to just escape the
+cougat airfield alive. So what happened
+in between then? The engaging part of 30
+flights is its attempt to tell an entire
+story using nothing but traditional
+cinematic techniques in a video game. No
+dialogue and no extended cutscenes, only
+misan sin or in video game speak level
+environmental design and editing
+techniques like those experimented with
+back in Barista 2. And on the whole, it
+works really well. There's a structure
+to the experience that's closer to a
+film than a game. Pace and tone are
+really well controlled with quiet
+moments contrasting with loud action in
+a way that's otherwise really hard to do
+in games.
+The smash cuts allow 30 flights to avoid
+the rigid causally driven continuity
+that games, particularly firstperson
+games, tend to be stuck with. By that I
+mean in any other shooter, if say your
+bosses asked you to report to the test
+chamber, we would have to take our
+character and walk them all the way down
+to the test chamber from wherever they
+were. 30 flights focuses less on the
+causal links and more about how one
+image compares to the previous image or
+next image. The state of the system is
+downplayed while what you're being told
+visually is emphasized. The problem, if
+you can call it a problem, is that the
+key information to filling that gap
+between the wedding scenes and the chaos
+at Cougat Airfield is pretty easy to
+miss. It goes by in a flash, but it's
+right here.
+Note that that was definitely your bed
+from around the time of the wedding, but
+that's not Anita the player character is
+flashing back to. It's Olive, like the
+assassin from Gravity Bone. And it turns
+out she was at the wedding, too. And now
+suddenly a story starts to form. You
+were with Olive at least one night.
+Maybe Anita found out and she betrayed
+you and Winston. She does try to shoot
+you after the job falls apart and you do
+leave her while taking Winston. There's
+also a quote in the ending segment that
+implies one of the threes betraying the
+other two. And that definitely
+reinforces the reading that Anita has
+turned on you. We'll never know what
+really happened, but that's sort of the
+point with this experiment, telling a
+story by associating images rather than
+giving us the causal path that most
+games would take us on. So anyway,
+that's how you get from Quake two
+manshoots to an espionage love triangle.
+What's fascinating to me is how Chung's
+work has simultaneously changed so much,
+yet not really all that much at all.
+There's still an interest in
+first-person games, a humorous outlook,
+a willingness to toy with the player,
+and a desire to engage in worldb
+building, but the confidence with which
+those ideas are expressed has matured,
+as has the subject matter he seems
+interested in. Chung's next game is
+Quadrilateral Cowboy, a retro cyberpunk
+game where players use a Unix terminal
+to hack the environment around them. It
+looks way more systemoriented than 30
+Flights, but you can immediately tell
+it's his. the cheeky humor, the 60s
+espionage twist, the flat angular
+textures made of blocks of single
+colors. Even as it breaks new mechanical
+ground, it feels very much like what a
+Blendo game has come to mean. I'd still
+caution about bringing aur theory into
+bigger game projects with hundreds of
+people. But given that Chung largely
+works alone, it's interesting to see
+what it means for a game developer to
+find their voice, so to speak.
+Come on.

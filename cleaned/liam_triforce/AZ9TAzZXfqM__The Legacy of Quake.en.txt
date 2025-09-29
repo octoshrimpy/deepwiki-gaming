@@ -1,0 +1,970 @@
+what is a first-person shooter in the
+90s its software gave the world the
+answer to that question but the truth is
+it wasn't a simple process there was a
+lot to be explored both in technology
+and in design what we take for granted
+now in first-person shooters was
+pioneered not just in its early ventures
+but also in their magnum opus at the
+time quake
+while it may seem primitive now quakes
+influence and strides in game design and
+advanced engine techniques would send
+shockwaves through the industry and you
+owe a lot of things you love about FPS
+games today - quake
+because without quake there would be no
+FPS there would only be doom clones
+quake showed us that it wasn't just a
+type of action game it was a budding
+genre that would exponentially grow in
+the coming years so let's analyze this
+series and see why it had a long-lasting
+effect on the video game industry and
+despite its absence over the years
+continues to do so I'm Liam Triforce and
+this is the legacy of quake
+you
+once upon a time its software
+revolutionized the way people look at 3d
+gaming with a little project known as
+Wolfenstein 3d a couple years later doom
+hit the market refining the way their
+previous game felt and creating a
+high-octane action game that captivated
+countless people around the world
+despite the inability to aim freely with
+bullets hitting enemies on the y-axis
+based on where you're facing on the
+x-axis its primitive nature is
+negligible when in the face of
+everything else it does right reflecting
+on this success however its software
+knew they could do more once the
+technology was available they were ready
+to use it retrospectively I look at the
+evolution of the first-person shooter as
+Ede software's three-step plan to
+conquer 3d games Wolfenstein 3d was step
+one in this journey the concept was
+simple
+imagine the map layout of a dungeon from
+the original Legend of Zelda what if you
+played through that dungeon from Link's
+point of view this prompted its software
+to use a graphical technique called ray
+casting the game draws lines from the
+perspective of the character based on
+the existing map data that's why
+Wolfenstein 3d doesn't have stairs of
+verticality in its level design it's
+technically a 2-d game you're just
+seeing it from the eyes of the character
+using that graphics technique they were
+able to create the illusion of playing
+the game in a 3d space ray casting also
+only renders the parts of the map that
+are visible to the player while more
+complicated now it's a technique that is
+still used to this day in games and is
+done in order to save resources when
+less is being loaded into the game at
+once the result is a steadier framerate
+and better overall performance
+all of this was pioneered by John
+Carmack a programmer who would continue
+to revolutionize computer graphics
+primarily in video games he's also a
+rocket scientist and has made strides in
+that field as well and because of this
+he's probably the only person in the
+world qualified enough to say rocket
+science is easier than programming video
+games yeah that's the talented software
+for you anyway Carmack refined the
+engine over a couple of other projects
+like hovertank 3d and catacomb 3d in
+1991 but when 1992 rolled around it was
+time to make that fast paced action game
+the office was so keen on making with
+that Engine Wolfenstein 3d was a great
+first attempt but there was more left to
+be done step two was doom
+you guys know doom right we all know
+doom doom is a good game doom was also a
+technical marvel at the time of its
+release the game's levels are built
+similarly to Wolfenstein 3d however a
+few new graphical design tricks allow
+for a more intricate experience thanks
+to the game's unique adaptations of
+techniques from before a lot of surfaces
+appear three-dimensional and different
+size and angles they can make the player
+appear on different levels of elevation
+and thus create situations like this
+where you're surrounded by toxic waste
+they allowed for stairs switches and
+various examples of nonlinear level
+design while the game still technically
+plays out on a single floor the
+techniques they use in the way these new
+levels are laid out make the game seem
+leaps and bounds out of Wolfenstein
+their lighting engine allowed for strobe
+effects and areas further away from the
+player to appear darker and most
+noticeably the game actually has
+textures and beautiful ones at that
+the world of Doom was incredibly
+detailed and immersive at the time
+thanks to all this it has a wider
+variety of enemies that attack
+differently an incredible assortment of
+satisfying weapons adrenaline feeling
+power-ups and a kick-ass metal MIDI
+score by Bobby Prince to top it all off
+honestly some people may say it's
+software completely knocked it out of
+the park here what else could be left in
+the field of 3d game design a loss a
+metric fuckton was left to be done which
+brings us to step 3
+quake is one hell of a game while it
+would be the final stop in its journey
+to perfect the art of 3d game design it
+would start a snowball effect that would
+revolutionize the industry it set a
+standard for a budding genre it
+popularized online multiplayer it had a
+versatile engine that pioneered things
+like support for 3d accelerated graphics
+cards OpenGL and client-side protection
+and multiplayer it made people go out
+and buy dedicated graphics processors to
+run games from that on the games engine
+would be used for years to come and
+would eventually be the base for other
+incredible engines it was something
+special as for the game itself quake let
+you move and look in any direction and
+with this in mind the game would change
+up the way keys were mapped forever in
+first-person shooters since doom only
+required you to look left and right you
+could play the game entirely using the
+arrow keys and a fire button or with
+just the mouse however with the fully 3d
+nature of quake it quickly realized they
+needed a solution thus the WASD Mouse
+look combo was born while not initially
+well received by fans I shouldn't have
+to tell you that decision worked out in
+the end this freedom of movement in the
+z-axis opened the floodgates for all
+kinds of creative levels and enemies you
+can swim down underneath the water now
+or rain hell on an enemy from above for
+example to traversable spaces could
+finally be stacked on top of one another
+secrets were even trickier - on earth
+because of the endless possibilities for
+their locations and there are even
+secret levels this time around that
+tests you in different ways I especially
+love the anti-gravity one this is how
+you use three dimensions to your
+advantage with all this at hand no level
+is the same as the last
+what makes quake so notable two decades
+later though is how it uses its setting
+to its advantage it uses everything at
+its disposal to make figuring out these
+levels an intense challenge you may be
+finding keys and pressing buttons
+scattered throughout a level but you're
+also fighting off relentless enemies in
+a dark and disturbing Lovecraftian
+hellscape as you attempt to do so the
+game make sure that solving necessary
+riddles are enhanced by everything else
+present in terms of combat there's even
+more to consider now thanks to this
+newfound freedom of movement you have to
+predict where enemies are going to be in
+more diverse situations than doom you
+have to factor in the arc in the bounce
+of each grenade as well as the travel
+time and trajectory of rockets the nail
+gun may fire fast but that also means
+it'll waste ammo if you miss you need to
+make sure you can hit your target these
+types of weapons may not be impressive
+now but before quake this was unheard of
+however the satisfying nature of landing
+your shots make the weapons extremely
+fun to use despite the invention of
+other novel videogame guns since 1996
+enemies here are much stronger than
+enemies in Doom they soak up your
+bullets and attack in a more aggressive
+manner
+they'll lunge at you they'll lob
+grenades at you and they'll run at you
+with swords hell sometimes they'll even
+fly and because they don't go down that
+easily you need to be mindful of which
+weapons you use and monitor your ammo
+some enemies go above and beyond your
+typical grunts though they're especially
+memorable and how they're introduced and
+how they're used the shamblers
+introduced early on and to me it is
+perhaps one of the most challenging
+enemies to properly deal with in any FPS
+I've ever played getting close to one is
+out of the question thanks to its slam
+attack but if you're far away it'll use
+a bolt of electricity that magnetizes to
+you no matter where you're standing you
+can take cover when it begins charging
+up but you need to be quick not only
+does the enemy test your knowledge of
+movement but also forces you to use
+whatever you can find as cover one of
+the other enemies I adore shows up at
+the very end of episode 2 I distinctly
+remember the first time I ran into one I
+thought I was clear about to grab the
+rune and head through the Slipgate
+but as soon as that elevator made it to
+the bottom I took one step and what the
+[&nbsp;__&nbsp;] is that these enemies are
+relentless
+they'll throw a homing orb at you that
+is fast and won't stop until it collides
+with something the thing is though these
+warps are smart they are programmed to
+round corners and come for you it's an
+extremely scary aggressive enemy and a
+great way to finish off the episode this
+enemy is called of for ya okay that's
+why I held off on saying anything get
+your laughs out now anyway the best part
+about these enemies both of them become
+recurring grunts as the game progresses
+and gets more difficult it's awesome and
+upon replaying the game I strongly
+recommend playing on harder nightmare
+difficulty the placements of enemies are
+altered and the game is even scarier
+when enemies can give you in a heartbeat
+there is a notable downside to combat
+though and those are the bosses they're
+bad kafan at the end of episode one only
+requires you to walk over some switches
+to set up a trap and then you activate
+it then you repeat the process until
+he's dead the final fight was
+shub-niggurath only has you walking
+through the Slipgate with the position
+of the orb once it's flown into
+shub-niggurath you walk through and
+you'll tell a Fragger pretty awesome
+concept but it's piss easy
+it sucks too because I love her design
+technically this game's shub-niggurath
+is based on the design of the beast
+thousand young but the thing became the
+template for the quake logo it had be
+done to just call it one of its thousand
+young anyway the best end of episode
+challenges are ones like where you face
+the vores coming out of the elevator
+episode 3 ends with something similar to
+this you're over a pit of lava and
+there's not much room to move you have
+to be really careful when killing all of
+the other enemies
+I really wish they didn't go halfway
+with bosses either go one way or the
+other and based on what's present in the
+game introducing really powerful enemies
+at the end of each episode probably
+would have been more fun regardless the
+game plays well this is a surprise to no
+one but there's another big reason I
+consider this game intense and
+compelling and that's its overall
+presentation quake is an excellent
+example of using style to its advantage
+on technically incapable hardware while
+quake obviously looked amazing at the
+time due to its technical prowess it's
+held up considerably due to its creepy
+texture working atmosphere the
+disturbing designs for the enemies the
+purple sky that looms over you the blood
+coated walls and rough textures all make
+for excellent art direction I especially
+like this game's use of shadows in
+levels with long tight corridors and not
+much room to breathe overall I feel
+genuinely scared due to my only source
+of light being the bullets in my guns
+but those aren't the only reasons I get
+my socks pooped off when I play quake no
+there is one man responsible for my
+favorite element of quakes horror
+Trent Reznor had been a fan of doom
+since its release and he met the leads
+of its software at a Nine Inch Nails
+concert he went to their offices and
+then he was asked to work on the music
+and sound design for quake this included
+full voice acting for the Ranger you
+control and yes that means he made the
+lava screamer reality Trent is most well
+known for his ability to create unusual
+uncomfortable yet groundbreaking sound
+scapes his work in nine inch nails has
+been absolutely phenomenal in
+demonstrating this the downward spiral
+released just a couple of years before
+quake came out and it's unnerving dive
+into the world of self-destruction
+definitely played a hand and convincing
+it that Trent was the right person for
+the task of scoring this Lovecraftian
+nightmare whereas doom encouraged you to
+push forward whenever you felt
+overwhelmed by demons thanks to its head
+banging metal midis quake does not
+quakes music threatens you in every way
+imaginable
+it never aims to give you a reason to
+move forward you have to face your own
+fears to beat this game
+Trent represents this fear through sound
+in a number of ways the quake soundtrack
+is known for its cacophonous drones and
+they aren't just there to sit in the
+background their enhanced by details
+like this
+this track not only has Basie drones
+that are much louder than the others but
+it also uses unusual hellish
+instrumentation that becomes more
+noticeable as the track progresses that
+sometimes even represents the screams of
+the Damned
+Trent used the repeating drone as a base
+and continued to add on to it so as you
+progress through the level of more
+challenges present themselves the track
+begins to emulate the process of slowly
+losing your sanity to the monsters
+around you
+I remember this track playing in the
+level with several tight corridors
+looping around and a cramped basement
+underneath it was claustrophobic as all
+hell
+here's a similar track
+this one also uses drones although they
+are much less pronounced and sound
+metallic in nature it also has extremely
+disturbing whimpers to back up its
+overall ominous sound I think its subtle
+nature makes it even creepier than the
+previous track
+my favorite track in the game aside from
+the main theme has to be this one though
+and I urge you to listen to it with
+headphones without spoiling anything
+it's genius composition and mixing may
+not be as apparent without headphones
+when this track starts you might think
+it's just gonna be whispers and drones
+for the whole thing then another sound
+comes in
+the way it's composed makes it sound
+like it's tapping into your ears this
+combined with the distorted guitar riffs
+add to the songs already unsettling feel
+then the topic reaches a higher
+frequency and is amplified to sound like
+it's tapping into your throat
+the distortion and soundscape becomes
+even more complex
+despite being a 23 year old soundtrack
+it sounds like it could have been
+released yesterday just like a lot of
+Nine Inch Nails is music it's so modern
+so at head of its time and it does more
+than just fit the game it
+single-handedly brings the games horror
+to another level and that's why I love
+quake it's more than just mindless
+franking it's intense it preys on your
+fears it uses technology to its
+advantage whether that be through new
+innovations back then or primitiveness
+now it was a groundbreaking technical
+achievement in 1996 and it still holds
+up today due to its timelessly
+satisfying design and brutal
+Lovecraftian horror setting but there's
+one component of quake that I've
+neglected to talk about and that's the
+online multiplayer speaking of
+Technology quake would be the first game
+to shoot online multiplayer into the
+mainstream doom had a simplified version
+beforehand for two to four players that
+allowed you to play cooperatively or
+competitively with your friends but
+quakes multiplayer became a phenomenon
+for a number of reasons for starters it
+supported up to 8 players and jibbing
+your friends became so much easier quake
+was released at a time when internet
+access was becoming more and more common
+around the world thus more people became
+aware of the idea of online multiplayer
+the ability to host dedicated servers
+was also a big deal back then rather
+than connecting over a local network you
+could finally play with anyone who had
+quake across the nation however this
+also presented a new problem if someone
+with a poor connection were to play on
+your server
+everyone would be affected by that
+connection an input delay would be the
+result this brought about the quake
+world client in which client side
+protection allowed everyone to have
+accurate movements not hampered by input
+delay regardless of your connection this
+became the standard and thanks to this
+new model online play is commonplace to
+save the least the multiplayer itself
+did more than just revolutionize the
+industry though this was where the depth
+of quakes movement would be discovered
+techniques like bunnyhopping strafe
+jumping and rocket jumping became
+frequently used during matches bunny
+hopping is simple enough it just
+repeatedly jump and hold forward to keep
+your speed going same goes for rocket
+jumping just fire a rocket at the ground
+as you're initiating a jump to gain
+extra height actually rocket jumping
+wasn't exclusively a multiplayer
+discovery there's a Slipgate in the
+campaign that requires either a grenade
+boosted or rocket boost to jump to
+access you could even argue that bunny
+hopping is something that we all tried
+to get out of stressful situations in
+the campaign I always force myself to
+think on my feet in near death
+encounters in quake
+theorizing that maybe just maybe jumping
+might be faster than holding forward
+there's even ground to this theory of
+experimentation in the games difficulty
+in episode select areas rather than
+giving you a menu quake does something
+novel and giving you a choice through
+divided paths when you select your
+difficulty you get to figure out how the
+game controls before you start fragging
+and once you attempt a subsequent
+playthrough your resourcefulness might
+just reward you with nightmare
+difficulty it's great strafe jumping is
+more complex however unlikely wouldn't
+have been discovered by just anyone
+playing the campaign here's why you
+start by initiating a bunnyhop while
+also holding one of the two strafe keys
+at the same time while repeatedly
+jumping you turn your mouse slowly in
+the direction you want to move in order
+to maintain an optimal strafe jump you
+must know the path ahead of you and
+continually alternate between the two
+strafe keys in the direction of your
+mouse turn in order to navigate this
+will result in you exceeding the game's
+speed cap because truthfully strafe
+jumping is the result of a bug in the
+game's code however it became such a
+common technique that its software would
+actually encourage it in future quake
+games while these techniques do take
+immense practice they became second
+nature for a lot of players so much so
+that advanced quake gameplay prompted
+tournaments to start popping up across
+the United States most notably the red
+annihilation and its own quakecon quake
+became one of the first games to pioneer
+eSports in addition to all this quake
+became known for its enthusiastic
+modding scene fans would continue to
+support the game and create new modes
+and maps for it for years to come modes
+like capture the flag would become
+instant classics and full-fledged games
+would originate from mods for quake like
+good old Team Fortress it's impossible
+for me to understate just how many mods
+were made for quake the game was a
+cultural phenomenon and even then
+there's still something we haven't
+discussed yet something big something
+that would only be possible with the
+quake engine at the time half-life
+Valve's debut title that would spawn the
+game series responsible for their
+success was developed using a modified
+version of the quake engine gold source
+valve would eventually go on to have its
+own modding community for their game
+which would spawn the official release
+for Team Fortress after the game was
+ported to gold source as well as
+releases for fan made mods onkled source
+like counter-strike and day of defeat
+these became valve franchises and when
+valve was in a financially viable place
+they developed the Source engine using
+that old quake engine as a base they
+would create one of the most flexible
+game engines of all time develop a
+sequel to their acclaimed game on it
+which in turn became hailed as one of
+the greatest games ever made which was
+launched on the platform that would make
+them the most profitable company per
+employee in the United States all of
+this might not have happened without
+quake or at least if it did it wouldn't
+have happened in the same way
+I won't neglect the talented people
+behind half-life that made it the game
+series it is it wouldn't be any good
+without them but quake had a factor in
+kick starting valve success I say this
+because Sierra was looking for a quake
+engine game to fund back when half-life
+was pitched right place right time an
+ambitious project like half-life would
+have scared away several publishers but
+valve happened to find the right people
+a similar story to the Darksiders pitch
+that discussed in an earlier video THQ
+was the last publisher vigil games met
+with that day and they happened to meet
+them at the right time THQ really wanted
+an original IP rather than just
+continuing to publish licensed content
+once again when pitching something
+coinciding with what the publishers want
+plays a major part near product getting
+picked up looking back now it's clear
+that quake became the reason a lot of
+developers could launch their careers
+the people at valve could flex their
+creative muscles and set the standard
+for video games for years to come thanks
+to an engine that gave them the tools to
+do so if that isn't a testament to a
+great game with an accessible and viable
+engine I don't know what to tell you
+so what was next for quake where did it
+software decide to go from there well
+unfortunately after quakes release John
+Romero left it due to internal disputes
+about the future of the company he had
+basically no involvement in the project
+that would eventually become quake 2 I
+don't mean to make it out to be a bad
+game though because it's not it's pretty
+[&nbsp;__&nbsp;] sweet
+it actually has better controls than the
+original game making advanced movement a
+lot easier to pull off clearly it had
+been listening to feedback on the
+original games multiplayer it's more
+refined easier to jump into and actually
+had maps specifically created for
+multiplayer this time it would also be
+the first glimpse the world would get
+into mechanics being optimized for
+multiplayer quake matches for example
+the railgun in campaign may be powerful
+but it's much more satisfying to use in
+multiplayer it basically one shots
+enemies the power of this weapon is
+balanced out by how much other players
+will be maneuvering in a match and your
+own ability to aim speaking of focusing
+on multiplayer the mode that originated
+as a mod capture the flag was adapted
+into quake 2 as a full-fledged game mode
+available out of the box the one thing
+that they changed that I am very
+disappointed with is the change in
+setting now all we have is a generic
+sci-fi setting with an enemy known as
+the strong your name Johnny quake your
+mission protect Earth from an alien
+invasion I don't care for it much it
+upsets me too because you could do so
+much more and I love crafting setting
+with up-and-coming storytelling devices
+games begin using around the time of
+quake 2-0 lease remember how I mentioned
+shub-niggurath design and quake 1 was
+actually based on one of our thousand
+young well that'd be a great way to
+drive the player forward in a sequel
+bring me more Lovecraftian beasts I want
+more instead we have this snooze cruise
+of a setting I mean other than that
+quake 2 is an adrenaline rush jibing
+countless enemies while you rush your
+way through its iconic maze like level
+designs is an absolute treat and there's
+something I forgot to mention John
+Romero did at least have a little bit of
+input over quake 2 after sonic mayhem
+sent his alternate soundtrack for quake
+2 its software in 1996 John Romero asked
+him personally to score quake 2 before
+he left the company the results well
+quake twos metal soundtrack and turn
+your brain off and shoot things gameplay
+go together like peanut butter and jelly
+it carries with it some of the most
+memorable riffs and melodies have heard
+in-game music all presented through
+unapologetically brutal yet
+unquestionably catchy instrumentation
+and sonic mayhem would stick around for
+the inevitable third installment only
+this time things would be a little
+different
+quake 3 arena would lack a single-player
+campaign possibly due to quake twos
+uninspired setting and it being
+completely shown up by half-life steak
+on science fiction instead it would
+funnel all of their creative juices into
+a balls-to-the-wall multiplayer
+experience they did exactly what they
+set out to accomplish and more
+quake 3 arena took everything the
+competitive community raved about and
+threw it all into one big fun-filled
+frag fest I previously mentioned how
+quake 2 improved on its controls and
+mechanics quake 3 does more than that it
+controls and plays perfectly and the new
+stages are designed with advanced
+techniques in mind slopes roundabouts
+launch pads the works it throws in
+weapons from across the series and
+reworks them to fit perfectly into a
+multiplayer driven game for example
+bringing back the Thunderbolt from quake
+1 was an excellent choice now known as
+the lightning gun its ability to frag is
+only as useful as your ability to track
+other players quake threes impeccable
+sound design should also be noted the
+sound that you hear when you land a shot
+on another player is iconic and it was a
+satisfying way to let you know that
+you've hit your mark and with automatic
+weapons hearing it repeat itself over
+and over as you land every single shot
+is orgasmic this is backed up by the
+announcer praising your actions and
+keeping you updated on the progress of a
+match even small details aren't
+overlooked the railgun is powerful as we
+all know by now however in between shots
+it emits a humming noise that can be
+useful in letting you know that you need
+to get the [&nbsp;__&nbsp;] out of there throw in
+the sounds of other players bunny
+hopping around the arena weapons firing
+all over the place and the drum and bass
+slash metal soundtrack by sonic mayhem
+and you have a powerful concoction for
+your eardrums
+but quake 3 wasn't just appealing for a
+few months fan-made modes and maps were
+popping up all over the server browser
+it became an instant hit so much so that
+it's still being played frequently to
+this day tournaments are held annually
+at QuakeCon and other events and it has
+since become the only quake game to get
+a remaster this game was a huge deal
+looking back it was very much iterative
+whether or not you prefer quake 2 over 3
+is largely subjective but quake 3 was
+way more accessible and that's probably
+why it stuck around for so long the
+single-player option allows you to get
+used to how the game plays by training
+with bots and the game progressively
+changes the amount of bots you're up
+against their difficulty the map you're
+playing on etc also the server browser
+made playing multiplayer matches easier
+than ever before you could take the game
+out of the box and as long as you're
+connected to the Internet you select a
+match and boom happy fracking combine
+these quality of life changes with the
+timeless gameplay brilliant map design
+and community support and you have a
+game that's built to last forever quake
+3 arena ran on in tech 3 a completely
+new engine developed specifically for
+the game this engine would be used for a
+multitude
+of games most notably Call of Duty the
+game was developed as a direct
+competitor to Medal of Honor and we all
+know how that worked out
+coincidentally EdTech 3 would also be
+the engine used for Medal of Honor
+specie debut allied assault so two
+competing shooters would use the same
+engine thanks to its ease of access how
+about that Call of Duty's developers
+Infinity Ward would continue to build
+off of it Tech 3 and create iterative
+versions of their own proprietary engine
+yet again its software's tech would
+kickstart another extremely successful
+franchise so yeah its software had
+released something that revolutionized
+shooters and gaming in general whether
+that be through features eSports or tech
+they were on top when it came to
+pioneering things in the industry but in
+the turn of the 21st century however
+quake would be absent from the minds of
+many video game fans sure quake fans
+kept playing quake but the general
+public turned their attention to many
+other series here's why
+for starters the focus on grounded
+realistic combat became a huge focus of
+successful FPS games from the early to
+mid-2000s
+games like Medal of Honor and Call of
+Duty back in the day were easy for
+anyone to pick up because of this there
+wasn't any bunny hopping or crazy
+movement techniques to master it was
+just you your gun and your opponent less
+interesting most of the time perhaps but
+this created a rift between people they
+grew up with quake and people that grew
+up with Call of Duty retrospectively
+both series had simply an effective
+gameplay that was easy to get into but
+they were drastically different in
+practice that's why when I asked my
+friends if they want to play quake they
+say oh I can't get into arena shooters
+not because they are horribly complex
+games but because they played a much
+different pace than what would be
+considered fast and frantic for them
+Call of Duty can be fast and frantic no
+question thanks to its pop and go nature
+of combat with most classes you can't
+stop moving if you want to survive but
+that can't stop moving mentality is much
+different than a bunny hopping rocket
+launcher users mentality and quake quake
+was easy to get into because there
+wasn't anything like it at the time
+however post-quake shooters offered an
+alternative some people were first
+exposed to shooters through those games
+and that's where the rift was created
+what quake needed was a reboot a
+single-player experience that would
+reintroduce the world to arena shooters
+yeah that's what quake needed what we
+got instead was quake 4 let's play a
+little game here our subjects are two
+games doom 3 and quake 4 I'm going to
+give you the description and you have to
+guess which game I'm describing
+ready here we go the game at least had
+survival horror going for it and the
+tech involved rivaled half-life 2 at the
+time but with its linear corridor eschol
+evel's that have no incentive for
+exploration combat that feels extremely
+generic and less involved than other
+shooters of its era and a painfully
+boring plot that shouldn't have taken
+the forefront through scripted events
+and cutscenes now what do you think the
+answer was well no matter what you
+guessed you're right
+this wasn't a very great time for its
+software I'd argue that quake 4 might
+even be worse than Doom 3 because at
+least doom 3 had the hell levels going
+for it those actually felt pretty arena
+esque and doom light and the enemies who
+fought put up more of a challenge
+overall the atmosphere was a lot better
+too but quake 4 doesn't really have any
+interesting levels and it also has
+turret sections yeah let's take away all
+freedom of move
+from you the very thing that quake
+thrived in since day one quake 4 feels
+like the very antithesis of a quake game
+these games felt like it's software was
+trying desperately to keep up with what
+we're setting industry standards at the
+time because for the first time ever
+they were threatened by other shooters
+valve had half-life 2 Activision at Call
+of Duty EA had Medal of Honor and
+battlefield Microsoft had halo Sony had
+Killzone etc things were different now
+it weren't the revolutionary ones
+anymore however in creating these games
+in an effort to stay relevant
+they forgot something vital along the
+way there are older games were the
+reason they had competitors to begin
+with they inspired these developers to
+think bigger
+these amateur developers were using edge
+software's tech at the time they learned
+from it it was time to keep teaching and
+learning with your own games rather than
+borrowing from others it would take a
+little longer for it to come to this
+realization but they finally did when
+they made a modern classic in 2016 the
+doom reboot took what made a good
+shooter in the modern day and stripped
+away the unnecessary [&nbsp;__&nbsp;] well let's
+focus on scripted events at times make
+playing through a cumbersome considering
+its pace everything else about it was
+[&nbsp;__&nbsp;] brilliant and I made a full
+length video about it if you want to
+check it out overall this is just my
+theory on its fall from grace but I
+think it's a pretty believable one it
+were so adamant that they keep up with
+the industry when in actuality they were
+the reason that industry was in the
+place it was at the time now we have
+quake champions well it does have
+character specific stats and Ultimates I
+don't necessarily think that's a bad
+thing it adds some much-needed diversity
+to the quake formula in a world so
+crowded with multiplayer shooters
+I won't critique it in its current state
+at the risk of dating this video because
+it's constantly changing since it's an
+early access but it's free-to-play and
+has the most active player base out of
+any game I've talked about in this video
+it's worth giving a shot I play it every
+now and then keeping up with it as much
+as possible it's quake it's not the
+return all of us wanted but its quake
+and the brand-new soundtrack composed by
+Andrew hull shulte is brilliant it
+dynamically changes based on the status
+of your match for example in this song
+if you're losing the tempo and
+percussion will sound hurried in an
+attempt to push you forward
+when you're tied to the instruments will
+sound like they're edging on a drop
+then as you scoop up victory the
+instruments go full-on adrenaline
+andrew is a phenomenal composer as he
+can balance the metal sound of quake 2
+onward with the drones a unique sound of
+the original game as I played quake
+champions I remind myself of how glad I
+am that quake is still alive and well
+but I can't help but longed for a game
+that feels like quake 1 I want something
+that scares me while simultaneously
+giving me the adrenaline rush I crave
+something that reintroduces arena
+shooters to the modern era without
+feeling botched like quake champions
+feels at times something that parallels
+the rush of strafe jumping with an
+immediately accessible mechanic
+something I can show my friends and they
+can immediately grasp without asking too
+many questions
+something that balances metal goodness
+with an incredibly creepy score if only
+something like that existed
+Oh
+oh my god
+quake left behind an incredible legacy
+that cannot be overstated the original
+game revolutionized 3d game design and
+had a unique Lovecraftian atmosphere
+that was enriched in detail and it
+created multiplayer game types like
+capture the flag thanks to its community
+it would spawn game types like Team
+Fortress thanks to its modding scene and
+half-life and call of duty thanks to its
+adaptable engines it started valve in
+many other developers on the path of
+success it created an enthusiastic
+community that still plays to this day
+features they pioneered set the standard
+for many multiplayer games to come
+chances are if there's a shooter you
+like nowadays you can probably trace its
+DNA back to quake overwatch inspired by
+Team Fortress 2 which is a sequel to a
+quake mod titanfall 2 runs on source
+which is the engine used to power the
+sequel to a game that ran on the quake
+engine it's a never-ending daisy chain
+that you can follow back to quake and
+that's a legacy worth keeping in mind
+with that said I hope you enjoyed this
+video and I hope you thought about how
+quake has changed not just first-person
+shooters but the game industry overall
+I've been liam triforce and i'd like to
+thank you for watching
+you

@@ -1,0 +1,289 @@
+hi everyone so now that we've got the
+sort of basic gameplay elements in place
+I think it would be nice to take some
+time out to make some aesthetic progress
+so we're going to be focusing today on
+creating a little enemy particle death
+effect okay so let's drag in an enemy
+prefab and uh I'm just going to position
+him so he's roughly on the floor and I'm
+going to create a new particle
+system just position that somewhere sort
+of in the middle just so we can gauge
+how it's going to look
+and I'm going to reset the rotation on
+the x-axis so that it's uh shooting the
+particles out sideways and yeah now we
+basically need to fiddle with these
+variables that we have at our disposal
+until it looks uh how we want it to look
+so what we're going for is just a sort
+of disintegration into cubes effect um
+so a good place to start would be in the
+renderer tab here we can change the
+renderer mode from billboard to mesh and
+by default the mesh we get is a cube
+which is perfect
+um we don't want this horrible default
+particle material you can just instead
+change that to maybe our enemy material
+makes sense and now we've got these nice
+blocks being uh being
+spawned um they're too big of course we
+need to size them down a bit so we can
+just reduce the start
+size maybe something like that we can
+make them get smaller uh over time so
+got that is 34 that's maybe a bit too
+big still I'll just make it 3 okay so
+over time uh you can click here size of
+a lifetime can just um say open Editor
+to get this little graph View and I'll
+just go with this default um not that
+one the other way around like this uh
+just so that they reduce size over their
+lifetime okay so uh what else do we need
+to do let's uh let's have gravity be
+applied here so we can change the
+gravity modifier bring that up
+to some value maybe 1.3 and I'll I'll
+increase the start Speed so that it
+flies out um want it to be quite
+forceful maybe change that to
+20 okay that is pretty fast maybe have
+to increase the gravity modifier to like
+two and we're going to want to get these
+particles bouncing off stuff so
+we can go down into the collisions tab
+just turn that on
+and we can say collide with the world
+you can see it is now bouncing off the
+obstacles in the floor um of course this
+can be fairly expensive if you've got
+lots of particles and uh it's sort of
+having to detect all the different bits
+of geometry so we want to simplify this
+as much as possible um so all it needs
+to collide against really is the floor
+and the obstacles uh so let's let's make
+two layers
+um
+floor
+obstacle for the floor we can assign
+that to our map which uh has this floor
+box collider on it say
+floor uh we only want the layer to apply
+to this object not its children so nope
+and we can just go into the obstacle
+prefab and change the layer to
+obstacle and we'll just want to
+regenerate the map so that that change
+is
+applied and now if we go into the
+particle system we can say collide with
+just say nothing and then we can add
+back
+obstacle and
+floor okay so I don't want it to bounce
+so much after it uh after it collides
+with something I sort of basically want
+to come to a standstill so you can play
+with this damp variable over here which
+goes between Zer and one so at one it
+just stops dead if it hits something and
+zero it sort of doesn't lose any any
+momentum um so something
+maybe okay I think 7 is is maybe a good
+spot to
+be okay you can always fiddle with that
+um let's go into the shape so it's being
+emitted in this cone um um I don't want
+it to be emitted outside of the mesh of
+the enemy so I'm just going to reduce
+this in size to be something like
+that and maybe don't want it to disperse
+quite so much so just tighten that up
+something like that perhaps
+um the main the main thing we've got to
+adjust now is the
+emission so essentially we want a big
+burst of particles right at the start so
+we can just add a burst over here so at
+Time Zero it's going to emit 30
+particles all at once we want to turn
+off looping over here let's just set the
+duration to something very short like 0
+2 and maybe say the effect lasts uh for
+2 seconds so we set its lifetime okay so
+to preview it we'll have to press stop
+and then
+simulate that's looking quite
+nice yeah I'm fairly happy with that um
+if we don't want them all being emitted
+as a burst we can change the rate to
+something high like say 100 just meaning
+that apart from the burst of 30
+particles initially it will emit 100 a
+second for 0 2 of a second so we'll get
+an extra what an extra 20 particles um
+so let's preview
+that it's quite
+nice um I I'll maybe shorten this to
+0.15 that's maybe still a bit too many
+particles yeah that looks quite
+nice I I could be content with that um I
+maybe want to increase the gravity a
+tiny bit more 2.5 let's
+say okay we can always tweak later of
+course but for now let's run with that
+so I'm going to call this uh enemy death
+effect going to make a prefab out of
+that and we can now delete the enemy
+death effect and the enemy from our
+scene okay so we of course want to spawn
+this in when the enemy dies so let's go
+into the enemy
+script uh over
+here and uh we're also going to want to
+open up the living entity script so in
+here we've got this uh this method take
+hit which has a float damage parameter
+and a rcast hit parameter but um I'm I'm
+no I'm no longer so happy with this uh
+with this approach I took with the rast
+hit variable uh because it's a bunch
+it's a bunch of information that we
+don't really need um we really just want
+to know two things we want to know
+Vector 3 the point at which we're hit so
+Hit point and we want to know the
+direction that whatever uh hit us was
+traveling uh so we can just call that
+hit
+Direction okay so I'm going to go with
+this implementation instead which means
+we're going to have to update that in a
+couple of cases uh first of all in our
+ID damageable script um oh thank you
+Samuel way um in our well not script but
+rather interface um we have to update
+this to
+be Vector
+3 uh hit point and Vector 3 hit
+Direction and then we'll probably also
+getting errors in our projectile
+class so um really this whole method
+here is kind of a duplicate of this one
+except it's using the rast hit uh so
+let's let's delete that whole method
+which feels very good because I didn't I
+didn't like having a almost identical
+method um and now this can just take
+in Vector 3 hit point um and whenever we
+call that uh instead of saying hit we'll
+pass in hit. collider since it's asking
+for a collider over here the
+the hit point will be
+uh will be simply hit. point of course
+and okay that's all it takes in uh we're
+calling it again over here um we don't
+have a raycast hit so for our hit point
+we'll just have to use the current
+position of our projectile so that will
+just be transform. position and oh I
+keep forgetting that's all that method
+takes in um so over here instead of
+saying take damage we'll say take hit
+and we'll now be passing in damage as
+well as uh as well as the hit point and
+the direction that the object is
+traveling in is of course just
+transform. forward simple as that so now
+we can go into
+our into our living entity class and uh
+we're going to want to make both of
+these methods virtual so we can override
+them in the anime method so let's go
+virtual
+like so same thing here virtual save and
+in enemy we can now
+say public override we want to override
+the take hit method since that's the one
+with all of the extra
+information and now uh before we call
+base. take hit because take hit will
+then take damage
+and uh if we don't have enough Health
+left we'll die and the object will be
+destroyed so before before that happens
+we'll want to instantiate our death
+effect if we're going to die so the
+condition for us dying is of course just
+that damage is greater than or equal to
+our remaining health so if that's the
+case we want to instantiate the death
+effect let's create a public variable
+for the death effect public uh game
+object is what I'm shooting for public
+game object death
+effect okay so we will
+instantiate the the death effect at the
+hit point and we want to somehow turn
+the hit Direction into a rotation that
+we can give it and that somehow is using
+wonderful method called querian do from
+to rotation this takes in two directions
+a from Direction in a two direction and
+it figures out the rotation between
+those two directions so we can say just
+figure out the direction from Vector 3.
+forward to the hit Direction
+all right it will do the Maths for us
+that's nice um we of course want to
+destroy the death effect object after a
+few seconds um so we can really just say
+destroy pass in this game object um
+we'll have to cast it to a game object
+uh like
+so and we'll want to destroy it after
+its lifetime has expired um what what
+was the lifetime was it 2 seconds that
+we uh that we gave it let's have a look
+um enemy death effect start lifetime 2
+seconds okay so we'll destroy it after 2
+seconds okay save
+um that should be working right let's
+give it a try um enemy we just add the
+enemy death effect to
+that and uh let me go into my spawner
+just add a couple more enemies so we can
+experiment with this um I'm I'm just
+thinking now that maybe instead of
+hardcoding this value two in here uh
+which you know if if we were to tweak
+our enemy death effect to last longer uh
+sometime later on we'd have to uh
+manually come back and change that value
+a more sophisticated way to do it would
+be to make this a
+public
+particle particle system uh instead and
+then we can just say death effect. game
+object over there
+and instead of using two we can use
+death effect dot start
+lifetime okay uh let's just make sure
+that that doesn't have to be reassigned
+it seems to have updated automatically
+so let's press play and give this a
+try
+okay well it's working looks okay um
+could definitely use some tweaking to
+get it looking uh yeah no it it actually
+looks quite nice um but yeah we can we
+can make it look better at some at some
+later Point um once we've got all our
+image effects and and whatnot uh for now
+that will serve us just fine so uh
+thanks for watching we'll uh we'll do
+some more cool stuff next episode cheers

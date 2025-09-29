@@ -1,0 +1,1112 @@
+hello everyone and welcome to another
+episode of coding Adventures today I'd
+like to play around a bit with
+sound so I'm doing something a bit
+bizarre at the moment known as talking
+perhaps you've heard of it basically
+through some combination of vibrating
+vocal folds mouth shape and tongue
+placement I suppose I'm able to create
+pressure waves that travel through the
+air at various specific
+frequencies some of these are hitting
+the microphone here causing a little
+membrane inside to vibrate along with
+them which in turn moves a coil of wire
+over a magnet inducing a voltage of
+proportional strength so we get a little
+signal traveling along the wire to the
+computer where it gets measured
+thousands of times per second and the
+values from that are ultimately stored
+inside of this wave file over
+here let's kick off our journey today by
+simply extracting those values and
+taking a look at them so after a bit of
+searching I came across this page which
+nicely lays out the wave file format and
+happily it looks very straightforward to
+begin with we just read in the first
+bunch of bits which are supposed to
+spell out riff and wave so if they don't
+then we know something's gone terribly
+wrong after that the code just Loops
+through the rest of the file reading in
+the name of each section and adding its
+location to a little lookup table the
+name is always followed by the size of
+the section so we can easily skip over
+to the next section basically I just
+want to get an overview of what's
+actually in this thing so let's let's
+run that quickly and here's what we
+get all right I'm mainly interested in
+the format and data sections so I've
+just been working on another little
+function here which uses our lookup
+table to just jump to the format chunk
+where we can read in some helpful
+metadata such as whether this is a mono
+or stereo file the number of samples
+that were recorded per second and the
+number of bits in each
+sample then hopping over to the data
+section we just read in the
+data the data can be in several
+different forms mats though so the final
+step is to convert it to a nice simple
+array of floats to do that we enter a
+big loop where we can just keep grabbing
+however many bytes we've been told are
+in each sample and convert them to a
+float using this handy bytes to float
+function well I haven't actually written
+it yet but it will be handy once I have
+anyway the value is then scaled down by
+a normalization factor here which is
+just the maximum value that that number
+of bytes can hold to bring it into the
+pleasant range of1 to positive one and
+with all that done we can finally
+package up the samples and Sample rate
+into this little signal object to be
+returned as the output over
+here okay I do still need to write that
+bites to float function quickly and here
+it is I even got to use one of my
+favorite file passing tricks here which
+is simply not bothering to support at
+least half of the available
+formats of what I did bother to do
+though the only slightly tricky case was
+this 24-bit version since there's no
+built-in type for that so some bit
+manipulation was required to properly
+handle negative
+values anyway let's put this code to the
+test by loading in hello everyone. wve
+and then drawing points to represent
+each of the samples so the x-axis
+represents time and the y-axis is
+proportional to the voltage that was
+read in from the microphone all right
+let's try running this quickly and we
+can see our audio points appearing I'll
+scale this down a little low so that we
+can see the info I've printed out down
+here so there just under 40,000 samples
+in this audio file and the samples were
+recorded at a rate of 48,000 per second
+of course from that we can calculate the
+duration of the clip as the number of
+samples divided by the sample rate
+giving us around 0.8 seconds in this
+case if we zoom in a bit I think it's
+pretty cool to see all of these
+individual points and even though there
+are a lot of them it's quite amazing to
+me that this is all you need to cap
+capture something as complex as a voice
+or any other sound for that
+matter I think these waveforms are
+usually visualized with lines rather
+than points though so let's try that as
+well I've just tweaked the code slightly
+to now draw each sample as a vertical
+line with its length of course
+representing the amplitude of the sample
+and here's what that looks
+like I don't just want to look at the
+sound though I'd like to hear it as well
+so in the unity engine where I'm working
+there is this audio read function which
+is triggered every handful of
+milliseconds with a block of empty data
+for us to fill up and ship off to the
+sound card so while we still have
+samples remaining from the wave file we
+just Loop over the size of that
+requested block and feed them in the
+sound card will then of course instruct
+the attached speakers or headphones or
+whatever to vibrate in accordance with
+that producing sound waves for our
+enjoyment or otherwise so let's play
+this quickly hello everyone hello
+everyone hello everyone and that works I
+think it'd be really cool if we could
+actually see the waves that this
+produces in the air but failing that I
+thought it might be fun to use that
+fluid simulation I made a while back to
+try and make a crude simulation of the
+waves at
+least now doing this in three dimensions
+could certainly be interesting but let's
+rather go with the 2D version of the
+simulation today for Simplicity sake I
+would like this fluid to behave more
+like air than water though of course so
+we should probably turn off the
+gravity and turn down the target density
+here as
+well currently we're visualizing the
+individual particles but for this I'd
+actually prefer to look at the density
+of the fluid since that's closely
+related to the
+pressure to do that I've just added a
+new Cel to the computor quickly that
+just runs for each txel in a given
+texture and sets its color based on the
+density calculation for that Tel's
+position in space just as a reminder or
+in case you haven't seen the fluid
+episode the density is essentially just
+a smoothed out sum of the number of
+particles inside of a small radius
+around that
+location and here's what that looks
+like okay it certainly seems like we can
+make some nice pressure waves in here
+although hang on what's that weird
+little bubble that just appeared oh jeez
+there's a whole bunch of them now I'm
+definitely going to need to tweak the
+setting a bit more that is not supposed
+to be
+happening all right this seems to be a
+bit more stable now the main problem was
+that I still had the viscosity turned on
+from the water settings and I had also
+increased the number of particles from
+around 15,000 up to 75,000 which then
+caused things to go a little Haywire the
+simulation is pretty ficky but anyway I
+think our next step now is to just make
+a little rectangular obstacle in the
+fluid here which is something the
+simulation already supports and this is
+going to act as our speaker membrane
+basically just vibrating back and forth
+along with the audio samples so to
+control this I've written this function
+here which takes in some input audio
+signal and then looks up the sample
+value at the current time and uses that
+to offset the position of the speaker
+membrane looking up the sample value is
+done with this helper function by the
+way which simply interpolates linearly
+through the discrete sample values
+allowing the speaker to move somewhat
+smoothly instead of jumping
+instantaneously then to record the sound
+produced by these waves I've got a
+minuscule microphone method here which
+just looks up the density of the fluid
+at the given location and then subtracts
+from that the rest density of the fluid
+that's Finly multiplied by some arbitary
+constant to give us a pressure value
+which is saved to this list of recorded
+samples so that we can play back the
+sound all right for the input audio I'm
+just going to use this 4 second clip
+hello everyone and welcome to another
+episode of coding adventures and I've
+set up the simulation here with a little
+plot at the bottom to show our recorded
+pressure values so All That Remains to
+be done is run this and see how it
+goes pretty badly is the answer I can
+try playing back our recording but as
+you can
+hear all we've managed to capture is The
+Sound of
+Silence I guess the main problem is that
+in the 4 seconds that the simulation run
+we're only able to do about 1,200
+simulation steps meaning we only
+captured 1 12200 pressure values whereas
+the original audio contained 192,000 of
+them so I think our best bet is to run
+this again but in extreme slow motion
+okay I've tried slowing the speaker's
+time step down now so that every 1
+second of input audio takes 100 seconds
+in the simulation it is still vibrating
+pretty rapidly though so perhaps that's
+still not slow
+enough the pressure plot is looking a
+lot more promising this time around
+however so I'm excited to hear what this
+sounds
+like okay that was a little painful to
+listen to perhaps but you can actually
+just barely make out the words I'm
+saying at least with headphones on so
+that's pretty cool I
+think all right I'm trying now slowing
+things down even more since it did seem
+like the speaker is still moving faster
+than the fluid could properly react to a
+lot of the time at the moment I'm trying
+this with a ridiculously slow update
+speed where every second of input audio
+corresponds to 15 minutes in the
+simulation all right so after an hour of
+impatiently waiting for this 4-second
+clip to finish it is at last complete
+and let's have a listen to what we've
+recorded hello everyone and welcome to
+another episode of coding Adventure
+okay that's not bad a little on the
+crackly side of course but honestly
+better than I was
+expecting now I just had a thought not a
+particularly Sage thought but
+nonetheless some of you may be familiar
+with Bad Apple but it's a fluid
+simulation well the song could
+technically be a fluid simulation too
+now here's a snippet for your
+consideration
+moving on while we are able to open wave
+files and play them currently we can't
+actually save them yet so I've just
+quickly been working on a little
+function here for doing that there's not
+much of interest to say about it but I
+do want to test it quickly so we can
+read in welcome. wve and then spice it
+up a little Maybe by reversing the order
+of the samples and then try saving
+that okay so we should be able to
+never
+mind all right after eventually tracking
+down a critical mistake in the code we
+should now be able to play our saved way
+files it seems like a fun challenge to
+try actually speaking in Reverse like
+this so I've tried to transcribe these
+backward Sounds here and let me give
+this a shot
+okay so here's that recording then we
+reverse it and play
+hello loveing andent all right that
+sounds pretty normal now Beyond
+reversing audio we can also super easily
+do things like slow it down for instance
+simply by lying that it was recorded at
+a lower sample rate than it actually was
+or the opposite of course if we want to
+speed it up so I'll save these quickly
+and let's see how they sound hello
+everyone and welcome to another episode
+of coding Adventures so doing this
+changes the pitch of the sound of course
+since we're squishing or stretching out
+the waves which means we're altering the
+frequencies hello everyone and welcome
+to another episode of coding inventions
+this actually gives me an idea for what
+I'd like to tackle today which is to
+learn how we can figure out these
+frequencies that make up a sound because
+if we can do that it would open up a
+whole world of possibilities for
+analyzing and manipulating our data this
+real data we have is a little
+intimidating in its complexity though so
+I think we should maybe generate a
+simple synthetic signal just to start
+with so I've been writing this little
+function here where we're given a
+frequency sample rate and duration and
+we first of all just figure out how many
+samples fit into that duration and
+create an array to hold all of them then
+as we Loop over that array we calculate
+the current time from zero up to the
+duration and then say that this angle
+here is equal to time * Tower * the
+frequency and finally our sample value
+is just the s or cosine of that angle it
+doesn't really matter which for our
+purposes now just to make sure we're
+working from a solid foundation I'd like
+to take a moment to dwell on some Basics
+and think about what exactly Tow and the
+frequency are doing to the time value so
+as you likely know sign and coine can be
+thought of as the vertical and
+horizontal coordinate values of a point
+traveling around a unit
+circle now that point has to travel a
+distance of roughly 6.28 units in order
+to circumnavigate its tiny world and
+whatever that exact distance is is
+defined as the constant tow also known
+as 2 * pi so rather than thinking about
+angles in degrees where one full turn
+about the circle would be the somewhat
+arbitrary value of 360 it's quite
+natural to think in terms of radians
+instead where an angle of one radian
+means taking the radius of the circle
+and then walking that distance along the
+circumference this then means of course
+that Tower Radiance describes a full
+rotation around the circle and so when
+we multiply our time value by tow before
+feeding it into the s or cosine
+functions we're simply saying that one
+Journey around the circle should take
+place over the course of 1 second and
+multiplying that by the frequency
+parameter then just directly modif ifies
+the number of turns per second all right
+so with that in mind let's try plotting
+the simple signal that this code
+produces I have the frequency set to one
+at the moment and we're looking at a
+duration of 4 seconds so we can imagine
+the point going four times around the
+circle in that time resulting in the for
+full oscillations that we're seeing here
+in terms of these sound waves that we're
+thinking about today this plot
+represents the pressure of the air at a
+certain point over time the peaks of
+course being being where the air
+molecules are tightly bunched together
+known as compressions and the troughs
+being where the molecules are more
+spread apart than they typically be
+known as rare
+affections this 1 Herz signal is well
+below human hearing though so I'd like
+to set it to something that's actually
+audible like 150 HZ let's say to be able
+to see that properly let's first zoom in
+to maybe a tenth of a second here and
+crank up the sample rate and then
+finally increase the frequency
+this is a bit of a boring signal
+containing just a single frequency
+though so to spice things up I've added
+this little frequency data structure to
+the code which holds not only the
+frequency value itself but also an
+Associated amplitude and phase value
+then I've also modified our signal
+generation function to accept an array
+of this frequency data and our sampled
+value is now a sum of the contributions
+from each of them the strength of each
+contribution can be controlled with the
+amplitude of course and the angle can
+now also be offset using the phase
+value all right so I've set up three
+copies of our 150 HZ wave over here and
+at the top we can see how they're
+combining together to create our final
+signal okay let's try changing the
+frequency of one of these here to see
+how that affects the
+result and perhaps we can decrease its
+amplitude a little
+bit then let's mess around with these
+second wave as well maybe increase the
+frequency a bit and also try out our new
+phase parameter which simply shifts the
+wave left or
+right all right so we've synthesized
+some kind of sound here and I've fooked
+each of the component waves up to that
+audio playing function we made earlier
+so we can listen to them here is 150
+HZ here is
+214 and here is
+357 and well they might not sound
+entirely delightful on their own
+together they combine to create
+something not particularly Pleasant
+either synthesizing sounds that actually
+sound nice though I think will be the
+topic of an entire future episode what's
+important for today is just that we can
+create different sounds by combining
+waves of different frequency phases and
+amplitudes and as I was saying earlier
+what I really want to do is learn how we
+can take a sound like this that we've
+recorded and sort of reverse engine near
+the individual frequency phases and
+amplitudes that went into it now I'm
+vaguely aware that the mathematical tool
+we need is the discrete Foria transform
+the discret part I understand we
+obviously have a finite number of audio
+samples not some theoretical continuous
+signal but as for the F bit I have no
+idea how it works though massively there
+is a three blue one Brown video on the
+topic so I'm going to start
+that so this little mathematical machine
+does exactly what we wanted it pulls out
+the original frequencies from their
+jumbled up sums unmixing the mixed
+bucket of paint okay I've just finished
+watching this through and conceptually
+at least it is actually surprisingly
+simple I highly recommend watching that
+video of course but I do also want to
+work through what I've learned over here
+and see if we can actually put it into
+practice so let's begin with a wave with
+a frequency of one sampled over a
+duration of 1 second for Simplicity and
+currently this is being plotted with
+time along the horizontal axis but let's
+see what it looks like if we instead
+have it going around in a
+circle so I've been working on this
+little visualization function here which
+takes in an array of our sampled values
+and then Loops over all of those and
+calculates an angle that starts at zero
+and goes all the way up to towel from
+that angle we calculate this test point
+and we then scale that by the current
+sample value to get what I've called the
+sample point over
+here then to visualize this we're
+drawing a trail of all of the sample
+points we've calculated so far in green
+along with the current test point in red
+and an Arrow showing how that test Point
+gets transformed into the sample
+Point all right so let's take a look at
+this at the beginning we can see our
+test point over here and the sample
+point is actually hiding beneath it at
+the moment since our first sample value
+is one as shown on our old plot down
+here so let's let the visualization run
+through all of the samples quickly
+and we can see that we've ended up
+plotting this little green circle of
+sample points that's kind of offset to
+one
+side let me rewind this for a moment so
+we can see what exactly happened here so
+we started out with a sample value of
+one as we saw before but then once we
+made a quarter turn the input sample is
+now at zero and so we can see that the
+sample point is scaled down to the
+origin here going another quarter turn
+to the halfway mark the sample value is
+now -1 and so the sample point just ends
+up back where it started so we can see
+why this ends up making that little
+offset
+circle now I want to try playing around
+with the parameters of our simple single
+frequency signal to get more of an
+intuition for how they affect things
+changing the amplitude is obvious enough
+that just shrinks or grows the circle so
+let's move on to the phase and we can
+see how that simply offsets the angle at
+which the little circle
+begins a okay finally let's try changing
+the frequency so we can see what happens
+if we take that all the way down to zero
+and then let's also try increasing it up
+to a value of four
+maybe all right that's made a pleasant
+petal pattern and if we play through
+this we can see that as our test Point
+travels once around the circle we're
+going through four cycles of our simple
+signal and so the sample points get
+spread out around the
+circle if we wanted to be able to
+synchronize the test point with the sign
+signal again we could just have a new
+input to our function here called
+something like the test frequency which
+would determine how many times the test
+Point spins around the circle so now if
+we retent the visualization and try
+increasing this test frequency we can
+see that once it matches up with the
+frequency of the input signal we get
+back this perfect little offset circle
+from
+before then if we increase the test
+frequency past that we can see that
+things quickly become all spread out
+around the circle
+again so one way we could detect if our
+test frequency has matched the signals
+frequency is by observing the center of
+all these sample points because when
+they're all spread out that Center
+should be at zero whereas when we get
+our little offset Circle that Center
+Point would be offset to the side as
+well let's try this out so to calculate
+the center we simply have to sum up all
+of these sample points and then divide
+that sum by the total number number of
+samples to find the average which I've
+called the sample Center here and let's
+actually draw that in
+quickly then returning to our
+visualization let's see whether this
+works as expected so we can see that
+with all these samples spread out around
+the circle everything kind of cancels
+out resulting in the sample Center
+indeed being
+zero then let's try bringing the test
+frequency back down and we can see that
+this sample Center does move around a
+tiny bit but it always seems to Return
+To Zero when we're at an integer test
+frequency I suppose if the test
+frequency is not an integer value that
+means that the test point doesn't spin a
+whole number of times around the circle
+and so the start and end sample points
+don't have any hope of lining up into a
+nice periodic pattern knocking things
+slightly off
+balance anyway I want to try bringing
+the test frequency down to four which we
+know should be the frequency of our
+input signal here and we can see how in
+this case the sample Center does do not
+go back to zero of course since it's now
+in the middle of our little offset
+Circle all right then finally if we
+reduce the test frequency further we can
+see that the sample Center goes back to
+circling through zero like before so
+clearly we can test for integer
+frequencies at least by simply observing
+if the sample Center has moved away from
+zero but then again we're currently
+looking at the ridiculously simple case
+where the input signal contains only a
+single frequency so this doesn't doesn't
+seem like much of an
+accomplishment let's experiment then
+with a signal made up from a few
+different frequencies which are set to
+maybe 3 5 and
+9 the test frequency is currently at 1
+so let's try increasing that now and
+once we reach a value of three the
+lowest frequency in our signal we can
+see how similar to before things
+suddenly line up over here causing our
+sample Center to move away from zero
+but with these other frequencies
+interfering our sample points don't make
+a perfect circle anymore so let's
+investigate for a moment what effect
+exactly the other two frequencies are
+having right now we can begin Maybe by
+messing with the amplitude of the
+frequency 5 wave over here and then with
+its phase as well and what we can see in
+both cases is that while the positions
+of all the sample points are obviously
+affected the average position also
+called sample Center is not perturbed in
+the
+slightest non- integer frequency values
+do cause a bit of wobble as we've seen
+before but otherwise the sample Center
+is unaffected by all frequencies other
+than the test frequency so that's pretty
+cool and it makes sense if we consider
+each of the individual waves in
+isolation wave a on its own is currently
+making this familiar little offset
+Circle since it matches our test
+frequency meanwhile wave B is making
+this symmetric pattern spread out around
+the Sur
+since it doesn't match the test
+frequency and same story with wave C so
+it shouldn't come as much surprise then
+that when we add wave C and B onto wave
+a their contributions just cancel out
+and don't affect the sample
+Center let me actually momentarily
+disable those other frequencies again
+since we've determined they don't make a
+difference here and let's just consider
+the fact that only the amplitude of wave
+a in this case has any effect on the
+distance of the samp Le Center from the
+origin so perhaps this was obvious
+already but it's not merely telling us
+that the current test frequency exists
+in the signal but also the precise
+strength of that frequency or I guess
+more accurately since the sample Center
+is in the middle of this little circle
+the distance tells us half the strength
+and we'd have to double it to extract
+the actual
+amplitude similarly since the phase of
+the same frequency is the only thing
+determining the angle of the sample
+Center about the origin that means that
+we could actually extract that phase
+value from the angle so that's pretty
+cool but anyway I'm going to reset all
+these parameters I've been fiddling with
+here to take us back to our original
+signal and let's just quickly try some
+other test frequencies to confirm that
+this is working as we believe so going
+up to a value of four we can see that
+the sample Center is at the origin
+indicating that this frequency is not
+present in the signal so we can move on
+up to frequency 5
+and here it is shot out to the left
+telling us that the frequency is present
+in the signal with an amplitude of 0.4
+and that the phase is offset by half a
+turn then just for completeness sake
+let's increase the test frequency one
+last time and as we're very accustomed
+to by now the sample Center circles
+through zero for a while until we reach
+a value of Nine the highest frequency in
+the signal at which moment it leaps out
+to the side
+here I think it might be interesting to
+try plotting this this distance value of
+the sample Center across different test
+frequencies so I've quickly written some
+code to do that and let's see how it
+goes so we've got nice big bumps of
+course at frequencies 35 and 9 since as
+we've seen these bumps correspond to the
+amplitudes of those frequencies
+we can also of course see the little
+bumps in between the integer values
+where things aren't quite lining up
+properly I'm curious to see how this
+looks if we try modifying one of the
+frequencies in the signal and that's
+quite interesting so when it's an
+integer value everything looks fine but
+for fractional values we can see how
+it's actually sort of polluting the
+results of all of the frequencies around
+it I am a bit confused about how we're
+supposed to deal with that exactly so I
+only to do some more research and or
+thinking I suppose but right now I think
+it'd be more fun to just try and convert
+our visualization into more of an actual
+implementation of the discrete forar
+transform and see how it
+goes okay so after working on this for a
+while it's clear that I definitely have
+a number of holes still in my
+understanding first of all I'm not sure
+what the maximum frequency is we should
+actually test for I went with 20,000
+hats since that's roughly the limit of
+human hearing but it feels wrong to be
+hardcoding this value because we might
+be trying to analyze the calls of bats
+for all I know which go well above human
+hearing not to mention that sound isn't
+even the only kind of data one might
+want to work with beyond that I'm also
+uncertain how to properly handle signals
+that unconvenient exactly 1 second long
+my current thought is to Simply multiply
+the angle here by the duration because
+if we're trying to test a frequency of
+five for example and the duration is 2
+seconds then I think it makes sense it
+would go 10 times around the circle in
+that time but I'm concerned about non-
+integer durations because then we
+wouldn't be making full turns around the
+circle and we saw how that causes
+problems and of course I'm still
+confused about how to detect non-
+integer frequencies like for example if
+we have a frequency of 7.5 in the signal
+I want to detect this peak over here at
+7.5 and ideally I'd want to ignore these
+little bumps that aren't even supposed
+to be there what I'm trying at the
+moment is just picking an arbitary
+resolution of 10 meaning we go in steps
+of 1/10th for the test frequency and
+once all the phases and amplitudes have
+been calculated for each frequency I
+then run through and try to pick out
+just the primary
+Peaks my faith in this implementation is
+as bottomless as a puddle but let's try
+it out so we have this function from
+earlier that takes in a bunch of
+frequency data and generates a signal
+from it and so we can now load in an
+audio file like our welcome. wve extract
+the frequency data using the the FIA
+transform and then generate a signal
+from that frequency data to hopefully
+create an accurate reconstruction of the
+original
+signal now my very first attempt did not
+go particularly
+well but after hacking away for a bit
+this was the next
+result this time there seems to be some
+trace of a voice in there which I was
+tremendously excited about
+and after another bout of tinkering
+arriving at the code I just recently
+showed and then waiting several minutes
+for it to run because it is painfully
+slow here is the latest
+reconstruction hello everyone welcome to
+another episode of ADV okay it's a bit
+muffled to be sure and with an annoying
+background drone like we're inside an
+airplane but otherwise it's pretty close
+I'm going to try removing my very crude
+attempt at eliminating small Peaks
+because I think that might be causing
+the muffling and let's see how that
+sounds hello everyone and welcome to
+another episode of coding Adventures the
+voice is indeed a lot clearer now but
+there's still a lot of strange
+background noise let's try maybe getting
+rid of the peak detection entirely and
+I'll set the resolution to one then so
+that we're only testing the integer
+frequencies all right let's hear it
+hello
+everyone okay I don't know what's
+happening there I am pretty sure we're
+just a tweak or two away from this
+working properly but I don't want to
+keep changing things blindly so let's
+actually try to tackle those things I
+mentioned being uncertain about and then
+try to implement this again first of all
+I've been looking into how we could
+figure out the maximum frequency that a
+signal might contain and it wasn't long
+before I arrived at the nyquest Shannon
+sampling theorem the basic idea seems to
+go something like this say there's a
+pure 80 HZ signal out in the real world
+and we come along and record it at
+perhaps 8,000 samples per second this
+seems to capture the shape well enough
+but an interesting question is could we
+record it at a lower rate without losing
+any information and if so how low could
+we go well let's first of all try
+dropping the sample rate all the way
+down to 80 HZ and clearly this is too
+low because the sampled values just make
+it look like a flat line to fix that
+let's try incrementing the sample rate
+by one and now our samples do appear to
+be creating a wave at least but it looks
+like a much lower frequency than in
+reality this is a problem known as
+aliasing Alias is in the samples have
+assumed a false identity now we can see
+that this is happening due to the times
+at which we're sampling the signal being
+so far apart that they are leaping over
+entire Peaks and valleys at a time if we
+wanted to ensure that there's always at
+least one sample between each Peak and
+Valley we could simply choose a sample
+rate that is double the highest
+frequency in the signal so in this case
+160 and this is known as the Nyquist
+rate it's the slowest we can record
+while avoiding those aliasing artifacts
+technically we could get
+catastrophically unlucky with the phase
+though and end up with a flat line again
+so it's best to sample at least one step
+above the nyquest
+rate and now we can see that no matter
+what the phases our sample values never
+collapse into a flat line nor do they
+ever masquerade some low
+frequency still something that confused
+me for a little while is that these
+samples kind of make it seem as if the
+strength of the signal is changing over
+time like here it looks like it starts
+out loud then gets soft and then grows
+loud
+again what the theorem tells us though
+is that by sampling at this Nyquist rate
+we guarantee that no other signal exists
+that would result in these exact same
+samples the only way for a different
+signal to pass through these samples
+would be if it contained a frequency
+beyond what we accounted for with our
+sample rate and in that case obviously
+we should fix
+it but there's no need to increase the
+sampling rate just to make the recording
+look more accurate because in fact these
+excessive samples contain the same
+amount of actual information as these
+samples do knowing all this we could
+think about what a good sample rate for
+audio would be so starting with the fact
+that humans can hear up to to roughly 20
+khz we know that that needs to be
+sampled at at least 40 khz except of
+course just because 20 is the limit of
+our hearing doesn't mean that higher
+frequencies don't exist and through
+aliasing as we saw those would manifest
+themselves as lower frequency
+distortions but we can use filters to
+cut those high frequencies out prior to
+sampling though the filters are not
+perfect devices so we should tack on a
+few extra kils to our sampling rate to
+tolerate that which lends Us in the
+neighborhood of of the standardized
+sampling rates of 44.1 and 48 khz anyway
+what's most important from all this is
+that I now understand that we don't need
+to hardcode some Maximum frequency here
+because the maximum frequency is
+determined by the sampling rate the next
+thing I want to figure out then is how
+to properly handle this resolution stuff
+so that we're not limited to just
+integer
+frequencies so let's bring back our
+little visualization here and we're
+looking at a 1 Herz wave sampled at 50
+HZ for a duration of 1 second now what
+we observed before is that only the
+integer frequencies seem to give good
+results because if I set our example
+wave here to a frequency of 1.5 for
+instance we can see that the sampled
+values don't form a periodic wave
+meaning that on the circle the start and
+end points don't line up nicely which
+makes things a little wonky now
+increasing the sample rate doesn't
+change that of course so if we recorded
+our hypothetical signal at 100 HZ
+instead that would just increase the
+range of frequencies we could detect but
+not the
+resolution there is one other parameter
+when we're recording something though
+and that is the duration that we record
+it for so let's try increasing the
+duration from 1 second up to 2 seconds
+now and as we can see the sampled values
+of the 1.5 HZ wave are actually periodic
+in this time frame since 1.5 * 2 is 3
+and that's an integer value so if we
+increase our test frequency up to three
+we can see that we're now detecting that
+1.5 HZ
+frequency of course we could go even
+further and record for a duration of 10
+seconds and now we can see that a
+frequency of 1.4 is periodic as well and
+so two is 1.3 1.2 1.1 and so on for all
+increments of 1/10th so to detect this
+frequency of 1.1 we just need to set our
+test frequency 10 times higher
+to 11 and now we can see that it's
+picking up on
+that so increasing the duration of the
+signal means that we get a higher
+frequency resolution and this phenomenon
+we noticed in which frequencies that
+don't align with that resolution kind of
+spill out and affect the surrounding
+frequencies is something known as
+spectral leakage and we can explore some
+ways to maybe combat that a bit in the
+future but for now I've just been
+working on a new version of the foro
+function that uses everything we've just
+learned in Here We Begin by figuring out
+how many different frequencies we can
+detect which is just going to be equal
+to the maximum frequency so the sample
+rate divided by two multiplied by the
+duration of the signal since that
+determines the resolution and that all
+simplifies to just be the number of
+samples divided by two we then create an
+array of frequency data with that size
+called the Spectrum to hold our results
+next up we calculate the frequency step
+size which is to say the spacing between
+each of the frequencies we'll be
+detecting and we saw for example a
+moment ago that if our recording is 10
+seconds long then we'd be able to detect
+increments of 1/10th so it's just one
+over the duration or equivalently it's
+the sample rate divided by the number of
+samples after that we just Loop over all
+the frequency bins in our spectrum and
+for each of them we calculate the sample
+Center just like we did when making the
+visualization and we extract from that
+the amplitude and the phase finally we
+figure out which frequency we've just
+detected and store all of that
+information in the Spectrum here
+comparing this code with some
+implementations I found online I did
+notice at least one minor mistake I made
+which concerns this amplitude
+calculation we've seen that in general
+we need to multiply by two in order to
+get the correct amplitude but there is a
+special case which is if our signal
+contains a zero frequency component
+which just means that it's shifted
+vertically by some
+amount when we test for zero hats we can
+see that all the sample points pile up
+on top of one another instead of forming
+that little circle we typically see and
+so multiplying by two is not needed this
+also happens by the way in one other
+special case which is where the
+frequency is exactly equal to half the
+sample rate and I've tweaked the code
+here to account for these subtle
+details all right with that done let's
+try taking our forer function for a test
+spin so I've set up a simple signal here
+and the highest frequency is 17 so we
+should be able to bring the sample rate
+all the way down to 35 and now let's see
+whether we're able to reconstruct the
+shape of the original signal from just
+these samples there are ways to do this
+directly by the way but we're trying to
+test our FIA function of course so in
+the code we'll feed those samples into
+our function to get the frequency data
+and then generate a signal from that
+with a lot of samples so that we can
+draw it in as a nice line path here in
+purple okay let's try running this and
+that is looking good I think we can try
+changing some of these parameters here
+to see how that goes and then to confirm
+that it is actually reconstructing the
+signal correctly let's increase the
+sample rate and that seems to match
+perfectly
+so let's see now how this reconstruction
+fares on an actual audio signal and I've
+tweaked the visualization here so that
+we can watch the Reconstruction in
+process as it adds together waves of all
+the different frequencies we
+extracted that's kind of fun to see
+although at the higher frequencies
+there's not much change it seems so
+let's just speed through
+those I'd be curious to see the
+amplitudes of the individual frequencies
+so here's some quick code for doing that
+just looping over the frequency data and
+drawing vertical lines to indicate the
+amplitude and here's how that looks I've
+only bothered drawing it up to 5,000 HS
+here because after that the amplitudes
+become extremely
+small what I think might be interesting
+to try actually is to sort the frequency
+data by these amplitudes and then we can
+reconstruct the audio from various
+numbers of these most important
+frequencies okay so after letting the
+machine crunch the number for a while
+let's now hear what the audio sounds
+like with just the top five most
+influential
+frequencies basically just a low hum at
+this point so then let's try the top
+50 that's a bit more interesting
+sounding but I can't make out any speech
+yet so here's the top
+250 suddenly some semblance of speech
+seems to have emerged at least with
+headphones on and straining my ears a
+little I feel like I can make out the
+words although that is perhaps only
+because I know what they are in any case
+let's go up to 750
+now all right getting clearer let's do
+1500 hello everyone welcome to another
+episode ofing adventures and then let's
+jump to 5,000 hello everyone and welcome
+to another episode of coding Adventures
+okay the speech is very clear now with
+just some slightly annoying background
+hum and hiss so let's jump finally to
+100,000 and hear how that sounds hello
+everyone and welcome to another episode
+of coding Adventures I'd say that that's
+indistinguishable from the original so
+we've more or less confirmed that our
+fer transform is working at last and
+there are so many different things I
+want to experiment with now but
+currently the code is painfully slow to
+work with and while there are certainly
+some easy optimizations we could make
+what I really want to do is Implement a
+fancy algorithm called the fast for a
+transform I am definitely going to need
+a minute to wrap my head around that
+though so it'll have to wait for a
+future episode for now I hope you've
+enjoyed watching and listening as I've
+stumbled along with all this stuff and
+of course if you notice any mistakes
+I've made or have some ideas for things
+I should try out please let me
+know all right until next time cheers

@@ -1,0 +1,413 @@
+in the original castle wolfenstein
+developed by Silas s Warner and released
+in 1981 by Muse software you play as an
+allied soldier captured by Nazis in
+World War two and taken to a castle for
+interrogation there a dying compatriot
+hands you a pistol and ten bullets he
+managed to get smuggled in as his last
+act gun in hand you have one job get the
+Nazi war plans and escape the castle
+alive looked at from 2020 Castle
+Wolfenstein is an odd Beast for one it's
+such an early game that the controls are
+wildly different than what you might
+expect looking at the gameplay there's a
+circle of keys to press to walk in eight
+cardinal directions and you tap them to
+start walking in that direction then tap
+the center key to stop walking that's
+right
+walking is an eight directional modal
+input here then there's another circle
+of keys for aiming in eight directions
+separate from the direction you're
+walking allowing for a sort of prototype
+where you can walk past the hallway but
+keep your gun drawn in that direction
+just in case Castle Wolfenstein is also
+an early stealth game where enemy
+soldiers don't react until you enter
+their line of sight they hear a gunfire
+or an alarm is pulled
+there are stealth flake mechanics where
+unlocking chests takes time putting
+pressure on players as a Nazi may walk
+around the corner and find you before
+it's opened
+and you can even dress up in their
+outfits if you manage to find one in
+order to help you blend in it's also
+what we might today call a rogue light a
+random Castle is procedurally generated
+each time you play and after you die you
+can continue to play the same Castle
+with killed enemies removed from the
+game until you've managed to beat it or
+you can generate a new Castle if the
+current one isn't to your liking and
+that's basically the game sneaking by or
+shooting Nazis scrounging for bullets
+and desperately looking for a way out or
+whatever can just help you get past the
+next room the end result is something
+that by modern standards is almost
+impossible to play due to its jank and
+clunkiness its ideas are awesome but
+pretty clearly exceed its grasp and the
+restrictions of the technology at the
+time but those ideas themselves are
+really cool frankly Castle Wolfenstein
+feels like it could be pitched right now
+does a world war 2 stealth roguelike
+shooter that's like enter the gungeon
+meets Metal Gear Solid not sound like
+something that could easily end up on
+Steam these days so it's easy to see why
+the game clunky or not was a favorite of
+PC game players of the era including the
+developers at its software by the end of
+1991 it had wrapped up the Commander
+Keen trilogy and it handed off
+stewardship of catacomb 3d to soft discs
+who would continue making sequels to the
+game through 1994 their current
+obligations met their next project could
+be just about anything they wanted and
+what they wanted was to bring silence
+Warner's then decade old 2d vision into
+the third dimension and thus was born
+Wolfenstein 3d a game that ends up being
+a pretty loose adaptation of Warner's
+top-down South roguelike all told
+gone are the procedurally generated
+castles Wolfenstein 3d is very much a
+static series of developer design levels
+the stealth element is kind of there but
+barely you can get the drop on soldiers
+if they're looking away but as soon as
+you open fire all enemies in a room
+become aware of you
+I don't think anyone would argue that
+Wolfenstein 3d is a stealth game in the
+way that Castle Wolfenstein is a stealth
+game no the real lasting touch of Silas
+Warner's game - in software's early
+efforts was to make resources matter the
+adaptation of catacomb to 3d was an
+adaptation of a gauntlet style action
+game you were spamming attack constantly
+with no real ammo to speak of and you
+were swimming in RPG style inventories
+of health and magic spells unless you
+really got into a bind or you were
+fighting a boss you never found yourself
+wanting for resources catacomb 3d was
+more about exploration and understanding
+what the levels were asking of you
+combat was sort of just a thing you did
+along the way and as long as you had a
+single potion a full health part was
+just a button click away
+in contrast Castle Wolfenstein was a
+game about scraping by about grabbing
+just three bullets off a guard you
+barely managed to kill about improvising
+in a pinch to see if you could sneak
+past a guard rather than bother to
+engage them in combat because it was
+just too dangerous and that along with
+the general premise of a world war two
+prisoner escaping a castle full of Nazis
+is what it managed to properly adapt
+here your weapons now have ammo and it's
+a surprisingly scarce resource if you're
+not careful enemies drop only four
+bullets at a time and your guns from the
+pistol to the minigun all pull from the
+same pool and you can no longer carry
+health packs with you like you could in
+catacomb 3d you use them as soon as you
+touch them this had the effect of giving
+Wolfenstein 3d a much more dynamic
+gameplay loop than catacomb 3d and that
+came you were fine until you were
+completely dead because you ran out of
+potions in Wolfenstein 3d your situation
+abdun flowed an enemy who got the jump
+on you could really knock down your
+health and put you in a dangerous
+position for a while or carelessly
+spraying too many bullets could leave
+you resource-constrained for the next
+encounter similarly a secret room full
+of ammo or a dungeon full of health
+packs at the right moment could make you
+feel invincible with a wealth of
+resources to fall back on this gives
+something of a John McClane vibe to beat
+a blaskowitz his escape it's a one-man
+guerrilla fight against some German guys
+where everything is improvised and
+desperate and victories by the skin of
+his teeth but occasionally
+now I have a machine gun
+oh-ho-ho now I don't want to oversell
+this it's entirely likely that the genre
+would have arrived at these mechanics
+one way or another and it software are
+not the guys who invented health pickups
+or ammo as a resource I mean they were
+adapting a game that had that stuff from
+1981 and tabletop games had similar
+systems since before computer games were
+even really a thing but I want the sort
+of stress how this changed not only the
+way that it approached the design of
+their first-person titles going forward
+but all the games that would copy their
+formula for years afterwards the
+decision to have insta use health and
+constrained ammunition placed around the
+game world took away item use agency
+from the player and put it in the hands
+of developers when you got health was no
+longer up to you but up to the level
+designers they controlled the waxing and
+waning of your ammunition based on what
+sorts of enemies they threw at you and
+how much ammo they stashed around those
+decisions whether they were made to
+better replicate the resource strapped
+adventure envisioned by Silas Warner or
+because they made for a higher stakes
+faster paced action shooter that doesn't
+get slog down by inventory management
+end up putting further emphasis on level
+designers as they were responsible not
+just for the area's you fought in but
+the general tone and pace of
+minute-to-minute gameplay too and again
+maybe the first-person shooter genre
+would have gotten there on its own and
+maybe it's just a naturally level design
+focus camera and this sort of thing was
+inevitable but it is cool to see it
+taking form between catacombs high
+concept level tricks and Wolfenstein x'
+refocused towards the lower level
+gameplay cycles and this may be skipping
+ahead too much but it's interesting to
+see how a contemporary in software has
+reversed this trend modern doom has
+health packs and ammo pickups sure but
+really when you get health and armor and
+ammo is entirely up to the players
+and it's a whole other video I could do
+but it's interesting that one of my big
+complaints about modern doom is that
+while the core Kombat loop is really
+really good it's also really kind of
+samey in part because there are fewer
+ways for level designers to construct
+different interactions but health and
+ammo weren't the only changes to the
+formula that played up the importance of
+level designers or catacomb 3d felt like
+an experiment and level design gimmicks
+with very little interest paid to
+enemies other than that just annoy
+players and give them something to do
+Wolfenstein 3d feels like the opposite
+the structure of the levels themselves
+is almost a return to hovertank
+labyrinth and corridors that all start
+blending together after a while
+you will be sick to death of the same
+generic stone walls for paintings of
+Hitler and weirdly 70s looking faux wood
+paneling by the end of the game but the
+emphasis isn't on constructing memorable
+level wide puzzles and set pieces like
+in catacomb instead the focus is on
+enemy encounters the game kind of treats
+individual rooms like Castle Wolfenstein
+as individual screens you never know
+what awaits you on the other side of a
+door maybe it's a small room with one
+enemy and some health maybe it's a
+sprawling room with three or four
+enemies all spread out maybe it's the
+exit or the key you need or just another
+long empty hallway with more doors you
+don't know if Wolfenstein 3ds levels do
+have a playfulness it's more room by
+room rather than level by level and to
+make those room by room encounters all
+play differently they toyed with
+different enemy designs like sure
+catacomb 3d had different enemy types
+but they were all more or less the same
+thing
+melee monsters it would run at you and
+then you had to shoot them before they
+touch you some had more health than
+others but that was basically it outside
+of the end boss of the game but
+Wolfenstein it had generic soldiers that
+will shoot you with a pistol on sight
+but it also has SS troops and blue that
+have more health and more dangerous
+weapons as well as officers that move
+and draw their guns much more quickly
+than normal soldiers there are German
+Shepherds a melee only enemy which in
+some ways makes them easier to deal with
+but that never drop ammo which can make
+them a drain on resources and there are
+even mutants zombie like monsters
+resulting from unethical Nazi
+experiments that fire from a gun
+surgically implanted in their chest that
+have no wind-up time before they fire
+making it critical you get the first
+shots off this variety of enemies with
+unique behaviors and threats changes how
+you have to
+with the game's combat and by mixing and
+matching or by changing the number of
+enemies encountered level designers can
+put different pressures on you once you
+have a machine-gun one SS trooper isn't
+so difficult but a room with three of
+them becomes a challenge hiding some of
+the quick-draw enemies around corners
+plays to their advantage and requires
+you to play even more cautiously having
+to clear kennel dogs to find a key might
+not be hard but it can leave the player
+mo starved and all of that factors back
+into giving level designers the power to
+place resources ultimately what's
+shocking to me coming back and really
+playing through Wolfenstein is how well
+it holds up on its own it's a well known
+property thanks to Return to Castle
+Wolfenstein and more recently
+machinegames entries into the franchise
+but before that through most of the 90s
+it was dooms kid-brother a prototype
+that was just a stepping stone to
+greatness rather than something really
+good in its own right revisiting it now
+it's clear that that's just not true
+it's still engaging to play almost 30
+years later even if it is a little
+simplistic by modern standards
+Wolfenstein 3d is also the first ed game
+that feels like a modern ed game tonally
+that weird juxtaposition of a dark tone
+and gruesome imagery with sophomoric
+cartoon goofiness it's a game about
+Nazis and Hitler and prisoners of war
+and scraping small amounts of ammo off a
+person you just barely managed to kill
+and being so desperate to survive you'll
+eat dog food but it's also a game where
+before confronting Mecca Hitler you have
+to kill vampire Hitler's
+which I like to read is a nod to
+Hitler's obsession with the occult but
+canonically are supposed to be puppets
+hung from the ceiling with mock Hitler
+heads on them and a flamethrower in
+their chests to distract allies who get
+too close to Hitler's bunker it is in
+some ways a profoundly goofy game
+I mean Hitler's death gets an instant
+replay and not only are the funny parts
+still funny but the 10 level episodes
+are deliciously bite-sized and each
+finishable and about a single evening
+the level design itself may get
+repetitive but the core Kombat loop of
+sneaking from room to room
+not sure what's behind any given door
+and trying to get the drop on enemies
+remains surprisingly enjoyable but
+regardless of how I feel I think Castle
+Wolfenstein and Wolfenstein 3d are worth
+looking back at if only to see how a
+game way ahead of its time in 1981 with
+design ideas that still feel relevant in
+2020 managed to nudge the first person
+shooter design away from a flat gauntlet
+style spam fest or an Ultima Underworld
+style menu system and towards a system
+where the ebb and flow of resources and
+the structure of combat leaned heavily
+on the will of the level designer
+elsewhere in 1992 there wasn't much
+going on yet in the world of
+first-person shooters
+Ultima Underworld is the other real
+contender for the most important
+first-person title of the year and while
+there's a strong case for it and a cast
+a long shadow I had figured I'd save it
+in case I ever covered immersive Sims
+this way still its proper influence
+wouldn't be felt for a while
+where doom would spawn a million clones
+after 1993 Ultima Underworld would have
+a slow march of highly aspirational
+highly beloved spiritual successors
+throughout the years and I do think
+Ultima Underworld serves as an
+interesting comparison point if only
+because so much of its design ethos is
+counter to what it were doing Ultima
+Underworld is a story heavy slow-paced
+game set in a lived-in world that had
+systems for player expression where the
+developers step back built problems
+provided tools and asks players to
+design a solution the other big profile
+first-person shooter I could find that
+year was Robocop 3 by digital image
+design and published by ocean it's got a
+surprisingly slick clean look for a game
+from that era with flat shaded 3d level
+geometry mixed with 2d silhouette
+sprites
+was clearly a high-budget affair
+including getting the likeness rights
+from some of the actors of the films as
+such had had some neat frills like you
+could fly around on Robocop's jet pack
+or drive around a full 3d city in hot
+pursuit
+with some of the worst first-person
+driving I've ever seen but ultimately
+Robocop 3 was more of a shooting gallery
+where your goal was to shoot bad guys
+and not shoot innocence and as clean and
+as fast away as possible
+notably it did not include ammo or even
+a traditional health mechanic simply an
+effectiveness rating that went down when
+you shot innocent people or took damage
+and there's an interesting question to
+ask maybe given that the three biggest
+first-person titles of 1992 were so
+different was the genre not yet defined
+and codified or had a single rubric
+simply not yet come to dominate it if we
+didn't consolidate around one design
+would we have had more variety and
+expressiveness in the first-person space
+or would we simply have not had a genre
+at all it's worth pondering because next
+time it's 1993 and there's really only
+one choice of game for that year for
+this series

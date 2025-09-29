@@ -1,0 +1,125 @@
+hello everyone it's about 4:00 a.m. in
+the morning here in Capetown and that
+means that it's just a few minutes to
+the launch of lud dare 28 and it looks
+like theme's just been announced as you
+only get
+one it's just like this mad shopping
+game it's like a first person um View
+and you're you're controlling your
+trolley and you've got like a a list of
+items you need to buy and how many they
+are remaining they all these Bots sort
+of rushing around trying to beat you to
+the last uh remaining items and trying
+to get all the special deals and stuff
+so uh it sounds a little bit crazy but
+I'll see if I can work with
+it well the first hour was absolutely
+flown by um and what I've managed to do
+so far is just throw together a quick um
+custom first person
+controller and uh set it up with a
+trolley um and you can just basically
+move around and uh yeah control your
+trolley okay so it's Hour 3 and um I've
+basically implemented a aisle system
+where the aisle is um randomly filled
+with stock so at the moment there's just
+one stock all these red cubes um for
+testing but
+uh yeah the system's in place I just got
+to get all the graphics and whatnot
+now at this point it was about4 7 and
+all I wanted to do was go back to bed
+but uh my dog came in and stood guard so
+I had to keep on working and I started
+with the the different models for the
+electronic section of the store and um I
+decided to go at this point for a very
+simplistic style cuz I realized there's
+just going to be a lot of this that I
+had to do and I I even considered um you
+know UV unwrapping them all and doing
+textures and everything but decided to
+be a little bit realistic in the end and
+just sort of um assign the materials in
+unity and uh yeah so I experimented with
+uh the physics system for a while trying
+to get them to fall into the trolley and
+um had some mishaps with that as you can
+see here with the sort of flying trolley
+effect um but after a little bit of work
+it started to work uh nicely and this is
+my
+result um at about half P 10 I
+think I spent uh far too long trying to
+get uh the style of Shopper that I
+wanted and eventually I just went for
+the simplest thing that I could create
+um I think it turned out quite nicely
+and you can see his shadow bobbing along
+here and also I was experimenting with a
+number of different um shopping list
+Styles but all of these have been quite
+horrid so far um and I also added some
+coloring the electronic section cuz
+everything was looking really gray and I
+implemented trolley crashing um but of
+course you can see the player still runs
+around so I added in ragd dolls which
+always turn out more chaotic and more
+fun than one could possibly imagine um
+here I had an instance where I was
+spawning in way to many of them um and
+now you can see there's a basic AI
+system implemented they're moving around
+and also the ragd dolls are working
+correctly um and there's a cool sort of
+camera zoom out effect when you when you
+die and um here you can see most of the
+groceries and other stock are in place
+and um they're being spawned in on the
+aisles correctly you know not
+overlapping on the edges and whatever so
+um you can see at this point a lot of
+the graphics are in place and most of
+the game play too uh so I decided to
+spend some time working on the main menu
+um and so I believe at this point from
+my backup logs it seems to be about um
+um 8:00 a.m. on Sunday morning and uh
+there's still quite a bit to do but I
+was I was quite content with my progress
+and
+um I decided to start working on sound
+effects and the and the
+music so I went out to our local Pick
+and Pay which is the um South African
+supermarket and recorded trolley noises
+and I overlaid sounds of me running and
+audacity to get the trol running noise
+and then for the actual trolley
+Collision sound I just bang my
+trolley my trolley door my trell door um
+a bunch of times and then I messed
+around with the tracks in audacity to
+get the um to get the final sound which
+is
+this so the next thing was to ROM
+through some of my old piano books and
+try to find some pieces that I vaguely
+knew how to play so here we have um
+Tears Don't Fall by Bullet for My
+Valentine a little section of Fise by
+Beethoven and finally some uh some the
+thing to Curse of the Black Pearl um the
+pirat of the Caribbean
+movie and just like that I had some
+semblance of a
+soundtrack and uh with it a finished
+game so I hope you've enjoyed watching
+my progress over the last 48 hours and
+um yeah I hope you'll give the game a
+try and let me know what you think
+cheers

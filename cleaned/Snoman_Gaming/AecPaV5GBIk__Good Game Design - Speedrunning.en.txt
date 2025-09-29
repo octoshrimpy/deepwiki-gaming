@@ -1,0 +1,294 @@
+Thanks to the rise of Twitch and events like
+Games Done Quick, it seems like video game
+speedrunning is becoming a lot more common
+and spreading to a wider audience. While not
+every gamer is going to be pulling off frame-perfect
+tricks to beat a game in world record time,
+more and more people appear to be getting
+into it and casually running through their
+favorite games as fast as they can. Because
+of this, it begs the question of what developers
+should do to make their games as speedrunning
+friendly as possible. So today on Good Game
+Design, whether you’re an up and coming
+dev, a speedrunner yourself, or just a fan
+of the spectacle, let’s talk about why this
+is so important.
+Speedrunning could certainly still be seen
+as a niche fanbase, so why should a developer
+focus on them? Well, I think speedrunning
+can change a person’s perspective of a game
+- it teaches them to look at it from different
+angles and learn techniques to best it in
+multiple ways. While a game might have a normal
+solution to a puzzle, a speedrunner could
+find a myriad of different ways to get past
+it, and over time they become a more adept
+player of games in general. Speedrunning can
+increase reaction time, spacial awareness
+and problem solving abilities, teaching players
+to push games to their limits. Encouraging
+this mindset will only increase the variety
+and originality of games we’ll see in the future.
+Now, of course there’s no such thing
+as a perfect game to speedrun, and everyone’s
+different preferences and playstyles will
+determine the titles they enjoy most, but
+I’ve come up with a few guidelines that
+can help a game become enjoyable for a wide
+assortment of speedrunners and as inviting
+as possible. It’s important to remember
+that a speedrunner will be playing through
+a game hundreds, sometimes thousands of times,
+so while a certain experience can be enjoyable
+the first time, it could easily get frustrating
+after the tenth, let alone hundredth.
+First off, let’s talk about cycles. Now,
+what the heck do I mean by cycles? Let me
+show you an example: In the musically driven
+platformer 140, these ledges will appear and
+disappear to the beat of the song, and you’re
+supposed to wait for the right timing to jump
+across. But if you’re fast enough you could
+actually complete it like this: (example)
+As a speedrunner, there’s nothing worse
+than coming up on an obstacle, and having
+to wait for the next cycle to come around
+and pick you up. It’s best to have objects
+timed so the player can speed through
+stages without having to slow down, but this
+presents a problem from a game design perspective
+- you don’t want someone to just be able
+to hold right and beat a level with no effort,
+so how do you accommodate both issues? Well,
+most games opt to have the best cycles occur
+if the player moves through the level at the
+fastest rate possible, so they can catch the
+quickest route if they time it right, while
+slower players might have to face other challenges.
+Of course, the difficulty is still there for
+speedrunners, because they have to pull off
+the techniques in order to have a flawless
+run of a level, so usually it’s good to
+always allow the player to keep moving if
+they want to, and at their own pace. Super
+Meat Boy is a great example - because the
+stages are relatively small, it’s easy to
+construct them in a way that can be completed
+lightning fast if the player is speedy enough
+to catch the right cycles. Very rarely will
+you ever have to wait for the game to catch
+up to you, and it feels satisfying to zoom
+through at whatever pace you want. This is
+why autoscrollers are normally looked down
+upon from the speedrunning community, because
+you have to wait for the game to move at its
+own pace, and is why you hear this a lot during
+GDQ marathons: (this is an autoscroller so
+it’s a good time to read a few donations).
+It’s easy and mindless for most runners
+- they would rather be going fast!
+Similarly, RNG can greatly affect how a run
+proceeds. If you’re unware, this stands
+for Random Number Generator, and refers to
+anything in the game that has random elements,
+such as a boss’s attack patterns or certain
+items that drop from slain foes. Sometimes
+the optimal route of a speedrun will have
+a low percentage of success because of RNG,
+causing the run to be reset over and over
+again until they get the right outcome. Now,
+having some randomness can actually be a good
+thing. It keeps games interesting and causes
+players to think on their feet, sometimes
+having to resort to backup strategies, but
+if a run has too much RNG, it can quickly
+become frustrating to play, especially if
+it occurs late in the game. Grunty’s Furnace
+Fun in Banjo Kazooie is notorious for being
+a run killer, because the Grunty questions
+are randomly generated each time you start
+a new game, meaning the correct answer will
+change every time you play. Therefore, you
+only have a ⅓ chance of getting the answer
+correct, which could easily waste time, or
+worse, launch you off into the lava if its
+a death square. And being right before the
+final boss fight makes this section extremely
+punishing. Roguelikes are an interesting exception
+to this guideline, even though almost the
+entirety of these games are based around RNG.
+The levels, pickups, enemies and more are
+often completely different each run, which
+would seem discouraging to a player, except
+that they are designed around it. Roguelike
+speedruns are very short, and can be restarted
+with ease. Even though the exact placements
+are random, runners can normally sense patterns
+of the procedurally generated world, and adapt
+accordingly - in fact roguelikes are all about
+adaptability. This type of game may not appeal
+to all speedrunners, but it’s worth mentioning
+that it can work in some contexts - if you
+do get a run where everything clicks, the
+results can be astonishing.
+Next up, it’s incredibly helpful to make
+cutscenes or any form of waiting skippable.
+Sometimes designers don’t want a player
+to miss any important exposition, but after
+seeing it once, it’s nice to be able to
+pass over it in future playthroughs. Super
+Mario Sunshine has a nearly 8 minute opening
+cutscene that can’t be skipped, even after
+beating the game, so every speedrun has to
+start by watching it, whew better get comfy.
+Hindsight is 20/20 though, and a lot of games
+today have the option to skip things like
+this, thank goodness. Likewise, bosses that
+have invulnerability periods can become annoying,
+because again, you’re just waiting around.
+Generally speaking, it feels better to be
+able to hit a boss at all times, not only
+because it can save time, but it feels more
+satisfying knowing that you completed the
+battle faster because of your own speed, not
+the speed of the boss. Luckily, some games
+are starting to incorporate “speedrun modes”
+that can cut down on a lot of tedium, like
+Axiom Verge placing a timer on screen and
+removing all dialogue and cutscenes, or Furi
+completely eliminating the walking sections
+in between bosses and instead taking you right
+to the next fight without any downtime. Little
+things like this can cause a game's longevity
+for speedrunning to skyrocket.
+This might not seem like a big deal, but including
+in-game leaderboards of the fastest times
+for stages can immensely help speedrunners
+improve and hone their craft. This not only
+allows for individual level practice, but
+also encourages competition with the leaderboards,
+especially if you can compare against your
+friends’ times. Pushing your players to
+think about speed in how they play can be
+as simple as including a timer option, or
+having specific achievements for beating the
+game in under a certain amount of time. This
+can help casual players dip their toes into
+speedrunning without having to practice for
+an unrealistic amount of time, and can be
+a fun inclusion for completionists that completely
+changes how you tackle a game.
+Let’s talk about sequence breaking. Without
+a doubt, speedrunners will find ways to dismantle
+a game, and use glitches or exploits to go
+far beyond the intended way to play. While
+there are glitchless categories and some viewers
+enjoy the traditional runs more, sequence
+breaking is unavoidable for any% runners - they’re
+just trying to beat the game as fast as possible.
+Now, this might sound weird, but if you come
+across some of these tricks in playtesting
+or watching speedrunners, consider leaving
+them in your game, to a degree. Obviously
+this will come down to developer discretion,
+but sometimes it can be really cool to see
+an unintentional way to beat a certain section
+of a game, and can make for some of the most
+entertaining speedruns to watch. Yacht Club
+Games often will pop their heads in during
+Shovel Knight runs at a GDQ, and most of the
+time get their minds blown seeing runners
+destroy their levels in unique and crazy ways,
+but rather than go and patch these exploits
+out, they decide to embrace the speedrunning
+community and leave them in as little easter
+eggs for those searching for it. But perhaps
+a step further, consider intentionally putting
+in speedier options for more skilled players.
+Maybe the best example of this is Super Metroid
+including the wall jump ability. It introduces
+it fairly late in your first playthrough,
+so you may not even know that it exists, but
+you actually have this capability to scale
+walls from the very start of the game, and
+while it is hard to pull off, it allows the
+player to go to certain places long before
+they are supposed to. Now, runners probably
+have taken it further than the devs originally
+intended, but the idea is excellent, and I’d
+love to see more games in the future take
+this idea and run with it - reward the players
+that are exceptionally talented at your game.
+Last, but possibly most important, have fun
+movement! Speedrunners are going to gravitate
+toward the games they love, but it can only
+help to have a variety of options when it
+comes to how they move within them. Similar
+to having good cycles, flow is so important
+to how a game feels, and when you’re able
+to climb buildings or rush across landscapes
+with many different tactics at your disposal,
+it helps the player feel empowered. Super
+Mario 64 has some of the most enticing speedruns
+out there because runners will use the plumber’s
+toolbelt of abilities to speed through stages
+in ways that some have never thought of before.
+Combining side flips, wall kicks, dives and
+triple jumps to reach hidden stars in mere
+seconds feels incredible. Now, this also runs
+the risk of making a game too easy if the
+player can just zoom past all the obstacles,
+so sometimes a way to add challenge is to
+have a cost to the benefit of moving quickly.
+In Spyro speedruns, you’re almost always
+using the charge ability to run faster, but
+your turning is vastly decreased with this
+move, so it raises the skill needed to pull
+off tricks efficiently. Movement might seem
+like the most obvious part of a speedrun,
+but it can also be the trickiest thing to
+get right from a design perspective. Overall,
+having lots of options and different ways
+to string movement together to make an impressive
+advance on a level can be the bread and butter
+of a successful speedrun.
+All of these options might seem like an afterthought
+to include in game design, especially if it’s
+a slower paced game or not designed with speed
+in mind, but a few tweaks here and there can
+go a long way in making it more accessible
+to speedrunners, casually or professionally.
+We’ve seen a lot of strides taken from developers
+to include speedrun modes or other features
+that can enhance replayability, while some
+tried and true methods from the past are still
+just as relevant as today. So does a game
+have to include these guidelines to be considered
+good? Of course not, but as the community
+of speedrunners grow, I can only see it being
+a good thing if creators take notice and help
+improve games’ speedrunning quality in the
+future, to continue pushing boundaries and
+helping gamers think outside of the box for
+years to come. What are some things that you
+think a developer could do to make a title
+even more intriguing to speedrun? If you run
+games yourself, what are the qualities you
+look for when picking a title? Tell me in
+the comments below and let’s talk about
+it. Thanks for watching another episode of
+Good Game Design, thanks for watching and
+stay frosty my friends!
+Hey there, I’m snomaN and I hope you enjoyed
+today’s episode. If you ever want to help
+support the channel and future videos, Patreon
+is a great way to do so. You’ll get all
+sorts of benefits, like helping decide future
+episodes of Good Game Design or update vlogs
+on what I’ve been playing lately and extended
+thoughts on upcoming projects. Be sure to
+subscribe for more analytical content and
+follow me on Twitter for details on anything
+I have going on in the future. Thanks again
+for watching, and I’ll see you guys next time.

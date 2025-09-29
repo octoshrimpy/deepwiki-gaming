@@ -1,0 +1,136 @@
+stick around because I'm going to show
+you how imprecise coding can make your
+players feel precise through better
+player feedback and stuff
+everyone my name is art Indy and in 2d
+platformer games and in most other games
+that include jumping as a mechanic which
+is pretty much all often the character
+will need to jump off a ledge because
+computers are super precise it can
+become frustrating for the player when
+they press the jump button one
+nanosecond after the character's hitbox
+has left the edge of the platform
+resulting in no jump at all so I'm going
+to show you how to fix this problem in
+Godot as well as one other problem that
+we'll get to later keep in mind that
+this logic should work for many other
+game engines as well okay so there isn't
+actually a step one I just have a few
+things to explain and I felt like that
+would be a good segue in order to fix
+the problem we have to make it so that
+the player can jump even after the
+character's hitbox has left the platform
+this sounds like it shouldn't be a thing
+but the extra time after they leave the
+platform where they can still jump
+should be too small for the player to
+detect but just enough that if they miss
+it they will know that it was because
+they were too late rather than the
+computer being too precise it just gives
+them a slightly larger window of
+opportunity to jump at what they believe
+to be the last possible moment this is
+called coyote hang time because of its
+resemblance to in the wily coyote from
+Looney Tunes would run off a cliff and
+comically stay in the air for a few
+seconds before falling to the ground far
+below
+in order to make coyote hang time you
+will need to rearrange a few things in
+your code so you have the ability to
+jump regardless if you are on the ground
+or not and make a new boolean variable
+boolean meaning true or false that will
+decide if you can jump in this example I
+added a variable called can jump even
+though we may not be touching the ground
+what that's a it's a great variable name
+you'll never wonder what it does
+don't don't judge me now instead of
+adding this variable as another
+condition in the same if statement
+instead add it as a condition in the
+block so after you press the jump button
+then check to see if you can jump if so
+jump you will see why this is important
+later the next thing you will want to do
+is create an if statement that will be
+true when you are not touching the
+ground if you are using that is on floor
+function you can do it like this now in
+this if statement have a function call
+let's name this function coyote time in
+your coyote time function you want to
+set the variable that allows jumping to
+false
+however without any time delay this will
+result in it becoming false instantly
+solving nothing the key to your success
+is this line of code it will suspend the
+progress of the function until a
+procedurally created timer times out the
+amount of time is set here however it
+only affects this function so your
+physics process function will continue
+to run normally now just don't forget to
+set your variable that allows you to
+jump back to true every time you touch
+the ground again altogether what happens
+is this you'll leave a platform and the
+coyote time function is called after the
+delay set by you times out you can no
+longer jump
+but until then jumping is allowed even
+if you are not touching the ground now
+on to one more better jumping thing no
+one likes it if you press the jump
+button just one pixel before you're
+actually touching the ground resulting
+in no jump at all the way to fix this is
+to add a timer that will remember if the
+jump button was just pressed then when
+you next come in contact with the ground
+you will jump again the timing is so
+slim that players will not even notice
+but they will notice if they are not
+jumping when they think they should be
+had another boolean variable that will
+keep track of whether you just hit the
+jump button you might could call it jump
+was pressed set it to a default false
+then set it to true any time you hit the
+jump button this is why we wanted to
+have the jump condition be on a separate
+line so that jump was pressed it can be
+set to true even if you are in the air
+next call a function that we will name
+remember jump time this function will
+look almost identical to your coyote
+time function except you were going to
+set the jump was pressed variable back
+to false after the timer runs out now
+under the condition of if on floor make
+your hero jump if the jump was pressed
+variable is true with this if you hit
+the dump button while in the air and
+then touch down within the time you have
+specified your hero will still jump
+adding these two things will greatly
+improve your player feedback and they
+will think your game is awesome to play
+even if your game is super boring
+responsive controls are good controls
+thank you so much for watching if you
+have any other tutorials you wish
+someone would finally get around to
+making please let me know and I'll be
+sure to pass on the message to someone
+who cares or you know maybe I'll make it
+thanks for watching though and have a
+great day

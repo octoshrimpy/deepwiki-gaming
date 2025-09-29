@@ -1,0 +1,443 @@
+Welcome to the second episode of this
+procedural caven generation series. So
+at the moment we're able to generate
+nice little cave shapes using cellular
+automter. But what we want to do over
+the course of the next two or three
+episodes is to actually take these
+shapes and uh using a process called
+marching squares turn them into actual
+meshes which we can use in our game
+world. So uh that's what I'm going to be
+explaining right now. So our cave shapes
+are made out of a lot of little blocks
+which have two states. either they're
+on, meaning they're a wall, or they're
+off, meaning they're not a wall. Now,
+imagine we shrink each of these little
+blocks towards their own center such
+that each block actually represents the
+corner of a square. So, here's a diagram
+of one of those squares. And as you can
+see, and each corner is uh one of those
+shrunken blocks, which is acting
+basically as a switch. As I mentioned,
+it's either on, meaning it's a wall, or
+it's off, meaning it's not a wall. So
+each of these switches is representing
+one digit in this binary number over
+here. So since all of the switches are
+currently off, we have the binary number
+00 0 0 0 which in our own uh base 10
+numbering system is well also
+unsurprisingly equal to zero. But if I
+was to turn on the first switch, you can
+see we now get the binary number 1 0 0
+which is equal to 8. And uh as I turn on
+the rest of the switches, you can see we
+end up with the uh binary number 1111
+equal to 15. So since we started at zero
+and we ended at 15, we can see that
+there are 16 different um combinations
+of switches being on and off.
+And for another example, I could turn
+these two off and get 0 1 0 1, which is
+equal to five. or say these two 1 0 0 1
+equal to 9 or these 1 0 1 1 equal to 11
+and so on so forth. But what I'm really
+getting at is that we can use the
+numbers from 0 to 15 to tell us what
+configuration of switches we have and
+each of those configurations will uh
+sort of represent a certain mesh. All
+right, but let's have a look at what
+those meshes actually look like. So as
+I'm sure most of you are aware, a mesh
+is created out of a bunch of triangles.
+So if I turn on the first switch, well,
+this mesh is actually created out of
+just one triangle going from switch one
+to this little intermediary point
+between switch one and two and this
+other intermediary point between switch
+one and four.
+So we could call this mesh the eighth
+configuration of the square. If I turn
+this off and uh select just this top
+right node, we can see we get a similar
+mesh which is configuration 4 or here
+configuration two and configuration one.
+But if I were to select two nodes at a
+time um that are sort of adjacent to
+each other,
+you can see that we get a mesh created
+out of two triangles A B C and A C D.
+Remember we always label our vertices
+clockwise. So that's why we're going ABC
+instead of for example ACB. So hopefully
+you get the idea. But just to show you a
+number of other configurations, if I
+select these three, we've now got ABC
+ac.
+If I select all of them, we've got ABC
+AC D. If I select two that are
+diagonally opposite, we get this mesh
+created out of four different triangles
+going ABC
+ac.
+So just for interest sake, let's quickly
+whip through the 16 configurations in
+order. So here we have 0 1 2 3 4 5 6 7 8
+9 10 11 12 13 14 15. So hopefully how
+this process is going to work is making
+some sort of sense now. But um if it's
+still a little bit hazy, don't worry. Um
+everything will become very clear as we
+actually begin implementing it, which
+we're going to do right now. Okay. Okay,
+so a few quick notes before we actually
+begin programming. Um, these sort of
+corner switches I'm going to be
+referring to in the code as control
+nodes, while these little sort of
+midpoint positions I'll be referring to
+as nodes. Now, each control node owns
+two nodes. Uh, namely the one directly
+above and directly to the right of it.
+So, control node four of course owns
+this node and this node. Control node
+three owns this node and the node over
+here on the sort of um square along from
+this one which isn't being displayed.
+Control node two of course um we can't
+see either of its of its nodes but you
+can imagine if we've got a whole grid of
+squares it's over here and somewhere off
+the screen up here. All right. All
+right. So, with all that said, let us
+open up our project from episode 1 and
+create a new C# script called mesh
+generator.
+All right, I'm going to attach this to
+the map generator object. Just step
+there and open it up. And now inside of
+our mesh generator class, let's create a
+another public class.
+And we can call this node.
+And we want each node to have a vector 3
+to keep track of its position in the
+world. And we also want to have a public
+int for its vertex
+index once we start actually creating
+the mesh. And we'll set this to negative
+one for the moment because we have no
+idea what its vertex index is going to
+be. And now let's just create a little
+constructor for this. So public node
+takes in a vector 3 underscore position
+and we can just set position equal to
+underscore position.
+All right. Now we also want a public
+class control node and uh since for each
+control node we also want a vertex index
+and a position we will inherit from
+node.
+So now in a control node, we also want
+to have a bool
+which uh says whether or not this node
+is active. Uh just to say once again
+that means if it is active it's a wall.
+If it's not active it's not a wall. Um
+and we also want it to have two
+nodes
+um which we can call the above node and
+the right node. as I explained uh a few
+moments ago. So this can also have a um
+constructor public control node and uh
+this takes in also a vector 3 uh
+underscore position as well as a bool
+underscore active and a float
+determining the size of the square.
+Let's call that actually square size.
+All right.
+So since this is inheriting from node,
+we will add a little colon and say base
+and pass in our underscore position.
+All right. So that just means that uh
+position is going to be set from the
+base constructor over here. So we just
+need to worry about assigning active
+equal to underscoreactive.
+And we also want to set our above and
+right nodes. So we'll say above is equal
+to a new node. And we need to pass in a
+position. So we'll use the position of
+the control node plus vector 3.
+multiplied by square size over 2.
+Um so that's the one above.
+And the one to the right will be equal
+to a new node with a position of
+position plus vector 3 dot right
+multiplied by square size over two.
+Now let's create a third class for our
+actual square um public class square.
+And in here we want to reference to all
+four control nodes at the corners. So we
+can say public control node and we can
+just call them by the positions top
+left, top right, bottom right and bottom
+left.
+And we also want a reference to the uh
+midpoint nodes. So public node
+um let's call this
+center top
+center right
+center bottom
+and center left
+and then in the constructor public
+square we can have this take in the four
+control nodes uh underscore top left
+and this will probably be quicker if I
+just copy and paste paste.
+Um, so underscore top right,
+underscore bottom right,
+and underscore bottom left.
+All right. And we can just assign them
+quickly.
+Top left is equal to underscore top
+left.
+Top right is equal to underscore top
+right.
+bottom right is equal to
+underscorebottom right
+and bottom left finally is equal to
+underscore bottom left. All right. So
+then to set the nodes um we know that
+our center top node is going to be equal
+to the top left's
+right node.
+The um
+center right will be equal to
+bottom right dot above.
+The center bottom will be equal to
+bottom left dot right
+and center left will be equal to
+bottom left
+dotabove.
+All right. All right. So, next we're
+going to want to create yet another
+class, public class, and we can call
+this the square grid, which is basically
+going to hold a 2D array of squares.
+So, uh let's create that public square
+2D array and we can just call the
+squares
+and it will have a constructor public
+square grid.
+And this is going to take in a 2D array
+of integers for our actual map which
+we'll be getting from the map generator
+class as well as a float for the actual
+size that we want each square to be uh
+sort of displayed as. So we can call
+this the square size.
+All right. Now in the actual mesh
+generator class, let us create a public
+square grid variable which we can call
+our square grid.
+And let's create a method, a public void
+generate mesh. And this will also take
+in a 2D array of integers for the map
+and a float square size.
+And all we'll have in here for now is
+just setting the square grid variable
+equal to a new square grid
+and passing in the map and the square
+size.
+So let's just call this generate mesh
+method now from our map generator
+script. So find the generate map method.
+And after we've done these smoothing
+iterations, mesh generator mesh genen is
+equal to get component type of mesh
+generator.
+And uh then we can simply say mesh genen
+dot generate mesh pass in our map. And
+for the square size, let's just set it
+to default uh one for now. Back in our
+mesh generator script, let us set up our
+square grid constructor.
+So let's create two public integers. The
+first one we'll call um node count
+x and this will be equal to
+map.getlength
+zero
+and that shouldn't be public. Sorry. and
+an integer node count
+y is equal to map dot getlength
+one. All right. And then let's create a
+float um map width which will be equal
+to the number of uh nodes on the x-axis
+multiplied by the size of uh each square
+and a float map height which is just the
+same thing on the yaxis.
+All right. Next, let's create a 2D array
+of control nodes.
+Um, like this. We can call these our
+control nodes. It's equal to a new 2D
+array of control nodes with a width of
+node count x
+and a height of node count y.
+Now, let's enter a little loop for int x
+is equal to zero. X less than
+um node count X
+X++
+and same thing for the Yaxis.
+Let's change node count X to node count
+Y.
+All right. So inside of here, we want to
+first calculate the position of our
+current control node. So we'll create a
+new vector 3 called position and set
+this equal to a new vector 3. For the
+x-axis, we'll start at negative map
+width over two to go into the far left.
+And we can just add x multiplied by the
+length in between each node, which of
+course is square size. And uh to make
+sure that the the node is sort of um
+centered around the square, we'll add
+square size divided by two for the
+Y-axis just give zero. And for the Z
+axis, that'll be negative map height / 2
+plus Y * square size
+plus square size
+divided by two for the same reasons.
+All right. We can then set control nodes
+x comma y equal to a new control node.
+And we need to pass in its position. So
+that is the position that we've just
+created. We need to pass in whether or
+not is it is active. So um we need to
+look at the map that's being passed in
+here. So we'll say map
+X, Y, and we want it to be active if
+it's equal to a wall. And uh walls, we
+assigned a value of one. So it's it's
+active if it's equal to one. And for the
+square size, we just pass in of course
+square size. All right. So now we've got
+a grid of control nodes. And uh each of
+those have got their own nodes attached
+to them. But now we want to create a
+grid of squares out of those control
+nodes. So let us set our squares array
+that we created up here equal to a new
+2D array of squares with a length of
+node count x minus one since of course
+there'll always be one less square than
+there is node if you think about it. Um
+node count y minus one for the y-axis.
+All right. All right. So now we want to
+copy this loop and uh just delete the
+stuff inside of it. And since we're
+using um node count minus one, we must
+just do the same in the loop.
+All right. So basically what we're doing
+here is going through each square in the
+squares array. And uh we're going to set
+each one equal to a new square.
+And uh now we need to give it a top
+left, top right, bottom right, and
+bottom left control node. So we'll be
+looking through our control nodes array.
+So for the top left, that will be
+control nodes
+uh x comma y + 1
+because it's on the left and it's above.
+So we add one to the y. For the top
+right, that will be control nodes
+x + one and y + one.
+For the bottom right, that will be
+control nodes
+uh x + one and y. And finally, control
+nodes x and y for the bottom left.
+All right, so that's the bulk of the
+setup work done. Um, we'll actually be
+creating the mesh in the next episode,
+but for now, let us do a quick little
+like gizmos method to just display um
+all the stuff we've created here to make
+sure that haven't screwed up at any
+point. So, let's create a void on draw
+gizmos
+and we'll say if the square grid is not
+null,
+then uh we can enter a little loop. I'll
+just steal this for loop over here.
+Um, we'll say well x is less than square
+grid dots squares.getlength
+zero. And here square grid.squares
+dot
+getlength one.
+And now we can just uh draw a little
+cube gizmo. So we can say gizmos.draw
+draw cube.
+Um we'll take square grid
+dot squares x comma y
+dot top left dot position.
+And for the size we can just use vector
+3.1 multiplied by say 04.
+All right. So this is the top left
+control node. Um,
+we also want to set the color depending
+on whether that node is active or not.
+So, we can say gizmos.color
+is equal to,
+and I'll just copy all of this here. Um,
+it's equal to top left dotactive.
+And we'll use the strange notation to
+say if it's active, then set color equal
+to color dot uh, I guess color.
+Otherwise, set it equal to color.hite.
+And um
+we can just duplicate this a bunch of
+times. Um
+four times. Well, duplicated three times
+to create four copies of it. And now we
+replace top left with top right in both
+instances.
+Um, and then top left with bottom right,
+bottom right,
+bottom left,
+and once again bottom left. And then to
+check our midpoint positions, we can
+then just set gizmos.color equal to
+something else. Let's say colorg gray.
+And uh, now we can draw a bunch more
+cubes.
+Um I'll just copy one of them over here.
+Um squares dot
+we'll start at center top.position and
+we'll make these smaller say.15
+and I'll copy this a couple of times. So
+we will go from center top to center
+right to center bottom
+to center left.
+All right. Now the last thing that I
+want to do is go into the map generator
+class and just disable these gizmos over
+here so that we don't get confused.
+And let us run this.
+And we can see that our setup is
+working. So, we've got our wall nodes,
+which are the black ones, the empty
+nodes, which are the white ones, and uh
+if this comes out fine on the video, you
+can see there are these uh little
+midpoint nodes between each square.
+All right, so that's very cool. In the
+next episode, as I said, we will be
+turning all of this information into a
+mesh. And uh yeah, I'll see you then.
+Cheers.

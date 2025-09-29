@@ -1,0 +1,639 @@
+Thanks for tuning in at
+Brachies. Hello everyone and welcome to
+this video on making a multiplayer FPS
+in Unity. Today we're going to be adding
+some cool particle systems to our game.
+So in this video we're going to be
+adding both a death explosion effect and
+a respawn particle effect. We're also
+going to be changing between the scene
+and the player camera. So it will look
+super cool when we die. We can see the
+entire map and stuff like that. So,
+that's going to look uh super awesome
+and be a lot of fun. So, without further
+ado, let's just jump uh right into
+today's video here. And you can see that
+I'm here in Unity. And the first thing
+that I want to take a look at is just
+how it looks right now when we uh play
+the game. So, if I go under our player
+and double click our player script here,
+and I'm just going to say
+uh yes to all of this. There we go. And
+just remove those two. You can see here
+that we have a piece of code that we've
+written in an earlier video uh that is
+commented and I'm just going to
+uncomment this and you can just write it
+back in. Just copy it here if you
+haven't uh have deleted this for some
+reason. And this is simply for testing
+uh the respawn mechanic. Uh we simply
+say that if we press the uh key K for
+kill uh we add a bunch of damage to our
+player. So this will just allow us to
+kill ourselves here, commit suicide. And
+uh when we do, we can see what happens.
+So if I hit play now and go into land
+host and hit K, you can see that I
+become unable to move. Uh but there's no
+kind of visual feedback for what's going
+on. And if we have a look in the scene
+view, what happens is basically we just
+uh freeze in place and
+uh the physics are actually still
+applied and uh nothing really happens.
+So the first thing that we could take a
+look at doing here is maybe adding in
+some uh particles, more specifically an
+explosion effect. So if we go under
+standard assets particle systems and
+then prefabs and again in order to
+import this we simply rightclick go
+import package and then particle
+systems. If you don't have this folder
+then we can take the explosion prefab
+here and drag that in. This is going to
+act as a base for our cool explosion
+effect. And you will see in a moment
+what this looks like. So if we just drag
+this up a bit from the ground uh just to
+add a Y of one. Let's try that and try
+and hit play. you will see that this
+explosion is huge. It looks super cool,
+but it's also very large. And therefore,
+Unity has provided this cool particle
+system multiplier. So, if we set this to
+something like 04, it should scale the
+particle system down. And it does.
+However, the smoke surrounding it still
+looks super weird. So let's try and
+configure this a bit. In order uh to
+have the smoke black not be affected by
+this particle system
+multiplayer multiplier, we'll create a
+subobject. So simply create an empty
+object here and reset the transform when
+it's parented under the explosion. And
+let's just call this something like
+particles. It doesn't really matter.
+Let's take all of the objects here
+except the smoke black and move them
+under there. And then we're going to
+break the prefab instance, but that's
+fine with me because we're going to be
+turning this into a separate prefab in a
+second. Uh, anyways, then we can take
+our particle system multiplayer and
+multiplayer multiplier and then uh copy
+that component and remove it and then uh
+paste it as new on the particles object.
+We can do the same with the explosion
+physics force. You can also just go
+ahead and simply delete that uh
+component if you want to. This is simply
+going to add an explosion force. So any
+rigid body objects nearby will be
+affected by the explosion. We're just
+going to keep this in for now and then
+we might change it later. So then we
+have this uh smoke black here and uh
+this is what we want to change. And uh
+first off we could maybe set the
+duration a bit shorter something
+like.5. And let's just center in on
+this. We could also take the shape here
+because it's currently huge and set that
+to a radius of one. And let's try this
+again. It's already much better. We can
+then maybe change the lifetime. Uh
+actually the duration here I wanted that
+to be yeah.5 is going to be fine. And
+then uh the lifetime we can set that to
+something like I don't know
+between 7
+and
+1.2. Let's try and simulate that. That
+looks much better. Let's actually do one
+here. I like 1.2. into better. And uh
+the start size here, let's set that
+between 75 and 150. Maybe
+uh maybe 130 is better. So let's try and
+simulate that. And that looks much
+better. So it's now a a much less
+dramatic effect and uh it should look
+much cooler. We can also go into the
+emission here and change the rate to
+something like eight just to thin up the
+smoke a bit. And I think that looks
+super cool. So, we're just going to uh
+stick with that. And uh we can now take
+this and make it into a new prefab. So,
+let's go under our prefabs folder and
+drag the explosion in there. Good. So,
+we are now ready to code uh the
+instantiation of this explosion. So,
+let's select our player and go to our
+player script. Double click that again.
+And let's first off set up a quick
+reference to that explosion uh object.
+So let's do a serialized field private
+game object. And this is going to be the
+death effect. And uh all we want to do
+is find the place where we die. Remember
+we have this RPC client RPC called take
+damage. And if of course because this is
+a client RPC, it means that it is called
+on all of the uh different clients
+whenever a game object takes damage. And
+therefore uh the die method here is
+called inside of this will also be
+executed on all of the clients. So
+that's perfect for spawning in temporary
+effects because it's going to spawn on
+each separate clients and uh it's not
+going to be handled over the network in
+any way. It's going to be spawned
+actually uh locally on the client. So
+that's just fine. Uh and uh what we can
+do here is maybe just quickly add in
+some comments. So what we do here is we
+disable
+components that we don't want. Uh here
+we
+disable the
+collider. And
+here we spawn a death effect. And we
+simply do this by using the instantiate
+method. And what we want to spawn is the
+um we call it death effect. And we want
+to spawn this at our current position.
+So
+transformed.position and the rotation re
+really doesn't matter. So we just going
+to use
+quturnian.identity so we get a 0000
+rotation. And let's just store a quick
+reference to this so we can uh delete it
+after a couple of seconds so it won't
+clutter up the hierarchy. So we'll make
+a um temporary game object here called
+let's just say graphics gfx instance and
+set that equal to the instantiated
+object. Then we need to cast that to the
+type game object. And then down here we
+can simply say that we want to destroy
+this uh graphics
+instance after let's say 3 seconds. This
+way we get uh give the smoke plenty of
+time to dissolve. Good. And uh all we
+need to do now is simply uh wait for
+this slot here to appear. And then uh
+let's just lock this inspector, go under
+our prefabs folder, and drag the
+explosion into the death effect slot.
+And we can now undock that again. And
+let's hit play and see if this is
+actually working. So we can take our
+scene view and just dock it over there.
+So we can see what's going on in the
+scene here. And uh we can spawn in and
+we can move over here and then press K.
+And you can see that a cool explosion
+now spawns. And I think that looks super
+nice. So what we need to do now is
+actually disable the U player graphics.
+So uh you can see currently under our
+player we have this disable on death
+array and this will disable a certain uh
+the components added to this array when
+well when we die. And what we could do
+is we could go through all of the
+different uh renderers associated with
+our graphics under the different
+graphics objects and add them in here.
+But that would be tedism and uh yeah we
+don't want to do that. So what we do
+instead is we go up here and then we
+create a new array. And this array is
+going to disable objects, entire game
+objects instead. And this is going to be
+the disable game objects on
+death. And uh what we simply want to do
+here is uh first off up here in the
+setup, we don't need to do that.
+Um we also do it here. So we can simply
+copy this for loop. And here we want to
+disable able game
+objects instead of uh just components.
+And uh we can change this to disable
+game objects on death and do the same
+here. And instead of using enable and
+setting that to a boolean we use set
+active and then we put in false right
+here. So then we just disable all that.
+And we can just take this entire for
+loop and duplicate it for down here. So
+here we want to then set all of them to
+true again. We want to enable them
+again. So here we set
+components
+active. And here
+we also enable the game
+objects.
+Um that's a better way to put it here.
+So enable the
+components. There we go. And for the
+components, we remembered whether or not
+they were enabled before and then set
+them back to that state. For the game
+objects here, we are just enabling them
+again. That's going to be fine for now.
+If we run into some problems later, uh
+we are going to change that, of course.
+So here we want to enable the collider
+as well. There we go. And uh that's
+going to work just fine. And I think we
+are
+already ready
+uh to add some game objects that we
+wanted to disable. And the first one
+that comes to mind is the entire
+graphics object. So we can just add that
+to the array. And this doesn't include
+the weapon. But you will see that our uh
+game object disappears here. So when I
+press K, the guy disappears. And that
+looks already much better. However, I
+want to also disable the weapon. And the
+weapon sits under the camera object. And
+that's fine because I want to also
+disable the camera. However, when we
+disable the camera, I want to make sure
+that our scene camera gets enabled
+instead. So, uh, if we were to go ahead
+and drag the entire camera object in
+here, that's going to disable the
+camera, the weapon camera, the weapon
+holder, and all of the stuff under that,
+all of the weapons. And that's going to
+be fine. However, it's going to say that
+the scene is missing a full screen
+camera, and that's because our scene
+camera here is still disabled. So, let's
+create a way through SK script for us to
+enable that and control its current
+state. And I think the way that we're
+going to do that is uh currently if we
+take a look at our player setup script,
+we're simply uh finding our main camera
+and setting that to uh active or uh not
+active. And that's fine as long as we
+only have a very limited amount of
+cameras and we always control that scene
+cameras is tagged as the main camera.
+And it's it's okay. However, I think a
+better way for this uh for us to do this
+would have the game manager uh would be
+to have the game manager to control the
+uh state of the scene camera. It will
+have a reference to what camera is the
+scene camera and it will have a method
+that will enable and disable it. So
+that's what we are going to do and
+therefore we simply going to delete all
+of this. We're going to delete the scene
+camera reference up here and we are
+going to change the code down here. What
+I basically want to do is have some kind
+of method on the game manager. So we can
+say game
+manager.instance and then we can call
+some kind of method here. Let's go ahead
+and create that method now. So if we
+jump over to our game manager, open that
+up and make a uh
+reference uh to our scene camera. So
+just put a slot here a private uh and
+this is just going to be a game object
+because I want to disable the entire
+game object so we don't have uh multiple
+audio listeners and so we disable the
+flare and the gooey layer and stuff like
+that. So a private game object and this
+is just going to store the scene camera.
+And then what we can do down here is we
+can make a public uh void called maybe
+uh set scene camera active
+state whatever set scene camera active.
+And um then we have a boolean here
+called is active that will control
+uh whether or not it's currently
+enabled. And then what we do is first
+off we want to check if the scene camera
+uh is equal to null. Well then we want
+to not do anything inside of this meth
+method and simply just return. We simply
+want to just quit out of that method.
+And if it is not equal to null meaning
+that it's equal to something. Uh well
+then we want to set say scene camera set
+active and uh then we want to pass in
+the is active uh variable that we have
+passed in over here. Good. And remember
+to do this check because we are calling
+this from the on disable method and
+therefore it might be equal to null.
+That is something that happens. So
+unless you want to have error messages,
+it's a good idea to do that check. Then
+we can now just on the instance here
+find the uh method called uh set scene
+camera active and we can set that to
+true. when we are not uh no longer in
+the scene uh we want to just set the se
+or no longer active as a player when we
+are destroyed then we want to set that
+scene camera to active at another point
+we might be transitioning to some kind
+of menu scene but this is what we're
+doing for now then under our player
+object we can call the exact same method
+then that is the cool part so now in
+here under the um die method here we can
+check that uh if we are the local player
+if is local player. And again, we only
+want to execute this for the local
+player because uh we whenever a player
+dies, it's only his camera that should
+change. It would be weird if you killed
+someone and then you were taking to the
+uh scene camera. That would just that
+doesn't make sense. We only want it for
+the guy that is actually killed. And uh
+here we switch
+camera and uh we simply do game manager
+dot instance dot set scene camera active
+to yeah there we go. So we want to set
+that true and uh we can copy this line
+of code. Go down to the set defaults and
+here again we want to uh we want to copy
+the if statement also.
+So there we go. And now we want to set
+it to false by because when we are
+spawned in and we call the set defaults,
+we want the scene camera active to be
+false as well. Good. So we save that and
+let's try and hit play here and let's
+select our LAN host. And something is
+not working. And I bet that is because
+we uh we didn't get an error, but we did
+not either reference a scene camera. And
+that's something you need to do. So,
+let's do that. And now hit play and
+select land host here. You can see the
+scene camera gets disabled. If we now
+kill off this guy, we can see it
+switches to the scene camera and it
+switches back on. However, you will also
+notice that it doesn't turn off the
+in-game UI. So if I press K here, it's
+there and it's frozen, but it's there.
+So we want to disable that
+temporarily. And a a very simple way to
+do this.
+Uh a very simple way to do this is uh if
+we look under the player setup script,
+we already have a reference to our
+current player UI, the player UI
+instance. It's up here. So, if we just
+went ahead and made this public and we
+don't want uh to be able to see this in
+in the Unity inspector. So, we'll tag
+this as a hide in inspector so we don't
+see it. Uh but we do want to be able to
+access it. Uh what we can then do is we
+can uh go under our player script and
+first off we want to make sure that we
+have a players uh setup um on the same
+object so we don't get any null
+references here. So we want to require
+component type of player setup. This way
+we don't have to do any error checking.
+And then inside of our is local player
+here when we set the scene camera state
+we can also say get component
+uh of the type player
+setup dot set active
+oops uh I mean dot um and it's called
+player something with player UI player
+UI instance dot set active and then we
+can set that to false. So whenever we
+enable the camera, we disable the player
+UI. And we of course want to invert that
+down there. Good. So now when we uh and
+we don't need to reference anything. So
+now when we hit play, select land host
+and kill this guy, you can see that the
+UI disappears. And that it will be that
+way with any kind of in-game UI we
+create under this object. So also the
+crosshair disappears and everything is
+just perfect. Good.
+So, uh, the next thing that I kind of
+wanted to take a look at here, if we see
+everything is working with that and, uh,
+we have our player here and the death
+effect. The final thing I wanted to take
+a look at is, uh, a cool respawn prefab.
+So, let's go ahead and actually create
+this uh, in the game. So, uh, first off,
+let's go under standard assets, particle
+systems prefabs. Again, you can import
+this if it's not there. And I want to
+base my effect off of the fireworks
+effect. I think this is a super cool
+effect. However, I don't want all these
+uh trails and the smoke. I only want the
+explosion sub emitter. And we're going
+to break the prefab instance. That's
+fine. And we can delete the rest of the
+particle system. And I want to rename
+this to something like spawn effect. And
+my phone is going off here. Excuse me
+for a second. I'm just going to turn
+that off very quickly. And hopefully we
+can continue with the video here. Cool.
+So, uh, we can call this the spawn
+effect. And we can maybe just move this
+up one
+unit. And if we zoom in on this, you can
+see just how cool this effect actually
+is. And what I want to do is I want to
+turn off looping on this. I want to
+change the duration to something like
+one. And I want to change the lifetime
+uh to let's say point somewhere between
+0.5 and one maybe.
+There we go. So, that just brought the
+effect down a bit, but I think still
+think it has this very cool, bright, and
+colorful feel to it, which is definitely
+nice to have in the game. So, yeah, I am
+really satisfied with that. And uh you
+can, of course, tweak this uh to death.
+You can do anything you want with that.
+I'm just going to now drag this under
+the prefabs folder, turn it into a
+prefab, and let's just very quickly uh
+do the code that will spawn this in. So,
+under our player objects, we will go up
+here. Scroll. Scroll. It's becoming
+quite the uh script, this one. And uh
+let's just duplicate that. Instead of a
+death effect, we now want a spawn
+effect. And uh we don't want to spawn
+this in when we die, of course. Instead,
+we want to spawn this in uh a a good
+place to do it would be under the
+respawn method. However, our respawn
+method is only called when we have died,
+not when we first uh enter the game. Uh
+however, our set defaults method uh is
+called also when we enter the game. So,
+I want to put the code in there.
+However, I also want to move this set
+defaults uh method down after we set uh
+our current position because this way we
+won't spawn in the uh particles at the
+place where we died. Instead, we will
+spawn them in at our new spawn location
+and things won't look weird. So, that's
+a quite an important step. And then we
+can go and do our set defaults here. And
+we can just uh make a new comment here
+called uh create uh spawn effect. And
+it's going to do the exact same as when
+we we we were spawning a death effect up
+here. So let's just copy that part of
+the code. Change the name here to spawn
+effect. And everything else should work
+just fine. So now when we hit uh when we
+save that, hit back into Unity, we
+should have a field there that we can
+now populate and we want to lock that.
+Go under our prefabs, go under our spawn
+effect and drag that in there. And uh
+now we should hopefully see this
+working. So when I select land host, you
+can see that we have this cool respawn
+effect and I can go and destroy my
+player and it's going to spawn there
+with the cool looking effect. And I'm
+just going to just demonstrate that this
+is working over the network. So let's go
+ahead and hit controlB or commandB if
+you're on the Mac to make a standalone
+build that we can test this on. And it
+is going to wake work uh in almost every
+way except one that I will show you. And
+that's not something we're going to be
+fixing today. And I will explain why. So
+let's go ahead and and hit play here.
+Select host over here. And that is
+working. Then select client here. And
+you can see here the that was the part
+that wasn't working. When we join as a
+client, it spawns for both the current
+uh your your own player, but also on all
+of the other players that are currently
+active. And we'll talk about that in a
+second. But first, let me just show you
+that if I kill this guy, he explodes and
+he spawns back in beautifully. And it's
+the same if I do this for the other one.
+All right, I'm not going to show you
+that uh right now because well then
+can't see that. Uh but um you can see
+here it works just fine on this system
+as well as this one. So that's super
+cool. So as soon as the uh objects are
+actually in the game, everything works u
+fine. The only issue is when you spawn
+is in as a client. And I can show you
+this again. If I press client here now.
+Whoops. Okay. So, we have some weird
+functionality going on here. Maybe
+things didn't work quite as well as we
+wanted them
+to. Uh, so if I kill myself
+here, that looks just fine. Oh, and this
+was also a result of what I'm going to
+talk about of okay, of course. So, the
+reason why we have this weird
+functionality is because we have of the
+way we have set up our player script.
+So, if we go under our player here, we
+can see that we have this uh setup
+method. And this setup method is super
+uh nice because it sets our object up
+just as we want it to be set up. The
+problem is not with this method. The
+problem is is is uh with how it's called
+because currently this setup method is
+called for all of the different clients.
+And that means that uh and all of the
+different players as well. And that
+means that if I am a player and I want
+to join a lobby and this uh lobby
+currently has four players in it and I'm
+the fifth player. Well, then I uh when I
+join that lobby, I only want to call
+this setup method that sets all of the
+defaults values and uh uh stuff like
+that and creates a uh spawn prefab. I
+only want that to be called on this
+player. I want it to be called on all
+the clients because I want all of them
+to spawn in the cool uh prefabs uh and
+uh update the fact that I've or update
+this object, but I don't want it to be
+um called for all of the different
+objects because this way all of the uh
+players will be reset when just a single
+player spawns. And that's the current
+way we have it set up. And that of
+course doesn't work because if we look
+under our set defaults method, we are
+for example resetting the health of this
+guy. We're also spawning in some
+particle systems and stuff like that.
+And that means that when we spawn in uh
+any kind of player, he will make sure
+that all of the other players health is
+reset. And that's not something we want.
+That is unfortunately not something
+we're going to be changing in this video
+because it requires some restructuring
+of how we have this uh of how we call
+this method. You can see currently we
+just call it in the start method and
+frankly I think this is going to be a
+lot easier to uh to do when we actually
+create some kind of network manager on
+our own. And this way we can call these
+kind of setup methods through that and
+have way more control. So, we're going
+to have to leave this for now because
+this is video is already very long. Just
+know that I am aware of this bug and
+that I definitely want to fix that in a
+uh upcoming video. So, I I will look
+into it for sure. So, um with uh that
+said, that was uh the particle systems
+here and I hope you enjoyed it. I think
+particle systems are one of the most fun
+parts of using Unity. Yeah. So, that was
+it for this video. I hope you enjoyed it
+and I'll see you in the next one.

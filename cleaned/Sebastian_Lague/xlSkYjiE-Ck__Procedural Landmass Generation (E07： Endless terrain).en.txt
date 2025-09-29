@@ -1,0 +1,361 @@
+Hi everyone, welcome to episode 7. So
+over the next few episodes, we're going
+to be implementing this endless terrain
+system. Uh the basic idea being that we
+only spawn in the chunks of the terrain
+which are visible to the player and then
+as soon as they're no longer visible to
+the player, we hide them. And we also
+sort of dynamically change the level of
+detail based on how far away they are
+from the player. For this episode, we'll
+just be getting the basics of the system
+in place. So that is the spawning and
+hiding of the chunks. Okay. So to get
+started, let's create a new C# script
+called endless terrain or infinite
+terrain, something to that effect. And
+we're going to want to create a couple
+of variables. So to start with a public
+constant float uh just for how far the
+viewer can see. So I'll call this the
+max view distance. Set that equal to
+something like 300. Uh the constant
+keyword, in case you're not familiar
+with that, is just guaranteeing that
+this uh value can't change at runtime.
+Um next, let's get a reference to our
+viewers transform so that we'll be able
+to figure out their position. Um so I'll
+actually make a public static vector 2
+here for the viewer position. Um I'm
+just making it static so that we can
+easily access it from other classes
+later on. Next, we want an int for the
+chunk size
+as well as an int for based on the chunk
+size and the max view distance, how many
+chunks are visible. So, we can just call
+this the chunks visible
+in view distance. All right. So then
+let's make a start method
+and uh we want to fetch the chunk size
+from the map generator. So this is
+stored as a constant int map chunk size.
+Just going to make this public so that
+we can access it. One potentially
+confusing thing about this map chunk
+size integer. And why I should probably
+figure out a better name for it is that
+it has a value of 241.
+But as we discussed in the previous
+episode, the dimensions of the actual
+mesh that we generate will be one less
+than that. So our mesh is 240x 240. So,
+uh, in the endless terrain, we're going
+to want to say that our chunk size is
+actually map generator dot map chunk
+size minus one. And, uh, then makes
+sense that the number of chunks visible
+in the view distance is just equal to
+how many times we can divide the chunk
+size into the view distance. So, we can
+say that's equal to
+max view distance divided by chunk size.
+And uh this is expected to be an
+integer. So we'll just round that to the
+nearest integer with math found to int.
+So let's imagine that we've divided our
+game world up into a grid with each of
+the blocks being 240x 240. So a single
+terrain chunk fits into a single block.
+If we place the viewer somewhere onto
+this grid, then what the chunks visible
+in view distance variable is determining
+is quite simply the number of terrain
+chunks around the viewer that we'll
+instantiate.
+Now, just to be clear for when we're
+programming this in a minute, when I
+talk about the position of a terrain
+chunk, I'm referring to its center as it
+would be in the game world. So if we
+make this 0 0 then the chunk to its left
+would be -240
+and to its bottom right we'd have 240
+and -240.
+When I refer to its coordinate however I
+mean its position divided by the chunk
+size. So on the left we'd have - 1 0 on
+the right 1 0 and on the bottom right
+1gative 1 and so on.
+So with that said, let's create a method
+called update visible chunks.
+And what we want to do first of all is
+to get the coordinate of the chunk that
+the viewer is standing on. So we can say
+int
+current chunk coord x will be equal to
+math f. We want to round this to the
+nearest integer
+of uh viewer.x
+uh sorry that should be viewer
+position.x
+divided by the chunk size.
+And then the same story for current
+chunk coord Y. It will be viewer
+position Y divided by chunk size. And
+then we'll want to loop through all of
+the surrounding chunks. So we'll say 4
+in y offset
+starting at negative
+uh chunks visible in view distance. Uh
+going all the way to y offset less than
+or equal to positive chunks visible in
+view distance. And then obviously just
+incrementing by one each time. Uh we'll
+want to do the same thing for the x
+offset.
+We can then say vector 2
+viewed chunk coord is equal to a new
+vector 2 with the x value equal to the
+current chunk coord x plus the x offset
+and the y value equal to current chunk
+coord y plus the y offset.
+Now obviously we only want to
+instantiate a new terrain chunk at this
+coordinate if we haven't created one
+there already. So, we're going to want
+to maintain a dictionary of all of the
+coordinates and terrain chunks so that
+we can prevent duplicates. Before we do
+this though, let's uh let's quickly
+create a public class to represent our
+terrain chunk object.
+And then uh we won't worry about what
+goes in there just yet. But if we say
+using systemcolctions.generic
+generic to get our hands on the
+dictionary. We can say dictionary with a
+key of vector 2 for the coordinate and
+then the corresponding
+terrain chunk as the value. Can just
+call this our terrain chunk dictionary
+and set it equal to a new dictionary.
+So now back in the update visible chunks
+method, we can say if the terrain chunk
+dictionary contains the key view chunk
+award,
+then we're going to uh going to do some
+stuff in here later on. But if it
+doesn't contain that key, then we'll
+want to instantiate a new terrain chunk.
+So we can just say terrain chunk
+dictionary do add. We give it the key
+which is the view chunk award and then
+we can say new terrain chunk.
+All right. So let's now pay some
+attention to our terrain chunk class. So
+one of the things we wanted to do for
+the moment is to instantiate a plane
+just to use as a sort of uh visual
+placeholder until we implement this with
+the map generator. So let's create a
+constructor public terrain chunk
+and this can take in a vector 2 for the
+coordinate as well as an integer for the
+size
+and uh outside here we can just keep a
+vector 2 position and we can say that
+the position is equal simply to the
+coordinate multiplied by the size.
+And since we're going want to position
+this in 3D space, let's also create a
+vector 3. Just call this position v3 is
+equal to a new vector 3
+uh with an x of position.x, a y of zero,
+and a z of position.
+Okay. Then we'll want to uh instantiate
+a plane object. So let's just keep a
+reference out here. Game object mesh
+object.
+And we can say mesh object is equal to
+game object.create primitive. And we
+want to create a primitive of type
+plane.
+And then we can say mesh object.t
+transform.position
+is equal to our vector 3 version of the
+position.
+And we also want to set its scale. So
+mesh object transform.loc local scale is
+equal to vector 3.1 multiplied by the
+size. And since the primitive plane mesh
+is actually 10 units in its default
+state, uh we can just divide this by 10
+to give it the correct scale. Okay, so
+we're also going to want a public method
+so that we can tell the terrain chunk to
+update itself. And what I mean by
+updating itself is it's going to find
+the point on its perimeter that is the
+closest to the viewer's position and it
+will find the distance between that
+point and the viewer. And if that
+distance is less than the maximum view
+distance then it will make sure that the
+mesh object is enabled and if that
+distance exceeds the maximum view
+distance then it will disable the mesh
+object.
+So in order to find the point on the
+perimeter that is closest to another
+point um we can use the bounds strct. So
+let's create a bounds called bounds and
+up here we can say bounds is equal to a
+new bounds
+and we'll pass in our position. And we
+also need a vector 2 for the size. So
+vector 2.1 multiplied by size.
+Okay. So bounds has a very convenient
+method called square distance which
+returns the smallest square distance
+between the given point and this
+bounding box. So we'll want to pass in
+our viewer position.
+And we can say that float
+viewer distance um from nearest edge
+is equal to that except we don't want it
+to be squared. So we'll get the
+square root of the square distance.
+All right. And we can say that whether
+or not this chunk is visible
+is determined by the viewer distance
+from edge being less than or equal to
+the maximum view distance. Okay. So
+we're going to want to create a another
+method just a public void set visible
+which will depend on
+bool visible.
+So we can just set the active state of
+the mesh object
+to visible.
+All right. And then of course from
+update we're going to want to say set
+visible and pass in our visible bool.
+Then uh in the in the constructor I'm
+just going to say set visible false so
+that the sort of default state of the
+terrain chunk is invisible. And then we
+let the update method determine whether
+it should then become visible.
+Okay. So up here we're going to have to
+add uh some arguments in for the
+constructor. So let's pass in the view
+chunk coordinate as well as the chunk
+size. And then in this if statement over
+here where we've said if we've already
+generated a terrain chunk for this
+coordinate then we're of course going to
+want to update that terrain chunk. So we
+can say terrain chunk dictionary
+pass in our key and call update.
+It would probably actually be best if I
+renamed this from update to something
+like update terrain chunk just so that
+we never got confused thinking that that
+was uh the the update method that gets
+called by Unity automatically. And we're
+going to create one of those
+right now. Uh each frame we'll want to
+update the viewer position variable. and
+say viewer position dot uh or rather
+viewer position equals new vector 2
+uh pass in viewer.position.x
+and viewer.position.z.
+And then we also want to just update the
+visible chunks.
+Okay, so let's head over into Unity
+and let's add our endless terrain script
+onto the map generator object.
+can create a little cube.
+Call this our viewer and assign that to
+the viewer transform.
+Um, also just going to hide the mesh so
+it doesn't get in our way. And let's
+press play. So the game window is
+interfering. Let's just put in the
+corner and try this again. So we're
+getting all of these planes generating
+around the viewer object, which is nice.
+um but they are not disabling themselves
+as the viewer moves out of range.
+So the reason for this is uh since we're
+only updating the chunks which are
+within this offset uh any chunks that
+were visible the previous frame but
+which have since moved outside of the
+offset won't be updated. So, we're going
+to create a list of terrain chunks, and
+we'll call this terrain chunks
+visible last update.
+All right. And then before we
+update the newly visible chunks, we're
+just going to go through all of the
+chunks that were visible last update,
+and we're going to set them to be
+invisible. So let's say four into i
+equals z i less than terrain chunks
+visible last update.ount
+i ++
+and we can say
+terrain chunks visible last update I set
+visible false.
+Having done this we'll want to clear the
+list. So we can say chunks visible last
+update doclear.
+And then we'll want to add any terrain
+chunk that is visible this frame to that
+list. So we'll just need a little method
+in the terrain chunk class to find out
+if the mesh is visible. So let's create
+public bool
+is visible. And this just returns
+mesh object dot active self.
+All right. So if
+this terrain chunk
+is visible
+then we'll want to add it
+to the terrain chunks visible last
+update list. So dot add
+terrain chunk dictionary
+and the
+coordinate.
+All right. So let's quickly try this
+again now.
+And you can see that the
+planes are updating correctly. Uh it's a
+little bit irritating having them having
+them all appear in the hierarchy here.
+I'd much prefer it if they just parented
+themselves to the map generator.
+So let's add in a
+a transform parameter to the terrain
+chunk uh constructor
+called parent. And then we can just say
+meshobject.t transform.parent
+is equal to parent and then when we
+create the new terrain chunk we can just
+pass pass in this transform. Let's also
+try this out with a new max view
+distance say 450.
+Save and hit play again.
+So
+everything's working very nicely. Um,
+admittedly the result of this episode is
+not exactly overwhelmingly exciting, but
+it is a necessary step to episode 8
+where things will begin hoting up as we
+integrate this with the map generator
+and introduce threading and whatnot. So
+until then, cheers.

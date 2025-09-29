@@ -1,0 +1,375 @@
+Hi everyone. In this episode, we're
+going to be animating a very simple walk
+cycle. So for a walk cycle, we just need
+to animate the character taking two
+steps on the spot. And we can then
+obviously loop that for as long as we
+want. Now the second step is of course
+going to be a mirror image of the first.
+So we actually only need to worry about
+animating a single
+step. There are four key poses to keep
+in mind when animating a walk. The first
+is the contact pose where the heel of
+the front foot has just made contact
+with the ground and the back leg is
+outstretched with the back foot still
+touching the ground. The final pose of
+the step is then going to be a mirror
+image of this. In the middle of these
+two contact poses is the passing
+position. Here the front leg is now
+directly in line with the body
+supporting the character's weight and
+the back leg is in the process of
+swinging past the body. Note that the
+head is higher in this pose than it is
+in the contact pose. We now just have
+two important in between frames to fill
+in. The down and up positions. The down
+position comes just after the contact
+pose. The foot is now flat on the ground
+and the front leg bends as the weight of
+the character comes down. The back foot
+is just leaving the ground and the head
+is at its lowest point in the walk.
+Finally, we have the up position coming
+just after the passing position. Here
+you can see that the green leg has swung
+as far up as it's going to go and is
+about to start coming back to the
+ground. And the head is at the highest
+point in the walk
+cycle. This is obviously just a
+guideline for a very generic walk, but
+you can build on this to create many
+different types of walks. I highly
+recommend that at some point you just
+get up and do an exaggerated slow motion
+walk around uh observing each of these
+key poses in your own
+walk. All right, so in Blender, we want
+to be able to see both our character and
+our animation window at the same time.
+So let's go up to the top right here.
+You can see the little diagonal lines,
+and we can just leftclick and drag out
+horizontally to split the window in two.
+If you want to join these two windows
+again, you can just right click on the
+dividing line and say join area and then
+just leftclick to merge the one into the
+other. All right, I'm going to drag that
+out again though and just change the
+editor type from 3D view to dope sheet,
+which is where we can adjust the timing
+of our key frames. Then go to set the
+mode to action editor and create a new
+action called walk. Then just press this
+F key over here to make sure that the
+animation data gets
+saved. All right, let's select the
+character's armature. Press control tab
+to go into pose mode. And uh from side
+view here, we can see that the uh the
+root bone is a little bit annoying in
+that it covers up our footbones. So I'm
+just going to press H to hide that for
+the moment. And then let's bring our
+blue leg forwards. We're going to want
+to rotate the foot slightly. And then in
+order for the heel to be on the ground,
+which is this green line over here,
+going to have to bring the whole body
+down. That's probably a bit much. We
+just want to adjust the body so that uh
+the blue leg is just slightly bent. We
+don't want it to be completely straight.
+Uh just something like that would be
+okay. And we can then bring the green
+leg back and just adjust the rotation of
+the foot and the toes so that the toes
+are flat on the ground. All right. From
+front view, then we're going to rotate
+the arms
+down. And maybe just adjust the lower
+arms as well a little bit. Something
+like that. And then our blue leg is
+forward. So, of course, the blue arm is
+going to be back.
+And our green arm is going to be rotated
+forwards like so. Okay, that's probably
+good enough for our first pose. So,
+let's press A to select all of the
+bones. And then we're going to press I
+to bring up the insert key frame menu.
+And you can see we now have to choose
+what we want to insert a key frame for.
+Location, rotation, scaling, location,
+and rotation, and so on. Uh when we're
+animating a walk, we only really care
+about the location and the rotation of
+the bones. So to save having to select
+location and rotation from this menu
+each time, we can come down here and set
+our default to location rotation. So now
+with the cursor over the 3D window, if
+we press I, that will automatically
+insert location and rotation uh key
+frames for all of the selected bones.
+Now looking down at the timeline here,
+we've set a key frame on frame one. And
+you can see we've got all these frames
+visible all the way up to around frame
+800, which is a bit excessive. We only
+need to see the first 24 frames for our
+walk cycle. So let's middle mouse drag
+to put our frame one in the center of
+our view. And then just use the mouse
+scroll wheel to zoom in so that we see
+the first 24 or so frames.
+Now a single step is going to be 12
+frames. So 12 frames on from frame one
+is frame 13. So here we want to create a
+mirror image of this pose. We don't have
+to do that uh manually. We can press
+Ctrl + C to copy the current pose and
+then shift Ctrl +V to paste in the
+flipped or mirror image pose and then
+just press I to insert that key frame.
+Uh if you don't want to do that with
+keyboard shortcuts for whatever reason,
+the buttons are down here. Copy paste
+and paste flipped. All right. So now if
+we scrub through this, we can see it's
+interpolating between those two poses.
+We can also press Alt A to uh start and
+stop the
+animation. Now at this early stage of
+the animation process, I prefer it if it
+doesn't interpolate between the two
+poses. So with the key frames selected,
+you can just press A to select them all.
+By the way, just press T to bring up the
+key frame
+interpolation. And instead of it
+interpolating
+uh with a bezier curve, going to set the
+interpolation to constant. So now it'll
+only move to the next pose once it
+actually reaches that key frame like
+so. Okay. So going to frame seven, which
+is in the middle of these two poses,
+we're going to create our passing
+position. So, alt R to clear the
+rotation on the foot. And let's put that
+in the center directly below the body.
+And let's move the body up a little bit.
+Clear the rotation on that toe. And move
+this leg so that it's swinging past the
+body. Just something like
+that. The arms will of course be
+swinging past the
+sides. So, we can just move those to
+both be something like that. That should
+be good. We can select all the bones.
+Press I to insert the key frame. And
+let's just play this to see what it
+looks like. Looking good. All right. We
+want to insert our down and up position
+now. Start with the down position on
+frame
+four. So for this, I'm going to clear
+the rotation on the foot. Just put the
+leg uh or rather the foot flat down on
+the ground.
+The body will be at its lowest
+point.
+And this foot should be just lifting off
+the ground
+now. And the arms will be starting to
+swing, but the lower part of the arm
+will sort of be trailing back. So, as
+this rotates, this will still be
+trailing back like so. All right. Select
+all of that. insert the key frame and
+let's go to frame 10 where we'll do the
+up
+position. So the green leg is coming
+forwards and the body is at the highest
+point something like that. This leg is
+back and the foot can be rotated so that
+it is on the ground. Can't quite reach
+the ground at the moment. Maybe need to
+bring the body a little bit lower down.
+Perhaps something like that will be
+fine. Uh, we're going to need to swing
+the arms a bit more forward. So, just
+there and there. Let's grab the green
+arm and rotate that as
+well. All right. Select all the bones
+and I to insert the key frame. Let's see
+how this looks. Alt
+A. That is looking nice.
+Uh, one thing that's clearly a bit weird
+is that on the up pose here, the foot is
+actually higher up than it is on our end
+frame. So, maybe we can go here and just
+lower the foot
+slightly. Something like that. Maybe
+bring the leg down. We might have to
+bring the rest of the body down slightly
+as
+well. All right, insert that key frame.
+And then going on to the end frame, we
+can also just
+uh raise the foot
+slightly. Just make sure that's flat on
+the
+ground. Okay. Select everything. I to
+insert the key frame. And obviously we
+want our last frame and our first frame
+to remain mirror images of one another.
+So Ctrl + C, go to the first frame,
+shift +V, and insert the frame. All
+right.
+That is looking
+better. Let's now press T with all of
+these key frames selected and change our
+interpolation back to bezier. If we
+press play
+now, uh it's smoothly interpolating
+again. It's looking okay. Uh the main
+problem is this blue leg. As it comes
+back, uh it becomes completely straight
+and then it sort of bends out. Uh, I
+don't know. It's just looking slightly
+unnatural for a moment there. So, we're
+going to have to go through frame by
+frame to fix this, I think. So, on frame
+eight here, you can see that the leg is
+completely straight. I'd like to bend it
+a bit by just moving the leg up a little
+higher. And can keep the foot on the
+ground by just rotating it and rotating
+the toes as well. And then just insert a
+key frame on those bones that we
+manipulated there. All right. And then
+on frame 11 here, you can see that the
+blue leg is completely straight once
+again. So we can just h give it a slight
+bend by moving the body down slightly
+and then insert a key frame. All right,
+let's press alt a to see how this is
+going. I think it's looking a bit better
+now. Let's just zoom
+out. Have another look.
+Uh what is a bit strange still is if we
+look at the upper leg bone here, how far
+it how far it's moving in a single frame
+there versus how far it's moving in a
+single frame uh between these two poses.
+So we maybe want to bring this further
+back in a single frame. I have to adjust
+the toes
+again. All right.
+Okay, we could tweak this
+indefinitely, but I think it's looking
+acceptable
+now. Uh, few more things I want to do.
+So, this foot should come down to the
+ground much quicker than it currently
+is. So, we can maybe do it after one or
+even two frames. Uh, but I'll just do it
+after one frame. It's going to be flat
+on the
+ground. Let's insert frames for that.
+All right. And we can see the toes here
+are clipping through our ground plane.
+So, we're going to want to go through
+frame by frame and fix
+that. So, let's lift the toes up
+slightly here. Just make sure they're
+not clipping through. And then that's
+okay. All right.
+Everything else seems
+fine. Let's play this once more. Okay.
+I'd like to rotate the hands a little
+bit to give those a bit of life. So on
+frame one, let's set an initial rotation
+here. Select those two bones. I should
+insert the key frame. And then we're
+going to want to mirror that over to our
+last frame. So Ctrl + C, shift +V, and
+once again insert the frame.
+Now coming forward to our down position.
+We want the hands to sort of trail
+behind as the arm swings back. So we can
+rotate these forwards and this one
+backwards. All right. Insert the key
+frame. Then here they can just be uh
+straight down by the side. So that's
+fine. And then in the up position they
+should be starting to rotate uh into
+their final
+positions. All right. Press I to insert
+those. Let's have a
+look. Okay. Now, one thing I quickly
+like to do is
+uh just organize these key frames with a
+little bit of color. Uh so, for example,
+these little fiddly key frames for
+things like um making sure that the toe
+always stays above the ground and so
+forth. We're going to select those and
+then press R. And we can set the key
+frame type. I'm going to call these
+jitter, which is going to make them
+small and green. This is purely a visual
+thing. It's not going to change how they
+behave. And then uh can alt rightclick
+to select an entire line of uh key
+frames. And then alt shift right click
+to select this one here. This is our
+down and our up positions. Press R. and
+set that to either an extreme or
+breakdown just so that they're different
+from these what I'd consider the main
+frames of the walk. All right, now that
+we're fairly happy with the animation or
+at least I am. I don't know how you feel
+about it, but we can go ahead and mirror
+this single step into a second step. So,
+let's press A to select all of these key
+frames. And then I want to drag this
+window out so that we can see the copy
+and paste icons here. So we're going to
+copy all of these uh key frames and then
+we want to paste a mirror of them
+starting from frame 13. So moving to our
+last frame here, we can paste
+reverse. Uh it hasn't seem to copied all
+of them properly. Let me just undo and
+try that again. Okay, it worked this
+time. I'm not sure what that was
+about. So, our ending frame is frame 25.
+And this pose is exactly the same as uh
+frame one, of course. So, when we're
+playing this, we want it to stop at
+frame 24 and then loop back to frame
+one. So, start on frame one and end on
+frame
+24. Let's see this a little bit bigger.
+Press Alt A to play. And we can see our
+little guy
+walking. Can just hide that for a
+moment. Let's view it from the front.
+The arms maybe a tiny bit weird, but uh
+I think for the most part the walk looks
+quite nice. So, I'm going to leave this
+here for now. Uh feel free, of course,
+to tweak this to your heart's content,
+but don't want the video to drag out too
+much. So, I'm going to end it here.
+Thanks for watching and until next time.
+Cheers.

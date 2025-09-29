@@ -1,0 +1,262 @@
+hi everyone welcome to episode 3 so uh
+today we're going to be implementing a
+little enemy to chase the player around
+so let's create a new capsule and uh
+going to create a new material for this
+just duplicate the player material
+called that enemy assign it and give it
+a nice evil shade of
+green and rename the capsule to enemy as
+well and let's create an enemy script
+too so cop script
+enemy and we can just go ahead and
+assign that to our enemy game object so
+uh for pathf finding we're going to be
+using unity's nav mesh system so uh let
+us go window and open up the navigation
+uh thingy over here and uh let's go onto
+our ground plane and we want to set this
+to navigation static so uh it's got a
+navigation area tag of walkable so if we
+now bake the nav mesh we've got this
+blue area in which our character can
+walk um let us just make a little Cube
+this going just be a little test
+obstacle put it over here maybe um just
+bring it down can make a material for
+that too just call it
+obstacle drag it in
+um okay doesn't really matter what color
+it is I
+suppose and if we go back into
+navigation we can set that to navigation
+static as well and we can say this is
+not walkable so if we rebake you can see
+that it's been uh cut out of the
+walkable area okay so now what we're
+going to do is go into the
+enemy and uh we're going to give it a
+nav mesh agent
+component and we'll go into our enemy
+script now and uh let's first of all get
+a reference to that nav mesh agent
+component so we can say nav mesh agent
+and this uh we can call our Pathfinder
+since it is going to be handling all of
+our path finding for us and in the start
+method we can say that Pathfinder is
+equal to get component type of nav mesh
+agent
+um as I always keep hopping on about if
+we assume that this is attached to this
+game object we should rarely have a
+required component type
+of nav mesh
+agent okay so now that we've uh got a
+reference to our Pathfinder we need to
+know where the player is so that we can
+chase the player so let's create a
+transform here called Target and uh
+we're going to assume that our player
+has got the player tag assigned to it so
+we'll say Target is equal to game
+object. find game object with tag player
+and we want to get the transform
+component of that so then in the update
+method we can say Pathfinder do set
+destination and we want to set our
+destination to the players destination
+which is target.
+position okay so if we go into Unity
+go into the player and assign the player
+tag so that it can be found by the enemy
+Let's uh let's try this out press
+play and you can see the enemy is
+chasing us around and most importantly
+avoiding that obstacle over
+there great that's nice um so one thing
+to uh always keep in mind is the
+performance of our game so
+Set uh destination it's having to
+recalculate the path um every frame
+which is potentially going to be quite
+expensive especially when we've got lots
+of obstacles and lots of enemies so
+let's uh let's have this update not
+every frame but sort of on a fixed timer
+so uh we can create an i
+enumerator called something like update
+path and uh let's say we've got a flow
+um we could call this the refresh rate
+of our path I'll set that equal to say
+for example 1 second um then we can say
+while the target is not equal to null so
+while there is a target um we want to
+first of all get the target's position
+so Vector 3 Target position and uh I'm
+just going to set this equal to a new
+Vector 3 so that I can uh make sure that
+it's on the ground round so um say
+target. position dox and then for the Y
+I'll put zero and then
+Target uh Doos do
+z um then we can say well we can
+actually just copy this or rather cut it
+put it in there and instead of using
+target. position we'll use the target
+position uh variable we just created and
+then um we can say yield return new wait
+for seconds and pass in our refresh rate
+uh if I can just type that all right so
+this will uh once once we call the
+update path um co- routin then uh it
+will go through this Loop and it will
+repeat this Loop every refresh rate
+which is 1 second as we've said it here
+so in the start method we can just say
+start co- routine and we want to say
+update path all
+right
+um let me just delete all this white
+space in my update method so let's see
+if that's
+working press play and it is working but
+the uh the refresh rate is very very
+noticeable um so let's let's tone that
+down a little bit maybe put it at um a
+quarter of a second so
+now if we run yeah it uh it looks pretty
+much instant the reaction of the enemy
+and yet it's only being
+recalculated uh four times every second
+rather than uh you know potentially 60
+if your if your game is running at 60
+frames a second so that is a lot better
+performance-
+wise now of course if um if I just play
+this again you can see that currently
+shooting the enemy does absolutely
+nothing to deter it so uh what we want
+to do is go into our projectile class
+and uh let's start setting up some
+Collision detection so we're going to
+use raycasts um essentially before uh we
+call transform. translate we'll cast a
+ray out um with the distance that we
+were about to move and see if it hits
+anything so let's first calculate in a
+float the distance that we're going to
+move this Frame
+so uh you can just call that move
+distance I guess and that will just
+simply be equal to speed multiplied by
+time. Delta time and uh I'm just going
+to reuse this variable over here um
+instead of writing that out again okay
+um and then we can uh call a method that
+we'll create called something like check
+collisions and we'll pass it in our move
+distance okay let's create check
+collisions over here
+void uh check
+collisions um float move
+distance okay so of course um if you're
+wondering why I'm creating a new method
+for this instead of just doing it inside
+of the update method um it's it's really
+just a stylistic choice I I prefer to
+keep my update methods as lean as
+possible they're just sort of like a
+command center and then it sort of calls
+all the different methods so you can uh
+sort of easily see what's happening
+without having this huge bloated mess in
+your update method um just how I prefer
+to work so in check collisions uh let's
+start off by defining array it's equal
+to a
+newray and we need to give it a starting
+position and a Direction so that will be
+the position of the projectile and
+the uh the forward Direction of the
+projectile okay so we also we also want
+to get some information um returned
+about the object at hits so we'll create
+a raycast hit called Hit and then we'll
+probably also want to define a public
+layer mask um up here just called
+something like Collision mask so that we
+can uh determine which objects or rather
+which layers um this projectile will
+collide with and then we can go back
+down and perform our actual raycast so
+if
+physics.
+raycast and we'll give it our aray we'll
+pass out our raycast hit variable uh for
+the distance that would be the move
+distance and we want to give it our
+layer mask as well so that's our
+Collision mask and uh finally there's
+this uh new thing as of unity 5.2 I
+believe um query trigger interaction
+which allows us to set whether or not
+this will uh will collide with trigger
+colliders and we do want it to collide
+with trigger colliders so we'll say
+query trigger interaction.
+Collide all right so if it's hitting
+that object um let us uh let's actually
+I like creating new methods let's create
+a new method void on hit object and this
+will take in a uh AR raycast hit hit for
+the information about the object so if
+we hit something we can call this on hit
+object and pass in the hit variable okay
+so in here what we can do um what we'll
+want to end up doing is saying game
+object. destroy this game object that we
+destroy the projectile once it's hit the
+object um but first we uh we need to
+register that hit and uh we're actually
+going to be doing that in the next video
+but for now let's just check that this
+is working and print out hit. collider
+do game object. name okay so we go
+here um and I'll let me just show you uh
+at the moment the um the enemy is really
+pushing us around if uh if we just stand
+still so what I actually want to do is
+um set his capsule collider to is
+trigger such that he uh doesn't collide
+with our player at all and um the reason
+I'm doing this is is really just because
+when we have lots of enemies it's going
+to be very annoying if uh they're all
+sort of jostling us around so uh that's
+why our raycast must uh have the um the
+query trigger interaction. Collide so
+that it can still register hits with a
+trigger collider um so yeah let's uh
+let's just open the console here and see
+if our bullets are colliding With the
+Enemy I'll shoot it and they're not but
+for very good reason
+um
+we on our uh on our bullet we uh set a
+collision mask and at the moment
+Collision mask is nothing so let's
+create a new
+layer um we can call this layer enemy
+and we'll assign it to the
+enemy and then on the bullet we can say
+we want you to collide with enemies okay
+let's try it out now
+shoot and as you can see it's hit the
+enemy 12 times so far 18 so yeah
+basically the point is that it's working
+cool so in the next episode we'll set up
+a system for objects taking damage and
+uh then we'll be able to actually kill
+our enemy so that'll be fun um until
+then thanks for watching cheers

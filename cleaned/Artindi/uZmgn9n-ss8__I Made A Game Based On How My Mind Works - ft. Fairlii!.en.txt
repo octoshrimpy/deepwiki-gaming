@@ -1,0 +1,212 @@
+so as far back as i can remember i've
+played a game in my head everywhere i go
+maybe it's more of a mental exercise but
+i've always just thought of it as a game
+here's how the game works when you enter
+a room the goal is to quickly find a
+space in the room that is not
+perpendicular with any flat surfaces
+excluding the walls floor and ceiling
+for example if this is a room and this
+rectangle is a table
+this space would be safe but this space
+would not be
+in my mind i always imagined laser beams
+or something shooting out of all the
+flat surfaces so yeah everywhere i go
+furniture is trying to kill me i started
+by making a rectangle that would spawn
+with a random position size and
+orientation it seemed to work because
+well
+it did i mean it's really not that
+complicated i also made another shape
+this default godot logo for now which
+would turn into a circle later this
+would represent the player and i coded
+it to follow the mouse position so i
+gave each of the rectangles a collision
+area and extended them out past the
+screen size in both the x and y axis
+this was to help me out in the
+prototyping stage just so i could make
+sure the game was going to be at least a
+little fun although i kind of felt like
+it wasn't going to be too boring because
+i literally play this every single day
+so it can't be that bad right honestly
+hard to tell anyway i then created a
+game manager which controlled the rounds
+and gave it difficulty value which could
+increase the number of shapes that spawn
+in each round
+then for testing purposes i made the
+player change color based on if it was
+overlapping with the currently invisible
+laser beams and it was at this point
+that i discovered a few issues with the
+game design
+each level the difficulty will increase
+by adding an additional shape and
+potentially there will be no safe space
+for the player to go to so i limited the
+maximum difficulty to 10 and i also
+created an invisible area slightly
+larger than the player shape that would
+spawn at a random location before any of
+the shapes appear
+then when a shape spawns it would detect
+if its beam overlaps with the safe space
+if so the shape would delete itself but
+right before tell the game manager to
+spawn a new shape basically each shape
+would re-roll if there was anything
+wrong with its positioning that would
+cause the player to not have a win
+condition and as soon as i started to
+pat myself in the back for solving that
+problem midpad i realized another issue
+if a small shape were to spawn on top of
+a larger shape there was no way to tell
+and you could lose around unfairly at
+first i considered changing the z index
+based on size and adjust the color of
+the smaller shape that way the smaller
+shape would appear on top of the larger
+one but i found it was easier to just
+add some detection that would also
+trigger a re-roll if spawned on top of
+an already existing shape this took a
+bit of clever thinking though because i
+didn't want both shapes to re-roll
+otherwise the program will be working
+way too hard and potentially destroy all
+the potato computers out there so here's
+what i came up with to spawn the shapes
+in the first place i have a code loop
+that creates the shapes one at a time
+just really fast and plops them in as
+children of a node kind of like a list
+so when two shapes overlap they both
+look at their position in the list if
+you are higher in the list you stay if
+you are lower in the list you re-roll
+not very complex but increases the
+game's performance quite a bit
+i had a timer that would show how long
+you had to find a safe location but i
+decided to scrap it because in my
+opinion the less ui you have the better
+and the laser beams themselves were just
+sprites with collision areas that will
+expand on either the x or y axis this
+way i could have each shape shoot its
+laser one at a time and if the player
+was hit any animations that would take
+place would only happen when actual
+contact was made i let a few people
+playtest it and did a little bit of
+balancing before making it look fancy i
+actually had a pretty difficult time
+deciding how i was going to dress this
+game up i tried several things out but
+settled on the squares and background
+just being solid colors and it didn't
+really work until i added some lights
+and the glow of the glass sphere
+combined with the lights from the beams
+gave it a very pleasing aesthetic and i
+decided on the glass sphere for the
+player in the hopes that this would make
+the player feel like they are protecting
+something so i animated a little blue
+electric light to sit in the middle and
+when the glass breaks the light would
+die communicating clearly to the player
+what the goal was i wanted the glass
+sphere to look cool so i gave it a
+normal map which is a way for 2d sprites
+to appear to react light in a 3d way and
+i even gave each of the individual
+shattered pieces of the sphere a normal
+map as well doing this did make me
+question my sanity just a little bit and
+i'm not even sure how much it added to
+the visual effect but since i've never
+added normal maps to an actual game
+element before the experience made it
+well worth it to me plus i think it
+looks pretty dope
+after i got it looking nice i went on
+freesound.org and found a bunch of stuff
+to mess around with until i had the
+sounds that i was looking for or hearing
+for i was also going to add some music
+but with the sounds i picked i didn't
+feel like i really needed it
+now it was time to playtest some more so
+i called up my fellow gamedev content
+creator fairly and asked him to check it
+out okay so i got the game booted up
+here this is my first time trying it and
+let's just play we're going to go full
+screen we're just going to play this and
+just give our first impressions insight
+by our tindy okay
+what are these hello
+hi
+okay those kill you if you're wondering
+those things kill you score one
+on the pieces come back together that's
+sick
+okay so you just avoid these so how do i
+know which direction it's gonna go okay
+it goes out in both sides oh man all
+right i see what's going on here don't
+know which one is gonna go first but i
+guess that's the scary part
+i see what's happening here where do i
+go
+don't go there okay don't go there okay
+three three so far is my best score i'm
+awful at this game apparently this is
+really cool but i'm terrible at it
+the thing is you have to like think
+about what direction they're going to go
+in that's not what i'm thinking i'm just
+going off pure instinct so just putting
+my mouse somewhere and then just that's
+it okay that was really fun i actually
+really enjoyed that that was good i
+didn't really find any bugs so to speak
+i thought it was really fun
+i think i'm bad at games like this but i
+thought it was really cool i like when
+the pieces come back together when you
+restart the round that's really awesome
+and i think our tindy you did a good job
+by the way fairly just started his
+kickstarter pre-launch for his game
+called jelly world he makes some very
+enjoyable content and is an awesome
+member of the community so be sure to
+check out his channel and his
+kickstarter the link is in the
+description so after all the feedback i
+fixed what i could and the game was done
+i put it up on h.i.o to be played in the
+browser it is up there right now so you
+can go play with it if you think that
+you can score higher than fairly which
+let's be honest you probably can
+then go try it out and if you think that
+you can score higher than me which let's
+be honest you probably can't then go try
+it out it's free and you can just play
+it in the browser no download needed
+however as far as scores go i probably
+have an unfair advantage over you
+because i literally play this game daily
+everywhere i go
+all the time
+it never ends
